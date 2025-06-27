@@ -1,0 +1,3 @@
+En dansk statsborger flytter til Sverige med sin familie og tager bopæl der pr. 1. januar. Han arbejder fortsat som lønmodtager i en dansk virksomhed og pendler dagligt over Øresund. Hans ægtefælle er hjemmegående i Sverige, og deres fælles børn går i svensk skole. Familien ejer ikke længere bolig i Danmark, men den danske arbejdsgiver dækker løbende hans pendleromkostninger og tilbyder adgang til en lejlighed i København til overnatning i forbindelse med arbejde. Den svenske skattemyndighed anser ham for skattemæssigt hjemmehørende i Sverige.
+
+Kan han opnå lempelse efter ligningslovens § 33 A, og hvilke betingelser vil være centrale at vurdere i relation til bopæls- og opholdsbegrebet samt eventuelle hindringer i dobbeltbeskatningsoverenskomsten med Sverige?

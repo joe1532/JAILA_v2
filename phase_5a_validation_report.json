@@ -1,0 +1,17 @@
+{
+  "timestamp": "2025-06-26T14:33:56.672879",
+  "test_file": "phase_5a_fixed_test.txt",
+  "result_file": "AI-agent output\\phase_5a_fixed_test_complex_legal_20250626_143326.json",
+  "analysis": {
+    "status": "BROKEN",
+    "score": 0.2,
+    "validation_results": {
+      "improved_response": true,
+      "phase_5a_detected": false,
+      "facts_extracted": false,
+      "good_confidence": false,
+      "subsumption_content": false
+    },
+    "response_sample": "Fejl i Agent Controller processing: 'NoneType' object has no attribute 'case_id'"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "test_date": "2025-06-26T23:37:59.868472",
+  "system_setup_time": 2.6941299438476562e-05,
+  "total_scenarios": 3,
+  "scenarios": [
+    {
+      "scenario": "Basic § 33A Case",
+      "facts_count": 5,
+      "execution_time": 80.312415599823,
+      "overall_confidence": 1.0,
+      "llm_confidence": 1.0,
+      "embedding_confidence": 0.897323050792564,
+      "hybrid_matches": 12,
+      "identified_gaps": 0,
+      "conclusion_length": 236,
+      "conclusion_preview": "JA - Peter Jensen opfylder kravene i Ligningslovens § 33A, da han er fuldt skattepligtig i Danmark og har erhvervet indkomst ved arbejde udført i Tyskland. Forbehold: Det forudsættes, at den tyske ska"
+    },
+    {
+      "scenario": "Complex Cross-Border Case",
+      "facts_count": 6,
+      "execution_time": 88.80850625038147,
+      "overall_confidence": 0.8989595963605437,
+      "llm_confidence": 0.8,
+      "embedding_confidence": 0.8947979818027179,
+      "hybrid_matches": 16,
+      "identified_gaps": 1,
+      "conclusion_length": 176,
+      "conclusion_preview": "JA - Maria opfylder alle kravene i § 33A, da hun er skattepligtig i Danmark, har indkomst fra arbejde udført i Tyskland, og har betalt endelig skat i Tyskland. Ingen forbehold."
+    },
+    {
+      "scenario": "Multi-Country Edge Case",
+      "facts_count": 5,
+      "execution_time": 278.8212044239044,
+      "overall_confidence": 0.7367497115206174,
+      "llm_confidence": 0.4,
+      "embedding_confidence": 0.8945828525343623,
+      "hybrid_matches": 35,
+      "identified_gaps": 2,
+      "conclusion_length": 382,
+      "conclusion_preview": "JA - Thomas Nielsen er dansk skattepligtig og har erhvervet indkomst ved arbejde udført i udlandet, hvilket opfylder kravene i § 33A. Derudover er der DBO'er med alle de lande, hvor han har arbejdet, "
+    }
+  ],
+  "performance_metrics": {
+    "avg_execution_time": 149.31404209136963,
+    "avg_overall_confidence": 0.8785697692937203,
+    "total_hybrid_matches": 63,
+    "total_gaps_identified": 3,
+    "fastest_scenario": 80.312415599823,
+    "slowest_scenario": 278.8212044239044,
+    "highest_confidence": 1.0,
+    "lowest_confidence": 0.7367497115206174
+  },
+  "success": true
+}

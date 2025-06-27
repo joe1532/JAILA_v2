@@ -1,0 +1,148 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+.venv
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+*.out
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Weaviate data
+data/weaviate/
+weaviate_data/
+*.db
+
+# API keys and secrets
+config/secrets.yaml
+config/api_keys.yaml
+*.key
+*.pem
+secrets.json
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Large files and outputs
+*.pdf
+*.docx
+*.xlsx
+*.tar.gz
+*.zip
+output/
+temp/
+temporary/
+backup/weaviate_data/
+backup/database_*
+backup/jaila_*
+
+# AI-agent outputs (keep structure but not content)
+AI-agent\ output/*.json
+AI-agent\ output/*.md
+!AI-agent\ output/.gitkeep
+
+# Memory and session files
+memory/conversations/*.json
+logs/sessions/*.json
+logs/sessions/*.md
+
+# Chunker outputs
+chunker/*/output/*.jsonl
+embeding-import/*/input/*
+embeding-import/*/allerede\ uploadet/*
+embeding-import/*/mapped/*
+
+# Temporary uploads
+temp_uploads/
+
+# Node modules (if any)
+node_modules/
+
+# Testing outputs
+testing/output/
+testing/*.log
+
+# Embedder cache
+.embedding_cache/
+embedding_cache/ 

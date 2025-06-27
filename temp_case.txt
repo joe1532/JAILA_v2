@@ -1,0 +1,52 @@
+En dansk statsborger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.
+
+Kan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 A?
+
+## JAILA AI-Agent Analyse
+**Analyseret:** 2025-06-21 18:43:24
+**Case ID:** case_1750524204_3680
+**Status:** ✅ Succes
+**Behandlingstid:** 0.02 sekunder
+**Faser gennemført:** 5/5
+
+### 📊 Analyse Oversigt
+- **Ekstraherede fakta:** 17
+- **Genkendte entiteter:** 5
+- **Juridiske problemstillinger:** 0
+- **Forskningsområder:** 5
+
+### ⚖️ Juridisk Konklusion
+
+<details>
+<summary>🔧 Tekniske Detaljer (klik for at udvide)</summary>
+
+#### Ekstraherede Fakta
+1. {'fact_type': 'law_reference', 'value': '\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 ', 'context': 'uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 A?', 'confidence': 0.92, 'source_text': '\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 ', 'metadata': {'pattern': '([a-zA-ZæøåÆØÅ\\s]+loven?)\\s*§\\s*(\\d+[a-z]?)\\s*(?:stk\\.?\\s*(\\d+))?', 'position': 226}} (confidence: 0.92)
+2. {'fact_type': 'law_reference', 'value': '§ 33', 'context': 'atter lønindkomsten.\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 A?', 'confidence': 0.92, 'source_text': '§ 33', 'metadata': {'pattern': '§\\s*(\\d+[a-z]?)', 'position': 306}} (confidence: 0.92)
+3. {'fact_type': 'person', 'value': 'En dansk', 'context': 'En dansk statsborger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. febru', 'confidence': 0.85, 'source_text': 'En dansk', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 0}} (confidence: 0.85)
+4. {'fact_type': 'person', 'value': 'statsborger bliver', 'context': 'En dansk statsborger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der', 'confidence': 0.85, 'source_text': 'statsborger bliver', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 9}} (confidence: 0.85)
+5. {'fact_type': 'person', 'value': 'Singapore af', 'context': 'En dansk statsborger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har', 'confidence': 0.85, 'source_text': 'Singapore af', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 44}} (confidence: 0.85)
+6. {'fact_type': 'person', 'value': 'sin danske', 'context': 'En dansk statsborger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen opho', 'confidence': 0.85, 'source_text': 'sin danske', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 57}} (confidence: 0.85)
+7. {'fact_type': 'person', 'value': 'Han rejser', 'context': 'En dansk statsborger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden.', 'confidence': 0.85, 'source_text': 'Han rejser', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 82}} (confidence: 0.85)
+8. {'fact_type': 'person', 'value': 'ud den', 'context': 'En dansk statsborger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapo', 'confidence': 0.85, 'source_text': 'ud den', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 93}} (confidence: 0.85)
+9. {'fact_type': 'person', 'value': 'februar og', 'context': 'dansk statsborger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter l', 'confidence': 0.85, 'source_text': 'februar og', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 103}} (confidence: 0.85)
+10. {'fact_type': 'person', 'value': 'arbejder der', 'context': 'borger bliver udstationeret i Singapore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.', 'confidence': 0.85, 'source_text': 'arbejder der', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 114}} (confidence: 0.85)
+11. {'fact_type': 'person', 'value': 'Han har', 'context': 'pore af sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.\n\nKan han opnå skattefritagels', 'confidence': 0.85, 'source_text': 'Han har', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 149}} (confidence: 0.85)
+12. {'fact_type': 'person', 'value': 'ingen ophold', 'context': 'sin danske arbejdsgiver. Han rejser ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.\n\nKan han opnå skattefritagelse for lønindk', 'confidence': 0.85, 'source_text': 'ingen ophold', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 157}} (confidence: 0.85)
+13. {'fact_type': 'person', 'value': 'Singapore beskatter', 'context': 'ud den 1. februar og arbejder der uafbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33', 'confidence': 0.85, 'source_text': 'Singapore beskatter', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 192}} (confidence: 0.85)
+14. {'fact_type': 'person', 'value': 'Kan han', 'context': 'afbrudt i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 A?', 'confidence': 0.85, 'source_text': 'Kan han', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 228}} (confidence: 0.85)
+15. {'fact_type': 'person', 'value': 'opnå skattefritagelse', 'context': 'i 7 måneder. Han har ingen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 A?', 'confidence': 0.85, 'source_text': 'opnå skattefritagelse', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 236}} (confidence: 0.85)
+16. {'fact_type': 'person', 'value': 'for lønindkomsten', 'context': 'ngen ophold i Danmark i perioden. Singapore beskatter lønindkomsten.\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 A?', 'confidence': 0.85, 'source_text': 'for lønindkomsten', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 258}} (confidence: 0.85)
+17. {'fact_type': 'person', 'value': 'Danmark efter', 'context': 'k i perioden. Singapore beskatter lønindkomsten.\n\nKan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven § 33 A?', 'confidence': 0.85, 'source_text': 'Danmark efter', 'metadata': {'pattern': '\\b([A-ZÆØÅ][a-zæøå]+\\s+[A-ZÆØÅ][a-zæøå]+)\\b', 'position': 278}} (confidence: 0.85)
+
+#### Genkendte Entiteter
+1. **{'text': 'En dansk statsborger bliver udstationeret', 'entity_type': 'court', 'confidence': 0.95, 'start_pos': 0, 'end_pos': 41}** (Ukendt)
+2. **{'text': 'Han rejser ud den', 'entity_type': 'person', 'confidence': 0.85, 'start_pos': 82, 'end_pos': 99}** (Ukendt)
+3. **{'text': 'Han har ingen ophold i Danmark i perioden', 'entity_type': 'person', 'confidence': 0.85, 'start_pos': 149, 'end_pos': 190}** (Ukendt)
+4. **{'text': 'Singapore beskatter lønindkomsten', 'entity_type': 'person', 'confidence': 0.85, 'start_pos': 192, 'end_pos': 225}** (Ukendt)
+5. **{'text': 'Kan han opnå skattefritagelse for lønindkomsten i Danmark efter Ligningsloven', 'entity_type': 'person', 'confidence': 0.85, 'start_pos': 228, 'end_pos': 305}** (Ukendt)
+
+</details>
+
+---
+*Analyse genereret af JAILA AI-Agent System*

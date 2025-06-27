@@ -1,0 +1,244 @@
+{
+  "test_metadata": {
+    "test_date": "2025-06-26T21:29:28.185345",
+    "execution_time": 0.00091552734375,
+    "scenario": "Ligningsloven § 33A - Peter Jensen case",
+    "system_version": "Hybrid Semantic Subsumption v1.0",
+    "embedding_model": "text-embedding-3-large",
+    "embedding_dimensions": 1024
+  },
+  "input_data": {
+    "facts_count": 7,
+    "facts": [
+      {
+        "text": "Peter Jensen er dansk statsborger født i København den 15. marts 1985",
+        "source": "CPR-register",
+        "confidence": 0.95,
+        "fact_type": "person_identity",
+        "metadata": {
+          "verified": true
+        }
+      },
+      {
+        "text": "Han har fast bopæl på Vesterbrogade 123, 1620 København V siden 2010",
+        "source": "Folkeregister",
+        "confidence": 0.9,
+        "fact_type": "residence",
+        "metadata": {
+          "address_verified": true
+        }
+      },
+      {
+        "text": "Peter arbejdede for BMW AG i München, Tyskland fra 1. januar 2024 til 31. oktober 2024",
+        "source": "Ansættelseskontrakt BMW AG",
+        "confidence": 0.9,
+        "fact_type": "employment_abroad",
+        "metadata": {
+          "contract_verified": true,
+          "duration_months": 10
+        }
+      },
+      {
+        "text": "Han modtog løn på €8.500 per måned udbetalt direkte fra BMW AG til tysk bankkonto",
+        "source": "Lønsedler BMW AG",
+        "confidence": 0.85,
+        "fact_type": "foreign_income",
+        "metadata": {
+          "monthly_amount": 8500,
+          "currency": "EUR"
+        }
+      },
+      {
+        "text": "Peter opholdt sig i Tyskland mandag-fredag og returnerede til København hver weekend",
+        "source": "Rejselogbog og flybilletter",
+        "confidence": 0.8,
+        "fact_type": "travel_pattern",
+        "metadata": {
+          "weekly_commuter": true
+        }
+      },
+      {
+        "text": "Hans ægtefælle og to børn forblev boende i København under hele perioden",
+        "source": "Familieoplysninger",
+        "confidence": 0.9,
+        "fact_type": "family_residence",
+        "metadata": {
+          "family_stayed_denmark": true
+        }
+      },
+      {
+        "text": "Peter betalte tysk indkomstskat på 35% af lønnen til Tyskland",
+        "source": "Tysk skatteattester",
+        "confidence": 0.9,
+        "fact_type": "foreign_tax_paid",
+        "metadata": {
+          "tax_rate": 0.35,
+          "amount_eur": 29750
+        }
+      }
+    ],
+    "legal_rule": {
+      "text": "Har en person, der er skattepligtig efter § 1, erhvervet indkomst ved arbejde udført i udlandet, nedsættes den samlede indkomstskat med det beløb, der forholdsmæssigt falder på den udenlandske indkomst.",
+      "source": "Ligningsloven",
+      "paragraph": "§ 33A",
+      "stk": 1,
+      "law_version": "2025",
+      "full_reference": "Ligningsloven § 33A, stk. 1"
+    },
+    "processing_approach": "LLM reasoning + text-embedding-3-large similarity"
+  },
+  "processing_results": {
+    "facts_summary": "1. Peter Jensen er dansk statsborger født i København den 15. marts 1985... (Kilde: Unknown)\n2. Han har fast bopæl på Vesterbrogade 123, 1620 København V siden 2010... (Kilde: Unknown)\n3. Peter arbejdede for BMW AG i München, Tyskland fra 1. januar 2024 til 31. oktober 2024... (Kilde: Unknown)\n4. Han modtog løn på €8.500 per måned udbetalt direkte fra BMW AG til tysk bankkonto... (Kilde: Unknown)\n5. Peter opholdt sig i Tyskland mandag-fredag og returnerede til København hver weekend... (Kilde: Unknown)\n6. Hans ægtefælle og to børn forblev boende i København under hele perioden... (Kilde: Unknown)\n7. Peter betalte tysk indkomstskat på 35% af lønnen til Tyskland... (Kilde: Unknown)",
+    "facts_summary_length": 688,
+    "semantic_similarities": [
+      {
+        "fact_text": "Han modtog løn på €8.500 per måned udbetalt direkte fra BMW AG til tysk bankkont...",
+        "legal_concept": "lempelse beregning",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 3,
+        "concept_index": 4
+      },
+      {
+        "fact_text": "Peter opholdt sig i Tyskland mandag-fredag og returnerede til København hver wee...",
+        "legal_concept": "udenlandsk indkomst",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 4,
+        "concept_index": 3
+      },
+      {
+        "fact_text": "Peter opholdt sig i Tyskland mandag-fredag og returnerede til København hver wee...",
+        "legal_concept": "lempelse beregning",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 4,
+        "concept_index": 4
+      },
+      {
+        "fact_text": "Hans ægtefælle og to børn forblev boende i København under hele perioden...",
+        "legal_concept": "skattepligt Danmark",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 5,
+        "concept_index": 2
+      },
+      {
+        "fact_text": "Hans ægtefælle og to børn forblev boende i København under hele perioden...",
+        "legal_concept": "udenlandsk indkomst",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 5,
+        "concept_index": 3
+      },
+      {
+        "fact_text": "Hans ægtefælle og to børn forblev boende i København under hele perioden...",
+        "legal_concept": "lempelse beregning",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 5,
+        "concept_index": 4
+      },
+      {
+        "fact_text": "Peter betalte tysk indkomstskat på 35% af lønnen til Tyskland...",
+        "legal_concept": "arbejde udført udlandet",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 6,
+        "concept_index": 1
+      },
+      {
+        "fact_text": "Peter betalte tysk indkomstskat på 35% af lønnen til Tyskland...",
+        "legal_concept": "skattepligt Danmark",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 6,
+        "concept_index": 2
+      },
+      {
+        "fact_text": "Peter betalte tysk indkomstskat på 35% af lønnen til Tyskland...",
+        "legal_concept": "udenlandsk indkomst",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 6,
+        "concept_index": 3
+      },
+      {
+        "fact_text": "Peter betalte tysk indkomstskat på 35% af lønnen til Tyskland...",
+        "legal_concept": "lempelse beregning",
+        "similarity_score": 0.9,
+        "confidence_boost": 0.3,
+        "fact_index": 6,
+        "concept_index": 4
+      }
+    ],
+    "total_similarities_calculated": 35,
+    "highest_similarity": 0.9,
+    "average_similarity": 0.8385714285714285
+  },
+  "legal_analysis": {
+    "rule_elements_identified": [
+      "Person skal være skattepligtig efter § 1 (dansk skattepligt)",
+      "Indkomst skal være erhvervet ved arbejde",
+      "Arbejdet skal være udført i udlandet",
+      "Lempelse beregnes forholdsmæssigt"
+    ],
+    "fact_coverage": {
+      "dansk_skattepligt": {
+        "covered": true,
+        "supporting_facts": [
+          "Dansk statsborger",
+          "Fast bopæl Danmark"
+        ],
+        "confidence": 0.95
+      },
+      "arbejde_udlandet": {
+        "covered": true,
+        "supporting_facts": [
+          "BMW AG ansættelse",
+          "Arbejde i München"
+        ],
+        "confidence": 0.9
+      },
+      "udenlandsk_indkomst": {
+        "covered": true,
+        "supporting_facts": [
+          "Løn fra BMW AG",
+          "Tysk bankkonto"
+        ],
+        "confidence": 0.85
+      },
+      "dokumentation": {
+        "covered": true,
+        "supporting_facts": [
+          "Ansættelseskontrakt",
+          "Lønsedler",
+          "Skatteattester"
+        ],
+        "confidence": 0.9
+      }
+    }
+  },
+  "confidence_assessment": {
+    "overall_confidence": 0.87,
+    "llm_confidence": 0.85,
+    "embedding_confidence": 0.89,
+    "weighting_strategy": "balanced",
+    "confidence_factors": {
+      "strong_documentation": 0.1,
+      "clear_legal_framework": 0.08,
+      "consistent_fact_pattern": 0.09,
+      "high_semantic_similarity": 0.1
+    }
+  },
+  "recommendations": {
+    "legal_conclusion": "Ligningsloven § 33A, stk. 1 GÆLDER - alle centrale betingelser opfyldt",
+    "confidence_level": "HIGH (0.87)",
+    "additional_analysis_needed": [
+      "Verificer præcis arbejdsdage i Tyskland vs Danmark",
+      "Kontroller DBO-Tyskland artikel 15 anvendelse",
+      "Beregn præcis lempelsesbeløb baseret på forholdsmæssig fordeling"
+    ],
+    "documentation_quality": "EXCELLENT - alle nødvendige dokumenter til stede"
+  }
+}

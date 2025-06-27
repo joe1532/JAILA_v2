@@ -1,0 +1,172 @@
+# Cross-Law Relations Configuration
+# Persistent storage for juridiske relationer mellem love
+# Version: 1.0
+# Last updated: December 2024
+
+cross_law_relations:
+  # Skattepligt og Udlandslempelse
+  - source_law: "kildeskatteloven"
+    source_entity: "§1"
+    target_law: "ligningsloven"
+    target_entity: "§33A"
+    relation_type: "COORDINATION"
+    strength: 0.95
+    explanation: "Fuld skattepligt koordinerer med udlandslempelse - personer med fuld skattepligt kan anvende §33A"
+    legal_basis: "Koordination mellem skattepligt og lempelse"
+    bidirectional: true
+
+  # Personlig Indkomst og Udbytte
+  - source_law: "kildeskatteloven"
+    source_entity: "§65"
+    target_law: "ligningsloven"
+    target_entity: "§16A"
+    relation_type: "COORDINATION"
+    strength: 0.90
+    explanation: "Kildeskat på udbytte koordinerer med beskatning af personlig indkomst"
+    legal_basis: "Koordineret udbyttebeskatning"
+    bidirectional: true
+
+  # Transfer Pricing
+  - source_law: "ligningsloven"
+    source_entity: "§2"
+    target_law: "kildeskatteloven"
+    target_entity: "§2"
+    relation_type: "COORDINATION"
+    strength: 0.85
+    explanation: "Transfer pricing regler koordinerer på tværs af love"
+    legal_basis: "Ensartet transfer pricing regulering"
+    bidirectional: true
+
+  # Grænsegængere og Udlandslempelse (NYE RELATIONER)
+  - source_law: "kildeskatteloven"
+    source_entity: "§5A"
+    target_law: "ligningsloven"
+    target_entity: "§33A"
+    relation_type: "COORDINATION"
+    strength: 0.88
+    explanation: "Grænsegængere kan anvende udlandslempelse for udenlandsk indkomst der beskattes både i Danmark og udlandet"
+    legal_basis: "Grænsegænger koordination med udlandslempelse"
+    bidirectional: true
+
+  - source_law: "kildeskatteloven"
+    source_entity: "§5B"
+    target_law: "ligningsloven"
+    target_entity: "§33A"
+    relation_type: "COORDINATION"
+    strength: 0.88
+    explanation: "Grænsegængere (§5B) kan anvende udlandslempelse for dobbeltbeskatning"
+    legal_basis: "Grænsegænger koordination med udlandslempelse"
+    bidirectional: true
+
+  - source_law: "kildeskatteloven"
+    source_entity: "§5C"
+    target_law: "ligningsloven"
+    target_entity: "§33A"
+    relation_type: "COORDINATION"
+    strength: 0.88
+    explanation: "Grænsegængere (§5C) kan anvende udlandslempelse for dobbeltbeskatning"
+    legal_basis: "Grænsegænger koordination med udlandslempelse"
+    bidirectional: true
+
+  - source_law: "kildeskatteloven"
+    source_entity: "§5D"
+    target_law: "ligningsloven"
+    target_entity: "§33A"
+    relation_type: "COORDINATION"
+    strength: 0.88
+    explanation: "Grænsegængere (§5D) kan anvende udlandslempelse for dobbeltbeskatning"
+    legal_basis: "Grænsegænger koordination med udlandslempelse"
+    bidirectional: true
+
+  # Aktieavancebeskatning og Ligningsloven
+  - source_law: "aktieavancebeskatningsloven"
+    source_entity: "§1"
+    target_law: "ligningsloven"
+    target_entity: "§16B"
+    relation_type: "COORDINATION"
+    strength: 0.92
+    explanation: "Aktieavancer koordinerer med ligningslovens aktiebeskatning"
+    legal_basis: "Koordineret aktiebeskatning"
+    bidirectional: true
+
+  # Kursgevinstloven og Ligningsloven
+  - source_law: "kursgevinstloven"
+    source_entity: "§1"
+    target_law: "ligningsloven" 
+    target_entity: "§16E"
+    relation_type: "COORDINATION"
+    strength: 0.90
+    explanation: "Kursgevinster koordinerer med ligningslovens finansielle instrumenter"
+    legal_basis: "Koordineret beskatning af finansielle gevinster"
+    bidirectional: true
+
+  # Personskatteloven og Ligningsloven
+  - source_law: "personskatteloven"
+    source_entity: "§3"
+    target_law: "ligningsloven"
+    target_entity: "§7"
+    relation_type: "COORDINATION"
+    strength: 0.85
+    explanation: "Personlig indkomst koordinerer med ligningslovens fradragsregler"
+    legal_basis: "Koordination mellem indkomst og fradrag"
+    bidirectional: true
+
+  # Skatteforvaltningsloven og Kildeskatteloven
+  - source_law: "skatteforvaltningsloven"
+    source_entity: "§1"
+    target_law: "kildeskatteloven"
+    target_entity: "§1" 
+    relation_type: "COORDINATION"
+    strength: 0.95
+    explanation: "Skatteforvaltning koordinerer med kildeskatteadministration"
+    legal_basis: "Koordineret skatteadministration"
+    bidirectional: true
+
+  # Aktieavancebeskatning og Kursgevinstloven
+  - source_law: "aktieavancebeskatningsloven"
+    source_entity: "§1"
+    target_law: "kursgevinstloven"
+    target_entity: "§1"
+    relation_type: "COORDINATION"
+    strength: 0.85
+    explanation: "Aktiegevinster og kursgevinster har overlappende anvendelsesområder"
+    legal_basis: "Koordination mellem finansielle gevinster"
+    bidirectional: true
+
+  # Skatteforvaltningsloven og alle andre love (procedural coordination)
+  - source_law: "skatteforvaltningsloven"
+    source_entity: "§2"
+    target_law: "ligningsloven"
+    target_entity: "§1"
+    relation_type: "COORDINATION"
+    strength: 0.90
+    explanation: "Skatteforvaltning koordinerer procedurer for ligningsloven"
+    legal_basis: "Koordineret skatteforvaltning"
+    bidirectional: true
+
+# Relation Types
+relation_types:
+  COORDINATION: "Koordination mellem bestemmelser"
+  REFERENCE: "Direkte reference til anden bestemmelse"
+  CONDITION: "Betingelse for anvendelse"
+  EXCEPTION: "Undtagelse fra hovedregel"
+  DEFINITION: "Definition eller præcisering"
+  CONFLICT: "Potentiel konflikt mellem bestemmelser"
+
+# Strength Levels
+strength_levels:
+  0.95-1.0: "Meget stærk relation - direkte juridisk sammenhæng"
+  0.85-0.94: "Stærk relation - vigtig koordination"
+  0.70-0.84: "Medium relation - relevant sammenhæng"
+  0.50-0.69: "Svag relation - indirekte sammenhæng"
+  0.0-0.49: "Meget svag relation - minimal sammenhæng"
+
+# Metadata
+metadata:
+  version: "2.0"
+  created: "2024-12-20"
+  last_updated: "2025-06-20"
+  total_relations: 13
+  new_relations_added: 6
+  expanded_laws: ["aktieavancebeskatningsloven", "kursgevinstloven", "personskatteloven", "skatteforvaltningsloven"]
+  description: "Persistent storage for cross-law relations in JAILA RAG system - expanded for full Danish tax law coverage" 

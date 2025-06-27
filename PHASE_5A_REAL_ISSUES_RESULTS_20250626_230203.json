@@ -1,0 +1,30 @@
+{
+  "success": false,
+  "error": "Database connectivity failed",
+  "db_results": {
+    "§ 33A": {
+      "count": 0,
+      "time": 0,
+      "success": false,
+      "error": "'EnhancedMultihopRAG' object has no attribute 'search'"
+    },
+    "udlandslempelse": {
+      "count": 0,
+      "time": 0,
+      "success": false,
+      "error": "'EnhancedMultihopRAG' object has no attribute 'search'"
+    },
+    "ligningsloven": {
+      "count": 0,
+      "time": 0,
+      "success": false,
+      "error": "'EnhancedMultihopRAG' object has no attribute 'search'"
+    },
+    "skattepligt": {
+      "count": 0,
+      "time": 0,
+      "success": false,
+      "error": "'EnhancedMultihopRAG' object has no attribute 'search'"
+    }
+  }
+}

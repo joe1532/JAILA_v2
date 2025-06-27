@@ -1,0 +1,22 @@
+# Dockerfile.streamlit
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Installer systemafhængigheder
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+# Kopier requirements og installer Python-afhængigheder
+COPY docker/streamlit-requirements.txt .
+RUN pip install --no-cache-dir -r streamlit-requirements.txt
+
+# Kopier applikationskoden
+COPY app.py .
+
+# Eksponér Streamlit-porten
+EXPOSE 8501
+
+# Kør Streamlit-appen
+CMD ["streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501"]

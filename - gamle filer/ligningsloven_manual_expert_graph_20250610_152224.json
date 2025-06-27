@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "source": "Ligningsloven (LBK nr 1162 af 01-09-2016)",
+    "created": "2025-06-10T15:22:24.673582",
+    "method": "manual_legal_expert_analysis",
+    "entities_count": 20,
+    "relations_count": 22,
+    "average_strength": 0.8477272727272727,
+    "average_confidence": 0.9272727272727272
+  },
+  "entities": [
+    {
+      "id": "§15O",
+      "type": "paragraph",
+      "title": "§ 15 O",
+      "content": "Bundfradrag for fritidsboliger"
+    },
+    {
+      "id": "§15P",
+      "type": "paragraph",
+      "title": "§ 15 P",
+      "content": "Bundfradrag for helårsboliger - særlig regel"
+    },
+    {
+      "id": "§15Q",
+      "type": "paragraph",
+      "title": "§ 15 Q",
+      "content": "Bundfradrag for helårsboliger - hovedregel"
+    },
+    {
+      "id": "§15R",
+      "type": "paragraph",
+      "title": "§ 15 R",
+      "content": "Bundfradrag for aktiver (biler, både mv.)"
+    },
+    {
+      "id": "§16",
+      "type": "paragraph",
+      "title": "§ 16",
+      "content": "Personalegoder"
+    },
+    {
+      "id": "§16A",
+      "type": "paragraph",
+      "title": "§ 16 A",
+      "content": "Aktieudbytte"
+    },
+    {
+      "id": "§7",
+      "type": "paragraph",
+      "title": "§ 7",
+      "content": "Skattefrie gaver og ydelser"
+    },
+    {
+      "id": "§7A",
+      "type": "paragraph",
+      "title": "§ 7 A",
+      "content": "Undtagelser fra skattefrihed"
+    },
+    {
+      "id": "§5",
+      "type": "paragraph",
+      "title": "§ 5",
+      "content": "Rentefradrag"
+    },
+    {
+      "id": "§5A",
+      "type": "paragraph",
+      "title": "§ 5 A",
+      "content": "Nedskrivning af rentetilgodehavender"
+    },
+    {
+      "id": "§5B",
+      "type": "paragraph",
+      "title": "§ 5 B",
+      "content": "Rentefradrag ved skattepligtsændringer"
+    },
+    {
+      "id": "§5C",
+      "type": "paragraph",
+      "title": "§ 5 C",
+      "content": "Overdragelse af rentebærende fordringer"
+    },
+    {
+      "id": "§8",
+      "type": "paragraph",
+      "title": "§ 8",
+      "content": "Erhvervsmæssige fradrag"
+    },
+    {
+      "id": "§8A",
+      "type": "paragraph",
+      "title": "§ 8 A",
+      "content": "Fradrag for gaver til almennyttige formål"
+    },
+    {
+      "id": "§8B",
+      "type": "paragraph",
+      "title": "§ 8 B",
+      "content": "Forsknings- og udviklingsudgifter"
+    },
+    {
+      "id": "§8H",
+      "type": "paragraph",
+      "title": "§ 8 H",
+      "content": "Gaver til forskningsinstitutioner"
+    },
+    {
+      "id": "§33",
+      "type": "paragraph",
+      "title": "§ 33",
+      "content": "Dobbeltbeskatning"
+    },
+    {
+      "id": "§33A",
+      "type": "paragraph",
+      "title": "§ 33 A",
+      "content": "Dobbeltbeskatning - specialbestemmelser"
+    },
+    {
+      "id": "§7P",
+      "type": "paragraph",
+      "title": "§ 7 P",
+      "content": "Medarbejderaktier"
+    },
+    {
+      "id": "§28",
+      "type": "paragraph",
+      "title": "§ 28",
+      "content": "Personaleoptions"
+    }
+  ],
+  "relations": [
+    {
+      "source": "§15O",
+      "target": "§15P",
+      "relation_type": "conceptual",
+      "description": "Fritidsbolig og helårsbolig bundfradrag - parallelle ordninger",
+      "strength": 0.85,
+      "confidence": 0.95
+    },
+    {
+      "source": "§15O",
+      "target": "§15Q",
+      "relation_type": "conceptual",
+      "description": "Fritidsbolig og helårsbolig bundfradrag - parallelle ordninger",
+      "strength": 0.85,
+      "confidence": 0.95
+    },
+    {
+      "source": "§15P",
+      "target": "§15Q",
+      "relation_type": "conceptual",
+      "description": "Helårsbolig bundfradrag - hovedregel og specialregel",
+      "strength": 0.9,
+      "confidence": 0.95
+    },
+    {
+      "source": "§15Q",
+      "target": "§15R",
+      "relation_type": "conceptual",
+      "description": "Bundfradrag for boliger og aktiver - sammenhængende system",
+      "strength": 0.75,
+      "confidence": 0.9
+    },
+    {
+      "source": "§15P",
+      "target": "§15R",
+      "relation_type": "conceptual",
+      "description": "Bundfradrag for boliger og aktiver - sammenhængende system",
+      "strength": 0.7,
+      "confidence": 0.85
+    },
+    {
+      "source": "§16",
+      "target": "§16A",
+      "relation_type": "conceptual",
+      "description": "Personalegoder og aktieudbytte - begge værdi af goder",
+      "strength": 0.75,
+      "confidence": 0.9
+    },
+    {
+      "source": "§7",
+      "target": "§7A",
+      "relation_type": "conceptual",
+      "description": "Skattefrihed for gaver - hovedregel og undtagelser",
+      "strength": 0.8,
+      "confidence": 0.9
+    },
+    {
+      "source": "§16",
+      "target": "§7",
+      "relation_type": "conceptual",
+      "description": "Skattepligtige vs skattefri goder/gaver",
+      "strength": 0.7,
+      "confidence": 0.85
+    },
+    {
+      "source": "§5",
+      "target": "§5A",
+      "relation_type": "conceptual",
+      "description": "Rentefradrag hovedregel og nedskrivning af rentetilgodehavender",
+      "strength": 0.85,
+      "confidence": 0.95
+    },
+    {
+      "source": "§5",
+      "target": "§5B",
+      "relation_type": "procedural",
+      "description": "Rentefradrag ved skattepligtsændringer",
+      "strength": 0.8,
+      "confidence": 0.9
+    },
+    {
+      "source": "§5",
+      "target": "§5C",
+      "relation_type": "procedural",
+      "description": "Rentefradrag og overdragelse af rentebærende fordringer",
+      "strength": 0.75,
+      "confidence": 0.85
+    },
+    {
+      "source": "§8",
+      "target": "§8A",
+      "relation_type": "conceptual",
+      "description": "Erhvervsfradrag og almennyttige gaver - begge fradragsregler",
+      "strength": 0.65,
+      "confidence": 0.8
+    },
+    {
+      "source": "§16",
+      "target": "§16, stk. 1",
+      "relation_type": "hierarchical",
+      "description": "Hovedparagraf til første stykke",
+      "strength": 1.0,
+      "confidence": 1.0
+    },
+    {
+      "source": "§15O",
+      "target": "§15O, stk. 2",
+      "relation_type": "hierarchical",
+      "description": "Hovedparagraf til anden stykke - alternative regler",
+      "strength": 1.0,
+      "confidence": 1.0
+    },
+    {
+      "source": "§15P",
+      "target": "§15P, stk. 2",
+      "relation_type": "hierarchical",
+      "description": "Hovedparagraf til anden stykke",
+      "strength": 1.0,
+      "confidence": 1.0
+    },
+    {
+      "source": "§15P",
+      "target": "§15P, stk. 3",
+      "relation_type": "hierarchical",
+      "description": "Hovedparagraf til tredje stykke",
+      "strength": 1.0,
+      "confidence": 1.0
+    },
+    {
+      "source": "§8B",
+      "target": "§8H",
+      "relation_type": "conceptual",
+      "description": "Forskningsfradrag - erhvervsmæssig vs. gavefradrag til forskning",
+      "strength": 0.8,
+      "confidence": 0.9
+    },
+    {
+      "source": "§16A, stk. 5",
+      "target": "§16",
+      "relation_type": "explicit_reference",
+      "description": "Hovedaktionærudbytte henviser til personalegoder regler",
+      "strength": 0.95,
+      "confidence": 1.0
+    },
+    {
+      "source": "§7P",
+      "target": "§28",
+      "relation_type": "explicit_reference",
+      "description": "Medarbejderaktier henviser til personaleoption regler",
+      "strength": 0.9,
+      "confidence": 0.95
+    },
+    {
+      "source": "§33",
+      "target": "§33A",
+      "relation_type": "conceptual",
+      "description": "Dobbeltbeskatning - hovedregel og specialbestemmelser",
+      "strength": 0.85,
+      "confidence": 0.9
+    },
+    {
+      "source": "§15O, stk. 1",
+      "target": "§15O, stk. 2",
+      "relation_type": "alternative",
+      "description": "Bundfradrag vs faktiske udgifter - valgmulighed",
+      "strength": 0.9,
+      "confidence": 0.95
+    },
+    {
+      "source": "§15P, stk. 1",
+      "target": "§15P, stk. 3",
+      "relation_type": "alternative",
+      "description": "Bundfradrag vs faktiske udgifter - valgmulighed",
+      "strength": 0.9,
+      "confidence": 0.95
+    }
+  ]
+}

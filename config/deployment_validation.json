@@ -1,0 +1,8 @@
+{
+  "system_status": {
+    "database_connected": true,
+    "schemas_created": true,
+    "retrievers_initialized": false,
+    "routing_active": true
+  }
+}

@@ -1,0 +1,490 @@
+metadata:
+  last_updated: '2025-06-27T09:35:35.586538'
+  total_approved_today: 0
+  total_pending: 26
+pending_requests:
+  term_20250621_232513_202:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er en fysisk person indkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-21T23:25:13.711367'
+    last_used: '2025-06-21T23:25:13.711374'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: indkomst
+    term: indkomst
+    term_id: term_20250621_232513_202
+    usage_count: 3
+  term_20250621_232513_623:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er en fysisk person skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-21T23:25:13.715749'
+    last_used: '2025-06-21T23:25:13.715753'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250621_232513_623
+    usage_count: 3
+  term_20250621_232547_546:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er en fysisk person skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-21T23:25:47.933920'
+    last_used: '2025-06-21T23:25:47.933924'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250621_232547_546
+    usage_count: 3
+  term_20250621_232547_802:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er en fysisk person indkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-21T23:25:47.929355'
+    last_used: '2025-06-21T23:25:47.929360'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: indkomst
+    term: indkomst
+    term_id: term_20250621_232547_802
+    usage_count: 3
+  term_20250621_235818_224:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er fuldt skattepligtig til Danmark personer?
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-21T23:58:18.884695'
+    last_used: '2025-06-21T23:58:18.884700'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligtig
+    term_id: term_20250621_235818_224
+    usage_count: 3
+  term_20250621_235818_727:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: 1. januar 2025 indkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-21T23:58:18.847517'
+    last_used: '2025-06-21T23:58:18.847521'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: indkomst
+    term: indkomst
+    term_id: term_20250621_235818_727
+    usage_count: 3
+  term_20250621_235818_772:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Han beholder sin bolig i Danmark skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-21T23:58:18.903819'
+    last_used: '2025-06-21T23:58:18.903823'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250621_235818_772
+    usage_count: 3
+  term_20250622_000612_342:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: 1. januar 2025 indkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:06:12.685721'
+    last_used: '2025-06-22T00:06:12.685726'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: indkomst
+    term: indkomst
+    term_id: term_20250622_000612_342
+    usage_count: 3
+  term_20250622_000612_407:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er fuldt skattepligtig til Danmark personer?
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:06:12.735789'
+    last_used: '2025-06-22T00:06:12.735792'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligtig
+    term_id: term_20250622_000612_407
+    usage_count: 3
+  term_20250622_000612_736:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Han beholder sin bolig i Danmark skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:06:12.759863'
+    last_used: '2025-06-22T00:06:12.759868'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250622_000612_736
+    usage_count: 3
+  term_20250622_001635_190:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er fuldt skattepligtig til Danmark personer?
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:16:35.839287'
+    last_used: '2025-06-22T00:16:35.839291'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligtig
+    term_id: term_20250622_001635_190
+    usage_count: 3
+  term_20250622_001635_63:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Han beholder sin bolig i Danmark skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:16:35.874070'
+    last_used: '2025-06-22T00:16:35.874074'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250622_001635_63
+    usage_count: 3
+  term_20250622_001635_796:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: 1. januar 2025 indkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:16:35.779965'
+    last_used: '2025-06-22T00:16:35.779969'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: indkomst
+    term: indkomst
+    term_id: term_20250622_001635_796
+    usage_count: 3
+  term_20250622_004617_68:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Ophører Tims fulde skattepligt til Danmark bopæl
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:18.169509'
+    last_used: '2025-06-22T00:46:18.169515'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250622_004617_68
+    usage_count: 3
+  term_20250622_004618_68:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Han beholder sin bolig i Danmark skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:19.124171'
+    last_used: '2025-06-22T00:46:19.124178'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250622_004618_68
+    usage_count: 3
+  term_20250622_004619_147:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er fuldt skattepligtig til Danmark indkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:20.093858'
+    last_used: '2025-06-22T00:46:20.093864'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: indkomst
+    term_id: term_20250622_004619_147
+    usage_count: 3
+  term_20250622_004619_733:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er fuldt skattepligtig til Danmark bopæl
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:19.625165'
+    last_used: '2025-06-22T00:46:19.625172'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligtig
+    term_id: term_20250622_004619_733
+    usage_count: 3
+  term_20250622_004620_147:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: 1. januar 2025 indkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:20.564061'
+    last_used: '2025-06-22T00:46:20.564067'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: indkomst
+    term: indkomst
+    term_id: term_20250622_004620_147
+    usage_count: 3
+  term_20250622_004620_68:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Ophører Tims fulde skattepligt til Danmark personer?
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:21.035445'
+    last_used: '2025-06-22T00:46:21.035451'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250622_004620_68
+    usage_count: 3
+  term_20250622_004621_68:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: beslutter han sig for at flytte til Østrig for at arbejde skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:21.999398'
+    last_used: '2025-06-22T00:46:21.999405'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250622_004621_68
+    usage_count: 3
+  term_20250622_004622_68:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er fuldt skattepligtig til Danmark skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:23.408654'
+    last_used: '2025-06-22T00:46:23.408661'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250622_004622_68
+    usage_count: 3
+  term_20250622_004622_733:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: Tim er fuldt skattepligtig til Danmark indkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:22.465721'
+    last_used: '2025-06-22T00:46:22.465727'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligtig
+    term_id: term_20250622_004622_733
+    usage_count: 3
+  term_20250622_004623_68:
+    ai_reasoning: Automatisk kategorisering baseret på kontekst og usage pattern.
+    confidence: 0.8
+    context: 1. januar 2025 skattepligt
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T00:46:23.880316'
+    last_used: '2025-06-22T00:46:23.880323'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: skattepligt
+    term_id: term_20250622_004623_68
+    usage_count: 3
+  term_20250622_213604_24:
+    ai_reasoning: Udbytteindkomst tilhører kategorien skattepligt, da det i henhold
+      til dansk skattelovgivning er en form for indkomst, der er underlagt beskatning.
+      For en person som Tim, der er fuldt skattepligtig i Danmark, betyder det, at
+      han skal betale skat af udbytteindkomsten, han modtager fra investeringer i
+      aktier eller lignende værdipapirer. Dette er reguleret af ligningsloven og personskatteloven,
+      som fastsætter reglerne for beskatning af forskellige indkomsttyper, herunder
+      udbytte.
+    confidence: 0.8
+    context: Tim er fuldt skattepligtig til Danmark Har udbytteindkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T21:36:08.015322'
+    last_used: '2025-06-22T21:36:08.015329'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: udbytteindkomst
+    term_id: term_20250622_213604_24
+    usage_count: 3
+  term_20250622_213608_24:
+    ai_reasoning: Udbytteindkomst tilhører kategorien "indkomst", da det refererer
+      til de penge, en person modtager som afkast fra investeringer i aktier eller
+      andele i selskaber. Juridisk set betragtes udbytte som en form for indkomst,
+      der er underlagt beskatning i henhold til skattelovgivningen. Dette gør det
+      relevant at klassificere udbytteindkomst som indkomst, da det påvirker en persons
+      skattepligtige indkomst og dermed deres samlede skatteforpligtelser.
+    confidence: 0.8
+    context: 1. januar 2025 Har udbytteindkomst
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-22T21:36:12.250610'
+    last_used: '2025-06-22T21:36:12.250615'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: indkomst
+    term: udbytteindkomst
+    term_id: term_20250622_213608_24
+    usage_count: 3
+  term_20250627_093532_257:
+    ai_reasoning: Termen "indkomst" i konteksten af beskatning i Sverige og ophold
+      i Danmark falder under kategorien "skattepligt", da det vedrører en persons
+      eller en virksomheds pligt til at betale skat af deres indkomst til staten.
+      Skattepligt er et centralt juridisk begreb, der bestemmer, hvilke indkomster
+      der er underlagt beskatning, og i dette tilfælde er det relevant at forstå,
+      hvordan indkomst beskattes på tværs af landegrænser, hvilket kan påvirke en
+      persons skatteforpligtelser i både Sverige og Danmark.
+    confidence: 0.8
+    context: Sverige beskatter denne indkomst med 32% (256.000 SEK) Ophold i Danmark
+    created_by: AI_AUTO_DETECTION
+    first_detected: '2025-06-27T09:35:35.586229'
+    last_used: '2025-06-27T09:35:35.586236'
+    legal_sources_found: []
+    priority: critical
+    review_date: null
+    review_notes: null
+    reviewed_by: null
+    similar_terms: []
+    status: pending
+    suggested_concept: skattepligt
+    term: indkomst
+    term_id: term_20250627_093532_257
+    usage_count: 3

@@ -1,0 +1,8 @@
+# Complete System Dependencies
+-r requirements_rag.txt
+-r requirements_agent.txt
+
+# Additional combined system dependencies
+streamlit>=1.20.0         # Future: Web interface
+fastapi>=0.95.0           # Future: REST API
+uvicorn>=0.17.0           # Future: API server

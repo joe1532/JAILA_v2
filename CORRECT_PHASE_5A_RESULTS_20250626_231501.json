@@ -1,0 +1,19 @@
+{
+  "timestamp": "2025-06-26T23:15:01.150898",
+  "test_name": "CORRECT Phase 5A Test",
+  "success": true,
+  "creation_time": 1.8358230590820312e-05,
+  "analysis_time": 165.58416891098022,
+  "overall_confidence": 0.820642400843209,
+  "llm_confidence": 0.6,
+  "embedding_confidence": 0.9016060021080226,
+  "hybrid_matches": 14,
+  "identified_gaps": 1,
+  "conclusion_length": 280,
+  "conclusion_preview": "JA - Peter Jensen opfylder kravene i Ligningslovens § 33A, da han er fuldt skattepligtig i Danmark og har erhvervet indkomst ved arbejde udført i udlandet. Dog skal der foretages en beregning for at f",
+  "rule_analyzed": "§ 33A",
+  "facts_count": 4,
+  "embedding_model": "text-embedding-3-large",
+  "embedding_dimensions": 1024,
+  "system_available": true
+}

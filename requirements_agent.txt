@@ -1,0 +1,10 @@
+# Agent System Dependencies  
+# langchain>=0.1.0          # Agent framework - REMOVED (native implementation)
+PyPDF2>=3.0.0             # PDF processing
+python-docx>=0.8.11       # DOCX processing
+spacy>=3.4.0              # NLP for entity recognition
+pydantic>=1.10.0          # Data validation
+jinja2>=3.0.0             # Report templating
+
+# Include RAG dependencies
+-r requirements_rag.txt 

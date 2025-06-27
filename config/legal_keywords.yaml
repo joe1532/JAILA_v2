@@ -1,0 +1,18 @@
+geografi:
+- Danmark
+- udland
+- EU
+- tredjeland
+personer:
+- fysisk person
+- juridisk person
+- selskab
+skattelovgivning:
+- skat
+- afgift
+- moms
+- told
+tid:
+- skatteår
+- indkomstår
+- opgørelsesperiode

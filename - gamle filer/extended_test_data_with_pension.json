@@ -1,0 +1,156 @@
+[
+  {
+    "id": "§1",
+    "content": "Ved påligningen af indkomstskat til staten anvendes reglerne i lov nr. 149 af 10. april 1922 om indkomstskat til staten med de ændringer og tilføjelser, der fastsættes i denne lov.",
+    "metadata": {
+      "chapter": "Kapitel 1 - Skattepligt og grundlæggende regler",
+      "section": "Kapitel 1 - Skattepligt og grundlæggende regler",
+      "title": "Påligningen af indkomstskat til staten",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "1"
+    }
+  },
+  {
+    "id": "§2",
+    "content": "Skattepligtige, 1) hvorover fysiske eller juridiske personer udøver en bestemmende indflydelse, 2) der udøver en bestemmende indflydelse over juridiske personer, 3) der er koncernforbundet med en juridisk person, 4) der har et fast driftssted beliggende i udlandet, 5) der er en udenlandsk fysisk eller juridisk person med et fast driftssted i Danmark, eller 6) der er en udenlandsk fysisk eller juridisk person med kulbrintetilknyttet virksomhed omfattet af kulbrinteskattelovens § 21, stk. 1 eller 4, skal ved opgørelsen af den skatte- eller udlodningspligtige indkomst anvende priser og vilkår for handelsmæssige eller økonomiske transaktioner med ovennævnte parter i nr. 1-6 (kontrollerede transaktioner) i overensstemmelse med, hvad der kunne være opnået, hvis transaktionerne var afsluttet mellem uafhængige parter.",
+    "metadata": {
+      "chapter": "Kapitel 1 - Skattepligt og grundlæggende regler",
+      "section": "Kapitel 1 - Skattepligt og grundlæggende regler",
+      "title": "Kontrollerede transaktioner og transfer pricing",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "2"
+    }
+  },
+  {
+    "id": "§3",
+    "content": "Skattepligtige selskaber og foreninger m.v. skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangementer eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene har at opnå en skattefordel, som virker mod formålet og hensigten med skatteretten, og som ikke er reelt under hensyntagen til alle relevante faktiske forhold og omstændigheder.",
+    "metadata": {
+      "chapter": "Kapitel 1 - Skattepligt og grundlæggende regler",
+      "section": "Kapitel 1 - Skattepligt og grundlæggende regler",
+      "title": "Generel anti-omgåelsesregel (GAAR)",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "3"
+    }
+  },
+  {
+    "id": "§5",
+    "content": "Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld.",
+    "metadata": {
+      "chapter": "Kapitel 2 - Indkomstopgørelse og fradrag",
+      "section": "Kapitel 2 - Indkomstopgørelse og fradrag",
+      "title": "Renteudgifter og tidspunktet for fradrag",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "5"
+    }
+  },
+  {
+    "id": "§7",
+    "content": "Til den skattepligtige indkomst medregnes ikke: 1) Gaver, der hidrører fra indsamlede bidrag, forudsat at gaven alene har karakter af en anerkendelse af modtagerens fortjenester eller er ydet i anledning af modtagerens alvorlige sygdom eller tilskadekomst eller er ydet til personer, der har været udsat for en ulykke, forbrydelse eller katastrofe, eller til disses efterladte.",
+    "metadata": {
+      "chapter": "Kapitel 2 - Indkomstopgørelse og fradrag",
+      "section": "Kapitel 2 - Indkomstopgørelse og fradrag",
+      "title": "Skattefri gaver og ydelser",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "7"
+    }
+  },
+  {
+    "id": "§8",
+    "content": "Ved opgørelsen af den skattepligtige indkomst kan fradrages: Renter af gæld samt løbende provisioner eller præmier for lån og kautioner. Præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld. Bortset fra de i stk. 2 nævnte tilfælde kan ikke fradrages renter af gæld og lignende løbende ydelser, som påhviler fast ejendom, der ikke er omfattet af ejendomsværdiskatteloven.",
+    "metadata": {
+      "chapter": "Kapitel 2 - Indkomstopgørelse og fradrag",
+      "section": "Kapitel 2 - Indkomstopgørelse og fradrag",
+      "title": "Fradragsberettigede renteudgifter",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "8"
+    }
+  },
+  {
+    "id": "§15",
+    "content": "Til den skattepligtige indkomst medregnes ikke pensioner, ventepenge, kappegaver og andre lignende ydelser, som udbetales fra forsikringsselskaber, pensionskasser, pensionsfonde og lignende institutioner, i det omfang disse ydelser hidrører fra arbejdsgiverbidrag eller fra egne bidrag, der ved opgørelsen af den skattepligtige indkomst er fradraget efter § 14.",
+    "metadata": {
+      "chapter": "Kapitel 3 - Særlige bestemmelser",
+      "section": "Kapitel 3 - Særlige bestemmelser",
+      "title": "Pensionsudbetalinger og skatteregler",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "15"
+    }
+  },
+  {
+    "id": "§16A",
+    "content": "Ved opgørelsen af den skattepligtige indkomst medregnes ikke gaver, som personer eller dødsboer modtager én gang for alle ved testamentariske dispositioner, ved gaver i levende live eller ved arv. Er der ydet en gave eller arv, der helt eller delvis består af en fordring på giveren, henholdsvis arveladeren, beskattes den hos modtageren efter skattelovgivningens almindelige regler.",
+    "metadata": {
+      "chapter": "Kapitel 3 - Særlige bestemmelser",
+      "section": "Kapitel 3 - Særlige bestemmelser",
+      "title": "Arv og gaver - skattefriheden",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "16A"
+    }
+  },
+  {
+    "id": "§16H",
+    "content": "Som nærtstående til en fysisk person anses dennes ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer. Stedbarns- og adoptivforhold sidestilles med oprindeligt slægtskabsforhold. Som nærtstående til en juridisk person anses fysiske personer eller juridiske personer, der har en væsentlig indflydelse på den juridiske person.",
+    "metadata": {
+      "chapter": "Kapitel 3 - Særlige bestemmelser",
+      "section": "Kapitel 3 - Særlige bestemmelser",
+      "title": "Definition af nærtstående personer",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "16H"
+    }
+  },
+  {
+    "id": "§27",
+    "content": "Told- og skatteforvaltningen kan ændre ansættelser af skatter, når forholdene taler derfor, og adgangen til at foretage ansættelsen ikke er forældet efter skatteforvaltningslovens § 26.",
+    "metadata": {
+      "chapter": "Kapitel 4 - Administration og kontrol",
+      "section": "Kapitel 4 - Administration og kontrol",
+      "title": "Skatteforvaltningens adgang til ændring af ansættelser",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "27"
+    }
+  },
+  {
+    "id": "§15O",
+    "content": "Ved opgørelsen af den skattepligtige indkomst medregnes ikke beløb, som personer modtager som led i pensionsudbetalinger fra pensionsordninger omfattet af § 15 A-15 N, i det omfang udbetalingerne sker som følge af kritisk sygdom, invaliditet eller tab af erhvervsevne. Skattefriheden er betinget af, at der foreligger lægelig dokumentation for den kritiske sygdom, invaliditeten eller tabet af erhvervsevne.",
+    "metadata": {
+      "chapter": "Kapitel 3 - Særlige bestemmelser",
+      "section": "Kapitel 3 - Særlige bestemmelser",
+      "title": "Skattefri pensionsudbetalinger ved kritisk sygdom og invaliditet",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "15O"
+    }
+  },
+  {
+    "id": "§15P",
+    "content": "Ved opgørelsen af den skattepligtige indkomst medregnes ikke beløb, som personer modtager som engangsudbetaling fra pensionsordninger omfattet af § 15 A-15 N, når udbetalingen sker som følge af arbejdsløshed, og personen har været arbejdsløs i mere end 2 år. Skattefriheden er betinget af, at personen dokumenterer arbejdsløsheden over for pensionsselskabet eller pensionskassen.",
+    "metadata": {
+      "chapter": "Kapitel 3 - Særlige bestemmelser",
+      "section": "Kapitel 3 - Særlige bestemmelser",
+      "title": "Skattefri pensionsudbetalinger ved langvarig arbejdsløshed",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "15P"
+    }
+  },
+  {
+    "id": "§15R",
+    "content": "Ved opgørelsen af den skattepligtige indkomst medregnes ikke beløb, som personer modtager som rateudbetaling fra pensionsordninger omfattet af § 15 A-15 N, når udbetalingen er påbegyndt før det 60. år som følge af kritisk sygdom eller invaliditet. Rateudbetalingen skal være aftalt for en periode på mindst 10 år eller indtil personens død.",
+    "metadata": {
+      "chapter": "Kapitel 3 - Særlige bestemmelser",
+      "section": "Kapitel 3 - Særlige bestemmelser",
+      "title": "Skattefri rateudbetaling ved førtidspensionering",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "15R"
+    }
+  },
+  {
+    "id": "§16Q",
+    "content": "Som nærtstående i relation til pensionsordninger anses ægtefælle, samlever, børn, børnebørn, forældre, bedsteforældre og søskende til den person, der har oprettet pensionsordningen. Ved overdragelse af pensionsrettigheder mellem nærtstående skal der ske beskatning efter reglerne i § 16 A om gaver og arv, medmindre overdragelsen sker som led i skilsmisse eller separation.",
+    "metadata": {
+      "chapter": "Kapitel 3 - Særlige bestemmelser",
+      "section": "Kapitel 3 - Særlige bestemmelser",
+      "title": "Nærtstående i forbindelse med pensionsordninger",
+      "law_name": "Ligningsloven",
+      "paragraph_number": "16Q"
+    }
+  }
+]

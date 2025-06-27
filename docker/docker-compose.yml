@@ -1,0 +1,64 @@
+version: '3.8'
+
+services:
+  # Weaviate vektor-database
+  weaviate:
+    image: semitechnologies/weaviate:1.23.7
+    ports:
+      - "8080:8080"
+    restart: on-failure:0
+    environment:
+      QUERY_DEFAULTS_LIMIT: 25
+      AUTHENTICATION_ANONYMOUS_ACCESS_ENABLED: 'true'
+      PERSISTENCE_DATA_PATH: '/var/lib/weaviate'
+      DEFAULT_VECTORIZER_MODULE: 'text2vec-openai'
+      ENABLE_MODULES: 'text2vec-openai,text2vec-huggingface,ref2vec-centroid,generative-openai'
+      OPENAI_APIKEY: ${OPENAI_API_KEY}
+      OPENAI_DIMENSIONS: 1024
+      CLUSTER_HOSTNAME: 'node1'
+    volumes:
+      - weaviate_data:/var/lib/weaviate
+      - ../backup/weaviate_data:/backup
+    networks:
+      - legal-rag-network
+
+  # RAG applikation backend
+  rag-app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.app
+    ports:
+      - "8000:8000"
+    environment:
+      WEAVIATE_URL: http://weaviate:8080
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      # Anthropic API er valgfri - fjern kommentar hvis du har en nøgle
+      # ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
+    volumes:
+      - ../data:/app/data
+    depends_on:
+      - weaviate
+    networks:
+      - legal-rag-network
+
+  # Streamlit frontend
+  streamlit:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.streamlit
+    ports:
+      - "8501:8501"
+    environment:
+      RAG_API_URL: http://rag-app:8000
+    depends_on:
+      - rag-app
+    networks:
+      - legal-rag-network
+
+# Vi bruger Docker volumes for bedre data sikkerhed
+volumes:
+  weaviate_data:  # Named volume for primary storage
+
+networks:
+  legal-rag-network:
+    driver: bridge

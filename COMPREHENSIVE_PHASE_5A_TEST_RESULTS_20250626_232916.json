@@ -1,0 +1,197 @@
+{
+  "test_metadata": {
+    "test_date": "2025-06-26T23:20:03.751270",
+    "test_suite": "Comprehensive Phase 5A Enhanced Subsumption",
+    "version": "v1.0",
+    "tester": "JAILA AI-Agent Test Framework"
+  },
+  "test_scenarios": [
+    {
+      "scenario_name": "Basic § 33A Case",
+      "execution_time": 106.55373811721802,
+      "facts_analyzed": 7,
+      "rule_paragraph": "§ 33A",
+      "overall_confidence": 0.849739695317778,
+      "llm_confidence": 0.6,
+      "embedding_confidence": 0.924349238294445,
+      "hybrid_matches": 12,
+      "identified_gaps": 2,
+      "conclusion_length": 258,
+      "conclusion_preview": "JA - Peter Jensen er fuldt skattepligtig i Danmark og har erhvervet indkomst ved arbejde udført i udlandet, hvilket opfylder kravene i Ligningsloven § 33A. Forbeholdet er, at den endelige beregning af skattenedsættelsen skal foretages af skattemyndighederne.",
+      "rule_coverage": {
+        "total_conditions": 5,
+        "hybrid_matches_found": 12,
+        "gaps_identified": 2,
+        "coverage_score": 0.8,
+        "coverage_assessment": "GOOD"
+      },
+      "legal_reasoning_quality": {
+        "quality": "EXCELLENT",
+        "quality_score": 1.0,
+        "indicators": {
+          "length_adequate": true,
+          "mentions_law": true,
+          "has_reasoning": true,
+          "clear_conclusion": true
+        },
+        "conclusion_length": 258
+      },
+      "embedding_model": "text-embedding-3-large",
+      "embedding_dimensions": 1024,
+      "processing_time": 100.61999800000001,
+      "success": true,
+      "error": null
+    },
+    {
+      "scenario_name": "Complex Cross-Border DBO Case",
+      "execution_time": 104.70944094657898,
+      "facts_analyzed": 6,
+      "rule_paragraph": "§ 33A + DBO",
+      "overall_confidence": 0.8643839622607694,
+      "llm_confidence": 0.8,
+      "embedding_confidence": 0.9219198113038463,
+      "hybrid_matches": 23,
+      "identified_gaps": 1,
+      "conclusion_length": 247,
+      "conclusion_preview": "JA - Maria er skattepligtig i Danmark, har indkomst fra arbejde udført i Tyskland og har betalt endelig skat i Tyskland. Forbehold: Dette er baseret på de oplysninger, der er tilgængelige, og kan ændre sig, hvis yderligere information kommer frem.",
+      "rule_coverage": {
+        "total_conditions": 5,
+        "hybrid_matches_found": 23,
+        "gaps_identified": 1,
+        "coverage_score": 0.9,
+        "coverage_assessment": "EXCELLENT"
+      },
+      "legal_reasoning_quality": {
+        "quality": "GOOD",
+        "quality_score": 0.75,
+        "indicators": {
+          "length_adequate": true,
+          "mentions_law": false,
+          "has_reasoning": true,
+          "clear_conclusion": true
+        },
+        "conclusion_length": 247
+      },
+      "embedding_model": "text-embedding-3-large",
+      "embedding_dimensions": 1024,
+      "processing_time": 100.291585,
+      "success": true,
+      "error": null
+    },
+    {
+      "scenario_name": "Multi-Country Edge Case",
+      "execution_time": 278.03776478767395,
+      "facts_analyzed": 6,
+      "rule_paragraph": "§ 33A",
+      "overall_confidence": 0.7586790189515854,
+      "llm_confidence": 0.4,
+      "embedding_confidence": 0.897798364919309,
+      "hybrid_matches": 38,
+      "identified_gaps": 2,
+      "conclusion_length": 361,
+      "conclusion_preview": "JA - Thomas Nielsen har opfyldt kravene i Ligningslovens § 33A, da han har erhvervet indkomst fra forskellige lande, og hver indkomst er blevet behandlet særskilt. Desuden er der koordination mellem de forskellige DBO'er. Dog bør det sikres, at den korrekte skat er betalt i hvert land, og at der ikk",
+      "rule_coverage": {
+        "total_conditions": 5,
+        "hybrid_matches_found": 38,
+        "gaps_identified": 2,
+        "coverage_score": 0.8,
+        "coverage_assessment": "GOOD"
+      },
+      "legal_reasoning_quality": {
+        "quality": "EXCELLENT",
+        "quality_score": 1.0,
+        "indicators": {
+          "length_adequate": true,
+          "mentions_law": true,
+          "has_reasoning": true,
+          "clear_conclusion": true
+        },
+        "conclusion_length": 361
+      },
+      "embedding_model": "text-embedding-3-large",
+      "embedding_dimensions": 1024,
+      "processing_time": 271.618152,
+      "success": true,
+      "error": null
+    },
+    {
+      "scenario_name": "Negative Case - No Danish Tax Liability",
+      "execution_time": 61.94575548171997,
+      "facts_analyzed": 5,
+      "rule_paragraph": "§ 33A",
+      "overall_confidence": 0.36,
+      "llm_confidence": 0.6,
+      "embedding_confidence": 0.0,
+      "hybrid_matches": 2,
+      "identified_gaps": 2,
+      "conclusion_length": 211,
+      "conclusion_preview": "NEJ - Lars Andersen er ikke skattepligtig i Danmark, da han har permanent bopæl i USA og ingen væsentlige tilknytninger til Danmark. Derfor kan § 33A i Ligningsloven ikke anvendes på ham. Ingen kendte forbehold.",
+      "rule_coverage": {
+        "total_conditions": 4,
+        "hybrid_matches_found": 2,
+        "gaps_identified": 2,
+        "coverage_score": 0.3,
+        "coverage_assessment": "POOR"
+      },
+      "legal_reasoning_quality": {
+        "quality": "EXCELLENT",
+        "quality_score": 1.0,
+        "indicators": {
+          "length_adequate": true,
+          "mentions_law": true,
+          "has_reasoning": true,
+          "clear_conclusion": true
+        },
+        "conclusion_length": 211
+      },
+      "embedding_model": "text-embedding-3-large",
+      "embedding_dimensions": 1024,
+      "processing_time": 58.927696999999995,
+      "success": true,
+      "error": null
+    }
+  ],
+  "system_performance": {
+    "overall_status": "GOOD",
+    "performance_score": 75,
+    "performance_factors": [
+      "SLOW speed (>120s)",
+      "GOOD confidence (>0.6)",
+      "PERFECT success rate (100%)",
+      "EXCELLENT reasoning quality"
+    ],
+    "metrics": {
+      "avg_execution_time": 137.81167483329773,
+      "avg_overall_confidence": 0.7082006691325332,
+      "avg_llm_confidence": 0.6,
+      "avg_embedding_confidence": 0.6860168536294,
+      "total_hybrid_matches": 75,
+      "total_gaps_identified": 7,
+      "success_rate": 1.0,
+      "quality_rate": 1.0
+    },
+    "scenarios_tested": 4,
+    "scenarios_successful": 4,
+    "scenarios_failed": 0
+  },
+  "overall_assessment": {
+    "test_completion_date": "2025-06-26T23:29:16.789374",
+    "total_scenarios": 4,
+    "successful_scenarios": 4,
+    "failed_scenarios": 0,
+    "overall_success": true,
+    "production_ready": true,
+    "key_findings": [
+      "GOOD: Reasonable execution time (137.8s average)",
+      "GOOD: Solid confidence levels (0.708 average)",
+      "EXCELLENT: 100% scenario success rate",
+      "EXCELLENT: All scenarios show high-quality legal reasoning",
+      "HYBRID ANALYSIS: 75 semantic matches, 7 gaps identified",
+      "EXCELLENT: Strong semantic matching performance"
+    ]
+  },
+  "technical_details": {
+    "system_setup_time": 2.2172927856445312e-05,
+    "system_available": true
+  }
+}

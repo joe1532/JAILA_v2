@@ -1,0 +1,110 @@
+{
+  "test_timestamp": "2025-06-26T23:48:50.158526",
+  "system_setup_time": 2.5510787963867188e-05,
+  "analysis_time": 36.36821985244751,
+  "system_configuration": {
+    "api_key_provided": true,
+    "system_available": true,
+    "hybrid_enabled": true
+  },
+  "input_data": {
+    "facts": [
+      {
+        "text": "Peter Jensen er fuldt skattepligtig i Danmark",
+        "type": "skattepligt",
+        "confidence": 1.0
+      },
+      {
+        "text": "Peter Jensen arbejder i Tyskland for en tysk virksomhed",
+        "type": "arbejdsforhold",
+        "confidence": 1.0
+      },
+      {
+        "text": "Peter Jensen udfører arbejdet fysisk i Tyskland",
+        "type": "arbejdssted",
+        "confidence": 1.0
+      },
+      {
+        "text": "Peter Jensen betaler indkomstskat i Tyskland",
+        "type": "skat_betalt",
+        "confidence": 1.0
+      },
+      {
+        "text": "Der findes en dobbeltbeskatningsoverenskomst mellem Danmark og Tyskland",
+        "type": "dbo",
+        "confidence": 1.0
+      }
+    ],
+    "rule": {
+      "source": "Ligningsloven",
+      "paragraph": "§ 33A, stk. 1",
+      "text": "En person, der er skattepligtig efter kildeskattelovens § 1, og som erhverver indkomst ved arbejde udført i udlandet, kan ved opgørelsen af den skattepligtige indkomst fradrage den del af den udenlandske indkomst, som beskattes i udlandet.",
+      "type": "udlandslempelse",
+      "requirements": [
+        "skattepligtig",
+        "arbejde i udlandet",
+        "beskattes i udlandet"
+      ]
+    },
+    "facts_count": 5,
+    "rule_requirements": [
+      "skattepligtig",
+      "arbejde i udlandet",
+      "beskattes i udlandet"
+    ]
+  },
+  "intermediate_calculations": {
+    "hybrid_matches": [
+      {
+        "fact_text": "Peter Jensen er fuldt skattepligtig i Danmark",
+        "requirement_concept": "Skattepligtig efter kildeskattelovens § 1",
+        "similarity_score": 0.6020805671691747,
+        "fact_index": 0,
+        "requirement_index": 0,
+        "confidence_boost": 0.1
+      },
+      {
+        "fact_text": "Peter Jensen betaler indkomstskat i Tyskland",
+        "requirement_concept": "Skattepligtig efter kildeskattelovens § 1",
+        "similarity_score": 0.5119901219155822,
+        "fact_index": 3,
+        "requirement_index": 0,
+        "confidence_boost": 0.0
+      },
+      {
+        "fact_text": "Der findes en dobbeltbeskatningsoverenskomst mellem Danmark og Tyskland",
+        "requirement_concept": "Skattepligtig efter kildeskattelovens § 1",
+        "similarity_score": 0.5118239047717221,
+        "fact_index": 4,
+        "requirement_index": 0,
+        "confidence_boost": 0.0
+      }
+    ],
+    "embedding_model": "text-embedding-3-large",
+    "embedding_dimensions": 1024,
+    "average_similarity": 0.5419648646188263,
+    "high_similarity_count": 0,
+    "moderate_similarity_count": 1,
+    "low_similarity_count": 2
+  },
+  "final_results": {
+    "rule_reference": "Ligningsloven § 33A, stk. 1",
+    "overall_confidence": 0.9027915006968172,
+    "llm_confidence": 1.0,
+    "embedding_confidence": 0.4139575034840857,
+    "processing_time": 32.958079999999995,
+    "hybrid_matches_count": 3,
+    "identified_gaps_count": 0,
+    "explicit_conclusion": "JA - Peter Jensen opfylder alle kravene i Ligningsloven § 33A, stk. 1. Han er fuldt skattepligtig i Danmark, arbejder fysisk i Tyskland, og betaler indkomstskat i Tyskland. Forbeholdet er, at den faktiske anvendelse af reglen kan være påvirket af den specifikke dobbeltbeskatningsoverenskomst mellem Danmark og Tyskland.",
+    "evidence_summary": "Processed 5 facts with 3 similarities",
+    "reasoning_explanation": "🚀 HYBRID Analysis: LLM + text-embedding-3-large (1024 dim)\n\n📊 ITERATION 1 - HYBRID\n🧠 LLM discovered 3 requirements:\n  - Skattepligtig efter kildeskattelovens § 1: Personen skal være skattepligtig i Danmark i henhold til kildeskattelovens § 1. Dette betyder, at personen skal være fuldt skattepligtig til Danmark, hvilket normalt indebærer, at personen har bopæl i Danmark eller opholder sig i Danmark i mere end 6 måneder.\n  - Indkomst erhvervet ved arbejde udført i udlandet: Personen skal have erhvervet indkomst ved arbejde, der er udført i udlandet. Dette betyder, at arbejdet skal være udført fysisk uden for Danmarks grænser.\n  - Del af udenlandsk indkomst beskattet i udlandet: Den del af den udenlandske indkomst, som personen ønsker at fradrage, skal være beskattet i udlandet. Dette betyder, at der skal være betalt skat af denne indkomst i det land, hvor arbejdet er udført.\n🔍 LLM identified 0 gaps:\n📊 Calculated 3 similarities (≥0.5)\n   Best: 0.60\n📊 LLM confidence assessment: 1.00\n📊 Hybrid: LLM 1.00, Emb 0.41 → 0.90\n✅ High hybrid confidence: 0.90\n⚖️ LLM final assessment: JA - Peter Jensen opfylder alle kravene i Ligningsloven § 33A, stk. 1. Han er fuldt skattepligtig i Danmark, arbejder fysisk i Tyskland, og betaler indkomstskat i Tyskland. Forbeholdet er, at den faktiske anvendelse af reglen kan være påvirket af den specifikke dobbeltbeskatningsoverenskomst mellem Danmark og Tyskland.\n📊 LLM confidence assessment: 1.00\n📊 Hybrid: LLM 1.00, Emb 0.41 → 0.90\n\n🎯 FINAL: JA - Peter Jensen opfylder alle kravene i Ligningsloven § 33A, stk. 1. Han er fuldt skattepligtig i Danmark, arbejder fysisk i Tyskland, og betaler indkomstskat i Tyskland. Forbeholdet er, at den faktiske anvendelse af reglen kan være påvirket af den specifikke dobbeltbeskatningsoverenskomst mellem Danmark og Tyskland.\n📊 Confidence: 0.90 (llm_confident)",
+    "confidence_level": "EXCELLENT",
+    "speed_rating": "FAST"
+  },
+  "quality_metrics": {
+    "llm_embedding_difference": 0.5860424965159143,
+    "matches_per_fact": 0.6,
+    "efficiency_score": 0.09102471988659534,
+    "gap_to_match_ratio": 0.0
+  }
+}

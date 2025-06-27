@@ -1,0 +1,54 @@
+ejendomsbeskatning:byggeret:
+  added_date: '2025-06-21T23:02:55.894681'
+  concept: ejendomsbeskatning
+  source: cli
+  status: active
+  term: byggeret
+ejendomsbeskatning:ejendomsavance:
+  added_date: '2025-06-21T23:02:55.894655'
+  concept: ejendomsbeskatning
+  source: cli
+  status: active
+  term: ejendomsavance
+ejendomsbeskatning:fast ejendom:
+  added_date: '2025-06-21T23:02:55.894677'
+  concept: ejendomsbeskatning
+  source: cli
+  status: active
+  term: fast ejendom
+ejendomsbeskatning:grundværdi:
+  added_date: '2025-06-21T23:02:55.894680'
+  concept: ejendomsbeskatning
+  source: cli
+  status: active
+  term: grundværdi
+pensionsbeskatning:aldersopsparing:
+  added_date: '2025-06-21T23:07:29.860763'
+  concept: pensionsbeskatning
+  source: cli
+  status: active
+  term: aldersopsparing
+pensionsbeskatning:pension:
+  added_date: '2025-06-21T23:07:29.860749'
+  concept: pensionsbeskatning
+  source: cli
+  status: active
+  term: pension
+pensionsbeskatning:ratepension:
+  added_date: '2025-06-21T23:07:29.860766'
+  concept: pensionsbeskatning
+  source: cli
+  status: active
+  term: ratepension
+skattepligt:skatteborger:
+  added_date: '2025-06-21T23:02:47.558568'
+  concept: skattepligt
+  source: cli
+  status: active
+  term: skatteborger
+skattepligt:skatteyder:
+  added_date: '2025-06-21T23:07:29.856709'
+  concept: skattepligt
+  source: cli
+  status: active
+  term: skatteyder

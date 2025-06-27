@@ -1,0 +1,146 @@
+
+# Danish Legal Concepts Library
+# Persistent storage for juridiske begreber og synonymer
+# Version: 1.0
+# Last updated: Januar 2025
+
+# SKATTERET - GRUNDLÆGGENDE BEGREBER
+skattepligt:
+  primary_terms: ["skattepligt", "skattesubjekt", "skatteyderen"]
+  synonyms: 
+    - "fuldt skattepligtig"
+    - "begrænset skattepligtig" 
+    - "indkomstskattepligtig"
+    - "subjektiv skattepligt"
+    - "objektiv skattepligt"
+  related_concepts: ["bopæl", "tilknytning", "skattedomicil"]
+  legal_sources: ["KSL §1", "KSL §2", "JURV C.F.2.1"]
+  confidence_weight: 0.95
+
+bopæl:
+  primary_terms: ["bopæl", "hjemsted", "bolig"]
+  synonyms:
+    - "fast bopæl"
+    - "midlertidig bopæl"
+    - "ophold"
+    - "tilknytning"
+    - "domicil"
+    - "skattemæssigt hjemsted"
+  related_concepts: ["skattepligt", "tilknytning", "ophold"]
+  legal_sources: ["KSL §1", "LL §2", "JURV C.F.2.2"]
+  confidence_weight: 0.90
+
+indkomst:
+  primary_terms: ["indkomst", "indtægt", "erhvervelse"]
+  synonyms:
+    - "løn"
+    - "honorar" 
+    - "provision"
+    - "bonus"
+    - "naturalydelser"
+    - "kapitalindkomst"
+    - "aktieindkomst"
+    - "renteindkomst"
+    - "arbejdsindkomst"
+    - "lønindkomst"
+  related_concepts: ["skattepligt", "fradrag", "beskatning"]
+  legal_sources: ["LL §12", "PSL §3", "JURV C.A.1"]
+  confidence_weight: 0.92
+
+# INTERNATIONALE FORHOLD
+udlandslempelse:
+  primary_terms: ["udlandslempelse", "lempelse", "dobbeltbeskatning"]
+  synonyms:
+    - "creditlempelse"
+    - "exemptionlempelse" 
+    - "skatteaftale"
+    - "international koordination"
+    - "udenlandsk skat"
+  related_concepts: ["skattepligt", "bopæl", "koordination"]
+  legal_sources: ["LL §33A", "DBO art. 23", "JURV C.F.8"]
+  confidence_weight: 0.88
+
+ophold_udland:
+  primary_terms: ["ophold i udlandet", "udstationering", "udlandsophold"]
+  synonyms:
+    - "arbejde i udlandet"
+    - "midlertidigt ophold"
+    - "udsendt"
+    - "opholder sig i"
+    - "rejser ud"
+    - "udstationeret"
+    - "arbejder i udlandet"
+  related_concepts: ["bopæl", "skattepligt", "udlandslempelse"]
+  legal_sources: ["LL §33A", "KSL §1", "JURV C.F.8.2"]
+  confidence_weight: 0.85
+
+# FRADRAG OG OMKOSTNINGER  
+fradrag:
+  primary_terms: ["fradrag", "omkostninger", "udgifter"]
+  synonyms:
+    - "ligningsmæssigt fradrag"
+    - "standardfradrag"
+    - "bundfradrag"
+    - "befordringsfradrag"
+    - "rejsefradrag"
+    - "driftsomkostninger"
+    - "erhvervsmæssige udgifter"
+  related_concepts: ["indkomst", "skattepligt", "beskatning"]
+  legal_sources: ["LL §9", "LL §9A", "JURV C.A.4"]
+  confidence_weight: 0.90
+
+# PERIODE OG TIDSBEGREBER
+periode_begreber:
+  primary_terms: ["periode", "varighed", "tidspunkt"]
+  synonyms:
+    - "måneder"
+    - "år"
+    - "uafbrudt"
+    - "sammenhængende"
+    - "indkomstår"
+    - "skatteår"
+    - "mindst 6 måneder"
+    - "over 183 dage"
+    - "7 måneder"
+  related_concepts: ["ophold_udland", "skattepligt", "bopæl"]
+  legal_sources: ["LL §33A", "DBO art. 4", "JURV C.F.8.2.1"]
+  confidence_weight: 0.80
+
+# KOORDINATION MELLEM LOVE
+koordination:
+  primary_terms: ["koordination", "samspil", "sammenhæng"]
+  synonyms:
+    - "cross-law relations"
+    - "mellem love"
+    - "juridisk sammenhæng"
+    - "regelkoordination"
+    - "lovsamspil"
+  related_concepts: ["alle_juridiske_begreber"]
+  legal_sources: ["Generelt princip", "JURV indledning"]
+  confidence_weight: 0.75
+
+# METADATA FOR LEARNING SYSTEM
+metadata:
+  version: "1.0"
+  created: "2025-01-15"
+  last_updated: "2025-01-15"
+  total_concepts: 8
+  auto_learning: true
+  confidence_threshold: 0.70
+  expansion_strategy: "LLM_assisted"
+  
+# LEARNING CONFIGURATION
+learning_config:
+  enable_auto_expansion: true
+  confidence_threshold_for_addition: 0.75
+  minimum_usage_count: 3
+  synonym_detection_method: "LLM_enhanced"
+  validation_required: true
+  backup_before_update: true
+
+# USAGE STATISTICS (Auto-updated)
+usage_stats:
+  most_used_concepts: []
+  new_terms_detected: []
+  synonym_suggestions: []
+  last_learning_session: null

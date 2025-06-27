@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  weaviate:
+    # Løsning på DNS-problemer
+    dns:
+      - 8.8.8.8  # Google's DNS
+      - 8.8.4.4  # Google's sekundære DNS
+    environment:
+      # Ekstra miljøvariabler
+      ENABLE_MODULES: 'text2vec-openai,text2vec-huggingface,ref2vec-centroid,generative-openai'
+      OPENAI_APIKEY: ${OPENAI_API_KEY}  # Sørg for at denne variable er tilgængelig i miljøet

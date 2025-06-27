@@ -1,0 +1,89 @@
+JAILA RAG - Duplicate Chunks Verification Results
+============================================================
+
+Verification completed: 2025-06-22 21:19:38
+
+Total empty DJV chunks: 77
+Verified duplicates: 77
+Problematic chunks: 0
+
+VERIFIED DUPLICATES (safe to delete):
+----------------------------------------
+• 46c99181-9b7c-4624-ba6c-e8479a802180 - 1199 chars
+• e5da2f5f-2d68-4088-bd40-04c3675e080a - 1144 chars
+• 2db4021a-a4df-425e-9449-f0946cfdf74a - 1082 chars
+• 3288a8f4-0b38-4c19-bbd0-e2a504ac0906 - 1049 chars
+• 178cfb4f-571b-43e2-a6aa-6264a75acfae - 1176 chars
+• 80d823d7-36e6-4033-b9fe-9a2b3cf4ed4e - 1027 chars
+• 3535ccf7-0627-4cd1-b1f9-cb60ed24b67e - 1198 chars
+• 86ee570d-4473-4322-9d63-4c8638ee424b - 1144 chars
+• 3c82ee58-f0c9-4d5d-b96c-f364b1d70fb4 - 493 chars
+• 06832acc-ec17-4b83-8345-20cea7e5a5f8 - 1250 chars
+• 6ef41470-e079-487e-8a3f-f01e3abf2e31 - 995 chars
+• f678531a-5f61-4462-a280-bc3b85d91af8 - 1007 chars
+• d7028cc6-df3b-4d62-9a53-4a5b8afb727a - 1156 chars
+• 7b62600e-9b1e-4967-8046-cb7af7cce3d6 - 1196 chars
+• e71027cf-52d6-4051-a67d-013a3f21b80c - 240 chars
+• 9729e15d-d520-4605-8d8a-184c3b64f694 - 1195 chars
+• ace4006c-419f-431e-be3b-54141ef6e075 - 89 chars
+• b1e723ff-357c-4180-90fb-c3d0cf898122 - 1044 chars
+• 44a19598-ab3f-4e9c-bfbe-2ba1cf6325df - 1134 chars
+• 36cad5a6-222e-459a-99f6-4e1f24968102 - 1067 chars
+• 88de8318-40e1-46db-b858-720187462c7c - 1176 chars
+• de6e20b4-e0b2-44db-9b75-ce89c49ffb53 - 1102 chars
+• 28d86eb5-4ed9-45e0-a743-860e06babd5a - 1128 chars
+• a85e03d0-7bf3-4f64-886d-4260ffe5564a - 770 chars
+• c42c9faf-f7d0-45c0-9e7e-61361bdf777b - 1100 chars
+• a57b9af0-6bee-4b76-ae04-fb89e93e3343 - 1046 chars
+• b9aef63c-41cb-453d-9391-7e644e76064a - 1186 chars
+• 7b09107b-34a3-4a9f-94fd-dbe4b88c04b3 - 152 chars
+• fe93e384-10ec-4510-a377-8377137b1135 - 1067 chars
+• d8f69728-e4fd-4aac-87f8-27da0419e327 - 1055 chars
+• 664294b3-dec2-4490-bf89-bf959f932951 - 1176 chars
+• b7b5d379-be7f-44bf-9747-9d212287b5cc - 696 chars
+• 03cb247f-5cd2-4dcd-a894-bd93e1e5f180 - 1066 chars
+• dfd1e9fc-3f5f-422e-bba5-65cc8891bf65 - 1048 chars
+• 0a9b1777-b259-49be-8bc6-637fef0e829e - 1123 chars
+• b775f33f-7a3d-4fcc-82a6-d74e39a20bbd - 831 chars
+• 044e2784-e47b-42a8-93c9-a52e8b132cfc - 1201 chars
+• 2e6cbc5c-ea4c-4201-92bd-aa3423604c66 - 1155 chars
+• d173c3b3-fabd-4bd7-a97e-024ec2ebd934 - 895 chars
+• 78ffc6ab-d158-4386-80d1-9defe110b1c9 - 1018 chars
+• 543719ca-298d-4806-8bed-29786ceeadd6 - 756 chars
+• 7b7a55cf-3a85-473c-8812-64b8f4852fae - 1185 chars
+• 10895e27-75a2-48aa-9e42-95fcad7389bc - 847 chars
+• bc4b8616-b903-4585-959b-696bc6a3bee5 - 1083 chars
+• 6b4fc847-5cc3-4b41-85b8-a677b920eb8d - 1080 chars
+• 6ab723a5-2c53-4fbc-a14b-576c5f3df758 - 1195 chars
+• 02401bc0-86f3-4df6-be68-cb9df1d5ce93 - 1190 chars
+• b1689f5e-a85e-4777-9d14-59862acc433e - 1165 chars
+• 272ff296-f0f3-4e4c-aa88-bff101bde5be - 866 chars
+• ffc07e82-2edd-45d0-8786-03af5e0030e5 - 1145 chars
+• 1b875fcc-ce8b-4757-b821-8c0b6584211f - 1177 chars
+• f3138975-ee26-44cd-a3dd-111a5360616a - 959 chars
+• b5367f13-7624-4f1d-a9e1-f5dec5895743 - 1077 chars
+• 100eacd4-4956-44e4-adeb-7e14131cad04 - 1190 chars
+• bc15608e-9bb5-4c10-bdba-636df1d03574 - 1252 chars
+• 2c7ef5a4-cdf8-4f94-98d4-1f3c31f0453d - 1031 chars
+• a5678736-7e28-47dd-a114-ded4bf753ae2 - 1014 chars
+• 49263cda-fe01-419c-9d13-b21f773eadbb - 1194 chars
+• cfb58233-ebfb-457f-87ac-5d239701fe30 - 541 chars
+• 1b8b48b2-7fc5-43d1-8efc-2310486487ea - 97 chars
+• bd8ecd2f-6b60-41d0-89d6-7659527408d4 - 1045 chars
+• c7f65416-bcac-473b-a40a-4c28153b56d3 - 1171 chars
+• f666abd6-c005-48d2-9e8b-3d1c71c3faa2 - 1091 chars
+• 5da2ee48-637f-430f-a0a3-4a1bd14d2887 - 1395 chars
+• df35a576-de55-486e-8343-22344ffd6921 - 1062 chars
+• e84399f8-88fd-4415-afa3-e201325d3aa5 - 1175 chars
+• c80d0ec1-91e6-4aca-97ce-718cb65188d9 - 741 chars
+• 0042deb3-30b3-4ea4-817b-20f1f5fb70a7 - 1229 chars
+• a4de1965-ce5b-4355-b044-f4f6f7bfb662 - 1020 chars
+• 41cd91c6-b27b-4123-b7a3-f1876f436420 - 998 chars
+• f342fec3-e4eb-4bac-bf17-a63260cd77db - 1161 chars
+• d29a3bfa-bab2-4955-a63b-0a472d251490 - 1158 chars
+• 28830fdd-1aa6-4597-80d8-2334ec95debb - 920 chars
+• 0bad8712-4ada-4f2c-9f07-06cf5af53665 - 326 chars
+• 53fb61b3-b86f-4e03-9e28-245c2b5aec7a - 1193 chars
+• 231be738-eddb-47b7-a06c-52c142874aad - 975 chars
+• 353a6532-25c5-4e24-9351-0847a5149b5c - 915 chars
+
