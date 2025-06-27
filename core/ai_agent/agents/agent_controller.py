@@ -1460,12 +1460,12 @@ class AgentController:
                 if (self.phase_5a_available and reasoning_result and 
                     len(reasoning_result.subsumption_results) > 0):
                     try:
-                        print("🎯 Performing Phase 5A Enhanced Subsumption Analysis...")
-                        phase_5a_analysis = self._execute_phase_5a_enhancement(
+                        print("🎯 Performing Phase 5A Hybrid Semantic Subsumption Analysis...")
+                        phase_5a_analysis = self._execute_hybrid_phase_5a(
                             prepared_facts, prepared_research, reasoning_result
                         )
                         phase_5a_enhanced = True
-                        print(f"✅ Phase 5A enhancement completed: {len(phase_5a_analysis.get('analyses', []))} analyses")
+                        print(f"✅ Phase 5A hybrid analysis completed: {len(phase_5a_analysis.get('hybrid_results', []))} analyses")
                     except Exception as e:
                         print(f"⚠️ Phase 5A enhancement failed: {e}")
                         phase_5a_analysis = None
@@ -1473,13 +1473,13 @@ class AgentController:
                 # Enhanced answer with Phase 5A if available
                 enhanced_answer = reasoning_result.primary_conclusion if reasoning_result else "Ingen konklusion"
                 
-                if phase_5a_enhanced and phase_5a_analysis and phase_5a_analysis.get('analyses'):
+                if phase_5a_enhanced and phase_5a_analysis and phase_5a_analysis.get('hybrid_results'):
                     # Get the best analysis result
-                    best_analysis = max(phase_5a_analysis['analyses'], 
+                    best_analysis = max(phase_5a_analysis['hybrid_results'], 
                                       key=lambda x: x.get('overall_confidence', 0))
                     
                     if best_analysis.get('overall_confidence', 0) > 0.7:
-                        enhanced_answer = f"PHASE 5A ENHANCED: {best_analysis.get('conclusion', enhanced_answer)}"
+                        enhanced_answer = f"PHASE 5A ENHANCED: {best_analysis.get('explicit_conclusion', enhanced_answer)}"
                 
                 return {
                     "answer": enhanced_answer,
