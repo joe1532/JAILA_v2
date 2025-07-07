@@ -20,6 +20,14 @@ Robust dokumentchunker til lovdata med intelligent caching og kvalitetskontrol.
 - **JSON schema validering**
 - **Comprehensive metrics** og monitoring
 
+### Chunk Visualizer (`chunk_visualizer.py`)
+- **Struktur hierarki** visualisering
+- **Kvalitets heatmaps** for chunk analyse
+- **Størrelses fordeling** grafer
+- **Semantiske hul** detektion
+- **Comprehensive dashboard** med alle metrics
+- **Analyse rapporter** i JSON format
+
 ## 📋 Krav
 
 ```bash
@@ -104,6 +112,30 @@ python mcp_chunker.py --status
 **Verbose mode:**
 ```bash
 python mcp_chunker.py --verbose
+```
+
+### Chunk Visualizer
+
+**Analyser chunk struktur:**
+```bash
+python chunk_visualizer.py output/document_chunks.json
+```
+
+**Opret specifik visualisering:**
+```bash
+python chunk_visualizer.py --type hierarchy output/document_chunks.json
+python chunk_visualizer.py --type quality output/document_chunks.json
+python chunk_visualizer.py --type distribution output/document_chunks.json
+```
+
+**Komplet dashboard:**
+```bash
+python chunk_visualizer.py --type dashboard output/document_chunks.json
+```
+
+**Custom output directory:**
+```bash
+python chunk_visualizer.py --output my_viz output/document_chunks.json
 ```
 
 ## 📊 Output
