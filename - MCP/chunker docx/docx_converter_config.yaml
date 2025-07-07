@@ -1,0 +1,20 @@
+# DOCX til Markdown Konverter Konfiguration
+
+# Input/Output directories
+input_dir: "raw files"
+output_dir: "output/markdown"
+
+# Formatting preservation options
+preserve_formatting: true      # Bold, italic, underline
+preserve_tables: true         # Convert tables to markdown
+preserve_images: false        # Extract images (requires additional setup)
+preserve_comments: true       # Extract comments to separate files
+preserve_footnotes: true      # Convert footnotes to links
+extract_metadata: true        # Extract document metadata to YAML frontmatter
+generate_toc: true            # Generate table of contents from headings
+
+# Quality analysis
+quality_analysis: true        # Generate quality reports
+
+# Logging
+log_level: "INFO"             # DEBUG, INFO, WARNING, ERROR 

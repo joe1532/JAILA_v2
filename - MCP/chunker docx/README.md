@@ -28,6 +28,14 @@ Robust dokumentchunker til lovdata med intelligent caching og kvalitetskontrol.
 - **Comprehensive dashboard** med alle metrics
 - **Analyse rapporter** i JSON format
 
+### DOCX to Markdown Converter (`docx_to_markdown.py`)
+- **Intelligent konvertering** af DOCX til Markdown
+- **Formatering bevarelse** (bold, italic, headings, tables)
+- **Metadata udtrækning** til YAML frontmatter
+- **Automatisk TOC generering** fra headings
+- **Kvalitetsanalyse** med detaljeret rapport
+- **Batch processing** af hele directories
+
 ## 📋 Krav
 
 ```bash
@@ -136,6 +144,33 @@ python chunk_visualizer.py --type dashboard output/document_chunks.json
 **Custom output directory:**
 ```bash
 python chunk_visualizer.py --output my_viz output/document_chunks.json
+```
+
+### DOCX to Markdown Converter
+
+**Konverter alle DOCX filer:**
+```bash
+python docx_to_markdown.py
+```
+
+**Konverter enkelt fil:**
+```bash
+python docx_to_markdown.py --file document.docx
+```
+
+**Custom input/output directories:**
+```bash
+python docx_to_markdown.py --input /path/to/docx --output /path/to/markdown
+```
+
+**Vis kvalitetsanalyse:**
+```bash
+python docx_to_markdown.py --analyze
+```
+
+**Test konvertering:**
+```bash
+python test_docx_example.py
 ```
 
 ## 📊 Output
