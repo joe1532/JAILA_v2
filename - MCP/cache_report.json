@@ -1,0 +1,17 @@
+{
+  "analysis": {
+    "error": "Ingen cache filer fundet"
+  },
+  "duplicates": {
+    "duplicates": [],
+    "total_duplicates": 0,
+    "total_wasted_space_mb": 0.0,
+    "timestamp": "2025-07-07T15:18:18.048782"
+  },
+  "config": {
+    "cache_dir": "cache",
+    "raw_cache_dir": "cache/raw",
+    "max_cache_size_mb": 500,
+    "max_raw_size_mb": 200
+  }
+}

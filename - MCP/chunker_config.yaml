@@ -1,0 +1,26 @@
+# MCP Chunker Configuration
+input_dir: "input"
+output_dir: "output"
+cache_dir: "cache"
+raw_cache_dir: "cache/raw"
+schema_dir: "schemas"
+
+# AI Model Configuration
+model_name: "gemini-pro"
+max_retries: 3
+retry_delay: 1.0
+
+# Rate Limiting
+rate_limit_requests_per_minute: 30
+rate_limit_tokens_per_minute: 50000
+
+# Chunk Quality Settings
+chunk_size_min: 100
+chunk_size_max: 2000
+
+# Logging
+log_level: "INFO"
+
+# Performance Settings
+enable_async: true
+max_workers: 4 
