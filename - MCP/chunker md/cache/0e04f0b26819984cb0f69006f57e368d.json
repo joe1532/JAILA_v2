@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 8. (106)Deltager begge ægtefæller i væsentligt og ligeligt omfa...",
+    "chunk_id": "41c876cc-ea10-4aed-ad04-5f7faf50cb62",
+    "structure_id": "5.16.12",
+    "summary": "Fallback chunk for Stk. 8. (106)Deltager begge ægtefæller i væsentligt og ligeligt omfa...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (106)Deltager begge ægtefæller i væsentligt og ligeligt omfa...\nStk. 8. (106)Deltager begge ægtefæller i væsentligt og ligeligt omfang i driften af den enes eller begges erhvervsvirksomhed, og hæfter ægtefællerne i samme omfang for virksomhedens forpligtelser, kan ægtefællerne efter anmodning fordele virksomhedens resultat mellem sig, i det omfang fordelingen sagligt kan begrundes i virksomhedens drift. Ved opgørelsen af skattepligtig indkomst, personlig indkomst, kapitalindkomst og arbejdsmarkedsbidragspligtig indkomst fordeles virksomhedens aktiver og passiver mellem ægtefællerne efter samme forhold, som virksomhedens resultat fordeles mellem ægtefællerne.(107)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.374963",
+    "prompt_hash": "0e04f0b26819984cb0f69006f57e368d",
+    "version": "1.0"
+  }
+}

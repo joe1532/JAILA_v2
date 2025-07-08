@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "3. V\tederlaget i henhold til ansættelseskontrakten, jf. stk. 3, nr. 3 .",
+    "chunk_id": "07156c45-2b6e-4963-b409-0ad147bedb53",
+    "structure_id": "7.26.12.4",
+    "summary": "Fallback chunk for 3. V\tederlaget i henhold til ansættelseskontrakten, jf. stk. 3, nr. 3 .",
+    "status": "fallback"
+  },
+  "embedding_text": "3. V\tederlaget i henhold til ansættelseskontrakten, jf. stk. 3, nr. 3 .\n\n3) V\tederlaget i henhold til ansættelseskontrakten, jf. stk. 3, nr. 3(194).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.391927",
+    "prompt_hash": "d36430f33f3dcc703a5115e0acda9ce0",
+    "version": "1.0"
+  }
+}

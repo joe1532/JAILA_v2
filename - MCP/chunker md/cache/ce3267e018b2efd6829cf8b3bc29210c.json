@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. Skatteministeren kan fastsætte regler, hvorefter der under s...",
+    "chunk_id": "a31cf53f-709c-4208-860b-2206286e94eb",
+    "structure_id": "7.18.6",
+    "summary": "Fallback chunk for Stk. 4. Skatteministeren kan fastsætte regler, hvorefter der under s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Skatteministeren kan fastsætte regler, hvorefter der under s...\nStk. 4. Skatteministeren kan fastsætte regler, hvorefter der under særlige omstændigheder ikke skal anføres fradragsbeløb på skattekortet eller skal ske fordeling af det samlede fradrag på anden måde end efter stk. 3.(169)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.388204",
+    "prompt_hash": "ce3267e018b2efd6829cf8b3bc29210c",
+    "version": "1.0"
+  }
+}

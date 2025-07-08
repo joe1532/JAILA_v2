@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "h. Vederlag til en person, der stilles til...",
+    "chunk_id": "53af6c48-b1d7-4148-b2b9-72dcc8cb4755",
+    "structure_id": "7.8.2.7",
+    "summary": "Fallback chunk for h. Vederlag til en person, der stilles til...",
+    "status": "fallback"
+  },
+  "embedding_text": "h. Vederlag til en person, der stilles til...\n\nh)\tVederlag til en person, der stilles til rådighed for at udføre arbejde her i landet af en virksomhed, der ikke har hjemting her i landet(156).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.384721",
+    "prompt_hash": "067b97f74923ddb5edea989a22058196",
+    "version": "1.0"
+  }
+}

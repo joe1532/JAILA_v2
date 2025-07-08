@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Med hensyn til den i stk. 1, nævnte tilkendegivelse finder b...",
+    "chunk_id": "b2e4039f-56fc-4a56-a981-d248f9e7a2bc",
+    "structure_id": "10.16.2",
+    "summary": "Fallback chunk for Stk. 2. Med hensyn til den i stk. 1, nævnte tilkendegivelse finder b...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Med hensyn til den i stk. 1, nævnte tilkendegivelse finder b...\nStk. 2. Med hensyn til den i stk. 1, nævnte tilkendegivelse finder bestemmelsen i retsplejeloven om indholdet af anklageskrift i politisager tilsvarende anvendelse.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.425366",
+    "prompt_hash": "c0683a59c6ac6690e5220faf20c06b63",
+    "version": "1.0"
+  }
+}

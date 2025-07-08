@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. Registrering af oplysningerne skal ske i indkomstregisteret,...",
+    "chunk_id": "69e4ef9b-ae62-4334-8ca0-e17d3428594c",
+    "structure_id": "11.16.4",
+    "summary": "Fallback chunk for Stk. 4. Registrering af oplysningerne skal ske i indkomstregisteret,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Registrering af oplysningerne skal ske i indkomstregisteret,...\nStk. 4. Registrering af oplysningerne skal ske i indkomstregisteret, jf. § 3 i lov om et indkomstregister. Følgende oplysninger skal registreres for hver enkelt beskæftiget:",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.428267",
+    "prompt_hash": "0ec4b700c89e749d6be00475c6f007bb",
+    "version": "1.0"
+  }
+}

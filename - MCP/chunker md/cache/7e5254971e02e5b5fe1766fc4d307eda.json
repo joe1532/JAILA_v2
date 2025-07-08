@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Ukendt sektion",
+    "chunk_id": "8b4940f5-bfae-4df5-bff3-68d98eec28e5",
+    "structure_id": "",
+    "summary": "Fallback chunk for Ukendt sektion",
+    "status": "fallback"
+  },
+  "embedding_text": "---\nsource_file: Kildeskatteloven (2025-04-11 nr. 460).docx\nconverted_at: 2025-07-08T10:38:31.705770\nformat: legal_document\n---",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.353029",
+    "prompt_hash": "7e5254971e02e5b5fe1766fc4d307eda",
+    "version": "1.0"
+  }
+}

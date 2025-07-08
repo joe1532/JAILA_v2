@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 57. Skatteministeren kan fastsætte regler om de indeholdelsespligtiges pligt til at ...",
+    "chunk_id": "754abad5-b420-402d-b567-5b5e61221918",
+    "structure_id": "7.72",
+    "summary": "Fallback chunk for § 57. Skatteministeren kan fastsætte regler om de indeholdelsespligtiges pligt til at ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 57. Skatteministeren kan fastsætte regler om de indeholdelsespligtiges pligt til at ...\nindkomst og A-indkomst, for hvem der ikke er rekvireret skattekort, bikort eller frikort. Skatteministeren kan endvidere fastsætte regler omde indeholdelsespligtiges regnskabsførelse vedrørende udbetaling og godskrivning af A-indkomst og arbejdsmarkedsbidragspligtig indkomst samt indeholdelse af A-skat og arbejdsmarkedsbi- drag.(226)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.405402",
+    "prompt_hash": "68ceb7635b71eaa0e30f42692bf52ea7",
+    "version": "1.0"
+  }
+}

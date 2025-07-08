@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 1954,
+    "title": "5. Ejer fast ejendom her i landet eller har indtægter af",
+    "chunk_id": "9b3e34da-ae41-4da3-8a37-263d8224deb5",
+    "structure_id": "2.4.5",
+    "summary": "Fallback chunk for 5. Ejer fast ejendom her i landet eller har indtægter af",
+    "status": "fallback"
+  },
+  "embedding_text": "5. Ejer fast ejendom her i landet eller har indtægter af\n\n5)\t(19) Ejer fast ejendom her i landet eller har indtægter af\nsamme eller af her i landet oprettet familiefideikommis, jf. lov nr. 139 af 1. maj 1954 § 2, stk. 1, herunder kapital\nbåndlagt i overensstemmelse med reglerne i § 4 i lov nr. 563 af 4. oktober 1919 eller i § 6 i lov nr. 139 af 1. maj 1954. Skattepligten omfatter endvidere fortjeneste ved afståelse af fast ejendom omfattet af ejendomsavancebeskatningsloven eller afskrivningslovens § 21.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.356722",
+    "prompt_hash": "d3d33db86410b744deb97ae6c490a640",
+    "version": "1.0"
+  }
+}

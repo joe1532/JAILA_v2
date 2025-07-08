@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Kan told- og skatteforvaltningen på grund af modtagerens for...",
+    "chunk_id": "49fb45ed-95d4-4d16-a748-2dd2e847f335",
+    "structure_id": "9.8.2",
+    "summary": "Fallback chunk for Stk. 2. Kan told- og skatteforvaltningen på grund af modtagerens for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Kan told- og skatteforvaltningen på grund af modtagerens for...\nStk. 2. Kan told- og skatteforvaltningen på grund af modtagerens forhold ikke foretage kontrol af, om betingelserne for tilbagebetaling af kildeskat er opfyldt, afbrydes udbetalingsfristen efter stk. 1, indtil modtagerens forhold ikke længere hindrer kontrol.(321) Stk. 3. Skønner told- og skatteforvaltningen, at udbetaling på det foreliggende grundlag vil indebære en nærliggende risiko for tab, kan forvaltningen kræve sikkerhedsstillelse af modtageren, herunder for renter efter stk. 1, 4. pkt. Told- og skatteforvaltningen kan kun kræve sikkerhedsstillelse, hvis kravet om indeholdelse af kildeskat er omtvistet og ikke endeligt afgjort ved en administrativ klageinstans eller domstolene.(322)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.420707",
+    "prompt_hash": "d5b9fdf7ebcf153351cbcb483ec9cc8a",
+    "version": "1.0"
+  }
+}

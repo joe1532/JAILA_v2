@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 1990,
+    "title": "Stk. 2. Indenrigsministeren kan bestemme, at der helt eller delvis k...",
+    "chunk_id": "a785774a-5064-4011-8501-910479b251e0",
+    "structure_id": "7.104.2",
+    "summary": "Fallback chunk for Stk. 2. Indenrigsministeren kan bestemme, at der helt eller delvis k...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Indenrigsministeren kan bestemme, at der helt eller delvis k...\nStk. 2. Indenrigsministeren kan bestemme, at der helt eller delvis kan ske en udsættelse af eventuel afregning afde forskelsbeløb for amtskommuner og Københavns og Frederiksberg Kommuner, der er nævnt i § 64, stk. 4, jf. stk. 10, og som vedrører kalenderåret 1990, jf. lovbekendtgørelse nr. 728 af 5. august 1994 om opkrævning af indkomst- og formueskat for personer m.v. (kildeskat).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.412341",
+    "prompt_hash": "bb1fd8f47269b68610fe6a5eb5bea849",
+    "version": "1.0"
+  }
+}

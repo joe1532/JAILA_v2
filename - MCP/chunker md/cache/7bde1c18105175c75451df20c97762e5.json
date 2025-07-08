@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "6. Erhverver udbytter omfattet af ligningslovens § 16 A, stk. 1 og 2, ide...",
+    "chunk_id": "74e1efc8-3594-410b-b81c-4282b371cb78",
+    "structure_id": "2.4.6",
+    "summary": "Fallback chunk for 6. Erhverver udbytter omfattet af ligningslovens § 16 A, stk. 1 og 2, ide...",
+    "status": "fallback"
+  },
+  "embedding_text": "6. Erhverver udbytter omfattet af ligningslovens § 16 A, stk. 1 og 2, ide...\n\n6)\tErhverver udbytter omfattet af ligningslovens § 16 A, stk. 1 og 2, idet selskabsskattelovens § 2, stk. 1, litra c, 9. og 10. pkt., dog finder tilsvarende anvendelse.(20) 1. pkt. omfatter ikke udbytte fra investeringsselskaber, jf. selskabsskattelovens § 3, stk. 1, nr. 19, og udbytte fra investeringsinstitutter med minimumsbeskatning, jf. selskabsskattelovens § 1, stk. 1, nr. 5 c.(21) Som skattepligtigt udbytte anses endvidere vederlag i form af andet end aktier i det erhvervende selskab, som en person erhverver ved overdragelse af aktier, andelsbeviser og lignende værdipapirer, herunder konvertible obligationer, samt tegningsrettigheder til sådanne værdipapirer i et koncernforbundet selskab (det erhvervede selskab) til et andet koncernforbundet selskab eller en koncernforbundet fond eller trust (det erhvervende selskab). Som skattepligtigt udbytte anses derudover vederlag i form af andet end aktier i det erhvervende selskab eller hermed koncernforbundne selskaber, som en person erhverver ved overdragelse af aktier, andelsbeviser og lignende værdipapirer, herunder konvertible obligationer, samt tegningsrettigheder til sådanne værdipapirer til selskaber, der på overdragelsestidspunktet i det væsentlige er uden økonomisk risiko ved erhvervsmæssig aktivitet, jf. selskabsskattelovens § 33 A, stk. 3, hvis personen eller fysiske eller juridiske personer, hvormed den pågældende person har en forbindelse som omhandlet i ligningslovens § 2, efter overdragelsen ejer aktier m.v. i et eller flere af disse selskaber. Som skattepligtigt udbytte anses også vederlag i andet end aktier i det modtagende selskab eller hermed koncernforbundne selskaber, som en person erhverver i forbindelse med fusion eller spaltning, der ikke er omfattet af fusionsskatteloven, hvis personen eller fysiske eller juridiske personer, hvormed den pågældende person har en forbindelse som omhandlet i ligningslovens § 2, efter oms...",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.356949",
+    "prompt_hash": "7bde1c18105175c75451df20c97762e5",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. Såfremt der er mulighed herfor, kan den skattepligtige indse...",
+    "chunk_id": "08928bd0-d903-4f66-9386-534ee2003e4e",
+    "structure_id": "5.4.6",
+    "summary": "Fallback chunk for Stk. 4. Såfremt der er mulighed herfor, kan den skattepligtige indse...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Såfremt der er mulighed herfor, kan den skattepligtige indse...\nStk. 4. Såfremt der er mulighed herfor, kan den skattepligtige indsende meddelelsen eller ansøgningen efter stk. 2 og 3 digitalt.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.373602",
+    "prompt_hash": "459ebc51d09f55dcfa2076ab04dbfc83",
+    "version": "1.0"
+  }
+}

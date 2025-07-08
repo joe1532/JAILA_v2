@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "3. løbende oplysninger fra indberetningspligtige efter skatteindberetning...",
+    "chunk_id": "130f2036-dd72-491e-b1c6-065e0befad74",
+    "structure_id": "7.50.3",
+    "summary": "Fallback chunk for 3. løbende oplysninger fra indberetningspligtige efter skatteindberetning...",
+    "status": "fallback"
+  },
+  "embedding_text": "3. løbende oplysninger fra indberetningspligtige efter skatteindberetning...\n\n3)\tløbende oplysninger fra indberetningspligtige efter skatteindberetningsloven for året forud for det indkomstår, forskudsopgørelsen vedrører, og",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.399943",
+    "prompt_hash": "4d8d84d14e842d23e58aa10232e75e95",
+    "version": "1.0"
+  }
+}

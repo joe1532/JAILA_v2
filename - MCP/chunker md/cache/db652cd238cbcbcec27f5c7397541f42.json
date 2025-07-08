@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Henstand efter stk. 1 er betinget af, at personen rettidigt ...",
+    "chunk_id": "fb49b632-f64f-4a42-8ec6-8ae66bdaf2f1",
+    "structure_id": "9.22.2",
+    "summary": "Fallback chunk for Stk. 2. Henstand efter stk. 1 er betinget af, at personen rettidigt ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Henstand efter stk. 1 er betinget af, at personen rettidigt ...\nStk. 2. Henstand efter stk. 1 er betinget af, at personen rettidigt afgiver oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det indkomstår, hvori aktivet udgår af dansk beskatning. Valg af henstand skal meddeles sammen med afgivelsen af disse oplysninger. Forlænges oplysningsfristen efter skattekontrollovens § 14, stk. 1, skal oplysninger og beholdningsoversigt være afgivet inden den nye frist.(326)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.421061",
+    "prompt_hash": "db652cd238cbcbcec27f5c7397541f42",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Arbejdsløshedsdagpenge, strejke- og lockoutgodtgørelser, syg...",
+    "chunk_id": "440ee4f7-ceab-4499-be78-a1d432571bcc",
+    "structure_id": "3.2.2",
+    "summary": "Fallback chunk for Stk. 2. Arbejdsløshedsdagpenge, strejke- og lockoutgodtgørelser, syg...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Arbejdsløshedsdagpenge, strejke- og lockoutgodtgørelser, syg...\nStk. 2. Arbejdsløshedsdagpenge, strejke- og lockoutgodtgørelser, sygedagpenge og barseldagpenge medregnes som vederlag for personligt arbejde.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.367915",
+    "prompt_hash": "fd4877bece143b6535258f0bbb77a607",
+    "version": "1.0"
+  }
+}

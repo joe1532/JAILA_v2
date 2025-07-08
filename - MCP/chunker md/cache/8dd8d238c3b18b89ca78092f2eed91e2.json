@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "2. Den skattepligtige værdi af fri sommerbolig omfattet af ligningslovens...",
+    "chunk_id": "b0d25b8e-0f52-402a-b5e3-e3ca0451dbc7",
+    "structure_id": "7.34.2.2",
+    "summary": "Fallback chunk for 2. Den skattepligtige værdi af fri sommerbolig omfattet af ligningslovens...",
+    "status": "fallback"
+  },
+  "embedding_text": "2. Den skattepligtige værdi af fri sommerbolig omfattet af ligningslovens...\n\n2)\tDen skattepligtige værdi af fri sommerbolig omfattet af ligningslovens § 16, stk. 5, 2.-4. og 8. pkt.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.393705",
+    "prompt_hash": "8dd8d238c3b18b89ca78092f2eed91e2",
+    "version": "1.0"
+  }
+}

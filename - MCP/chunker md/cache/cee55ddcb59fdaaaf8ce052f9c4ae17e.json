@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 8. Det i stk. 3 og 5 nævnte grundbeløb reguleres efter personsk...",
+    "chunk_id": "7e4b03fb-4029-4a01-80ae-b75d5e7f9500",
+    "structure_id": "7.80.12",
+    "summary": "Fallback chunk for Stk. 8. Det i stk. 3 og 5 nævnte grundbeløb reguleres efter personsk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Det i stk. 3 og 5 nævnte grundbeløb reguleres efter personsk...\nStk. 8. Det i stk. 3 og 5 nævnte grundbeløb reguleres efter personskattelovens § 20.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.409492",
+    "prompt_hash": "cee55ddcb59fdaaaf8ce052f9c4ae17e",
+    "version": "1.0"
+  }
+}

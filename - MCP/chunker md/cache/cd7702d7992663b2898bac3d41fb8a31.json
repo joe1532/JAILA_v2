@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "2. den skattepligtige ikke har eller inden for de seneste 5 år forud for...",
+    "chunk_id": "dbdaa4fd-0a61-4d00-897a-d07f3e5410a3",
+    "structure_id": "7.26.4.2",
+    "summary": "Fallback chunk for 2. den skattepligtige ikke har eller inden for de seneste 5 år forud for...",
+    "status": "fallback"
+  },
+  "embedding_text": "2. den skattepligtige ikke har eller inden for de seneste 5 år forud for...\n\n2)\tden skattepligtige ikke har eller inden for de seneste 5 år forud for ansættelsen har haft direkte eller indirekte del i ledelsen af, kontrollen med eller væsentlig indflydelse på den virksomhed, med hvilken ansættelsesforholdet er indgået, jf. § 43, stk. 2, litra i, 3.-6. pkt.,(185)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.390340",
+    "prompt_hash": "cd7702d7992663b2898bac3d41fb8a31",
+    "version": "1.0"
+  }
+}

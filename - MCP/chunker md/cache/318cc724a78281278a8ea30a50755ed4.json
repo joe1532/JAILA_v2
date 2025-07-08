@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. Skatteministeren kan bestemme, at der ved den indeholdelsesp...",
+    "chunk_id": "f98999ff-6323-4275-901c-950f954ff9b7",
+    "structure_id": "7.18.10",
+    "summary": "Fallback chunk for Stk. 6. Skatteministeren kan bestemme, at der ved den indeholdelsesp...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Skatteministeren kan bestemme, at der ved den indeholdelsesp...\nStk. 6. Skatteministeren kan bestemme, at der ved den indeholdelsespligtiges beregning af A-skat skal ske nedrunding af det beløb, hvoraf skatten beregnes, til det nærmeste med 10 delelige kronebeløb.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.388576",
+    "prompt_hash": "318cc724a78281278a8ea30a50755ed4",
+    "version": "1.0"
+  }
+}

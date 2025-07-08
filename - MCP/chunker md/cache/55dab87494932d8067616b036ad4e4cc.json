@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "5. Underholdsbidrag, jf. ligningslovens §§ 10 og 11.",
+    "chunk_id": "28a0e062-3fd9-40ac-bbbc-fe6956af7a0d",
+    "structure_id": "3.4.5",
+    "summary": "Fallback chunk for 5. Underholdsbidrag, jf. ligningslovens §§ 10 og 11.",
+    "status": "fallback"
+  },
+  "embedding_text": "5. Underholdsbidrag, jf. ligningslovens §§ 10 og 11.\n\n5)\tUnderholdsbidrag, jf. ligningslovens §§ 10 og 11.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.370981",
+    "prompt_hash": "55dab87494932d8067616b036ad4e4cc",
+    "version": "1.0"
+  }
+}

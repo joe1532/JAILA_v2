@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "1. den skattepligtige ikke inden for de seneste 10 år forud for ansættels...",
+    "chunk_id": "7e7ed686-105d-40ca-bfe1-e1767516e34f",
+    "structure_id": "7.26.4.1",
+    "summary": "Fallback chunk for 1. den skattepligtige ikke inden for de seneste 10 år forud for ansættels...",
+    "status": "fallback"
+  },
+  "embedding_text": "1. den skattepligtige ikke inden for de seneste 10 år forud for ansættels...\n\n1)\tden skattepligtige ikke inden for de seneste 10 år forud for ansættelsen har været skattepligtig efter § 1 eller § 2, stk. 1, nr. 1-4, 7 eller 9-27, eller stk. 2, jf. dog stk. 5 og 6,(184)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.390191",
+    "prompt_hash": "64bc83827ad473fb0ac6a6ad96857644",
+    "version": "1.0"
+  }
+}

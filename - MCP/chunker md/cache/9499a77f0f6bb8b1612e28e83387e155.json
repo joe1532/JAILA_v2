@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "1. undlader at opfylde pligt til at foretage indeholdelse af Askat, arbej...",
+    "chunk_id": "1101f5b6-737c-4c43-9390-3905f3561d4a",
+    "structure_id": "10.2.1",
+    "summary": "Fallback chunk for 1. undlader at opfylde pligt til at foretage indeholdelse af Askat, arbej...",
+    "status": "fallback"
+  },
+  "embedding_text": "1. undlader at opfylde pligt til at foretage indeholdelse af Askat, arbej...\n\n1)\tundlader at opfylde pligt til at foretage indeholdelse af Askat, arbejdsmarkedsbidrag, udbytteskat m.v., royaltyskat, renteskat eller skat som nævnt i § 65 B, stk. 1,(337)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.423723",
+    "prompt_hash": "9499a77f0f6bb8b1612e28e83387e155",
+    "version": "1.0"
+  }
+}

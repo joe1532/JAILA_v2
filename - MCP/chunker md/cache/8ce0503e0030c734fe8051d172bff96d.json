@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Dokumenterede udgifter til obligatoriske udenlandske sociale...",
+    "chunk_id": "467bdb0f-b11a-4572-aa67-01ecaed3d36a",
+    "structure_id": "7.28.2",
+    "summary": "Fallback chunk for Stk. 3. Dokumenterede udgifter til obligatoriske udenlandske sociale...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Dokumenterede udgifter til obligatoriske udenlandske sociale...\nStk. 3. Dokumenterede udgifter til obligatoriske udenlandske sociale bidrag, jf. ligningslovens § 8 M, stk. 2-4, medregnes ikke i grundlaget for indeholdelse af skat efter stk. 1. Omfatter vederlag i henhold til ansættelseskontrakten vederlag i penge og andet vederlag, finder 1. pkt. kun anvendelse på den del af de obligatoriske udenlandske sociale bidrag, som forholdsmæssigt svarer til vederlaget i penge.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.392227",
+    "prompt_hash": "8ce0503e0030c734fe8051d172bff96d",
+    "version": "1.0"
+  }
+}

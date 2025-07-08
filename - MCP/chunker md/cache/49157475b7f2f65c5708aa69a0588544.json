@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "e. kontanthjælp, revalideringsydelse eller...",
+    "chunk_id": "bcc49e4e-9801-4736-ab6f-dc8272d91749",
+    "structure_id": "7.34.4.2.4",
+    "summary": "Fallback chunk for e. kontanthjælp, revalideringsydelse eller...",
+    "status": "fallback"
+  },
+  "embedding_text": "e. kontanthjælp, revalideringsydelse eller...\n\ne)\tkontanthjælp, revalideringsydelse eller ledighedsydelse efter § 16, stk. 1, nr. 2, og §§ 71 og 74 di lov om aktiv socialpolitik(208),",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.396628",
+    "prompt_hash": "49157475b7f2f65c5708aa69a0588544",
+    "version": "1.0"
+  }
+}

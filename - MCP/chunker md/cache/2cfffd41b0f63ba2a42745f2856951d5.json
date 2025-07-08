@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Told- og skatteforvaltningen opgør bidragsgrundlaget og bidr...",
+    "chunk_id": "d50fd4fd-21ec-4740-a187-724ca7c0fcdf",
+    "structure_id": "7.36.2",
+    "summary": "Fallback chunk for Stk. 2. Told- og skatteforvaltningen opgør bidragsgrundlaget og bidr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Told- og skatteforvaltningen opgør bidragsgrundlaget og bidr...\nStk. 2. Told- og skatteforvaltningen opgør bidragsgrundlaget og bidragets størrelse for personer med indkomster, som efter § 45 er gjort til B-indkomst, vederlag m.v., der er Bindkomst efter § 44, og vederlag og honorarer m.v. som nævnt i § 49 A, stk. 2, nr. 7, der er B-indkomst. Tilsvarende opgør told- og skatteforvaltningen på grundlag afde oplysninger, der er lagt til grund ved skatteansættelsen, bidragsgrundlaget og beregner bidragets størrelse for sommerbolig, lystbåd, helårsbolig, vederlag i form af aktier, tegnings-\nretter til aktier eller køberetter til aktier, jf. § 49 A, stk. 2, nr. 1-6, og bil, jf. § 49 A, stk. 2, nr. 6.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.398175",
+    "prompt_hash": "2cfffd41b0f63ba2a42745f2856951d5",
+    "version": "1.0"
+  }
+}

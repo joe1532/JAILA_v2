@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Adgangen til eftersyn, fremlæggelse af dokumenter og indsend...",
+    "chunk_id": "d8a9f2d0-f347-4930-944a-62979556cbf0",
+    "structure_id": "11.14.4",
+    "summary": "Fallback chunk for Stk. 3. Adgangen til eftersyn, fremlæggelse af dokumenter og indsend...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Adgangen til eftersyn, fremlæggelse af dokumenter og indsend...\nStk. 3. Adgangen til eftersyn, fremlæggelse af dokumenter og indsendelsen af regnskabsmateriale med bilag kan gennemtvinges ved daglige bøder, der fastsættes af told- og skatteforvaltningen. Der kan pålægges daglige bøder, når Skatteforvaltningen har givet et pålæg om, at adgangen til eftersyn, fremlæggelsen af dokumenter og indsendelsen af regnskabsmateriale med bilag skal ske inden en fastsat frist, og fristen overskrides. De daglige bøder kan gives, indtil pålægget efterkommes eller der udstedes et bødeforelæg for overtrædelse af § 75 A, stk. 1 eller 2, som følge af at pålægget ikke efterkommes(355).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.427435",
+    "prompt_hash": "9923f7b841c5a9d3fccffa94f503c63a",
+    "version": "1.0"
+  }
+}

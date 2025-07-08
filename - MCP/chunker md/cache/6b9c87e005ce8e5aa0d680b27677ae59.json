@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "j. Udbytte og udlodninger fra medarbejderin...",
+    "chunk_id": "ba373f7e-419e-4d61-a6e2-f6f8340b5041",
+    "structure_id": "7.8.2.9",
+    "summary": "Fallback chunk for j. Udbytte og udlodninger fra medarbejderin...",
+    "status": "fallback"
+  },
+  "embedding_text": "j. Udbytte og udlodninger fra medarbejderin...\n\nj)\tUdbytte og udlodninger fra medarbejderinvesteringsselskaber, jf. ligningslovens § 7 N.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.385237",
+    "prompt_hash": "6b9c87e005ce8e5aa0d680b27677ae59",
+    "version": "1.0"
+  }
+}

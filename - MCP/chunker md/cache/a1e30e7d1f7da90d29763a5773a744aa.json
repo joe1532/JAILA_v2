@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "16. Erhverver indkomst her fra landet i form af skoleydelse, der udbetales...",
+    "chunk_id": "3feaf978-3df3-46b0-984d-0d749786ccf5",
+    "structure_id": "2.4.16",
+    "summary": "Fallback chunk for 16. Erhverver indkomst her fra landet i form af skoleydelse, der udbetales...",
+    "status": "fallback"
+  },
+  "embedding_text": "16. Erhverver indkomst her fra landet i form af skoleydelse, der udbetales...\n\n16)\tErhverver indkomst her fra landet i form af skoleydelse, der udbetales af produktionsskoler i henhold til § 17 i lov om produktionsskoler. Tilsvarende gælder for skoleydelse, der udbetales i henhold til § 47 i lov om institutioner for forberedende grunduddannelse.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.359015",
+    "prompt_hash": "a1e30e7d1f7da90d29763a5773a744aa",
+    "version": "1.0"
+  }
+}

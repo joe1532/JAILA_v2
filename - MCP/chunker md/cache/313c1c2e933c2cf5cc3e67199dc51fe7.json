@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "a. Foreløbige skattebeløb, som er indeholdt...",
+    "chunk_id": "b3febbc7-3e2a-4604-bb40-ac4aecf7cf70",
+    "structure_id": "7.78.1",
+    "summary": "Fallback chunk for a. Foreløbige skattebeløb, som er indeholdt...",
+    "status": "fallback"
+  },
+  "embedding_text": "a. Foreløbige skattebeløb, som er indeholdt...\n\na)\tForeløbige skattebeløb, som er indeholdt i A-indkomst og arbejdsmarkedsbidragspligtig indkomst, der skal medregnes ved den skattepligtiges ansættelse til slutskat.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.405841",
+    "prompt_hash": "313c1c2e933c2cf5cc3e67199dc51fe7",
+    "version": "1.0"
+  }
+}

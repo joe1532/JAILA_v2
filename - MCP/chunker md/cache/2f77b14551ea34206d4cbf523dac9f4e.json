@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 7. Overdrages en virksomhed, en del af en virksomhed eller en a...",
+    "chunk_id": "f9b076b3-8298-4364-8d95-760b2c4c8788",
+    "structure_id": "5.20.12",
+    "summary": "Fallback chunk for Stk. 7. Overdrages en virksomhed, en del af en virksomhed eller en a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Overdrages en virksomhed, en del af en virksomhed eller en a...\nStk. 7. Overdrages en virksomhed, en del af en virksomhed eller en af flere virksomheder fra en ægtefælle til den anden ægtefælle, og anvender overdrageren kapitalafkastordningen på indkomst fra virksomheden, kan den erhvervende ægtefælle indtræde i kapital-\nafkastordningen efter reglerne i § 33 C, stk. 6. Stk. 6, 3. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.376887",
+    "prompt_hash": "2f77b14551ea34206d4cbf523dac9f4e",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "a. foreløbige skattebeløb, som i løbet af d...",
+    "chunk_id": "b0f5a379-f04a-4557-846c-b110d7619517",
+    "structure_id": "7.78.2.1",
+    "summary": "Fallback chunk for a. foreløbige skattebeløb, som i løbet af d...",
+    "status": "fallback"
+  },
+  "embedding_text": "a. foreløbige skattebeløb, som i løbet af d...\n\na)\tforeløbige skattebeløb, som i løbet af det kalenderår, som indkomståret træder i stedet for, er indeholdt i A-indkomst og arbejdsmarkedsbidragspligtig indkomst,",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.407983",
+    "prompt_hash": "75bcf382698d69ad78097f3cce58b37e",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. Personer, hvis kvalifikationer som forskere ved påbegyndelse...",
+    "chunk_id": "474f5706-4778-4296-a8e2-7e633e361f68",
+    "structure_id": "7.26.6",
+    "summary": "Fallback chunk for Stk. 4. Personer, hvis kvalifikationer som forskere ved påbegyndelse...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Personer, hvis kvalifikationer som forskere ved påbegyndelse...\nStk. 4. Personer, hvis kvalifikationer som forskere ved påbegyndelsen af ansættelsesforholdet er godkendt afen offentlig forskningsinstitution eller Danmarks Frie Forskningsfond, jf. lov om Danmarks Forsknings- og Innovationspolitiske Råd og Danmarks Frie Forskningsfond, og som skal udføre forskningsarbejde, er ikke omfattet af vederlagskravet i stk. 3, nr. 3.(187)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.390691",
+    "prompt_hash": "f77e2fb711dbc7b29a6989828c3fbb15",
+    "version": "1.0"
+  }
+}

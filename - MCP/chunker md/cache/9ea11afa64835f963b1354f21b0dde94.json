@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. (104)Er samlivet mellem ægtefællerne ophørt i løbet af indko...",
+    "chunk_id": "9649f2de-72fc-44b1-9c62-99cda46397a2",
+    "structure_id": "5.16.8",
+    "summary": "Fallback chunk for Stk. 6. (104)Er samlivet mellem ægtefællerne ophørt i løbet af indko...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (104)Er samlivet mellem ægtefællerne ophørt i løbet af indko...\nStk. 6. (104)Er samlivet mellem ægtefællerne ophørt i løbet af indkomståret, gælder stk. 1-5 ikke. Er samlivet ophørt af anden grund end en ægtefælles død, medregnes den i stk. 1 nævnte indkomst fra virksomheden indtil samlivets ophør dog ved indkomstopgørelsen for den ægtefælle, der i overvejende grad har drevet virksomheden.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.374575",
+    "prompt_hash": "9ea11afa64835f963b1354f21b0dde94",
+    "version": "1.0"
+  }
+}

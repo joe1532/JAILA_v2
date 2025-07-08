@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Told- og skatteforvaltningen drager omsorg for, at det på sk...",
+    "chunk_id": "aa664ed2-dfbf-4a1f-afbe-5791a226b6a7",
+    "structure_id": "7.18.4",
+    "summary": "Fallback chunk for Stk. 3. Told- og skatteforvaltningen drager omsorg for, at det på sk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen drager omsorg for, at det på sk...\nStk. 3. Told- og skatteforvaltningen drager omsorg for, at det på skattekortet anføres, hvilket beløb der skal fradrages i A-indkomst for henholdsvis en måned, 14 dage, en uge og en dag, forinden indeholdelse foretages. Fradragsbeløbene udgør forholdsmæssige andele af summen af de fradrag, der må forventes at ville tilkomme den skattepligtige ved den endelige indkomstopgørelse og skatteberegning for det pågældende år. På bikort anføres intet fradragsbeløb.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.388032",
+    "prompt_hash": "c967caecba868fce4ed1d60aab0bf540",
+    "version": "1.0"
+  }
+}

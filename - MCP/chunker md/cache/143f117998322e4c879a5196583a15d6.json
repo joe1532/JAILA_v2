@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Når A-indkomst udbetales gennem en feriegarantiordning eller...",
+    "chunk_id": "c6cf9c0b-00fd-4fb5-b09a-396a0c378d8d",
+    "structure_id": "11.8.2",
+    "summary": "Fallback chunk for Stk. 2. Når A-indkomst udbetales gennem en feriegarantiordning eller...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Når A-indkomst udbetales gennem en feriegarantiordning eller...\nStk. 2. Når A-indkomst udbetales gennem en feriegarantiordning eller en kollektivt aftalt garanti for uforrentet opsparingsordning (fritvalgsordning), særlig feriefridagsordning eller søgnehelligdagsordning, påhviler det den, der skulle have foretaget indeholdelse,\nsåfremt udbetalingen ikke var foretaget af den pågældende ordning, at indbetale den A-skat og det arbejdsmarkedsbidrag og eventuelle lønindeholdte beløb efter reglerne i § 10 i lov om inddrivelse af gæld til det offentlige, som den pågældende ordning fratrækker inden udbetalingen. Reglerne om indeholdelse finder herved anvendelse i det omfang, de efter deres indhold er forenelige med 1. pkt(350).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.425967",
+    "prompt_hash": "143f117998322e4c879a5196583a15d6",
+    "version": "1.0"
+  }
+}

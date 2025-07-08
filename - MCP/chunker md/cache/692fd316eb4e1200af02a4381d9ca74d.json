@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 66. Reglerne i opkrævningsloven vedrørende opkrævning af indeholdt A-skat finder til...",
+    "chunk_id": "12b37c1e-34ef-4e1c-bb43-7e845decfe87",
+    "structure_id": "8.10",
+    "summary": "Fallback chunk for § 66. Reglerne i opkrævningsloven vedrørende opkrævning af indeholdt A-skat finder til...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 66. Reglerne i opkrævningsloven vedrørende opkrævning af indeholdt A-skat finder til...\nser i denne lov. Udbytteskat forfalder til betaling, så snart vedtagelse eller beslutning om udbetaling eller godskrivning af udbyttet er truffet, og skal indbetales senest i den følgende måned samtidig med udløbet af betalingsfristen for selskabets indbetaling af indeholdt A-skat og arbejdsmarkedsbidrag.(303)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.418200",
+    "prompt_hash": "692fd316eb4e1200af02a4381d9ca74d",
+    "version": "1.0"
+  }
+}

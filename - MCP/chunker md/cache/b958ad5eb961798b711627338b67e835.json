@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 7. Er den pågældende ikke skattepligtig ved begyndelsen af det ...",
+    "chunk_id": "f4f409a1-fcd2-4471-8d7c-22901fc2203a",
+    "structure_id": "7.80.10",
+    "summary": "Fallback chunk for Stk. 7. Er den pågældende ikke skattepligtig ved begyndelsen af det ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Er den pågældende ikke skattepligtig ved begyndelsen af det ...\nStk. 7. Er den pågældende ikke skattepligtig ved begyndelsen af det efterfølgende år, sker opkrævningen efter reglerne i stk. 4. Overtager den længstlevende ægtefælle i umiddelbar forbindelse med dødsfaldet boet, jf. dødsboskattelovens § 58, sker opkrævningen hos den længstlevende ægtefælle af afdødes restskat m.v. før dødsfaldet efter reglerne i stk. 5 og 6.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.409333",
+    "prompt_hash": "b958ad5eb961798b711627338b67e835",
+    "version": "1.0"
+  }
+}

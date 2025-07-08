@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "c. Folkepension, invalidepension og andre s...",
+    "chunk_id": "e569f0ec-c335-4eb4-979d-6a778f5acd14",
+    "structure_id": "7.8.2.2",
+    "summary": "Fallback chunk for c. Folkepension, invalidepension og andre s...",
+    "status": "fallback"
+  },
+  "embedding_text": "c. Folkepension, invalidepension og andre s...\n\nc)\tFolkepension, invalidepension og andre skattepligtige sociale ydelser, samt skattepligtige stipendier, der udbetales i henhold til lov om Statens Uddannelsesstøtte.(153)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.383472",
+    "prompt_hash": "cebcbf4d1f975b183f1ec305981f7a39",
+    "version": "1.0"
+  }
+}

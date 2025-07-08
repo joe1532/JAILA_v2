@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og n...",
+    "chunk_id": "772f5e40-5df4-4059-9561-95d56ce53e78",
+    "structure_id": "2.4.24",
+    "summary": "Fallback chunk for Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og n...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og n...\nStk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og nr. 2, 7 og 10-27, når den udbetales af:",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.363675",
+    "prompt_hash": "7e9f8832f9821978a85a8fa172cad811",
+    "version": "1.0"
+  }
+}

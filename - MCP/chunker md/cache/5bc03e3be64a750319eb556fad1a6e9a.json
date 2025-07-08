@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. (84) For personer, der som turister eller i studieøjemed tag...",
+    "chunk_id": "d9617ea2-494a-44a1-ae87-dc0aacffca20",
+    "structure_id": "4.6.2",
+    "summary": "Fallback chunk for Stk. 2. (84) For personer, der som turister eller i studieøjemed tag...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (84) For personer, der som turister eller i studieøjemed tag...\nStk. 2. (84) For personer, der som turister eller i studieøjemed tager ophold her i landet, som under deres ophold ikke driver selvstændig erhvervsvirksomhed her, og som vedvarende er indkomstskatteplig-\ntige til deres hjemland efter reglerne for derboende personer, indtræder skattepligt i henhold til § 1, nr. 2, først, når opholdet her med eller uden afbrydelse har strakt sig over mere end 365 dage inden for et samlet tidsrum af 2 år.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.371934",
+    "prompt_hash": "5bc03e3be64a750319eb556fad1a6e9a",
+    "version": "1.0"
+  }
+}

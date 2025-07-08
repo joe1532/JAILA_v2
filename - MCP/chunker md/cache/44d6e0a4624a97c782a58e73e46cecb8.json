@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. (72)Lønmodtagere omfattet af kildeskattelovens § 48 B, §",
+    "chunk_id": "6d7f82fe-32b1-497a-a3c8-b950f29f5014",
+    "structure_id": "3.4.2",
+    "summary": "Fallback chunk for Stk. 2. (72)Lønmodtagere omfattet af kildeskattelovens § 48 B, §",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (72)Lønmodtagere omfattet af kildeskattelovens § 48 B, §\nStk. 2. (72)Lønmodtagere omfattet af kildeskattelovens § 48 B, §\n9, s\ttk. 1, i lov om beskatning af søfolk, eller kulbrinteskattelovens § 21, stk. 2, kan endvidere fratrække udgifter, der vedrører indkom- sterhvervelsen.(73)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.371354",
+    "prompt_hash": "44d6e0a4624a97c782a58e73e46cecb8",
+    "version": "1.0"
+  }
+}

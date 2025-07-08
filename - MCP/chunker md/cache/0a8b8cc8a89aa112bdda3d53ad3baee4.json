@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Selskaber m.v., der på indeholdelsestidspunktet er sambeskat...",
+    "chunk_id": "36642d2d-9f0c-4ee0-84d7-63058a313ce7",
+    "structure_id": "9.4.4",
+    "summary": "Fallback chunk for Stk. 3. Selskaber m.v., der på indeholdelsestidspunktet er sambeskat...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Selskaber m.v., der på indeholdelsestidspunktet er sambeskat...\nStk. 3. Selskaber m.v., der på indeholdelsestidspunktet er sambeskattede, jf. selskabsskattelovens § 31, med det selskab m.v., der over for det offentlige er forpligtiget til betaling efter reglerne i stk. 1 eller 2, hæfter for udbytteskat, royaltyskat og renteskat, samt tillæg og renter. Selskabsskattelovens § 31, stk. 6, 10.-14. pkt., finder tilsvarende anvendelse.(315)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.419755",
+    "prompt_hash": "0a8b8cc8a89aa112bdda3d53ad3baee4",
+    "version": "1.0"
+  }
+}

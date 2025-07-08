@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "3. danske statsborgere, der uden at være omfattet af bestemmelserne under...",
+    "chunk_id": "ca8996c5-2bd0-4cd4-8e15-87e6c508c25f",
+    "structure_id": "2.2.3",
+    "summary": "Fallback chunk for 3. danske statsborgere, der uden at være omfattet af bestemmelserne under...",
+    "status": "fallback"
+  },
+  "embedding_text": "3. danske statsborgere, der uden at være omfattet af bestemmelserne under...\n\n3. danske statsborgere, der uden at være omfattet af bestemmelserne under nr. 1 og 2 gør tjeneste eller varigt opholder sig om bord på skibe med hjemsted her,(4) medmindre de godtgør, at de har bopæl i udlandet, eller at de aldrig har haft bopæl her i landet. Udenlandsk statsborger, der inden sin tjeneste eller sit ophold om bord senest har været skattepligtig her i landet i medfør af bestemmelserne i nærværende paragraf, sidestilles i denne forbindelse med dansk statsborger,",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.354333",
+    "prompt_hash": "f29fe2444353b2a4cd97049ff25bd51d",
+    "version": "1.0"
+  }
+}

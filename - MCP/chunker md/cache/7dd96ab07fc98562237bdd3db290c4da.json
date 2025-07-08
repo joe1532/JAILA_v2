@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 7. Told- og skatteforvaltningens beregning af passivposter efte...",
+    "chunk_id": "0e53f7cb-09eb-48d6-9e8b-3ebbe28d5b42",
+    "structure_id": "5.44.12",
+    "summary": "Fallback chunk for Stk. 7. Told- og skatteforvaltningens beregning af passivposter efte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Told- og skatteforvaltningens beregning af passivposter efte...\nStk. 7. Told- og skatteforvaltningens beregning af passivposter efter stk. 2-5 er bindende for både giver og modtager af en gave, medmindre den påklages efter reglerne i skatteforvaltningsloven.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.382384",
+    "prompt_hash": "7dd96ab07fc98562237bdd3db290c4da",
+    "version": "1.0"
+  }
+}

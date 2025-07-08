@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "3. Det beløb, der udbetales til eller godskrives den beskæftigede.",
+    "chunk_id": "65bfb38a-8eb5-4c3f-8c34-007ce34728ab",
+    "structure_id": "11.16.4.3",
+    "summary": "Fallback chunk for 3. Det beløb, der udbetales til eller godskrives den beskæftigede.",
+    "status": "fallback"
+  },
+  "embedding_text": "3. Det beløb, der udbetales til eller godskrives den beskæftigede.\n\n3)\tDet beløb, der udbetales til eller godskrives den beskæftigede.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.428540",
+    "prompt_hash": "35bd819a9e4e11bdef39bf981cf68337",
+    "version": "1.0"
+  }
+}

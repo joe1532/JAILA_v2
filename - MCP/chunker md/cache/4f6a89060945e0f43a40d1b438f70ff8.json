@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Skatteministeren kan fastsætte regler om, at indeholdelsespl...",
+    "chunk_id": "369cb146-36fe-4f32-9bb5-0ba648e449e9",
+    "structure_id": "8.8.2",
+    "summary": "Fallback chunk for Stk. 2. Skatteministeren kan fastsætte regler om, at indeholdelsespl...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Skatteministeren kan fastsætte regler om, at indeholdelsespl...\nStk. 2. Skatteministeren kan fastsætte regler om, at indeholdelsespligten ikke påhviler den, for hvis regning udbetaling eller godskrivning af renter foretages, såfremt udbetalingen eller godskrivningen ikke foretages direkte til rentemodtageren, men til en person, et dødsbo, et selskab, en fond, en forening eller en institution m.v. med hjemting her i landet, der varetager rentemodtagerens interesser. I så fald pålægges indeholdelsespligten og de hertil knyttede pligter til at indbetale og indsende oplysninger i stedet den nævnte person, dødsbo, selskab, fond, forening eller institution m.v.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.417819",
+    "prompt_hash": "4f6a89060945e0f43a40d1b438f70ff8",
+    "version": "1.0"
+  }
+}

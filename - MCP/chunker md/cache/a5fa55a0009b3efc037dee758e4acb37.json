@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 33. C. (121) Ved overdragelse i levende live af en erhvervsvirksomhed, en af flere e...",
+    "chunk_id": "505e67e3-690b-4f3e-ab55-5501777d216b",
+    "structure_id": "5.42",
+    "summary": "Fallback chunk for § 33. C. (121) Ved overdragelse i levende live af en erhvervsvirksomhed, en af flere e...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 33. C. (121) Ved overdragelse i levende live af en erhvervsvirksomhed, en af flere e...\nven på samme ejendom.(126) Stk. 2-11 og 14 gælder heller ikke for fortjeneste på gæld, der skal beskattes efter reglerne i kursgevinstloven, medmindre det sker efter reglerne i kursgevinstlovens § 23.(127) For aktier, anparter og andelsbeviser og lignende gælder aktieavancebeskatningslovens §§ 34, 35 og 35 A, uanset om de indgår i virksomheden.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.377269",
+    "prompt_hash": "a5fa55a0009b3efc037dee758e4acb37",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "2. Institutioner, foreninger og fonde, hvor vedkommende minister i henhol...",
+    "chunk_id": "99d2b233-208f-4583-b829-cdbf7ab46938",
+    "structure_id": "7.66.2",
+    "summary": "Fallback chunk for 2. Institutioner, foreninger og fonde, hvor vedkommende minister i henhol...",
+    "status": "fallback"
+  },
+  "embedding_text": "2. Institutioner, foreninger og fonde, hvor vedkommende minister i henhol...\n\n2)\tInstitutioner, foreninger og fonde, hvor vedkommende minister i henhold til § 2, stk. 2, i lov om statens regnskabsvæsen m.v. har bestemt, at lovens regler om regnskabsvæsen skal finde anvendelse.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.404409",
+    "prompt_hash": "cfdb47649e09d2804512a2ef8641360a",
+    "version": "1.0"
+  }
+}

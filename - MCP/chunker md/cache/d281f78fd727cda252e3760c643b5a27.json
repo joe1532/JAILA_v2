@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. En afgørelse efter stk. 1 og 2 skal angive det eller de indk...",
+    "chunk_id": "1382b8de-de85-454d-ba0b-399c83c31ca4",
+    "structure_id": "7.54.4",
+    "summary": "Fallback chunk for Stk. 3. En afgørelse efter stk. 1 og 2 skal angive det eller de indk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. En afgørelse efter stk. 1 og 2 skal angive det eller de indk...\nStk. 3. En afgørelse efter stk. 1 og 2 skal angive det eller de indkomstår, afskæringen vedrører, og en begrundelse herfor og indeholde en klagevejledning.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.403612",
+    "prompt_hash": "d281f78fd727cda252e3760c643b5a27",
+    "version": "1.0"
+  }
+}

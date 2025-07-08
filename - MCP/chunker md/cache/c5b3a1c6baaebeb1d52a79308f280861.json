@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 1968,
+    "title": "Stk. 2. (48) Fremmede staters herværende diplomatiske repræsentanter...",
+    "chunk_id": "da32e28f-f78c-4768-a4bb-4ace666f632b",
+    "structure_id": "2.6.2",
+    "summary": "Fallback chunk for Stk. 2. (48) Fremmede staters herværende diplomatiske repræsentanter...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (48) Fremmede staters herværende diplomatiske repræsentanter...\nStk. 2. (48) Fremmede staters herværende diplomatiske repræsentanter, repræsentationernes personale, disse persongruppers familiemedlemmer samt tjenestepersonale og privat tjenerskab beskattes i overensstemmelse med reglerne i Wienerkonventionen om diplomatiske forbindelser, jf. lov nr. 252 af 18. juni 1968 om diplomatiske forbindelser samt Udenrigsministeriets bekendtgørelser nr. 355 af 18. oktober 1968 og nr. 107 af 11. november 1968 (Lovtidende C).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.365442",
+    "prompt_hash": "c5b3a1c6baaebeb1d52a79308f280861",
+    "version": "1.0"
+  }
+}

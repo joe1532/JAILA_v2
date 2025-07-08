@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. (58) Til et barns indtægt medregnes ikke, hvad forældre, ste...",
+    "chunk_id": "06e4eed9-0074-4d39-af65-8361d4f10e55",
+    "structure_id": "2.12.6",
+    "summary": "Fallback chunk for Stk. 4. (58) Til et barns indtægt medregnes ikke, hvad forældre, ste...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (58) Til et barns indtægt medregnes ikke, hvad forældre, ste...\nStk. 4. (58) Til et barns indtægt medregnes ikke, hvad forældre, stedforældre eller plejeforældre har ydet barnet i helt eller delvis underhold, medmindre det udgør vederlag for arbejde i en af forældrenes erhvervsvirksomhed og kan fradrages i yderens skattepligtige indkomst eller ydes i form af underholdsbidrag, jf. dog ligningslovens §§ 10 og 11.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.367582",
+    "prompt_hash": "1f1375c89b564de97eaf39aa82bcc1ba",
+    "version": "1.0"
+  }
+}

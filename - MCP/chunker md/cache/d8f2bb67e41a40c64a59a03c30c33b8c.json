@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Genvundne afskrivninger på aktiver, der anses for afskrevet ...",
+    "chunk_id": "162cc8ad-9862-4a60-bf9d-904e9853a4eb",
+    "structure_id": "4.10.4",
+    "summary": "Fallback chunk for Stk. 3. Genvundne afskrivninger på aktiver, der anses for afskrevet ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Genvundne afskrivninger på aktiver, der anses for afskrevet ...\nStk. 3. Genvundne afskrivninger på aktiver, der anses for afskrevet forud for inddragelse under dansk beskatning, kan højst udgøre det beløb, hvormed summen af foretagne afskrivninger efter skattepligtens indtræden overstiger det faktiske værditab efter inddragelse under dansk beskatning. Fortjeneste i forhold til anskaffelsessummen kan højst medregnes med et beløb svarende til forskellen mellem salgssummen og handelsværdien på tidspunktet for inddragelse under dansk beskatning. For aktiver, der afskrives efter saldometoden, ansættes afståelsessummen til den nedskrevne værdi på afståelsestidspunktet med tillæg af genvundne afskrivninger og fortjeneste efter 1. og 2. pkt.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.372464",
+    "prompt_hash": "d8f2bb67e41a40c64a59a03c30c33b8c",
+    "version": "1.0"
+  }
+}

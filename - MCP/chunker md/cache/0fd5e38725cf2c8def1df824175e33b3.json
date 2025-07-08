@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Told- og skatteforvaltningen fastsætter en frist på 1 uge fo...",
+    "chunk_id": "4b435c18-e750-4a1a-8bb3-379bc841deb5",
+    "structure_id": "11.18.2",
+    "summary": "Fallback chunk for Stk. 2. Told- og skatteforvaltningen fastsætter en frist på 1 uge fo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Told- og skatteforvaltningen fastsætter en frist på 1 uge fo...\nStk. 2. Told- og skatteforvaltningen fastsætter en frist på 1 uge for arbejdsgiverens bemærkninger til den påtænkte afgørelse efter stk.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.428815",
+    "prompt_hash": "0fd5e38725cf2c8def1df824175e33b3",
+    "version": "1.0"
+  }
+}

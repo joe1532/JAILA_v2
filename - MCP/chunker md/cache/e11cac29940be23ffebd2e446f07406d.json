@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "6. Obligatoriske udenlandske sociale bidrag, når den pågældende er omfatt...",
+    "chunk_id": "87eb8fd5-5052-4fc8-9208-fab0b1b86617",
+    "structure_id": "3.4.6",
+    "summary": "Fallback chunk for 6. Obligatoriske udenlandske sociale bidrag, når den pågældende er omfatt...",
+    "status": "fallback"
+  },
+  "embedding_text": "6. Obligatoriske udenlandske sociale bidrag, når den pågældende er omfatt...\n\n6)\tObligatoriske udenlandske sociale bidrag, når den pågældende er omfattet af social sikringslovgivning i fremmed stat i medfør af De Europæiske Fællesskabers forordninger om social sikring for arbejdstagere, selvstændigt erhvervsdrivende og deres familiemedlemmer, der flytter inden for Fællesskabet, eller er omfattet af udenlandsk social sikringslovgivning i medfør af en mellemfolkelig aftale, som Danmark har tiltrådt.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.371168",
+    "prompt_hash": "e11cac29940be23ffebd2e446f07406d",
+    "version": "1.0"
+  }
+}

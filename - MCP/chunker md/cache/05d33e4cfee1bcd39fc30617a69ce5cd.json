@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 8. Henstandsbeløbet forrentes med en rentesats på 1 procentpoin...",
+    "chunk_id": "c420707d-67a1-44d3-b681-b9a6634a93ff",
+    "structure_id": "9.24.14",
+    "summary": "Fallback chunk for Stk. 8. Henstandsbeløbet forrentes med en rentesats på 1 procentpoin...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Henstandsbeløbet forrentes med en rentesats på 1 procentpoin...\nStk. 8. Henstandsbeløbet forrentes med en rentesats på 1 procentpoint over Nationalbankens diskonto, dog mindst med 3 pct. p.a. Ved betaling af renten finder stk. 7 tilsvarende anvendelse.(330) § 73 D. Told- og skatteforvaltningen kan, når forholdene i ganske særlig grad taler derfor, meddele henstand med skatter, som personer, selskaber, foreninger m.v. er pålignet eller har skullet indehol- de.(331)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.422468",
+    "prompt_hash": "05d33e4cfee1bcd39fc30617a69ce5cd",
+    "version": "1.0"
+  }
+}

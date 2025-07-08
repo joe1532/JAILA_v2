@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. (113)Overdrages en virksomhed fra en ægtefælle til den anden...",
+    "chunk_id": "38118118-cd32-4344-b589-127b1cb0cc10",
+    "structure_id": "5.20.6",
+    "summary": "Fallback chunk for Stk. 4. (113)Overdrages en virksomhed fra en ægtefælle til den anden...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (113)Overdrages en virksomhed fra en ægtefælle til den anden...\nStk. 4. (113)Overdrages en virksomhed fra en ægtefælle til den anden ægtefælle, og anvender overdrageren ved udgangen af indkomståret forud for overdragelsen virksomhedsordningen, jf. virksomhedsskattelovens afsnit I, kan den ægtefælle, som virksomheden overdrages til, indtræde i overdragerens virksomhedsordning, herunder overtage indestående på konto for opsparet overskud, indskudskontoen samt mellemregningskontoen, ved udløbet af indkomståret forud for overdragelsen, såfremt overdragelsen finder sted dagen efter dette indkomstårs udløb.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.375947",
+    "prompt_hash": "f4f0c55e0d5a69996c69ca959a0157e8",
+    "version": "1.0"
+  }
+}

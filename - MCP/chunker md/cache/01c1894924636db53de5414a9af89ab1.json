@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. (110)Overdrager eller overfører en ægtefælle aktiver til den...",
+    "chunk_id": "f7847fbd-fe75-4f02-90fd-488defd6f281",
+    "structure_id": "5.20.2",
+    "summary": "Fallback chunk for Stk. 2. (110)Overdrager eller overfører en ægtefælle aktiver til den...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (110)Overdrager eller overfører en ægtefælle aktiver til den...\nStk. 2. (110)Overdrager eller overfører en ægtefælle aktiver til den med ham samlevende ægtefælle til anvendelse i dennes erhvervsvirksomhed, skal fortjenester eller tab, som derved fremkommer, ikke medregnes ved opgørelsen af den førstnævnte ægtefælles skattepligtige indkomst. Efter overdragelsen eller overførelsen behandles aktiverne med hensyn til skattemæssige afskrivninger samt til beskatning af fortjenester og fradrag af tab ved afståelse, som om de var anskaffet af den sidstnævnte ægtefælle til de tidspunkter og de beløb, hvortil de i sin tid er anskaffet, og eventuelle afskrivninger, som tidligere er foretaget, anses for foretaget af den pågældende. Foranstående regler gælder ikke ved overdragelse af varer hørende til en af den overdragende ægtefælle drevet erhvervsvirksom- hed.(111)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.375505",
+    "prompt_hash": "01c1894924636db53de5414a9af89ab1",
+    "version": "1.0"
+  }
+}

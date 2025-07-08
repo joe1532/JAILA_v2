@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "2. vedrører overdragelse af ejendomsret eller brugsret til formu",
+    "chunk_id": "135f6032-8a27-4907-b8da-3b2badbd58e4",
+    "structure_id": "2.4.8.2",
+    "summary": "Fallback chunk for 2. vedrører overdragelse af ejendomsret eller brugsret til formu",
+    "status": "fallback"
+  },
+  "embedding_text": "2. vedrører overdragelse af ejendomsret eller brugsret til formu\n\n2)\tvedrører overdragelse af ejendomsret eller brugsret til formu\negoder ejet af personen eller dødsboet, eller som personen eller dødsboet har brugsret til, eller",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.362025",
+    "prompt_hash": "9560a950d9f33cf845f8173e3f9adf44",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2000,
+    "title": "19. Erhverver indkomst her fra landet i form af skattepligtig voksenuddann...",
+    "chunk_id": "a8cf8000-c544-43fb-b806-7a871ed8ba47",
+    "structure_id": "2.4.19",
+    "summary": "Fallback chunk for 19. Erhverver indkomst her fra landet i form af skattepligtig voksenuddann...",
+    "status": "fallback"
+  },
+  "embedding_text": "19. Erhverver indkomst her fra landet i form af skattepligtig voksenuddann...\n\n19)\tErhverver indkomst her fra landet i form af skattepligtig voksenuddannelsesstøtte (VUS), der udbetales til uddannelsessøgende i henhold til lov om støtte til voksenuddannelse, jf. § 23, stk. 2, i lov nr. 490 af 31. maj 2000 om statens voksenuddannelsesstøtte.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.359544",
+    "prompt_hash": "d08cfba02ac466031fc221ba80df1cae",
+    "version": "1.0"
+  }
+}

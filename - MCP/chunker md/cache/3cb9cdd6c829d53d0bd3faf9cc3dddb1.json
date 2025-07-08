@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Fortjeneste ved overdragelsen beskattes ikke hos overdragere...",
+    "chunk_id": "bf5ca723-478d-48d0-a306-72a075e8f65c",
+    "structure_id": "5.42.2",
+    "summary": "Fallback chunk for Stk. 2. Fortjeneste ved overdragelsen beskattes ikke hos overdragere...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Fortjeneste ved overdragelsen beskattes ikke hos overdragere...\nStk. 2. Fortjeneste ved overdragelsen beskattes ikke hos overdrageren. Ved beskatning af erhververen skal virksomhedens aktiver med hensyn til skattemæssige af- og nedskrivninger samt til beskatning af fortjenester og fradrag af tab ved salg behandles, som om de var anskaffet af erhververen på de tidspunkter og til de beløb, hvortil de i sin tid var anskaffet af overdrageren.(128) Eventuelle skattemæssige af- og nedskrivninger, som er foretaget af overdrageren, skal anses for foretaget af erhververen. Hvis aktiverne er anskaffet af overdrageren som led i dennes næringsvej eller i spekulationsøjemed, skal fortjeneste eller tab, som fremkommer ved salg af aktiverne foretaget af erhververen, medregnes ved opgørelsen af dennes skattepligtige indkomst i det omfang, fortjenesten eller tabet skulle have været medregnet ved opgørelsen af overdragerens skattepligtige indkomst, hvis salget var foretaget af denne. Er der ved overdragelsen beregnet passivpost efter § 33 D vedrørende det pågældende aktiv, lægges de omstændigheder med hensyn til anskaffelsestid og anskaffelseshensigt, som blev lagt til grund ved beregningen af passivposten, til grund for beskatningen af aktivet hos erhververen. Er erhververen af en fast ejendom omfattet af ejendomsavancebeskatningsloven indtrådt i overdragerens skattemæssige stilling med hensyn til gevinst efter ejendomsavancebeskatningsloven, men ikke med hensyn til gevinst efter afskrivningslovens kapitel 3 for bygninger tilhørende den faste ejendom eller kun i en del af disse, skal erhververen ved opgørelsen af gevinst eller tab ved afståelse af ejendommen nedsætte anskaffelsessummen med beløb svarende til, hvad overdrageren skulle have nedsat ejendommens anskaffelsessum med efter ejendomsavancebeskatningslovens § 5, stk. 4, nr. 1-5, såfremt ejendommen var blevet solgt på overdragelsesdagen.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.377488",
+    "prompt_hash": "3cb9cdd6c829d53d0bd3faf9cc3dddb1",
+    "version": "1.0"
+  }
+}

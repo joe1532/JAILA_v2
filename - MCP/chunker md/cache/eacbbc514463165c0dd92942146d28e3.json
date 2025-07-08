@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "10. Erhverver indkomst her fra landet i form af pensioner i henhold til ua...",
+    "chunk_id": "0bcd644e-e06d-443b-ab35-79a5fad2aee5",
+    "structure_id": "2.4.10",
+    "summary": "Fallback chunk for 10. Erhverver indkomst her fra landet i form af pensioner i henhold til ua...",
+    "status": "fallback"
+  },
+  "embedding_text": "10. Erhverver indkomst her fra landet i form af pensioner i henhold til ua...\n\n10)\tErhverver indkomst her fra landet i form af pensioner i henhold til uafdækkede pensionstilsagn, der ikke omfattes af pensionsbeskatningsloven, eller sum til afløsning af dette pensionstilsagn samt pensioner, rådighedsløn og lignende ydelser, når disse har sammenhæng med et tidligere tjenesteforhold eller med et tidligere medlemskab af eller ydes til en tidligere medhjælp for bestyrelser, herunder kommunale bestyrelser m.v., regionsråd, Folketing, udvalg, kommissioner, råd og lign.(26)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.357850",
+    "prompt_hash": "eacbbc514463165c0dd92942146d28e3",
+    "version": "1.0"
+  }
+}

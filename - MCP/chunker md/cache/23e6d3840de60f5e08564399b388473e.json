@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "21. Erhverver indkomst her fra landet i form af skoleydelse i henhold til...",
+    "chunk_id": "900710ee-74aa-4f25-b0ac-a3226867ec2a",
+    "structure_id": "2.4.21",
+    "summary": "Fallback chunk for 21. Erhverver indkomst her fra landet i form af skoleydelse i henhold til...",
+    "status": "fallback"
+  },
+  "embedding_text": "21. Erhverver indkomst her fra landet i form af skoleydelse i henhold til...\n\n21)\tErhverver indkomst her fra landet i form af skoleydelse i henhold til § 3, stk. 3, og § 5, stk. 3 og 4, i lov om erhvervsgrunduddannelse m.v.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.359999",
+    "prompt_hash": "23e6d3840de60f5e08564399b388473e",
+    "version": "1.0"
+  }
+}

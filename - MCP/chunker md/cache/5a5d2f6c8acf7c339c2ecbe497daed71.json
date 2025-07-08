@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Til A-indkomst kan endvidere efter skatteministerens nærmere...",
+    "chunk_id": "2a0320a1-63f9-4f9d-ad0e-697fa51e25fd",
+    "structure_id": "7.8.2",
+    "summary": "Fallback chunk for Stk. 2. Til A-indkomst kan endvidere efter skatteministerens nærmere...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Til A-indkomst kan endvidere efter skatteministerens nærmere...\nStk. 2. Til A-indkomst kan endvidere efter skatteministerens nærmere bestemmelse henregnes nedennævnte indkomstarter:(150) a) Godtgørelse for medlemskab af eller som medhjælp for bestyrelser, udvalg, kommissioner, råd og lignende.(151)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.383029",
+    "prompt_hash": "5a5d2f6c8acf7c339c2ecbe497daed71",
+    "version": "1.0"
+  }
+}

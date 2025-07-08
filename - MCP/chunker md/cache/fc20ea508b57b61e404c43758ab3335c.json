@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 5. Fast driftssted efter stk. 1, nr. 4, foreligger, når en fysi...",
+    "chunk_id": "2a05e2ad-624c-4bf8-a403-05238da4b0d4",
+    "structure_id": "2.4.8",
+    "summary": "Fallback chunk for Stk. 5. Fast driftssted efter stk. 1, nr. 4, foreligger, når en fysi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Fast driftssted efter stk. 1, nr. 4, foreligger, når en fysi...\nStk. 5. Fast driftssted efter stk. 1, nr. 4, foreligger, når en fysisk eller juridisk person her i landet handler på vegne af personen eller dødsboet og i forbindelse hermed sædvanligvis indgår aftaler eller sædvanligvis spiller en afgørende rolle ved indgåelsen af aftaler, som rutinemæssigt indgås uden væsentligt at blive ændret af personen eller dødsboet.(37) Det er en betingelse, at den virksomhed, som den fysiske eller juridiske person udøver her i landet, ikke\nudelukkende er af forberedende eller hjælpende karakter som omhandlet i stk. 4.(38) Det er endvidere en betingelse, at de i 1. pkt. omhandlede aftaler enten",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.361714",
+    "prompt_hash": "fc20ea508b57b61e404c43758ab3335c",
+    "version": "1.0"
+  }
+}

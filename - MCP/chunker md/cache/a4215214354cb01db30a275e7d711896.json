@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Fast driftssted efter stk. 1, nr. 4, foreligger, når persone...",
+    "chunk_id": "f64789a7-40d5-4f65-816e-5630b1989435",
+    "structure_id": "2.4.4",
+    "summary": "Fallback chunk for Stk. 3. Fast driftssted efter stk. 1, nr. 4, foreligger, når persone...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Fast driftssted efter stk. 1, nr. 4, foreligger, når persone...\nStk. 3. Fast driftssted efter stk. 1, nr. 4, foreligger, når personen eller dødsboet udøver erhverv gennem et fast forretningssted her i lan- det.(32) Bygge-, anlægs- eller monteringsarbejde udgør et fast driftssted fra første dag.(33) Ved fast driftssted efter stk. 1, nr. 4, forstås også aktiviteter, der udøves gennem et fast forretningssted i Danmarks eksklusive økonomiske zone, når de pågældende aktiviteter vedrører etablering, drift og benyttelse af kunstige øer, installationer og anlæg.(34) 3. pkt. finder dog kun anvendelse på aktiviteter vedrørende kabler og rørledninger, som fortsætter ind på Danmarks land- eller søterritorium eller har forbindelse med efterforskning eller udnyttelse af den danske kontinentalsokkels ressourcer eller driften af kunstige øer, installationer og anlæg på den danske kontinentalsokkel.(35)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.361328",
+    "prompt_hash": "a4215214354cb01db30a275e7d711896",
+    "version": "1.0"
+  }
+}

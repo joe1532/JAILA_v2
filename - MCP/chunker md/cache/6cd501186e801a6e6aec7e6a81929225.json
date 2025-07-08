@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "24. Erhverver indkomst her fra landet i form af skattepligtig del af tilsk...",
+    "chunk_id": "1658ca91-52bc-403d-bcdb-a758ef114560",
+    "structure_id": "2.4.24",
+    "summary": "Fallback chunk for 24. Erhverver indkomst her fra landet i form af skattepligtig del af tilsk...",
+    "status": "fallback"
+  },
+  "embedding_text": "24. Erhverver indkomst her fra landet i form af skattepligtig del af tilsk...\n\n24)\tErhverver indkomst her fra landet i form af skattepligtig del af tilskudsbevillinger til forskning, der administreres af Forskningsstyrelsen, for så vidt disse ikke er omfattet af nr. 1.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.360518",
+    "prompt_hash": "6cd501186e801a6e6aec7e6a81929225",
+    "version": "1.0"
+  }
+}

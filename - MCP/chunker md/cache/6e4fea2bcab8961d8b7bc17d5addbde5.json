@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. Overtagelse efter stk. 4 og 5 forudsætter, at modtageren opf...",
+    "chunk_id": "7c57f1bf-2624-4630-9e79-b9497049cee0",
+    "structure_id": "5.20.10",
+    "summary": "Fallback chunk for Stk. 6. Overtagelse efter stk. 4 og 5 forudsætter, at modtageren opf...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Overtagelse efter stk. 4 og 5 forudsætter, at modtageren opf...\nStk. 6. Overtagelse efter stk. 4 og 5 forudsætter, at modtageren opfylder kravene i virksomhedsskattelovens afsnit I. Det er endvidere en betingelse for overtagelse efter stk. 5, at overdragerens eventuelle negative indskudskonto er udlignet inden overtagelsen. Såfremt den erhvervende ægtefælle ønsker at indtræde i overdragerens stilling med hensyn til beskatning efter virksomhedsordningen, skal beslutning herom senest meddeles i forbindelse med afgivelse af overdragerens oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.376609",
+    "prompt_hash": "6e4fea2bcab8961d8b7bc17d5addbde5",
+    "version": "1.0"
+  }
+}

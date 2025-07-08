@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "g. Andre arter af skattepligtig indkomst, d...",
+    "chunk_id": "c316f78b-dbc0-4030-a7dd-a8c614894ba6",
+    "structure_id": "7.8.2.6",
+    "summary": "Fallback chunk for g. Andre arter af skattepligtig indkomst, d...",
+    "status": "fallback"
+  },
+  "embedding_text": "g. Andre arter af skattepligtig indkomst, d...\n\ng)\tAndre arter af skattepligtig indkomst, der i det væsentlige udgør en nettoindkomst for erhververen.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.384207",
+    "prompt_hash": "9f8ed28a491e11b9950f48689383b7c4",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 12. Indkomstskatten i medfør af stk. 1, nr. 8, udgør 22 pct. af ...",
+    "chunk_id": "3d262221-e957-4032-b7d1-ac75c863d11f",
+    "structure_id": "2.4.20",
+    "summary": "Fallback chunk for Stk. 12. Indkomstskatten i medfør af stk. 1, nr. 8, udgør 22 pct. af ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 12. Indkomstskatten i medfør af stk. 1, nr. 8, udgør 22 pct. af ...\nStk. 12. Indkomstskatten i medfør af stk. 1, nr. 8, udgør 22 pct. af royaltybeløbet.(46)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.363316",
+    "prompt_hash": "42a88425564236064c22e58fd2a8a8e3",
+    "version": "1.0"
+  }
+}

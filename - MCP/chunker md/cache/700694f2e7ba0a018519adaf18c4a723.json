@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "12. Erhverver indkomst her fra landet i form af arbejdsløshedsdagpenge, sy...",
+    "chunk_id": "b8aea40c-776f-4912-af61-bb40b317a561",
+    "structure_id": "2.4.12",
+    "summary": "Fallback chunk for 12. Erhverver indkomst her fra landet i form af arbejdsløshedsdagpenge, sy...",
+    "status": "fallback"
+  },
+  "embedding_text": "12. Erhverver indkomst her fra landet i form af arbejdsløshedsdagpenge, sy...\n\n12)\tErhverver indkomst her fra landet i form af arbejdsløshedsdagpenge, sygedagpenge, barseldagpenge og andre ydelser, som træder i stedet for lønindkomst eller indkomst efter nr. 4, og som ville være skattepligtig for en person omfattet af § 1.(29)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.358214",
+    "prompt_hash": "700694f2e7ba0a018519adaf18c4a723",
+    "version": "1.0"
+  }
+}

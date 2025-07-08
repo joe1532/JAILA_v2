@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 5. Den skattepligtige indkomst, den personlige indkomst og den ...",
+    "chunk_id": "b668b200-7389-4287-b958-acd7d296e26c",
+    "structure_id": "5.16.6",
+    "summary": "Fallback chunk for Stk. 5. Den skattepligtige indkomst, den personlige indkomst og den ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Den skattepligtige indkomst, den personlige indkomst og den ...\nStk. 5. Den skattepligtige indkomst, den personlige indkomst og den arbejdsmarkedsbidragspligtige indkomst efter stk. 1 nedsættes med det beløb, der overføres til den medarbejdende ægtefælle efter stk. 3.(103)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.374418",
+    "prompt_hash": "e24ca598c5cb32304c857c6edccc518a",
+    "version": "1.0"
+  }
+}

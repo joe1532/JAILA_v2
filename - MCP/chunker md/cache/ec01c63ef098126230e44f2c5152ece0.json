@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 7. Hvis ansættelsesforholdet, jf. stk. 1, er indgået senest den",
+    "chunk_id": "3830bc62-0303-4977-8ef1-8ba554b66901",
+    "structure_id": "7.26.12",
+    "summary": "Fallback chunk for Stk. 7. Hvis ansættelsesforholdet, jf. stk. 1, er indgået senest den",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Hvis ansættelsesforholdet, jf. stk. 1, er indgået senest den\nStk. 7. Hvis ansættelsesforholdet, jf. stk. 1, er indgået senest den",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.391313",
+    "prompt_hash": "ec01c63ef098126230e44f2c5152ece0",
+    "version": "1.0"
+  }
+}

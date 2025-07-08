@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Beløb på 200 kr. eller derunder bortfalder, når udbetaling o...",
+    "chunk_id": "77f8f389-a67e-46d0-aaee-3a74b1ef9a8a",
+    "structure_id": "7.90.4",
+    "summary": "Fallback chunk for Stk. 3. Beløb på 200 kr. eller derunder bortfalder, når udbetaling o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Beløb på 200 kr. eller derunder bortfalder, når udbetaling o...\nStk. 3. Beløb på 200 kr. eller derunder bortfalder, når udbetaling over Nemkontosystemet ikke har kunnet finde sted inden for en periode på 3 måneder.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.411142",
+    "prompt_hash": "31d25518c656ad83acaadcbc5a1de6be",
+    "version": "1.0"
+  }
+}

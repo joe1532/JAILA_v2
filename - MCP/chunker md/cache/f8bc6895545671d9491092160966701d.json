@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægni...",
+    "chunk_id": "4ff7a887-8ea9-444c-b4cb-8aa09cf6543d",
+    "structure_id": "5.4.4",
+    "summary": "Fallback chunk for Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægni...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægni...\nStk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægning af et tidligere benyttet indkomstår begrundet i andre forhold end dem, som er nævnt i stk. 2, hos den skattepligtige. Ansøgning herom skal indsendes inden udløbet af det indkomstår, der ønskes omlagt. Det således valgte indkomstår kan ikke senere fraviges uden tilladelse fra told- og skatteforvaltningen. Det er en betingelse for godkendelse af et indkomstår, der afviger fra kalenderåret, at det begynder den første i en måned.(93)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.373436",
+    "prompt_hash": "f8bc6895545671d9491092160966701d",
+    "version": "1.0"
+  }
+}

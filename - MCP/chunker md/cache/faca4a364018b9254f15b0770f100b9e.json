@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller...",
+    "chunk_id": "f0f9dc27-ebbc-4525-842f-cb4f17e3f4ee",
+    "structure_id": "2.8.4",
+    "summary": "Fallback chunk for Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller...\nStk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller anses samlivet i skattemæssig henseende for ophævet på tidspunktet for separationen eller skilsmissen.(52)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.366562",
+    "prompt_hash": "faca4a364018b9254f15b0770f100b9e",
+    "version": "1.0"
+  }
+}

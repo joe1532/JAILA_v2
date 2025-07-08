@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 5. Stk. 1-4 finder ikke anvendelse på personer, der ansøger om ...",
+    "chunk_id": "eab5f493-9c67-43bf-8372-6a61ac8e6ad4",
+    "structure_id": "3.2.8",
+    "summary": "Fallback chunk for Stk. 5. Stk. 1-4 finder ikke anvendelse på personer, der ansøger om ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Stk. 1-4 finder ikke anvendelse på personer, der ansøger om ...\nStk. 5. Stk. 1-4 finder ikke anvendelse på personer, der ansøger om opholdstilladelse efter udlændingelovens § 7.(64)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.368892",
+    "prompt_hash": "49ab7d49f5d7a9935f329d50ef72b180",
+    "version": "1.0"
+  }
+}

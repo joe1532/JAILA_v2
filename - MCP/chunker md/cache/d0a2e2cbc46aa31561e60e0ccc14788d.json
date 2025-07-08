@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2003,
+    "title": "22. Erhverver indkomst her fra landet i form af tilskud, som ph.d.-studere...",
+    "chunk_id": "51d12f06-0b8e-4862-986d-63dc67be2690",
+    "structure_id": "2.4.22",
+    "summary": "Fallback chunk for 22. Erhverver indkomst her fra landet i form af tilskud, som ph.d.-studere...",
+    "status": "fallback"
+  },
+  "embedding_text": "22. Erhverver indkomst her fra landet i form af tilskud, som ph.d.-studere...\n\n22)\tErhverver indkomst her fra landet i form af tilskud, som ph.d.-studerende modtager fra stipendiegiver til afholdelse af rejseudgifter til studierejser i Danmark og i udlandet, herunder den godskrevne værdi af billetter og lign., når ydelsen berettiger den ph.d.-studerende til supplerende ph.d.- stipendium efter § 52 i lov om statens uddannelsesstøtte, jf. lovbekendtgørelse nr. 789 af 11. september 2003.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.360177",
+    "prompt_hash": "d0a2e2cbc46aa31561e60e0ccc14788d",
+    "version": "1.0"
+  }
+}

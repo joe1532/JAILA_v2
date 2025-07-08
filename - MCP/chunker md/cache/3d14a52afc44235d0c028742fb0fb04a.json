@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 14. Skatteministeren kan fastsætte nærmere regler om gennemførel...",
+    "chunk_id": "4f89b43f-a8d3-4f33-a526-3e64653e3b24",
+    "structure_id": "5.42.22",
+    "summary": "Fallback chunk for Stk. 14. Skatteministeren kan fastsætte nærmere regler om gennemførel...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 14. Skatteministeren kan fastsætte nærmere regler om gennemførel...\nStk. 14. Skatteministeren kan fastsætte nærmere regler om gennemførelse og administration af foranstående bestemmelser.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.381391",
+    "prompt_hash": "3d14a52afc44235d0c028742fb0fb04a",
+    "version": "1.0"
+  }
+}

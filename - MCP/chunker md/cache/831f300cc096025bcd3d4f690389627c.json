@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 8. Indkomst i et fast driftssted her i landet opgøres som den i...",
+    "chunk_id": "e18bbaf7-1cac-44df-8f5d-697dc781c5bf",
+    "structure_id": "2.4.14",
+    "summary": "Fallback chunk for Stk. 8. Indkomst i et fast driftssted her i landet opgøres som den i...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Indkomst i et fast driftssted her i landet opgøres som den i...\nStk. 8. Indkomst i et fast driftssted her i landet opgøres som den indkomst, som driftsstedet kunne have opnået, herunder ved dets interne transaktioner med andre dele af det foretagende, som driftsstedet er en del af, hvis det havde været et særskilt og uafhængigt foretagende, der var beskæftiget med samme eller lignende virksomhed under samme eller lignende vilkår, under hensyn til de funktioner, der udføres, de aktiver, der anvendes, og de risici, der påtages af det pågældende foretagende gennem driftsstedet.(42) Hvis der er indgået en dobbeltbeskatningsoverenskomst med den fremmede stat, Færøerne eller Grønland, hvor det pågældende foretagende er hjemmehørende, og denne overenskomsts artikel om fortjeneste ved erhvervsvirksomhed ikke er formuleret i overensstemmelse med 1. pkt., opgøres indkomsten i driftsstedet dog i overensstemmelse med den pågældende artikel.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.362712",
+    "prompt_hash": "831f300cc096025bcd3d4f690389627c",
+    "version": "1.0"
+  }
+}

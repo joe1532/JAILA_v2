@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Antages det, at den skattepligtige skal betale ejendomsværdi...",
+    "chunk_id": "c10fb7d4-6510-4181-a3fa-46f9e8faf2e4",
+    "structure_id": "7.50.4",
+    "summary": "Fallback chunk for Stk. 3. Antages det, at den skattepligtige skal betale ejendomsværdi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Antages det, at den skattepligtige skal betale ejendomsværdi...\nStk. 3. Antages det, at den skattepligtige skal betale ejendomsværdiskat og grundskyld som nævnt i ejendomsskattelovens § 31, stk.\n1,\tfastsættes ejendomsværdiskatten og grundskylden under hensyn til den forventede ejendomsværdiskat og grundskyld.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.400792",
+    "prompt_hash": "4d3e7584afb8446fd09d9a72bb649ad1",
+    "version": "1.0"
+  }
+}

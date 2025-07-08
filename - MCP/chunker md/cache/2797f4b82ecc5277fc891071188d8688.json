@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "12. Arbejdsgiverbetalte sundhedsbehandlinger m.v. og den arbejdsgiverbetal...",
+    "chunk_id": "dddaae25-7936-4964-af2e-99ba6a8879a9",
+    "structure_id": "7.34.2.12",
+    "summary": "Fallback chunk for 12. Arbejdsgiverbetalte sundhedsbehandlinger m.v. og den arbejdsgiverbetal...",
+    "status": "fallback"
+  },
+  "embedding_text": "12. Arbejdsgiverbetalte sundhedsbehandlinger m.v. og den arbejdsgiverbetal...\n\n12)\tArbejdsgiverbetalte sundhedsbehandlinger m.v. og den arbejdsgiverbetalte præmie for forsikringer, der dækker de pågældende behandlinger m.v., jf. arbejdsmarkedsbidragslovens § 2, stk. 2, nr. 8, som ikke er omfattet af stk. 3, nr. 1.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.395331",
+    "prompt_hash": "2797f4b82ecc5277fc891071188d8688",
+    "version": "1.0"
+  }
+}

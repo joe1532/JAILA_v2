@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1, nr. 1, finder tilsvarende anvendelse for personer og...",
+    "chunk_id": "95d79228-3123-4365-9667-e5e1289fedac",
+    "structure_id": "2.4.2",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1, nr. 1, finder tilsvarende anvendelse for personer og...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1, nr. 1, finder tilsvarende anvendelse for personer og...\nStk. 2. Stk. 1, nr. 1, finder tilsvarende anvendelse for personer og dødsboer, som erhverver indkomst i form af vederlag for personligt arbejde i tjenesteforhold udført om bord på skib eller fly med hjemsted her i landet eller for arbejde udført i tilknytning hertil. Med skib eller fly med hjemsted her i landet sidestilles skib eller fly, der har hjemsted på Færøerne, i Grønland eller i udlandet, såfremt det uden besætning overtages til befragtning af dansk rederi eller luftfartsselskab.(31) Skib eller fly med hjemsted her i landet, som uden besætning overtages til befragtning af udenlandsk rederi eller luftfartsselskab, anses ikke for skib eller fly med hjemsted her i landet. Foretages der indeholdelse af skat efter § 9, stk. 1, i lov om beskatning af søfolk, indrømmes der ikke fradrag for udgifter ved indkomstopgørelsen. Indkomstskattepligten i medfør af dette stykke anses for endeligt opfyldt ved indeholdelse af skat i henhold til § 9, stk. 1, i lov om beskatning af søfolk og erlæggelse af arbejdsmarkedsbidrag.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.361118",
+    "prompt_hash": "4c64670b6c0ce11fb886a218f7324c2b",
+    "version": "1.0"
+  }
+}

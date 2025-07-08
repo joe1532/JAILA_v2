@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. Ved samlivsophævelse uden separation eller skilsmisse anses ...",
+    "chunk_id": "415c0d66-6eb5-4e62-9864-7ecd684b738d",
+    "structure_id": "2.8.6",
+    "summary": "Fallback chunk for Stk. 4. Ved samlivsophævelse uden separation eller skilsmisse anses ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Ved samlivsophævelse uden separation eller skilsmisse anses ...\nStk. 4. Ved samlivsophævelse uden separation eller skilsmisse anses samlivet i skattemæssig henseende for ophævet med udgangen af det indkomstår, i hvilket ophævelsen af samlivet har fundet sted.(53) Stk. 5. Genoptager ægtefæller samlivet efter separation eller samlivsophævelse, anses samlivet også i skattemæssig henseende for genoptaget på dette tidspunkt.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.366771",
+    "prompt_hash": "679472cc7e8dc8912d789425eef004ee",
+    "version": "1.0"
+  }
+}

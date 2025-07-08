@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "13. Erhverver indkomst her fra landet i form af stipendier, der udbetales...",
+    "chunk_id": "fb45d4c9-7d5c-40f0-b2d6-82e7a9c68817",
+    "structure_id": "2.4.13",
+    "summary": "Fallback chunk for 13. Erhverver indkomst her fra landet i form af stipendier, der udbetales...",
+    "status": "fallback"
+  },
+  "embedding_text": "13. Erhverver indkomst her fra landet i form af stipendier, der udbetales...\n\n13)\tErhverver indkomst her fra landet i form af stipendier, der udbetales i henhold til lov om statens uddannelsesstøtte.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.358378",
+    "prompt_hash": "6b33f079ae83e61bbb49f9139a255c0a",
+    "version": "1.0"
+  }
+}

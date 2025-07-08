@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat...",
+    "chunk_id": "33dc9cfa-c55a-4d22-8a8f-650d6959f77c",
+    "structure_id": "2.2.2",
+    "summary": "Fallback chunk for Stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat...\nStk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat, Grønland eller Færøerne efter bestemmelserne i en dobbeltbeskatningsoverenskomst, kan kun fratrække udgifter, der vedrører indtægter, som Danmark efter overenskomsten kan beskatte, jf. dog afsnit I A og pensionsbeskatningslovens § 49.(7)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.355055",
+    "prompt_hash": "5e73f012b8a2c8352952d7ba5c24dc21",
+    "version": "1.0"
+  }
+}

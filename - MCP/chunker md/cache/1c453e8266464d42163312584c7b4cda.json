@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Vægrer den indeholdelsespligtige sig ved at give den i stk. ...",
+    "chunk_id": "0619b474-5cb1-4931-a2e9-1cc59315e920",
+    "structure_id": "11.10.2",
+    "summary": "Fallback chunk for Stk. 2. Vægrer den indeholdelsespligtige sig ved at give den i stk. ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Vægrer den indeholdelsespligtige sig ved at give den i stk. ...\nStk. 2. Vægrer den indeholdelsespligtige sig ved at give den i stk. 1 nævnte underretning til modtageren, kan denne ved henvendelse til told- og skatteforvaltningen begære, at underretningen søges tilvejebragt ved told- og skatteforvaltningens mellemkomst. Underretningen kan fremtvinges ved pålæg af daglige bøder, der fastsættes af told- og skatteforvaltningen.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.426317",
+    "prompt_hash": "1c453e8266464d42163312584c7b4cda",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. I de i stk. 1 nævnte tilfælde finder reglerne om beregning a...",
+    "chunk_id": "173dcd6e-3487-4f12-b102-d5a94b8511b6",
+    "structure_id": "7.96.4",
+    "summary": "Fallback chunk for Stk. 3. I de i stk. 1 nævnte tilfælde finder reglerne om beregning a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. I de i stk. 1 nævnte tilfælde finder reglerne om beregning a...\nStk. 3. I de i stk. 1 nævnte tilfælde finder reglerne om beregning af rente i § 62 A, stk. 1 og 2, ikke anvendelse.(262)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.411911",
+    "prompt_hash": "ed33d91068141e66a10ebd9c086cfaf4",
+    "version": "1.0"
+  }
+}

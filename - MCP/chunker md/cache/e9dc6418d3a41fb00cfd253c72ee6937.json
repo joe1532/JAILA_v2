@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. (277)Af udbytte af aktier eller andele som modtages af selsk...",
+    "chunk_id": "0ff73528-aeb7-47a7-a0c3-285b12d1f07d",
+    "structure_id": "8.2.10",
+    "summary": "Fallback chunk for Stk. 6. (277)Af udbytte af aktier eller andele som modtages af selsk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (277)Af udbytte af aktier eller andele som modtages af selsk...\nStk. 6. (277)Af udbytte af aktier eller andele som modtages af selskaber og foreninger m.v. og fonde m.v., der er skattepligtige efter selskabsskattelovens § 1 eller efter fondsbeskatningsloven, kan der indeholdes 22 pct. udbytteskat. Uanset 1. pkt. kan der af udbytte af skattefri porteføljeaktier, jf. selskabsskattelovens § 13, stk. 1, nr. 3, undlades at indeholde udbytteskat(278). Uanset 1. pkt. kan der endvidere af udbytte af aktier og andele, som modtages af investeringsselskaber, jf. selskabsskattelovens § 3, stk. 1, nr. 19, og af udbytte af aktier og andele, som modtages af investeringsinstitutter med minimumsbeskatning, jf. selskabsskattelovens § 1, stk. 1, nr. 5 c, indeholdes 15 pct. udbytteskat.(279) Uanset 1. pkt. kan der yderligere af udbytte og andele, der modtages af foreninger m.v., jf. selskabsskattelovens § 1, stk. 1, nr. 6, indeholdes 15 pct. udbyt- teskat.(280) Skatteministeren fastsætter regler om nødvendig dokumentation for, at indeholdelse med de nedsatte satser kan finde sted, herunder, for så vidt angår 1., 3. og 4. pkt., regler om offentliggørelse af en selskabsmandtalsdatabase.(281)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.413662",
+    "prompt_hash": "e9dc6418d3a41fb00cfd253c72ee6937",
+    "version": "1.0"
+  }
+}

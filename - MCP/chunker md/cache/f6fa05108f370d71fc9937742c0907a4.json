@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. Told- og skatteforvaltningen kan give den indeholdelsespligt...",
+    "chunk_id": "97c1f278-a3ea-4a0e-bed4-f845d032b8b7",
+    "structure_id": "11.12.6",
+    "summary": "Fallback chunk for Stk. 4. Told- og skatteforvaltningen kan give den indeholdelsespligt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Told- og skatteforvaltningen kan give den indeholdelsespligt...\nStk. 4. Told- og skatteforvaltningen kan give den indeholdelsespligtige et påbud om at efterleve de i stk. 2 fastsatte bestemmelser om at indgive meddelelser.(353) Told- og skatteforvaltningen kan pålægge den indeholdelsespligtige daglige bøder efter § 87, indtil påbuddet efterleves.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.426894",
+    "prompt_hash": "f6fa05108f370d71fc9937742c0907a4",
+    "version": "1.0"
+  }
+}

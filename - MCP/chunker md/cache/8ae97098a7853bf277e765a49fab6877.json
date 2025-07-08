@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. (369)Skatteministeren fastsætter de nærmere regler om opkræv...",
+    "chunk_id": "f24f24e6-d9e0-431b-a5e6-af6a97bca7ca",
+    "structure_id": "11.24.4",
+    "summary": "Fallback chunk for Stk. 3. (369)Skatteministeren fastsætter de nærmere regler om opkræv...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (369)Skatteministeren fastsætter de nærmere regler om opkræv...\nStk. 3. (369)Skatteministeren fastsætter de nærmere regler om opkrævning og afregning af kildeskat i tilfælde, der er omfattet af aftaler, som nævnt i stk. 1 og 2. I det omfang bestemmelserne om A-indkomst, A-skat, arbejdsmarkedsbidragspligtig indkomst og arbejdsmarkedsbidrag efter deres indhold ikke er anvendelige, eller hvor praktiske hensyn i øvrigt taler derfor, kan ministeren fastsætte særlige regler om, hvorledes der skal forholdes med de omhandlede indkomst- og skattebeløb.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.429757",
+    "prompt_hash": "8ae97098a7853bf277e765a49fab6877",
+    "version": "1.0"
+  }
+}

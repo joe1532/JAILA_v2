@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 62. G. Hvis en skattepligtig får nedsat sin ansættelse af almindelig indkomstskat, o...",
+    "chunk_id": "f69f2986-ae7f-4423-8208-1f54a2718298",
+    "structure_id": "7.98",
+    "summary": "Fallback chunk for § 62. G. Hvis en skattepligtig får nedsat sin ansættelse af almindelig indkomstskat, o...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 62. G. Hvis en skattepligtig får nedsat sin ansættelse af almindelig indkomstskat, o...\n62 A,\tstk. 1 og 2, skal betale som følge af forhøjelsen af den almindelige indkomstskat.(263)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.412050",
+    "prompt_hash": "b2a53b4284c2c05948bc5a0fd5690f79",
+    "version": "1.0"
+  }
+}

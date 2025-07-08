@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "14. Erhverver indkomst her fra landet i form af skattepligtig voksenuddann...",
+    "chunk_id": "2ba640fa-b607-4355-84cf-89606252d462",
+    "structure_id": "2.4.14",
+    "summary": "Fallback chunk for 14. Erhverver indkomst her fra landet i form af skattepligtig voksenuddann...",
+    "status": "fallback"
+  },
+  "embedding_text": "14. Erhverver indkomst her fra landet i form af skattepligtig voksenuddann...\n\n14)\tErhverver indkomst her fra landet i form af skattepligtig voksenuddannelsesstøtte (SVU), der udbetales til uddannelsessøgende i henhold til lov om statens voksenuddannelsesstøtte.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.358534",
+    "prompt_hash": "5d77247abb06a5d6b5a45f790f05db19",
+    "version": "1.0"
+  }
+}

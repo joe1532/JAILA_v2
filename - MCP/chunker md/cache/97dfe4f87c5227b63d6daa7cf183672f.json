@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. I forbindelse med enhver indfrielse af gæld til et selskab m...",
+    "chunk_id": "1c4aa8fb-5725-478d-864d-71aeb2f22234",
+    "structure_id": "8.8.4",
+    "summary": "Fallback chunk for Stk. 3. I forbindelse med enhver indfrielse af gæld til et selskab m...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. I forbindelse med enhver indfrielse af gæld til et selskab m...\nStk. 3. I forbindelse med enhver indfrielse af gæld til et selskab m.v., der er skattepligtigt efter selskabsskattelovens § 2, stk. 1, litra h, skal den, for hvis regning indfrielsen foretages, indeholde 22 pct. af den skattepligtige gevinst.(302) Reglerne i stk. 1 og2 finder tilsvarende anvendelse.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.418025",
+    "prompt_hash": "97dfe4f87c5227b63d6daa7cf183672f",
+    "version": "1.0"
+  }
+}

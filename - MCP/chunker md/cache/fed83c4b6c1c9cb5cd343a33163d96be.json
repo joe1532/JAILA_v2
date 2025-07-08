@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "20. Erhverver indkomst her fra landet i form af elevstøtte, der ydes i hen...",
+    "chunk_id": "b086a5af-4a58-4f23-a6f5-6e294fd3da8f",
+    "structure_id": "2.4.20",
+    "summary": "Fallback chunk for 20. Erhverver indkomst her fra landet i form af elevstøtte, der ydes i hen...",
+    "status": "fallback"
+  },
+  "embedding_text": "20. Erhverver indkomst her fra landet i form af elevstøtte, der ydes i hen...\n\n20)\tErhverver indkomst her fra landet i form af elevstøtte, der ydes i henhold til lov om brobygningsforløb til ungdomsuddannelse.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.359762",
+    "prompt_hash": "fed83c4b6c1c9cb5cd343a33163d96be",
+    "version": "1.0"
+  }
+}

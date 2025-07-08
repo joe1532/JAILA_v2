@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "5. Den skattepligtige værdi af aktier, tegningsretter til aktier eller kø...",
+    "chunk_id": "72a88687-3d7b-4eb4-b4cd-dad1c19e6f06",
+    "structure_id": "7.34.2.5",
+    "summary": "Fallback chunk for 5. Den skattepligtige værdi af aktier, tegningsretter til aktier eller kø...",
+    "status": "fallback"
+  },
+  "embedding_text": "5. Den skattepligtige værdi af aktier, tegningsretter til aktier eller kø...\n\n5)\tDen skattepligtige værdi af aktier, tegningsretter til aktier eller køberetter til aktier omfattet af ligningslovens § 16 eller § 28, stk. 1 eller 2, jf. statsskattelovens § 4.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.394215",
+    "prompt_hash": "6bf4ac7142d6f6c112704aba78d3f78f",
+    "version": "1.0"
+  }
+}

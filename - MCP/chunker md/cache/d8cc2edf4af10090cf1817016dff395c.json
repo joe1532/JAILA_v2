@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "2. personer, der uden at have bopæl her i landet opholder",
+    "chunk_id": "2130fdd1-6983-4885-841d-a321f53af30e",
+    "structure_id": "2.2.2",
+    "summary": "Fallback chunk for 2. personer, der uden at have bopæl her i landet opholder",
+    "status": "fallback"
+  },
+  "embedding_text": "2. personer, der uden at have bopæl her i landet opholder\n\n2.\t(3) personer, der uden at have bopæl her i landet opholder\nsig her i et tidsrum af mindst 6 måneder, heri medregnet kortvarige ophold i udlandet på grund af ferie eller lignende,",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.354136",
+    "prompt_hash": "d8cc2edf4af10090cf1817016dff395c",
+    "version": "1.0"
+  }
+}

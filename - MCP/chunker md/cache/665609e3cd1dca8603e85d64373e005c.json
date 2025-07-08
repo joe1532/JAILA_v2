@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "10. Fri telefon, herunder fri datakommunikationsforbindelse, jf. ligningsl...",
+    "chunk_id": "47ba778c-7d41-4356-9ad8-641e1f3292f9",
+    "structure_id": "7.34.2.10",
+    "summary": "Fallback chunk for 10. Fri telefon, herunder fri datakommunikationsforbindelse, jf. ligningsl...",
+    "status": "fallback"
+  },
+  "embedding_text": "10. Fri telefon, herunder fri datakommunikationsforbindelse, jf. ligningsl...\n\n10)\tFri telefon, herunder fri datakommunikationsforbindelse, jf. ligningslovens § 16, stk. 3, nr. 3, og stk. 12.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.395032",
+    "prompt_hash": "665609e3cd1dca8603e85d64373e005c",
+    "version": "1.0"
+  }
+}

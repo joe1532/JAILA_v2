@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2010,
+    "title": "Stk. 3. (101)Hvis ægtefæller, der er samlevende ved indkomstårets ud...",
+    "chunk_id": "8d15cae7-8e8e-4a4f-b14a-47357b1cdd76",
+    "structure_id": "5.16.2",
+    "summary": "Fallback chunk for Stk. 3. (101)Hvis ægtefæller, der er samlevende ved indkomstårets ud...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (101)Hvis ægtefæller, der er samlevende ved indkomstårets ud...\nStk. 3. (101)Hvis ægtefæller, der er samlevende ved indkomstårets udgang, begge har deltaget i væsentligt omfang i driften af den ene ægtefælles eller begges erhvervsvirksomhed, kan ægtefællerne anmode om, at indtil 50 pct., dog højst et grundbeløb på 215.500\nkr. (2010-niveau), af virksomhedens overskud opgjort efter stk. 4 overføres til den ægtefælle, der ikke i overvejende grad driver virksomheden, som skattepligtig indkomst, personlig indkomst og arbejdsmarkedsbidragspligtig indkomst hos denne, jf. dog stk. 7 og 8. Det overførte beløb må dog ikke stå i åbenbart misforhold til den medarbejdende ægtefælles arbejdsindsats i erhvervsvirksomheden. Grundbeløbet reguleres efter personskattelovens § 20.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.374055",
+    "prompt_hash": "60c548fee53b4bf9bf3545e8c6d97260",
+    "version": "1.0"
+  }
+}

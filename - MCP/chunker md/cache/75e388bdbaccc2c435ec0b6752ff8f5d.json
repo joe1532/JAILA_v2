@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Det er en betingelse for anvendelsen af stk. 1, at",
+    "chunk_id": "a45a5e61-c247-4702-aa32-1279c0b4c502",
+    "structure_id": "7.26.4",
+    "summary": "Fallback chunk for Stk. 3. Det er en betingelse for anvendelsen af stk. 1, at",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Det er en betingelse for anvendelsen af stk. 1, at\nStk. 3. Det er en betingelse for anvendelsen af stk. 1, at",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.390054",
+    "prompt_hash": "75e388bdbaccc2c435ec0b6752ff8f5d",
+    "version": "1.0"
+  }
+}

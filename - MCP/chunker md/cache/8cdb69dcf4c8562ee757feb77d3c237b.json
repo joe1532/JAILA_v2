@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "13. Udbetalinger som nævnt i pensionsbeskatningslovens § 14",
+    "chunk_id": "5785c5d5-a640-463b-bf9b-86dfff06aea3",
+    "structure_id": "7.34.2.13",
+    "summary": "Fallback chunk for 13. Udbetalinger som nævnt i pensionsbeskatningslovens § 14",
+    "status": "fallback"
+  },
+  "embedding_text": "13. Udbetalinger som nævnt i pensionsbeskatningslovens § 14\n\n13)\tUdbetalinger som nævnt i pensionsbeskatningslovens § 14\nB, stk. 1, 1. pkt.(206)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.395487",
+    "prompt_hash": "8cdb69dcf4c8562ee757feb77d3c237b",
+    "version": "1.0"
+  }
+}

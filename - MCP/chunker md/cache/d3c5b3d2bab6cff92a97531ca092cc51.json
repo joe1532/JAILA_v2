@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Kommuner og regioner skal afregne indeholdt kildeskat senest...",
+    "chunk_id": "272ce4e8-a380-4cf2-9ca1-f8c826fa904d",
+    "structure_id": "7.66.4",
+    "summary": "Fallback chunk for Stk. 3. Kommuner og regioner skal afregne indeholdt kildeskat senest...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Kommuner og regioner skal afregne indeholdt kildeskat senest...\nStk. 3. Kommuner og regioner skal afregne indeholdt kildeskat senest den første hverdag i måneden.(225)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.405237",
+    "prompt_hash": "d3c5b3d2bab6cff92a97531ca092cc51",
+    "version": "1.0"
+  }
+}

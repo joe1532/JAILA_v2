@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "f. ydelser efter §§ 87 og 88 i barnets lov,",
+    "chunk_id": "260162b0-8f90-4d5f-8a44-6ea8acdd9dfb",
+    "structure_id": "7.34.4.2.5",
+    "summary": "Fallback chunk for f. ydelser efter §§ 87 og 88 i barnets lov,",
+    "status": "fallback"
+  },
+  "embedding_text": "f. ydelser efter §§ 87 og 88 i barnets lov,\n\nf)\tydelser efter §§ 87 og 88 i barnets lov,",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.396777",
+    "prompt_hash": "ad5a503acae640782896102061f71410",
+    "version": "1.0"
+  }
+}

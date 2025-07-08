@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Passivposten udgør 30 pct. af den efter stk. 2 beregnede for...",
+    "chunk_id": "46a14012-6a1e-4aa1-967b-f9c3251f5056",
+    "structure_id": "5.44.4",
+    "summary": "Fallback chunk for Stk. 3. Passivposten udgør 30 pct. af den efter stk. 2 beregnede for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Passivposten udgør 30 pct. af den efter stk. 2 beregnede for...\nStk. 3. Passivposten udgør 30 pct. af den efter stk. 2 beregnede fortjeneste, der ikke ville være aktieindkomst. Passivposten af den efter stk. 2 beregnede fortjeneste, der ville være aktieindkomst, udgør 22 pct. Har parterne valgt at værdiansætte gaven efter boafgiftslovens § 12 a, skal denne værdi anvendes ved beregning af passivposter efter 1. og 2. pkt(141).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.381715",
+    "prompt_hash": "09bded43f510b906f54a447a6ddaad4b",
+    "version": "1.0"
+  }
+}

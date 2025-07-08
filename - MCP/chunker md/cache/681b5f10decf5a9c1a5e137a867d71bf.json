@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 5. Personer som nævnt i stk. 4 anses for at opfylde betingelser...",
+    "chunk_id": "4e67ecff-17f9-41e8-889f-dc966e4e6efc",
+    "structure_id": "7.26.8",
+    "summary": "Fallback chunk for Stk. 5. Personer som nævnt i stk. 4 anses for at opfylde betingelser...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Personer som nævnt i stk. 4 anses for at opfylde betingelser...\nStk. 5. Personer som nævnt i stk. 4 anses for at opfylde betingelserne i stk. 3, nr. 1, selv om de pågældende inden for de seneste 10 år har været skattepligtige efter § 2, stk. 1, nr. 1, af indkomst ved virksomhed af en samlet varighed på højst 12 måneder som gæsteundervisere og lignende på universiteter eller andre forskningsinstitutioner. Sådanne personer anses endvidere for at opfylde betingelserne i stk. 3, nr. 1, selv om der i den i 1. pkt. nævnte periode er indtrådt skattepligt efter § 1, når den pågældendes ophold ved dansk universitet eller forskningsinstitution udelukkende er finansieret af midler hidrørende fra kilder uden for Danmark.(188)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.390894",
+    "prompt_hash": "681b5f10decf5a9c1a5e137a867d71bf",
+    "version": "1.0"
+  }
+}

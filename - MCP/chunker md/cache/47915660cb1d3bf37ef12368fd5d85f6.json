@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. På grundlag af de opgjorte regulerede helårsindkomster bereg...",
+    "chunk_id": "e3d6d34d-951f-4893-a525-1dea31066527",
+    "structure_id": "12.12.4",
+    "summary": "Fallback chunk for Stk. 3. På grundlag af de opgjorte regulerede helårsindkomster bereg...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. På grundlag af de opgjorte regulerede helårsindkomster bereg...\nStk. 3. På grundlag af de opgjorte regulerede helårsindkomster beregnes helårsskat efter personskattelovens §§ 6-9. Af de beregnede skatter betales så stor en del, som svarer til forholdet mellem de regulerede delårsbeløb og de regulerede helårsbeløb.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.431683",
+    "prompt_hash": "47915660cb1d3bf37ef12368fd5d85f6",
+    "version": "1.0"
+  }
+}

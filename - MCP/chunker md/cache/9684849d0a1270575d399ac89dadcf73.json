@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2011,
+    "title": "Stk. 3. Bestemmelserne i stk. 1 og 2 skal kun anvendes ved personlig...",
+    "chunk_id": "c5438fa3-1129-4c41-b34a-b5bcf7be6254",
+    "structure_id": "7.92.4",
+    "summary": "Fallback chunk for Stk. 3. Bestemmelserne i stk. 1 og 2 skal kun anvendes ved personlig...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Bestemmelserne i stk. 1 og 2 skal kun anvendes ved personlig...\nStk. 3. Bestemmelserne i stk. 1 og 2 skal kun anvendes ved personligt arbejde i en fremmed stat, som er omfattet af Rådets direktiv 2011/16/EU af 15. februar 2011 om administrativt samarbejde på beskatningsområdet og om ophævelse af direktiv 77/799/EØF med senere ændringer, eller OECD's og Europarådets bistandskonvention (af 25. januar 1988), og som har indgået en aftale med Danmark om gensidig administrativ bistand med inddrivelse af skatte- krav(260).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.411588",
+    "prompt_hash": "9684849d0a1270575d399ac89dadcf73",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Ophører skattepligten den 1. januar eller senere i det forsk...",
+    "chunk_id": "ecd3b746-e282-4c45-8236-8956f1382b6e",
+    "structure_id": "12.14.2",
+    "summary": "Fallback chunk for Stk. 2. Ophører skattepligten den 1. januar eller senere i det forsk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ophører skattepligten den 1. januar eller senere i det forsk...\nStk. 2. Ophører skattepligten den 1. januar eller senere i det forskudte indkomstår, skal der for det kalenderår, som det forskudte indkomstår træder i stedet for, svares et helt års skat af de opgjorte helårsindkomster, henholdsvis de regulerede helårsindkomster. Herudover svares der for det kalenderår, hvori skattepligten er ophørt, på grundlag af helårsindkomsterne et skattebeløb, der udgør så stor en del af helårsskatterne, som svarer til forholdet mellem den ved skattepligtens ophør forløbne del af dette kalenderår og hele kalenderåret.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.431843",
+    "prompt_hash": "94a54cb55955afc1d1e27422fcea8de1",
+    "version": "1.0"
+  }
+}

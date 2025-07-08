@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 50. Må det forventes, at den skattepligtige skal svare foreløbig skat af B-indkomst,...",
+    "chunk_id": "7a25bc04-22a4-4adf-ab6c-cda1921d29f5",
+    "structure_id": "7.44",
+    "summary": "Fallback chunk for § 50. Må det forventes, at den skattepligtige skal svare foreløbig skat af B-indkomst,...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 50. Må det forventes, at den skattepligtige skal svare foreløbig skat af B-indkomst,...\n2, o\tpkræves det foreløbige arbejdsmarkedsbidrag ved skattebillet. Den foreløbige skat af B-indkomst beregnes af den forventede B- indkomst nedsat med de fradrag, der må forventes at ville tilkomme den skattepligtige ved den endelige indkomstopgørelse og skatteberegning for det pågældende indkomstår. Tilsvarende beregnes det foreløbige arbejdsmarkedsbidrag, som det må forventes skal tilsvares ved den endelige indkomstopgørelse og skatteberegning for det pågældende år.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.398935",
+    "prompt_hash": "985d4be94b8b12bed56773af2c8dbf20",
+    "version": "1.0"
+  }
+}

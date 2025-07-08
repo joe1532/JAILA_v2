@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 26. A. Skattemæssige afskrivninger på aktiver, der anvendes i en af en gift person d...",
+    "chunk_id": "5a182ae5-3892-4c21-b2fc-9bb79fe079ae",
+    "structure_id": "5.20",
+    "summary": "Fallback chunk for § 26. A. Skattemæssige afskrivninger på aktiver, der anvendes i en af en gift person d...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 26. A. Skattemæssige afskrivninger på aktiver, der anvendes i en af en gift person d...\nskal medregne indkomst fra virksomheden til sin skattepligtige indkomst.(109)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.375322",
+    "prompt_hash": "60e4915aa19ed4448c83f3a93550ce3a",
+    "version": "1.0"
+  }
+}

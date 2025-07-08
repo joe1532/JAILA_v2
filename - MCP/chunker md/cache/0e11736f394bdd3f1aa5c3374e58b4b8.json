@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. I tvivlstilfælde afgør told- og skatteforvaltningen, om en i...",
+    "chunk_id": "7c8df1b6-1c72-4322-b9fa-d036b2ed8c2e",
+    "structure_id": "7.12.2",
+    "summary": "Fallback chunk for Stk. 3. I tvivlstilfælde afgør told- og skatteforvaltningen, om en i...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. I tvivlstilfælde afgør told- og skatteforvaltningen, om en i...\nStk. 3. I tvivlstilfælde afgør told- og skatteforvaltningen, om en indkomst skal anses for A-indkomst eller B-indkomst.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.386074",
+    "prompt_hash": "0e11736f394bdd3f1aa5c3374e58b4b8",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "4. Udøver et erhverv med fast driftssted her i landet. Ud",
+    "chunk_id": "713ce4d6-2983-495f-8619-b274076357ce",
+    "structure_id": "2.4.4",
+    "summary": "Fallback chunk for 4. Udøver et erhverv med fast driftssted her i landet. Ud",
+    "status": "fallback"
+  },
+  "embedding_text": "4. Udøver et erhverv med fast driftssted her i landet. Ud\n\n4)\t(17) Udøver et erhverv med fast driftssted her i landet. Ud\nøvelse af erhverv om bord på et skib med hjemsted her i landet anses for udøvelse af erhverv med fast driftssted her i landet, såfremt udøvelse af det pågældende erhverv, hvis det var udført i land, ville blive anset for udøvelse af erhverv med fast driftssted her i landet. Skattepligten omfatter udøvelse af erhverv med fast driftssted her i landet eller deltagelse i en erhvervsvirksomhed med fast driftssted her. Skattepligten omfatter endvidere indkomst i form af løbende ydelser hidrørende fra en sådan virksomhed eller fra afståelsen af en sådan virksomhed, når ydelserne ikke er udbytte, afdrag på et tilgodehavende, renter eller royalties. Skattepligten omfatter desuden bortforpagtning af en sådan virksomhed. Skattepligten omfatter endvidere fortjeneste eller tab ved afhændelse, afståelse eller opgivelse af formuegoder, der er knyttet til en sådan virksomhed.(18) For så vidt angår aktier, omfatter skattepligten gevinst, tab og udbytte på aktier, når afkastet vedrører det faste driftssted, herunder gevinst, tab og udbytte af aktier, der indgår i driftsstedets anlægskapital.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.356489",
+    "prompt_hash": "a45496dbed65962883c314a476b45bf7",
+    "version": "1.0"
+  }
+}

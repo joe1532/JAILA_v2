@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1, 1. pkt., finder tilsvarende anvendelse, når det må f...",
+    "chunk_id": "a2241fd6-1a13-46d9-a4f0-1de96d270fc2",
+    "structure_id": "7.48.2",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1, 1. pkt., finder tilsvarende anvendelse, når det må f...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1, 1. pkt., finder tilsvarende anvendelse, når det må f...\nStk. 2. Stk. 1, 1. pkt., finder tilsvarende anvendelse, når det må forventes, at den skattepligtige vil foretage indskud eller hæve på en virksomheds konto for opsparet overskud, jf. virksomhedsskattelovens § 10, stk. 2-3, og § 13, stk. 1.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.399242",
+    "prompt_hash": "2af457de2c20fd5579a13d2b68932398",
+    "version": "1.0"
+  }
+}

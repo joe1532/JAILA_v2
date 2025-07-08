@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "d. De i § 67, stk. 1, 1. pkt., nævnte beløb...",
+    "chunk_id": "95aaad6e-8529-48a3-91d8-6aeee782df6d",
+    "structure_id": "7.78.4",
+    "summary": "Fallback chunk for d. De i § 67, stk. 1, 1. pkt., nævnte beløb...",
+    "status": "fallback"
+  },
+  "embedding_text": "d. De i § 67, stk. 1, 1. pkt., nævnte beløb...\n\nd)\tDe i § 67, stk. 1, 1. pkt., nævnte beløb.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.406404",
+    "prompt_hash": "533bf8f283bc94a9e53aff9da6bb7905",
+    "version": "1.0"
+  }
+}

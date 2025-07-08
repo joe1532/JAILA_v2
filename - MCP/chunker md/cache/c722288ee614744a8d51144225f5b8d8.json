@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. Anvender overdrageren ved udgangen af indkomståret forud for...",
+    "chunk_id": "909c14b4-bf7e-4e61-b43b-1fd5d6615453",
+    "structure_id": "5.42.6",
+    "summary": "Fallback chunk for Stk. 6. Anvender overdrageren ved udgangen af indkomståret forud for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Anvender overdrageren ved udgangen af indkomståret forud for...\nStk. 6. Anvender overdrageren ved udgangen af indkomståret forud for overdragelsen kapitalafkastordningen, jf. virksomhedsskattelovens afsnit II, kan den, til hvem virksomheden overdrages, overtage indestående på konjunkturudligningskontoen ved udløbet af indkomståret forud for overdragelsen, såfremt overdragelsen finder sted dagen efter dette indkomstårs udløb. Den, til hvem en del af virksomheden eller en af flere virksomheder overdrages, kan overtage en forholdsmæssig del af indestående på konjunkturudligningskontoen. Denne del beregnes som forholdet mellem den del af kapitalafkastgrundlaget ved udløbet af indkomståret forud for overdragelsen, der kan henføres til den nævnte virksomhed, og hele kapitalafkastgrundlaget ved udløbet af indkomståret forud for overdragelsesåret. Kapitalafkastgrundlaget ved udløbet af indkomståret forud for overdragelsen opgøres som værdien af aktiver, der udelukkende benyttes erhvervsmæssigt, ved udløbet af indkomståret forud for overdragelsen. Virksomhedsskattelovens § 22 a, stk. 6 og 7, finder dog tilsvarende anvendelse. Overtagelse efter 1. og 2. pkt. forudsætter, at modtageren opfylder kravene i virksomhedsskattelovens afsnit II.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.378083",
+    "prompt_hash": "c722288ee614744a8d51144225f5b8d8",
+    "version": "1.0"
+  }
+}

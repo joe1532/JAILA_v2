@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 8. Er indeholdelse af skat sket med et for lavt beløb, skal det...",
+    "chunk_id": "f767559f-3690-4a4f-935c-0583ed6ff24a",
+    "structure_id": "7.28.12",
+    "summary": "Fallback chunk for Stk. 8. Er indeholdelse af skat sket med et for lavt beløb, skal det...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Er indeholdelse af skat sket med et for lavt beløb, skal det...\nStk. 8. Er indeholdelse af skat sket med et for lavt beløb, skal det manglende beløb modregnes i eventuel overskydende skat, jf. § 62, stk. 1. Er indeholdelsen af skat sket med et for stort beløb, modregnes dette i eventuel restskat efter § 61, stk. 1. Fører modregning efter 1. og 2. pkt. til et samlet overskydende beløb, udbetales dette med procentgodtgørelse efter § 62, stk. 2. Fører modregning efter 1. og 2. pkt. til et samlet resterende beløb, opkræves dette med procenttillæg beregnet efter § 61, stk. 2, i henhold til fristerne i § 61. Bestemmelserne i § 62, stk. 3, 2.-4. pkt.,",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.393205",
+    "prompt_hash": "8cb36aca37cbe3f7dbffbb29cc324886",
+    "version": "1.0"
+  }
+}

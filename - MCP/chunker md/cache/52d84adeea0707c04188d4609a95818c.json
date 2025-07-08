@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "4. Kommunale fællesskaber, jf. § 60 i lov om kommunernes styrelse, hvori...",
+    "chunk_id": "b44f2743-af44-4986-800b-63e7a6e1d6b9",
+    "structure_id": "7.66.4",
+    "summary": "Fallback chunk for 4. Kommunale fællesskaber, jf. § 60 i lov om kommunernes styrelse, hvori...",
+    "status": "fallback"
+  },
+  "embedding_text": "4. Kommunale fællesskaber, jf. § 60 i lov om kommunernes styrelse, hvori...\n\n4)\tKommunale fællesskaber, jf. § 60 i lov om kommunernes styrelse, hvori der alene deltager kommuner, og hvis regnskab optages i en kommunes regnskab.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.404704",
+    "prompt_hash": "52d84adeea0707c04188d4609a95818c",
+    "version": "1.0"
+  }
+}

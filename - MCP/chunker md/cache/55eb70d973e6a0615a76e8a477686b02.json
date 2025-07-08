@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "1. Den skattepligtige værdi af privat anvendelse af bil efter ligningslov...",
+    "chunk_id": "6814351d-3a8d-4af8-a7eb-3b0dd615c1ef",
+    "structure_id": "7.34.2.1",
+    "summary": "Fallback chunk for 1. Den skattepligtige værdi af privat anvendelse af bil efter ligningslov...",
+    "status": "fallback"
+  },
+  "embedding_text": "1. Den skattepligtige værdi af privat anvendelse af bil efter ligningslov...\n\n1)\tDen skattepligtige værdi af privat anvendelse af bil efter ligningslovens § 16, stk. 4, der helt eller delvis vederlagsfrit stilles til rådighed som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.393544",
+    "prompt_hash": "55eb70d973e6a0615a76e8a477686b02",
+    "version": "1.0"
+  }
+}

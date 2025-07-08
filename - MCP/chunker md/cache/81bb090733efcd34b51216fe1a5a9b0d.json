@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. Skatteministeren fastsætter regler om tilvejebringelsen af o...",
+    "chunk_id": "81d017df-89d9-4a16-981e-bec06ec9394c",
+    "structure_id": "5.44.10",
+    "summary": "Fallback chunk for Stk. 6. Skatteministeren fastsætter regler om tilvejebringelsen af o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Skatteministeren fastsætter regler om tilvejebringelsen af o...\nStk. 6. Skatteministeren fastsætter regler om tilvejebringelsen af oplysninger til brug for beregningen af passivposterne.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.382231",
+    "prompt_hash": "81bb090733efcd34b51216fe1a5a9b0d",
+    "version": "1.0"
+  }
+}

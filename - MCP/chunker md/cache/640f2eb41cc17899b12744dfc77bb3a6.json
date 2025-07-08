@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Uanset reglerne i stk. 2, finder reglerne i afskrivningslove...",
+    "chunk_id": "516d6981-a0de-4084-9fc5-63391c097135",
+    "structure_id": "5.20.4",
+    "summary": "Fallback chunk for Stk. 3. Uanset reglerne i stk. 2, finder reglerne i afskrivningslove...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Uanset reglerne i stk. 2, finder reglerne i afskrivningslove...\nStk. 3. Uanset reglerne i stk. 2, finder reglerne i afskrivningslovens § 4(112) tilsvarende anvendelse, når der ved overdragelsen eller overførelsen af aktiver til ægtefællen sker overgang fra én benyttelsesform til en anden.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.375773",
+    "prompt_hash": "640f2eb41cc17899b12744dfc77bb3a6",
+    "version": "1.0"
+  }
+}

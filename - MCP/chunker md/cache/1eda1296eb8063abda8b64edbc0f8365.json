@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. For præmier og bidrag som nævnt i § 49 A, stk. 3, nr. 1 og 4...",
+    "chunk_id": "9d0fc80f-0103-4480-a929-991d46e120c9",
+    "structure_id": "7.14.8",
+    "summary": "Fallback chunk for Stk. 6. For præmier og bidrag som nævnt i § 49 A, stk. 3, nr. 1 og 4...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. For præmier og bidrag som nævnt i § 49 A, stk. 3, nr. 1 og 4...\nStk. 6. For præmier og bidrag som nævnt i § 49 A, stk. 3, nr. 1 og 4, der indbetales til aldersforsikring, jf. pensionsbeskatningslovens § 10 A, eller supplerende engangssum, jf. pensionsbeskatningslovens § 29 A, herunder forfaldne beløb, der indbetales senere end forfaldstidspunktet, kan pensionsinstituttet indeholde en foreløbig skat i det indbetalte eller forfaldne beløb efter § 48, stk. 11. For indbetalinger som nævnt i § 49 A, stk. 3, nr. 1 og 4, der indbetales til aldersopsparing, jf. pensionsbeskatningslovens § 12 A, kan pengeinstituttet indeholde en foreløbig skat i det indbetalte beløb efter § 48, stk. 11(166)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.387639",
+    "prompt_hash": "1eda1296eb8063abda8b64edbc0f8365",
+    "version": "1.0"
+  }
+}

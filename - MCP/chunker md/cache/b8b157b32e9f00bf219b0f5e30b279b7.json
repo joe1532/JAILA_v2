@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Foreløbige beløb, der tilsvares ved indeholdelse efter regle...",
+    "chunk_id": "166624f1-681f-425e-bce9-a75ab1666b90",
+    "structure_id": "7.4.2",
+    "summary": "Fallback chunk for Stk. 2. Foreløbige beløb, der tilsvares ved indeholdelse efter regle...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Foreløbige beløb, der tilsvares ved indeholdelse efter regle...\nStk. 2. Foreløbige beløb, der tilsvares ved indeholdelse efter reglerne i §§ 43-49, benævnes A-skat. Foreløbige beløb, som tilsvares ved indeholdelse efter reglerne i §§ 49 A-49 D, benævnes indeholdt arbejdsmarkedsbidrag Arbejdsmarkedsbidrag,(144) som tilsvares i henhold til skattebillet, benævnes foreløbigt arbejdsmarkedsbidrag. Skattepligtig indkomst, hvori A-skat skal indeholdes, benævnes A-indkomst. Skattepligtig indkomst, hvori arbejdsmarkedsbidrag skal indeholdes eller svares i henhold til skattebillet, benævnes arbejdsmarkedsbidragspligtig indkomst. Skattepligtig indkomst, hvori\nder hverken skal indeholdes A-skat eller den i afsnit VI omhandlede udbytteskat eller royaltyskat, benævnes B-indkomst. Foreløbige beløb, der tilsvares i henhold til skattebillet af B-indkomst, benævnes B-skat",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.382589",
+    "prompt_hash": "b8b157b32e9f00bf219b0f5e30b279b7",
+    "version": "1.0"
+  }
+}

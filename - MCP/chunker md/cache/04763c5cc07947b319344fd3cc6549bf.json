@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. (75) Er den skattepligtige gift, og havde ægtefællerne ved u...",
+    "chunk_id": "dc0b134a-8833-4634-ac12-e301f6b471c4",
+    "structure_id": "3.6.2",
+    "summary": "Fallback chunk for Stk. 2. (75) Er den skattepligtige gift, og havde ægtefællerne ved u...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (75) Er den skattepligtige gift, og havde ægtefællerne ved u...\nStk. 2. (75) Er den skattepligtige gift, og havde ægtefællerne ved udgangen af indkomståret samme bopæl, anses ægtefællen ved skatteberegningen som værende fuldt skattepligtig efter kildeskattelovens § 1. Er den skattepligtiges ægtefælle afgået ved døden i løbet af indkomståret, og havde ægtefællerne samme bopæl på dødsdagen, anses ægtefællen ved skatteberegningen for at have været fuldt skattepligtig efter kildeskattelovens § 1 fra indkomstårets begyndelse til og med dødsdagen. Ved skatteberegningen tages hensyn til ægtefællens samlede indkomst opgjort efter danske regler, medmindre ægtefællen selv vælger beskatning efter dette afsnit.(76) Der overføres kun underskud mellem ægtefællerne i henhold til personskattelovens § 13, stk. 2 og4, samt virksomhedsskattelovens § 13, såfremt begge ægtefæller, i det indkomstår underskuddet er opstået, vælger beskatning efter dette afsnit.(77) Er begge ægtefæller skattepligtige efter kildeskattelovens § 1, finder 1.-4. pkt. ikke anvendelse.(78)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.371531",
+    "prompt_hash": "04763c5cc07947b319344fd3cc6549bf",
+    "version": "1.0"
+  }
+}

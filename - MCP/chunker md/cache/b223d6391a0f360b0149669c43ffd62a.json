@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Passivposterne efter stk. 1 beregnes på grundlag af den lave...",
+    "chunk_id": "5c5512d3-d7d6-4cc4-bd78-c8c81fe69a9f",
+    "structure_id": "5.44.2",
+    "summary": "Fallback chunk for Stk. 2. Passivposterne efter stk. 1 beregnes på grundlag af den lave...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Passivposterne efter stk. 1 beregnes på grundlag af den lave...\nStk. 2. Passivposterne efter stk. 1 beregnes på grundlag af den lavest mulige skattepligtige fortjeneste, som ville være fremkommet, hvis gavegiveren havde solgt aktivet på tidspunktet for dets overdragelse. Indtræder erhververen i overdragerens skattemæssige stilling i forhold til en fast ejendom, beregnes passivposten udelukkende på grundlag af den eller de gevinster, hvori der indtrædes.(140)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.381547",
+    "prompt_hash": "b223d6391a0f360b0149669c43ffd62a",
+    "version": "1.0"
+  }
+}

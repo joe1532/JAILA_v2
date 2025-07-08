@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Told- og skatteforvaltningen kan med virkning for fremtiden ...",
+    "chunk_id": "1a46d283-d62f-4528-8e31-46b50af3623a",
+    "structure_id": "7.36.4",
+    "summary": "Fallback chunk for Stk. 3. Told- og skatteforvaltningen kan med virkning for fremtiden ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen kan med virkning for fremtiden ...\nStk. 3. Told- og skatteforvaltningen kan med virkning for fremtiden bestemme, at der ikke skal indeholdes arbejdsmarkedsbidrag, eller at indeholdelsen skal ske med en lavere procentsats end efter § 1 i lov om arbejdsmarkedsbidrag, når det er åbenbart, at den bidragspligtige som følge af lempelse eller af anden årsag ikke skal svare arbejdsmarkedsbidrag eller kun skal svare arbejdsmarkedsbidrag med et lavere beløb. Afgørelsen kan begrænses til at angå et bestemt bidragsgrundlag eller bidragsgrundlag, som opgøres for en bestemt periode eller eller indtil et bestemt maksimalbeløb. Når en sådan afgørelse er truffet, udsteder told- og skatteforvaltningen en erklæring om fritagelse for at indeholde arbejdsmarkedsbidrag.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.398364",
+    "prompt_hash": "8c28968c6e468528eeeb77979ddc2945",
+    "version": "1.0"
+  }
+}
