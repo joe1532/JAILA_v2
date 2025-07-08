@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8f49b1e8-615c-4eb8-8989-ee0758de544b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen.",
+      "Stk. 3. (14)Skatteankeforvaltningen henviser klager omfattet af stk. 2 til afgørelse i Landsskatteretten, hvis klagen i overvejende grad angår retlige spørgsmål, og hvis der ikke tidligere hverken i domstolspraksis eller i Landsskatteretspraksis er taget stilling til det pågældende lovfortolkningsspørgsmål eller der er grundlag for at foretage en fornyet prøvelse af det pågældende lovfortolkningsspørgsmål. Skatteankeforvaltningen kan tillige henvise klager, der skal afgøres af skatteankeforvaltningen efter stk. 1, jf. §§ 6 og 6 b, eller efter stk. 2, til afgørelse i Landsskatteretten, hvis der foreligger ganske særlige omstændigheder."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      49,
+      50
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:16:46.941035"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen. → Stk. 3. (14)Skatteankeforvaltningen henviser klager omfattet af stk. 2 til afgørelse i Landsskatteretten, hvis klagen i overvejende grad angår retlige spørgsmål, og hvis",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "14",
+      "char_offset": 8,
+      "context": "Stk. 3. (14)Skatteankeforvaltnin"
+    }
+  ],
+  "text_for_embedding": "§ 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen. → Stk. 3. (14)Skatteankeforvaltningen henviser klager omfattet af stk. 2 til afgørelse i Landsskatteretten, hvis klagen i overvejende grad angår retlige spørgsmål, og hvis der ikke tidligere hverken i domstolspraksis eller i Landsskatteretspraksis er taget stilling til det pågældende lovfortolkningsspørgsmål eller der er grundlag for at foretage en fornyet prøvelse af det pågældende lovfortolkningsspørgsmål. Skatteankeforvaltningen kan tillige henvise klager, der skal afgøres af skatteankeforvaltningen efter stk. 1, jf. §§ 6 og 6 b, eller efter stk. 2, til afgørelse i Landsskatteretten, hvis der foreligger ganske særlige omstændigheder.: Stk. 3. (14)Skatteankeforvaltningen henviser klager omfattet af stk. 2 til afgørelse i Landsskatteretten, hvis klagen i overvejende grad angår retlige spørgsmål, og hvis der ikke tidligere hverken i domstolspraksis eller i Landsskatteretspraksis er taget stilling til det pågældende lovfortolkningsspørgsmål eller der er grundlag for at foretage en fornyet prøvelse af det pågældende lovfortolkningsspørgsmål. Skatteankeforvaltningen kan tillige henvise klager, der skal afgøres af skatteankeforvaltn...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:16:46.941255",
+    "prompt_hash": "c5cf0011971eaf6b68d42db1c0838726",
+    "version": "1.0"
+  }
+}

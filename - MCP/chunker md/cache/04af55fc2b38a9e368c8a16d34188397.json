@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8e40bc51-920b-475c-a549-b634bb4e5498",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld, jf. § 8, stk. 3, litra a og b.",
+      "Stk. 5. (41)En skattepligtig, der driver erhvervsmæssig virksomhed, kan vælge at fordele alle sine renteindtægter og renteudgifter over den periode, de vedrører. Valget skal træffes i forbindelse med afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det pågældende år. En skattepligtig, der fordeler renteindtægter og renteudgifter over den periode, de vedrører, skal følge samme princip i de efterfølgende år.(42) En skattepligtig, der ophører med at drive erhvervsmæssig virksomhed, kan med virkning for ophørsåret eller senere år vælge at overgå til at medtage forfaldne renteindtægter og renteudgifter. Valget skal træffes i forbindelse med afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det første år, der berøres af valget."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      94,
+      95
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:25:38.922619"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den sk",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "41",
+      "char_offset": 8,
+      "context": "Stk. 5. (41)En skattepligtig, de"
+    },
+    {
+      "note_number": "42",
+      "char_offset": 452,
+      "context": "de efterfølgende år.(42) En skattepligtig, d"
+    }
+  ],
+  "text_for_embedding": "§ 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld, jf. § 8, stk. 3, litra a og b. → Stk. 5. (41)En skattepligtig, der driver erhvervsmæssig virksomhed, kan vælge at fordele alle sine renteindtægter og renteudgifter over den periode, de vedrører. Valget skal træffes i forbindelse med afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det pågældende år. En skattepligtig, der fordeler renteindtægter og renteudgifter over den periode, de vedrører, skal følge samme princip i de efterfølgende år.(42) En skattepligtig, der ophører med at drive erhvervsmæssig virksomhed, kan med virkning for ophørsåret eller senere år vælge at overgå til at medtage forfaldne renteindtægter og renteudgifter. Valget skal træffes i forbindelse med afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det første år, der berøres af valget.: Stk. 5. (41)En skattepligtig, der driver erhvervsmæssig virksomhed, kan vælge at fordele alle sine renteindtægter og renteudgifter over den periode, de vedrører. Valget skal træffes i forbindelse med afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det pågældende år. En skattepligtig, der fordeler renteindtægter og renteudgifter over den periode, de vedrører, skal følge samme princip i de efterfølgende år.(42) En skattepligtig, der ophører med at drive ...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:25:38.923195",
+    "prompt_hash": "04af55fc2b38a9e368c8a16d34188397",
+    "version": "1.0"
+  }
+}

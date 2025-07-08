@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "61e488a2-79ee-4e74-9648-ab78367c8199",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om:",
+      "2)\tAnsættelse af indkomstskat."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      61,
+      62
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:18:48.173524"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om: → 2)\tAnsættelse af indkomstskat.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - heade",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om: → 2)\tAnsættelse af indkomstskat.: 2)\tAnsættelse af indkomstskat....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:18:48.173619",
+    "prompt_hash": "0e77cbc28f463158368e5d2460a19a58",
+    "version": "1.0"
+  }
+}

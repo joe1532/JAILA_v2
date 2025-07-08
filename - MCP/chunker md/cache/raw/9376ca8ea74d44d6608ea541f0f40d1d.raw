@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "50dc9b92-79c4-405f-a047-555446a62ed0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 21.\tEn skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den nærmeste tid før den 15. januar har haft bopæl, selv om han ikke er til stede i kommunen. Har han fast bopæl i flere kommuner, kan han selv bestemme i hvilken af dem hans ansættelse skal finde sted, når han inden den 15. januar sender anmeldelse herom til ligningsmyndighederne (i København: Direktoratet for Københavns skattevæsen og i Frederiksberg: Frederiksberg kommunes økonomiske forvaltning) i alle de kommuner, i hvilke han har fast bopæl. Har han ikke gjort sådan anmeldelse, ansættes han på det sted, hvor han den nævnte dag eller senest forud for denne havde personlig ophold. Skattepligtige, der uden at have fast bopæl gør tjeneste om bord på her i landet hjemmehørende skibe (§ 2, nr. 1), ansættes til skat i den kommune, der er skibets hjemsted. Dødsboer ansættes til skat i den kommune, hvor behandlingen foregår. For aktieselskaber m m (§ 2, nr. 5) finder ansættelse sted i den kommune, hvor bestyrelsen eller hovedkontoret findes. Når indkomster, af hvilke der i henhold til de kommunale beskatningsregler skal svares erhvervsskat, tilflyder skattepligtige, som ikke har bopæl eller hjemsted her i landet, ansættes såvel indkomsten som værdien på det sted, hvor indkomsten haves. Strækker en fast ejendom sig ind i flere kommuner, sker ansættelsen i den af dem, hvor avlsbygningerne findes, eller hvis der kun er tale om et skovbrug, da i den kommune, hvor den største del af skoven findes. Har den pågældende bopæl eller hjemsted her i landet, gives der samtidig med mandtalslistens udfærdigelse bopælskommunens ligningsmyndighed underretning om, at ansættelsen vil finde sted, og denne sker da af de nævnte indkomster og værdier efter samme regel som foran."
+    ],
+    "section_info": {
+      "paragraf": "21"
+    },
+    "line_range": [
+      79,
+      81
+    ],
+    "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+    "processed_at": "2025-07-08T22:18:45.509108"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 21.\tEn skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den nærmeste tid før den 15. januar har haft bopæl, selv om han ikke er til stede i kommunen. Har han fast bopæl i flere kommuner, kan han selv bestemme i hvilken af dem hans ansættelse skal finde sted, når han inden den 15. januar sender anmeldelse hero",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 21.\tEn skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den nærmeste tid før den 15. januar har haft bopæl, selv om han ikke er til stede i kommunen. Har han fast bopæl i flere kommuner, kan han selv bestemme i hvilken af dem hans ansættelse skal finde sted, når han inden den 15. januar sender anmeldelse herom til ligningsmyndighederne (i København: Direktoratet for Københavns skattevæsen og i Frederiksberg: Frederiksberg kommunes økonomiske forvaltning) i alle de kommuner, i hvilke han har fast bopæl. Har han ikke gjort sådan anmeldelse, ansættes han på det sted, hvor han den nævnte dag eller senest forud for denne havde personlig ophold. Skattepligtige, der uden at have fast bopæl gør tjeneste om bord på her i landet hjemmehørende skibe (§ 2, nr. 1), ansættes til skat i den kommune, der er skibets hjemsted. Dødsboer ansættes til skat i den kommune, hvor behandlingen foregår. For aktieselskaber m m (§ 2, nr. 5) finder ansættelse sted i den kommune, hvor bestyrelsen eller hovedkontoret findes. Når indkomster, af hvilke der i henhold til de kommunale beskatningsregler skal svares erhvervsskat, tilflyder skattepligtige, som ikke har bopæl eller hjemsted her i landet, ansættes såvel indkomsten som værdien på det sted, hvor indkomsten haves. Strækker en fast ejendom sig ind i flere kommuner, sker ansættelsen i den af dem, hvor avlsbygningerne findes, eller hvis der kun er tale om et skovbrug, da i den kommune, hvor den største del af skoven findes. Har den pågældende bopæl eller hjemsted her i landet, gives der samtidig med mandtalslistens udfærdigelse bopælskommunens ligningsmyndighed underretning om, at ansættelsen vil finde sted, og denne sker da af de nævnte indkomster og værdier efter samme regel som foran.: § 21.\tEn skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den nærmeste tid før den 15. januar har haft bopæl, selv om han ikke er til stede i kommunen. Har han fast bopæl i flere kommuner, kan han selv bestemme i hvilken af dem hans ansættelse skal finde sted, når han inden den 15. januar sender anmeldelse herom til ligningsmyndighederne (i København: Direktoratet for Københavns skattevæsen og i Frederiksberg: Frederiksberg kommunes økonomiske forvaltning) i alle de kommune...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:18:45.509306",
+    "prompt_hash": "9376ca8ea74d44d6608ea541f0f40d1d",
+    "version": "1.0"
+  }
+}

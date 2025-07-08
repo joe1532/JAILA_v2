@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ae56fbf2-647a-4d95-8250-baee806e8254",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen.",
+      "Stk. 5. (15)Skatteministeren fastsætter nærmere regler for behandlingen af klager i skatteankeforvaltningen."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      53,
+      56
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:17:45.549815"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen. → Stk. 5. (15)Skatteministeren fastsætter nærmere regler for behandlingen af klager i skatteankeforvaltningen.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "15",
+      "char_offset": 8,
+      "context": "Stk. 5. (15)Skatteministeren fas"
+    }
+  ],
+  "text_for_embedding": "§ 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen. → Stk. 5. (15)Skatteministeren fastsætter nærmere regler for behandlingen af klager i skatteankeforvaltningen.: Stk. 5. (15)Skatteministeren fastsætter nærmere regler for behandlingen af klager i skatteankeforvaltningen.\nKapitel 3\nSkatte-, vurderings- og motorankenævn...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:17:45.549895",
+    "prompt_hash": "0d58e4b7b311f109d25b759556bd84f2",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2c1b80c0-67ee-4367-a1f5-b8405a28c81d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld, jf. § 8, stk. 3, litra a og b.",
+      "Stk. 7. Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fradrages den del af renteudgifterne mv. efter stk. 1, som vedrører den periode, hvor den pågældende er skattepligtig, ved opgørelsen af den skattepligtige indkomst. Fradraget fordeles over den periode, renteudgifterne mv. vedrører. Fordelingen omfatter kun renter for den periode, hvori skattepligten indtræder eller ophører.(44)"
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      98,
+      99
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:25:51.241239"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den sk",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "44",
+      "char_offset": 430,
+      "context": "ræder eller ophører.(44)"
+    }
+  ],
+  "text_for_embedding": "§ 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld, jf. § 8, stk. 3, litra a og b. → Stk. 7. Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fradrages den del af renteudgifterne mv. efter stk. 1, som vedrører den periode, hvor den pågældende er skattepligtig, ved opgørelsen af den skattepligtige indkomst. Fradraget fordeles over den periode, renteudgifterne mv. vedrører. Fordelingen omfatter kun renter for den periode, hvori skattepligten indtræder eller ophører.(44): Stk. 7. Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fradrages den del af renteudgifterne mv. efter stk. 1, som vedrører den periode, hvor den pågældende er skattepligtig, ved opgørelsen af den skattepligtige indkomst. Fradraget fordeles over den periode, renteudgifterne mv. vedrører. Fordelingen omfatter kun renter for den periode, hvori skattepligten indtræder eller ophører.(44)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:25:51.241867",
+    "prompt_hash": "1fa0083b4100556cbe6926069201d1f5",
+    "version": "1.0"
+  }
+}

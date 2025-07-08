@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d0da8a2c-4a7e-48fb-873b-97171b2758b0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 4.\tSom skattepligtig indkomst(1) betragtes med de i det følgende fastsatte undtagelser og begrænsninger(2) den skattepligtiges(3) samlede årsindtægter,(4) hvad enten de hidrører her fra landet(5) eller ikke, bestående i penge eller formuegoder af pengeværdi,(6) således f eks:"
+    ],
+    "section_info": {
+      "paragraf": "4"
+    },
+    "line_range": [
+      17,
+      27
+    ],
+    "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+    "processed_at": "2025-07-08T22:11:46.727236"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 4.\tSom skattepligtig indkomst(1) betragtes med de i det følgende fastsatte undtagelser og begrænsninger(2) den skattepligtiges(3) samlede årsindtægter,(4) hvad enten de hidrører her fra landet(5) eller ikke, bestående i penge eller formuegoder af pengeværdi,(6) således f eks:\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV T",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "1",
+      "char_offset": 31,
+      "context": "attepligtig indkomst(1) betragtes med de i "
+    },
+    {
+      "note_number": "2",
+      "char_offset": 105,
+      "context": "ser og begrænsninger(2) den skattepligtiges"
+    },
+    {
+      "note_number": "3",
+      "char_offset": 128,
+      "context": " den skattepligtiges(3) samlede årsindtægte"
+    },
+    {
+      "note_number": "4",
+      "char_offset": 153,
+      "context": "amlede årsindtægter,(4) hvad enten de hidrø"
+    },
+    {
+      "note_number": "5",
+      "char_offset": 194,
+      "context": "rører her fra landet(5) eller ikke, beståen"
+    },
+    {
+      "note_number": "6",
+      "char_offset": 260,
+      "context": "goder af pengeværdi,(6) således f eks:\na)\t("
+    },
+    {
+      "note_number": "7",
+      "char_offset": 282,
+      "context": ") således f eks:\na)\t(7) af agerbrug, skovbr"
+    },
+    {
+      "note_number": "8",
+      "char_offset": 1121,
+      "context": "sættes skønsmæssigt;(8)\nc)\taf et embede(9) "
+    },
+    {
+      "note_number": "9",
+      "char_offset": 1140,
+      "context": ";(8)\nc)\taf et embede(9) eller en bestilling"
+    },
+    {
+      "note_number": "10",
+      "char_offset": 1223,
+      "context": "lig, naturalydelser,(10) emolumenter, kontor"
+    },
+    {
+      "note_number": "11",
+      "char_offset": 1376,
+      "context": "stemmelsen i § 5 b),(11) understøttelser, kl"
+    },
+    {
+      "note_number": "12",
+      "char_offset": 1480,
+      "context": ";\nd)\taf tiender;\ne)\t(12) af rente eller udby"
+    },
+    {
+      "note_number": "13",
+      "char_offset": 1507,
+      "context": " rente eller udbytte(13) af alle slags oblig"
+    },
+    {
+      "note_number": "14",
+      "char_offset": 2513,
+      "context": "et spil og væddemål.(14)"
+    }
+  ],
+  "text_for_embedding": "§ 4.\tSom skattepligtig indkomst(1) betragtes med de i det følgende fastsatte undtagelser og begrænsninger(2) den skattepligtiges(3) samlede årsindtægter,(4) hvad enten de hidrører her fra landet(5) eller ikke, bestående i penge eller formuegoder af pengeværdi,(6) således f eks:: § 4.\tSom skattepligtig indkomst(1) betragtes med de i det følgende fastsatte undtagelser og begrænsninger(2) den skattepligtiges(3) samlede årsindtægter,(4) hvad enten de hidrører her fra landet(5) eller ikke, bestående i penge eller formuegoder af pengeværdi,(6) således f eks:\na)\t(7) af agerbrug, skovbrug, industri, handel, håndværk, fabrikdrift, søfart, fiskeri, eller hvilken som helst anden næring eller virksomhed, så og alt, hvad der er oppebåret for eller at anse som vederlag for videnskabe...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:11:46.728523",
+    "prompt_hash": "f062fdd010fb8ff8764c272f48b85afc",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "abd42361-390e-4e80-b228-8c3093531adb",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhvervede ejendom med fortjenesten. Reglerne i 1. pkt. gælder alene for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i ejerens eller den samlevede ægtefælles erhvervsvirksomhed, og det er kun den del af anskaffelsessummen, der vedrører den del af den erhvervede ejendom, som skal anvendes erhvervsmæssigt i ejerens eller den samlevende ægtefælles erhvervsvirksomhed, der kan nedsættes med fortjenesten. Stk. 3, 2. pkt., gælder tilsvarende. Udlejning af fast ejendom anses i denne forbindelse ikke for erhvervsvirksomhed. Den erhvervede ejendom anses ikke for udlejet, selv om den er udlejet på tidspunktet for erhvervelsen, hvis udlejningen er ophørt inden udløbet af fristerne i stk. 2, nr. 2.(50) Endvidere anses den del af den afståede ejendom henholdsvis den erhvervede ejendom, som udgør boligdelen, ikke i denne forbindelse for anvendt erhvervsmæssigt. Nedsættelsen efter 1. pkt. skal ske med hele den del af fortjenesten opgjort uden fradrag efter § 6, stk. 2, der vedrører den erhvervsmæssigt anvendte del af den afståede ejendom, dog højst med et beløb svarende til den del af den kontante anskaffelsessum for den erhvervede ejendom, der vedrører den del, der skal anvendes erhvervsmæssigt. Overstiger den opgjorte fortjeneste den kontante anskaffelsessum, beskattes den overskydende fortjeneste efter lovens almindelige regler.(51)",
+      "Stk. 2. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget af, at",
+      "2)\tden skattepligtige senest for det indkomstår, hvori erhvervelsen finder sted, begærer reglen i stk. 1 anvendt ved rettidig afgivelse af oplysninger efter skattekontrollovens § 2 eller, såfremt erhvervelsen af fast ejendom finder sted i det seneste indkomstår forud for afståelsesåret, begærer reglen i stk. 1 anvendt senest ved rettidig afgivelse af oplysninger efter skattekontrollovens § 2 for afståelsesåret. Hvis skattemyndighederne ændrer ansættelse vedrørende afståelse af fast ejendom, kan den skattepligtige begære reglen i stk. 1 anvendt, dog senest 3 måneder efter, at meddelelsen om ansættelsesændringen er modtaget.(52)"
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      120,
+      121
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:30:46.464121"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhv",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "52",
+      "char_offset": 630,
+      "context": "dringen er modtaget.(52)"
+    }
+  ],
+  "text_for_embedding": "§ 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhvervede ejendom med fortjenesten. Reglerne i 1. pkt. gælder alene for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i ejerens eller den samlevede ægtefælles erhvervsvirksomhed, og det er kun den del af anskaffelsessummen, der vedrører den del af den erhvervede ejendom, som skal anvendes erhvervsmæssigt i ejerens eller den samlevende ægtefælles erhvervsvirksomhed, der kan nedsættes med fortjenesten. Stk. 3, 2. pkt., gælder tilsvarende. Udlejning af fast ejendom anses i denne forbindelse ikke for erhvervsvirksomhed. Den erhvervede ejendom anses ikke for udlejet, selv om den er udlejet på tidspunktet for erhvervelsen, hvis udlejningen er ophørt inden udløbet af fristerne i stk. 2, nr. 2.(50) Endvidere anses den del af den afståede ejendom henholdsvis den erhvervede ejendom, som udgør boligdelen, ikke i denne forbindelse for anvendt erhvervsmæssigt. Nedsættelsen efter 1. pkt. skal ske med hele den del af fortjenesten opgjort uden fradrag efter § 6, stk. 2, der vedrører den erhvervsmæssigt anvendte del af den afståede ejendom, dog højst med et beløb svarende til den del af den kontante anskaffelsessum for den erhvervede ejendom, der vedrører den del, der skal anvendes erhvervsmæssigt. Overstiger den opgjorte fortjeneste den kontante anskaffelsessum, beskattes den overskydende fortjeneste efter lovens almindelige regler.(51) → Stk. 2. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget af, at → 2)\tden skattepligtige senest for det indkomstår, hvori erhvervelsen finder sted, begærer reglen i stk. 1 anvendt ved rettidig afgivelse af oplysninger efter skattekontrollovens § 2 eller, såfremt erhvervelsen af fast ejendom finder sted i det seneste indkomstår forud for afståelsesåret, begærer reglen i stk. 1 anvendt senest ved rettidig afgivelse af oplysninger efter skattekontrollovens § 2 for afståelsesåret. Hvis skattemyndighederne ændrer ansættelse vedrørende afståelse af fast ejendom, kan den skattepligtige begære reglen i stk. 1 anvendt, dog senest 3 måneder efter, at meddelelsen om ansættelsesændringen er modtaget.(52): 2)\tden skattepligtige senest for det indkomstår, hvori erhvervelsen finder sted, begærer reglen i stk. 1 anvendt ved rettidig afgivelse af oplysninger efter skattekontrollovens § 2 eller, såfremt erhvervelsen af fast ejendom finder sted i det seneste indkomstår forud for afståelsesåret, begærer reglen i stk. 1 anvendt senest ved rettidig afgivelse af oplysninger efter skattekontrollovens § 2 for afståelsesåret. Hvis skattemyndighederne ændrer ansættelse vedrørende afståelse af fast ejendom, kan ...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:30:46.465332",
+    "prompt_hash": "a72d61a04e537a7b5824335c46c3d06e",
+    "version": "1.0"
+  }
+}

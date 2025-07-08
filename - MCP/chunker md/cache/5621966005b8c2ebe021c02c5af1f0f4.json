@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3096b035-ce47-41c6-b7b4-cdcb7502a8bb",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§\t6 B. (Ophævet).(59)"
+    ],
+    "section_info": {
+      "paragraf": "6"
+    },
+    "line_range": [
+      131,
+      134
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:32:45.903261"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t6 B. (Ophævet).(59)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§\\t6 B. (Ophævet).(59)']\n   - section_info: {'paragraf': '6'}\n   - law_title: Kildeskatteloven\n ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "59",
+      "char_offset": 17,
+      "context": "§\t6 B. (Ophævet).(59)\n§\t6 C. Såfremt den "
+    },
+    {
+      "note_number": "60",
+      "char_offset": 393,
+      "context": "svarende anvendelse.(60)\n§\t6 D. (61) Afstår "
+    },
+    {
+      "note_number": "61",
+      "char_offset": 405,
+      "context": "endelse.(60)\n§\t6 D. (61) Afstår den skattepl"
+    },
+    {
+      "note_number": "62",
+      "char_offset": 644,
+      "context": "dom (sælgerpantebrev(62)), kan den skattepli"
+    },
+    {
+      "note_number": "63",
+      "char_offset": 948,
+      "context": "erne i overdragelsen(63)."
+    }
+  ],
+  "text_for_embedding": "§\t6 B. (Ophævet).(59): §\t6 B. (Ophævet).(59)\n§\t6 C. Såfremt den skattepligtige ombygger, tilbygger eller nybygger på en ejendom, der er omfattet af § 6 A, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst vælge at nedsætte anskaffelsessummen for ombygningen, tilbygningen eller nybygningen med fortjenesten. § 6 A finder tilsvarende anvendelse.(60)\n§\t6 D. (61) Afstår den skattepligtige en ejendom, der er omfattet af lovens regler, bortset fra ejendo...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:32:45.903397",
+    "prompt_hash": "5621966005b8c2ebe021c02c5af1f0f4",
+    "version": "1.0"
+  }
+}

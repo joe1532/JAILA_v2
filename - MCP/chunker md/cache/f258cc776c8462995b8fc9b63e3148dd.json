@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ec984d2d-4926-4d7a-80a1-9402d07fb91e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld, jf. § 8, stk. 3, litra a og b.",
+      "Stk. 4. Følgende selskaber m.v. fordeler renteudgifter og renteindtægter på den i stk. 5 nævnte måde:",
+      "6)\tfonde omfattet af lov om erhvervsdrivende fonde,"
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      87,
+      88
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:23:52.612212"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den sk",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld, jf. § 8, stk. 3, litra a og b. → Stk. 4. Følgende selskaber m.v. fordeler renteudgifter og renteindtægter på den i stk. 5 nævnte måde: → 6)\tfonde omfattet af lov om erhvervsdrivende fonde,: 6)\tfonde omfattet af lov om erhvervsdrivende fonde,...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:23:52.612595",
+    "prompt_hash": "f258cc776c8462995b8fc9b63e3148dd",
+    "version": "1.0"
+  }
+}

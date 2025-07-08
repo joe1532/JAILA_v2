@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "fb6911df-039f-4cce-8901-ab1d4478581a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t6 B. (Ophævet).(59)",
+      "Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjeneste medregnes ved opgørelsen af den skattepligtige indkomst i følgende tilfælde:",
+      "3)\tVed sælgerens død, jf. dog stk. 4(65)."
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      143,
+      144
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:34:45.591933"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t6 B. (Ophævet).(59) → Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjeneste medregnes ved opgørelsen af den skattepligtige indkomst i følgende tilfælde: → 3)\tVed sælgerens død, jf. dog stk. 4(65).\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "65",
+      "char_offset": 36,
+      "context": " død, jf. dog stk. 4(65)."
+    }
+  ],
+  "text_for_embedding": "§\t6 B. (Ophævet).(59) → Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjeneste medregnes ved opgørelsen af den skattepligtige indkomst i følgende tilfælde: → 3)\tVed sælgerens død, jf. dog stk. 4(65).: 3)\tVed sælgerens død, jf. dog stk. 4(65)....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:34:45.592390",
+    "prompt_hash": "e460448265aba161aa7dff930f4b89f0",
+    "version": "1.0"
+  }
+}

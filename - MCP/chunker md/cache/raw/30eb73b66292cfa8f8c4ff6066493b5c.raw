@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d07358db-dd64-4a04-8bd5-9fa6979d71c4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, og som ikke er reelt under hensyntagen til alle relevante faktiske forhold og omstændigheder(29). Et arrangement kan omfatte flere trin eller dele."
+    ],
+    "section_info": {
+      "paragraf": "3"
+    },
+    "line_range": [
+      45,
+      46
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:16:38.704778"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, o",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "24",
+      "char_offset": 5,
+      "context": "§ 3.\t(24)Skattepligtige selsk"
+    },
+    {
+      "note_number": "25",
+      "char_offset": 52,
+      "context": "r og foreninger m.v.(25) skal ved indkomstop"
+    },
+    {
+      "note_number": "26",
+      "char_offset": 133,
+      "context": " fra arrangemen- ter(26) eller serier af arr"
+    },
+    {
+      "note_number": "27",
+      "char_offset": 244,
+      "context": "et af hovedformålene(27) har at opnå en skat"
+    },
+    {
+      "note_number": "28",
+      "char_offset": 276,
+      "context": "opnå en skattefordel(28), som virker mod for"
+    },
+    {
+      "note_number": "29",
+      "char_offset": 429,
+      "context": "ld og omstændigheder(29). Et arrangement kan"
+    }
+  ],
+  "text_for_embedding": "§ 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, og som ikke er reelt under hensyntagen til alle relevante faktiske forhold og omstændigheder(29). Et arrangement kan omfatte flere trin eller dele.: § 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, og som ikke er reelt under hensyntagen til alle relevante faktiske forhold og omstændigheder(29). Et arrangement kan omfatte flere trin eller dele....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:16:38.707178",
+    "prompt_hash": "30eb73b66292cfa8f8c4ff6066493b5c",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,16 @@
+input_dir: "input_empty_headers"
+output_dir: "output_headers"
+cache_dir: "cache_headers"
+raw_cache_dir: "cache_headers/raw"
+schema_dir: "schemas"
+model_name: "gemini-1.5-pro-latest"
+max_retries: 3
+retry_delay: 1.0
+rate_limit_requests_per_minute: 30
+rate_limit_tokens_per_minute: 50000
+chunk_size_min: 100
+chunk_size_max: 2000
+log_level: "INFO"
+enable_async: true
+max_workers: 4
+no_ai_mode: false 

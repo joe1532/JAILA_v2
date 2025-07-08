@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "056cb27c-4869-4517-8abf-25f578ac17db",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43)",
+      "Stk. 2. Ved afståelse af ejendomme, der på afståelsestidspunktet benyttes landbrug, skovbrug eller blandet benyttede ejendomme, jf. ejendomsvurderingslovens § 3, stk. 1, nr. 2 og 3, og § 35, stk. 1, medregnes den opgjorte fortjeneste efter fradrag efter stk. 4, dog"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      103,
+      105
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:27:41.129696"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43) → Stk. 2. Ved afståelse af ejendomme, der på afståelsestidspunktet benyttes landbrug, skovbrug eller blandet benyttede ejendomme, jf. ejendomsvurderingslovens § 3, stk. 1, nr. 2 og",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "44",
+      "char_offset": 314,
+      "context": "tiger et bundfradrag(44) med et grundbeløb p"
+    }
+  ],
+  "text_for_embedding": "§ 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43) → Stk. 2. Ved afståelse af ejendomme, der på afståelsestidspunktet benyttes landbrug, skovbrug eller blandet benyttede ejendomme, jf. ejendomsvurderingslovens § 3, stk. 1, nr. 2 og 3, og § 35, stk. 1, medregnes den opgjorte fortjeneste efter fradrag efter stk. 4, dog: Stk. 2. Ved afståelse af ejendomme, der på afståelsestidspunktet benyttes landbrug, skovbrug eller blandet benyttede ejendomme, jf. ejendomsvurderingslovens § 3, stk. 1, nr. 2 og 3, og § 35, stk. 1, medregnes den opgjorte fortjeneste efter fradrag efter stk. 4, dog\nkun i det omfang denne overstiger et bundfradrag(44) med et grundbeløb på 268.600 kr. (2010-niveau). Anvendelse af reglerne i 1. pkt. er betinget af, at ejendommen på afståelsestidspunktet har været ejet i mindst 5 år, og at afståelse...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:27:41.129861",
+    "prompt_hash": "93380d80d0a92e74b76aba45ea6c14eb",
+    "version": "1.0"
+  }
+}

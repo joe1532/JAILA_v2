@@ -1,0 +1,3396 @@
+{
+  "metadata": {
+    "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+    "processed_at": "2025-07-08T22:36:51.807221",
+    "total_chunks": 67,
+    "processing_config": {
+      "model": "gemini-pro",
+      "chunk_size_range": [
+        100,
+        2000
+      ]
+    }
+  },
+  "chunks": [
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "f5b4c307-6900-49bf-baf6-3b77d72c36d4",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 1.\tIndkomstskat til staten udredes årlig efter de i nærværende lov indeholdte regler:"
+        ],
+        "section_info": {
+          "paragraf": "1"
+        },
+        "line_range": [
+          10,
+          12
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:10:42.427911"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 1.\tIndkomstskat til staten udredes årlig efter de i nærværende lov indeholdte regler:\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 1.\\tIndkomstskat til staten udredes årlig ",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 1.\tIndkomstskat til staten udredes årlig efter de i nærværende lov indeholdte regler:: § 1.\tIndkomstskat til staten udredes årlig efter de i nærværende lov indeholdte regler:\nA. Indkomstskatten...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:10:42.427946",
+        "prompt_hash": "0e5ed8bb649030dcc3aa5df9f6cf0553",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "b8b6b6cb-f357-4c8c-8122-c0940c2a41cd",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 2.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "2"
+        },
+        "line_range": [
+          13,
+          14
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:10:46.284350"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 2.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 2.\\t(Ophævet).']\n   - section_info: {'paragraf': '2'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 4",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 2.\t(Ophævet).: § 2.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:10:46.284379",
+        "prompt_hash": "4faa958b239ded5d9a3bb9a33d878409",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "3d214334-9c35-44b9-8e6a-c355314eb4e9",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 3.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "3"
+        },
+        "line_range": [
+          15,
+          16
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:11:40.757962"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 3.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 3.\\t(Ophævet).']\n   - section_info: {'paragraf': '3'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 4",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 3.\t(Ophævet).: § 3.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:11:40.760116",
+        "prompt_hash": "af94b34cf3d779f9e8238efe40d6264b",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "d0da8a2c-4a7e-48fb-873b-97171b2758b0",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 4.\tSom skattepligtig indkomst(1) betragtes med de i det følgende fastsatte undtagelser og begrænsninger(2) den skattepligtiges(3) samlede årsindtægter,(4) hvad enten de hidrører her fra landet(5) eller ikke, bestående i penge eller formuegoder af pengeværdi,(6) således f eks:"
+        ],
+        "section_info": {
+          "paragraf": "4"
+        },
+        "line_range": [
+          17,
+          27
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:11:46.727236"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 4.\tSom skattepligtig indkomst(1) betragtes med de i det følgende fastsatte undtagelser og begrænsninger(2) den skattepligtiges(3) samlede årsindtægter,(4) hvad enten de hidrører her fra landet(5) eller ikke, bestående i penge eller formuegoder af pengeværdi,(6) således f eks:\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV T",
+      "quality_score": 0.1,
+      "note_references": [
+        {
+          "note_number": "1",
+          "char_offset": 31,
+          "context": "attepligtig indkomst(1) betragtes med de i "
+        },
+        {
+          "note_number": "2",
+          "char_offset": 105,
+          "context": "ser og begrænsninger(2) den skattepligtiges"
+        },
+        {
+          "note_number": "3",
+          "char_offset": 128,
+          "context": " den skattepligtiges(3) samlede årsindtægte"
+        },
+        {
+          "note_number": "4",
+          "char_offset": 153,
+          "context": "amlede årsindtægter,(4) hvad enten de hidrø"
+        },
+        {
+          "note_number": "5",
+          "char_offset": 194,
+          "context": "rører her fra landet(5) eller ikke, beståen"
+        },
+        {
+          "note_number": "6",
+          "char_offset": 260,
+          "context": "goder af pengeværdi,(6) således f eks:\na)\t("
+        },
+        {
+          "note_number": "7",
+          "char_offset": 282,
+          "context": ") således f eks:\na)\t(7) af agerbrug, skovbr"
+        },
+        {
+          "note_number": "8",
+          "char_offset": 1121,
+          "context": "sættes skønsmæssigt;(8)\nc)\taf et embede(9) "
+        },
+        {
+          "note_number": "9",
+          "char_offset": 1140,
+          "context": ";(8)\nc)\taf et embede(9) eller en bestilling"
+        },
+        {
+          "note_number": "10",
+          "char_offset": 1223,
+          "context": "lig, naturalydelser,(10) emolumenter, kontor"
+        },
+        {
+          "note_number": "11",
+          "char_offset": 1376,
+          "context": "stemmelsen i § 5 b),(11) understøttelser, kl"
+        },
+        {
+          "note_number": "12",
+          "char_offset": 1480,
+          "context": ";\nd)\taf tiender;\ne)\t(12) af rente eller udby"
+        },
+        {
+          "note_number": "13",
+          "char_offset": 1507,
+          "context": " rente eller udbytte(13) af alle slags oblig"
+        },
+        {
+          "note_number": "14",
+          "char_offset": 2513,
+          "context": "et spil og væddemål.(14)"
+        }
+      ],
+      "text_for_embedding": "§ 4.\tSom skattepligtig indkomst(1) betragtes med de i det følgende fastsatte undtagelser og begrænsninger(2) den skattepligtiges(3) samlede årsindtægter,(4) hvad enten de hidrører her fra landet(5) eller ikke, bestående i penge eller formuegoder af pengeværdi,(6) således f eks:: § 4.\tSom skattepligtig indkomst(1) betragtes med de i det følgende fastsatte undtagelser og begrænsninger(2) den skattepligtiges(3) samlede årsindtægter,(4) hvad enten de hidrører her fra landet(5) eller ikke, bestående i penge eller formuegoder af pengeværdi,(6) således f eks:\na)\t(7) af agerbrug, skovbrug, industri, handel, håndværk, fabrikdrift, søfart, fiskeri, eller hvilken som helst anden næring eller virksomhed, så og alt, hvad der er oppebåret for eller at anse som vederlag for videnskabe...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:11:46.728523",
+        "prompt_hash": "f062fdd010fb8ff8764c272f48b85afc",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "bea19174-d282-46b0-bde4-76dbe70f4538",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 5.\tTil indkomsten henregnes ikke:"
+        ],
+        "section_info": {
+          "paragraf": "5"
+        },
+        "line_range": [
+          28,
+          35
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:12:38.583644"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 5.\tTil indkomsten henregnes ikke:\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 5.\\tTil indkomsten henregnes ikke:']\n   - section_info: {'paragraf': '5'}\n   - law_title: Kild",
+      "quality_score": 0.1,
+      "note_references": [
+        {
+          "note_number": "15",
+          "char_offset": 55,
+          "context": "\na)\tformueforøgelse,(15) der fremkommer ved,"
+        },
+        {
+          "note_number": "16",
+          "char_offset": 270,
+          "context": "om hidrører fra salg(16) af den skattepligti"
+        },
+        {
+          "note_number": "17",
+          "char_offset": 344,
+          "context": "ttet værdipa- pirer)(17) for så vidt disse s"
+        },
+        {
+          "note_number": "18",
+          "char_offset": 641,
+          "context": "n fradrages i denne.(18) Ved salg af fast ej"
+        },
+        {
+          "note_number": "19",
+          "char_offset": 719,
+          "context": "ntlige værdipapirer,(19) der er indkøbt efte"
+        },
+        {
+          "note_number": "20",
+          "char_offset": 1027,
+          "context": "som hidrører fra arv(20) og forskud på falde"
+        },
+        {
+          "note_number": "21",
+          "char_offset": 1089,
+          "context": "dgåelse af ægteskab,(21) udbetaling af livsf"
+        },
+        {
+          "note_number": "22",
+          "char_offset": 1125,
+          "context": "af livsforsikringer,(22) brandforsikringer o"
+        },
+        {
+          "note_number": "23",
+          "char_offset": 1161,
+          "context": "ringer og des- lige;(23)\nc)\tde indtægter, de"
+        }
+      ],
+      "text_for_embedding": "§ 5.\tTil indkomsten henregnes ikke:: § 5.\tTil indkomsten henregnes ikke:\na)\tformueforøgelse,(15) der fremkommer ved, at de formuegenstande, en skattepligtig ejer, stiger i værdi - medens der på den anden side ikke gives fradrag i indkomsten for deres synken i værdi -, eller indtægter, som hidrører fra salg(16) af den skattepligtiges ejendele (herunder indbefattet værdipa- pirer)(17) for så vidt disse salg ikke henhører til vedkommendes næringsvej, for eksempel handelsvirksomhed med faste ejendomme, eller er foretaget i spekulations...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:12:38.584148",
+        "prompt_hash": "ef13fcfb21dfae312977e404fbf534c6",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "e6cd58c6-8eca-425e-9e40-be1214e5b6b6",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 6.\tVed beregningen af den skattepligtige indkomst bliver at fradrage:(24)"
+        ],
+        "section_info": {
+          "paragraf": "6"
+        },
+        "line_range": [
+          36,
+          43
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:12:45.479532"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 6.\tVed beregningen af den skattepligtige indkomst bliver at fradrage:(24)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 6.\\tVed beregningen af den skattepligtige indkomst bli",
+      "quality_score": 0.1,
+      "note_references": [
+        {
+          "note_number": "24",
+          "char_offset": 71,
+          "context": " bliver at fradrage:(24)\na)\tdriftsomkostning"
+        },
+        {
+          "note_number": "25",
+          "char_offset": 98,
+          "context": "\tdriftsomkostninger,(25) dvs. de udgifter, s"
+        },
+        {
+          "note_number": "26",
+          "char_offset": 136,
+          "context": "ter, som i årets løb(26) er anvendt(27) til "
+        },
+        {
+          "note_number": "27",
+          "char_offset": 151,
+          "context": "s løb(26) er anvendt(27) til at erhverve, si"
+        },
+        {
+          "note_number": "28",
+          "char_offset": 208,
+          "context": "eholde indkom- sten,(28) herunder ordinære a"
+        },
+        {
+          "note_number": "29",
+          "char_offset": 245,
+          "context": "inære afskrivninger;(29)\nb)\tfra embedsindtæg"
+        },
+        {
+          "note_number": "30",
+          "char_offset": 395,
+          "context": " påhviler et embede:(30)\nd)\t- - -\ne)\trenter("
+        },
+        {
+          "note_number": "31",
+          "char_offset": 418,
+          "context": ")\nd)\t- - -\ne)\trenter(31) samt hvad der er an"
+        },
+        {
+          "note_number": "32",
+          "char_offset": 564,
+          "context": "regnes som indkomst.(32) Derimod kan ikke fr"
+        },
+        {
+          "note_number": "33",
+          "char_offset": 1102,
+          "context": "eller på anden måde:(33)"
+        }
+      ],
+      "text_for_embedding": "§ 6.\tVed beregningen af den skattepligtige indkomst bliver at fradrage:(24): § 6.\tVed beregningen af den skattepligtige indkomst bliver at fradrage:(24)\na)\tdriftsomkostninger,(25) dvs. de udgifter, som i årets løb(26) er anvendt(27) til at erhverve, sikre og vedligeholde indkom- sten,(28) herunder ordinære afskrivninger;(29)\nb)\tfra embedsindtægter de udgifter til kontorhold mv., som embedets besiddelse har medført;\nc)\tpensioner og andre byrder, der påhviler et embede:(30)\nd)\t- - -\ne)\trenter(31) samt hvad der er anvendt til blot vedligeholdelse eller forsikring af de af d...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:12:45.479766",
+        "prompt_hash": "3ac64bfd24c707e5153f550562478f4c",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "d18cd019-4033-4c75-b844-207a76201a51",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 7.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "7"
+        },
+        "line_range": [
+          44,
+          45
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:12:51.235467"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 7.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 7.\\t(Ophævet).']\n   - section_info: {'paragraf': '7'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 4",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 7.\t(Ophævet).: § 7.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:12:51.235598",
+        "prompt_hash": "e5936e86350bb72997567c6ffbd14ed2",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "ebd820f2-57c7-42f7-be29-fe4c4dd0d8c3",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 8.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "8"
+        },
+        "line_range": [
+          46,
+          47
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:13:42.751014"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 8.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 8.\\t(Ophævet).']\n   - section_info: {'paragraf': '8'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 4",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 8.\t(Ophævet).: § 8.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:13:42.751066",
+        "prompt_hash": "187e6aac29b46121dad0e25a3396c1a2",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "9e0ff921-7e11-45e5-995f-f45ea4d0c0a8",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 9.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "9"
+        },
+        "line_range": [
+          48,
+          50
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:13:47.848267"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 9.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 9.\\t(Ophævet).']\n   - section_info: {'paragraf': '9'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 4",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 9.\t(Ophævet).: § 9.\t(Ophævet).\nB.\tFormueskatten...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:13:47.848577",
+        "prompt_hash": "7a733b2e3348e051fc58660dcaf0d27b",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "41f70d55-1cf8-496e-91a6-bebac6d886a5",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 10.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "10"
+        },
+        "line_range": [
+          51,
+          52
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:14:38.782252"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 10.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 10.\\t(Ophævet).']\n   - section_info: {'paragraf': '10'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 10.\t(Ophævet).: § 10.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:14:38.782312",
+        "prompt_hash": "17e5b77e14acb021be06eadbd6cac544",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "a1de2a2b-eca9-4ce7-8cb0-d0abdd2ab6e2",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 11.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "11"
+        },
+        "line_range": [
+          53,
+          54
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:14:45.451744"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 11.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 11.\\t(Ophævet).']\n   - section_info: {'paragraf': '11'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 11.\t(Ophævet).: § 11.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:14:45.452478",
+        "prompt_hash": "722012a9e9c4d4fe82a96b6fc7fc59cf",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "162ac65c-2fa5-4c00-90f1-498766ebaa2c",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 12.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "12"
+        },
+        "line_range": [
+          55,
+          56
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:14:50.697144"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 12.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 12.\\t(Ophævet).']\n   - section_info: {'paragraf': '12'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 12.\t(Ophævet).: § 12.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:14:50.697497",
+        "prompt_hash": "ee347fcebf1038570738bee3a3b24ad6",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "bfed50a3-8fcd-4359-aa0d-b3ae10002154",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 13.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "13"
+        },
+        "line_range": [
+          57,
+          58
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:15:41.009016"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 13.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 13.\\t(Ophævet).']\n   - section_info: {'paragraf': '13'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 13.\t(Ophævet).: § 13.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:15:41.009539",
+        "prompt_hash": "139a719edf6dccfa9ff8c71e1b5c7ca0",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "63e8cf91-91dc-41bb-a7fd-97f32b247e89",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 14.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "14"
+        },
+        "line_range": [
+          59,
+          60
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:15:46.949148"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 14.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 14.\\t(Ophævet).']\n   - section_info: {'paragraf': '14'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 14.\t(Ophævet).: § 14.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:15:46.949307",
+        "prompt_hash": "27191c435792489b48721fd0d71376be",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "6f32332b-3878-4914-8f5b-1fb2b8d8e470",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 15.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "15"
+        },
+        "line_range": [
+          61,
+          62
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:16:38.716566"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 15.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 15.\\t(Ophævet).']\n   - section_info: {'paragraf': '15'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 15.\t(Ophævet).: § 15.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:16:38.716681",
+        "prompt_hash": "a37daae60984f7e83e9217276e3dc3a4",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "bae313e3-ccd9-4842-90a9-9effceb944a5",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 16.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "16"
+        },
+        "line_range": [
+          63,
+          66
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:16:45.496865"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 16.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 16.\\t(Ophævet).']\n   - section_info: {'paragraf': '16'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 16.\t(Ophævet).: § 16.\t(Ophævet).\nC.\tSkatteligningen\nI. D\te skattelignende myndigheder...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:16:45.496918",
+        "prompt_hash": "8c4611d11b7907f0cb74cbeaec477980",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "d619ec67-9c73-46ef-813f-16505c7c3da2",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 17.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "17"
+        },
+        "line_range": [
+          67,
+          68
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:16:50.811484"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 17.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 17.\\t(Ophævet).']\n   - section_info: {'paragraf': '17'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 17.\t(Ophævet).: § 17.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:16:50.811560",
+        "prompt_hash": "6109c79c9941e984de53e90a06c0832d",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "4a6dc763-9c4b-4b46-b603-ae8f341a6161",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 18.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "18"
+        },
+        "line_range": [
+          69,
+          70
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:17:41.005909"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 18.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 18.\\t(Ophævet).']\n   - section_info: {'paragraf': '18'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 18.\t(Ophævet).: § 18.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:17:41.006093",
+        "prompt_hash": "1586c26e3f3e531f6a502d86ad0aa1aa",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "c05e8db5-d5b6-42b5-bf5d-622b18860ecc",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 19.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "19"
+        },
+        "line_range": [
+          71,
+          73
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:17:47.124026"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 19.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 19.\\t(Ophævet).']\n   - section_info: {'paragraf': '19'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 19.\t(Ophævet).: § 19.\t(Ophævet).\nII.\tMandtalsliste. Stedet for skatteansættelsen, selvangivelse...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:17:47.124382",
+        "prompt_hash": "45a55d47cc7fc13c8be9fe4bc6d65f47",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "9ae89307-a099-4abc-9791-90092f7a024a",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 20.\tInden den 15. januar forfattes der efter et af ministeren for skatter og afgifter foreskrevet og udsendt skema en mandtalsliste over alle de personer, dødsboer, selskaber og foreninger, der skal sættes i skat i kommunen, jf. § 21. Den affattes i købstæderne og i Marstal af ligningskommissionen og ligningsmændene, hvor sådanne er valgt, og i de øvrige kommuner af disses bestyrelser, som med hensyn til indkomst- og formueskatten fungerer som ligningsmyndighed, ligeledes i forening med ligningsmændene, hvor sådanne er valgt. Hvor et landdistrikt, som ikke har eget sogneråd, er forenet med købstad, tiltrædes dennes ligningskommission af et blandt distriktets beboere af amtsrådet valgt medlem. Såfremt et landdistrikts størrelse og folketal giver anledning dertil samtidig med, at distriktsrådet efter dets sammensætning skønnes at afgive samme garanti som et sogneråd, skal amtsrådet imidlertid kunne bemyndige distriktsrådet til iøvrigt efter de i nærværende lov give regler at foretage ansættelsen og de dermed i forbindelse stående arbejder i landdistriktet. Det skal have sin forblivende ved de af amtsrådene alt tidligere givne bemyndigelser af den omhandlede art."
+        ],
+        "section_info": {
+          "paragraf": "20"
+        },
+        "line_range": [
+          74,
+          78
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:18:38.754369"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 20.\tInden den 15. januar forfattes der efter et af ministeren for skatter og afgifter foreskrevet og udsendt skema en mandtalsliste over alle de personer, dødsboer, selskaber og foreninger, der skal sættes i skat i kommunen, jf. § 21. Den affattes i købstæderne og i Marstal af ligningskommissionen og ligningsmændene, hvor sådanne ",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 20.\tInden den 15. januar forfattes der efter et af ministeren for skatter og afgifter foreskrevet og udsendt skema en mandtalsliste over alle de personer, dødsboer, selskaber og foreninger, der skal sættes i skat i kommunen, jf. § 21. Den affattes i købstæderne og i Marstal af ligningskommissionen og ligningsmændene, hvor sådanne er valgt, og i de øvrige kommuner af disses bestyrelser, som med hensyn til indkomst- og formueskatten fungerer som ligningsmyndighed, ligeledes i forening med ligningsmændene, hvor sådanne er valgt. Hvor et landdistrikt, som ikke har eget sogneråd, er forenet med købstad, tiltrædes dennes ligningskommission af et blandt distriktets beboere af amtsrådet valgt medlem. Såfremt et landdistrikts størrelse og folketal giver anledning dertil samtidig med, at distriktsrådet efter dets sammensætning skønnes at afgive samme garanti som et sogneråd, skal amtsrådet imidlertid kunne bemyndige distriktsrådet til iøvrigt efter de i nærværende lov give regler at foretage ansættelsen og de dermed i forbindelse stående arbejder i landdistriktet. Det skal have sin forblivende ved de af amtsrådene alt tidligere givne bemyndigelser af den omhandlede art.: § 20.\tInden den 15. januar forfattes der efter et af ministeren for skatter og afgifter foreskrevet og udsendt skema en mandtalsliste over alle de personer, dødsboer, selskaber og foreninger, der skal sættes i skat i kommunen, jf. § 21. Den affattes i købstæderne og i Marstal af ligningskommissionen og ligningsmændene, hvor sådanne er valgt, og i de øvrige kommuner af disses bestyrelser, som med hensyn til indkomst- og formueskatten fungerer som ligningsmyndighed, ligeledes i forening med lignin...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:18:38.754528",
+        "prompt_hash": "7042fefca6673245c77471609a0f4785",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9571428571428571,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8571428571428571,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "50dc9b92-79c4-405f-a047-555446a62ed0",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 21.\tEn skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den nærmeste tid før den 15. januar har haft bopæl, selv om han ikke er til stede i kommunen. Har han fast bopæl i flere kommuner, kan han selv bestemme i hvilken af dem hans ansættelse skal finde sted, når han inden den 15. januar sender anmeldelse herom til ligningsmyndighederne (i København: Direktoratet for Københavns skattevæsen og i Frederiksberg: Frederiksberg kommunes økonomiske forvaltning) i alle de kommuner, i hvilke han har fast bopæl. Har han ikke gjort sådan anmeldelse, ansættes han på det sted, hvor han den nævnte dag eller senest forud for denne havde personlig ophold. Skattepligtige, der uden at have fast bopæl gør tjeneste om bord på her i landet hjemmehørende skibe (§ 2, nr. 1), ansættes til skat i den kommune, der er skibets hjemsted. Dødsboer ansættes til skat i den kommune, hvor behandlingen foregår. For aktieselskaber m m (§ 2, nr. 5) finder ansættelse sted i den kommune, hvor bestyrelsen eller hovedkontoret findes. Når indkomster, af hvilke der i henhold til de kommunale beskatningsregler skal svares erhvervsskat, tilflyder skattepligtige, som ikke har bopæl eller hjemsted her i landet, ansættes såvel indkomsten som værdien på det sted, hvor indkomsten haves. Strækker en fast ejendom sig ind i flere kommuner, sker ansættelsen i den af dem, hvor avlsbygningerne findes, eller hvis der kun er tale om et skovbrug, da i den kommune, hvor den største del af skoven findes. Har den pågældende bopæl eller hjemsted her i landet, gives der samtidig med mandtalslistens udfærdigelse bopælskommunens ligningsmyndighed underretning om, at ansættelsen vil finde sted, og denne sker da af de nævnte indkomster og værdier efter samme regel som foran."
+        ],
+        "section_info": {
+          "paragraf": "21"
+        },
+        "line_range": [
+          79,
+          81
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:18:45.509108"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 21.\tEn skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den nærmeste tid før den 15. januar har haft bopæl, selv om han ikke er til stede i kommunen. Har han fast bopæl i flere kommuner, kan han selv bestemme i hvilken af dem hans ansættelse skal finde sted, når han inden den 15. januar sender anmeldelse hero",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 21.\tEn skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den nærmeste tid før den 15. januar har haft bopæl, selv om han ikke er til stede i kommunen. Har han fast bopæl i flere kommuner, kan han selv bestemme i hvilken af dem hans ansættelse skal finde sted, når han inden den 15. januar sender anmeldelse herom til ligningsmyndighederne (i København: Direktoratet for Københavns skattevæsen og i Frederiksberg: Frederiksberg kommunes økonomiske forvaltning) i alle de kommuner, i hvilke han har fast bopæl. Har han ikke gjort sådan anmeldelse, ansættes han på det sted, hvor han den nævnte dag eller senest forud for denne havde personlig ophold. Skattepligtige, der uden at have fast bopæl gør tjeneste om bord på her i landet hjemmehørende skibe (§ 2, nr. 1), ansættes til skat i den kommune, der er skibets hjemsted. Dødsboer ansættes til skat i den kommune, hvor behandlingen foregår. For aktieselskaber m m (§ 2, nr. 5) finder ansættelse sted i den kommune, hvor bestyrelsen eller hovedkontoret findes. Når indkomster, af hvilke der i henhold til de kommunale beskatningsregler skal svares erhvervsskat, tilflyder skattepligtige, som ikke har bopæl eller hjemsted her i landet, ansættes såvel indkomsten som værdien på det sted, hvor indkomsten haves. Strækker en fast ejendom sig ind i flere kommuner, sker ansættelsen i den af dem, hvor avlsbygningerne findes, eller hvis der kun er tale om et skovbrug, da i den kommune, hvor den største del af skoven findes. Har den pågældende bopæl eller hjemsted her i landet, gives der samtidig med mandtalslistens udfærdigelse bopælskommunens ligningsmyndighed underretning om, at ansættelsen vil finde sted, og denne sker da af de nævnte indkomster og værdier efter samme regel som foran.: § 21.\tEn skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den nærmeste tid før den 15. januar har haft bopæl, selv om han ikke er til stede i kommunen. Har han fast bopæl i flere kommuner, kan han selv bestemme i hvilken af dem hans ansættelse skal finde sted, når han inden den 15. januar sender anmeldelse herom til ligningsmyndighederne (i København: Direktoratet for Københavns skattevæsen og i Frederiksberg: Frederiksberg kommunes økonomiske forvaltning) i alle de kommune...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:18:45.509306",
+        "prompt_hash": "9376ca8ea74d44d6608ea541f0f40d1d",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "04c99313-e23f-4c9d-b294-f64abc45de7a",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 22.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "22"
+        },
+        "line_range": [
+          82,
+          84
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:18:49.720068"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 22.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 22.\\t(Ophævet).']\n   - section_info: {'paragraf': '22'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 22.\t(Ophævet).: § 22.\t(Ophævet).\nIII.\tDen foreløbige ansættelse af indkomst og formue...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:18:49.720600",
+        "prompt_hash": "905316cd97333b3a70cdcc3470ebd594",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "9edebf81-fb8b-4224-acd3-3cd31c253b1d",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 23.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "23"
+        },
+        "line_range": [
+          85,
+          86
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:19:41.048172"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 23.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 23.\\t(Ophævet).']\n   - section_info: {'paragraf': '23'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 23.\t(Ophævet).: § 23.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:19:41.048221",
+        "prompt_hash": "ff4d3a5c18656131071222e9266e0d56",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "ff3021a6-652a-42b8-86a2-5c0f86ba6601",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 24.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "24"
+        },
+        "line_range": [
+          87,
+          88
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:19:46.862777"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 24.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 24.\\t(Ophævet).']\n   - section_info: {'paragraf': '24'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 24.\t(Ophævet).: § 24.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:19:46.862891",
+        "prompt_hash": "bf31a582f0a1e0f68b9c4656ad764ff9",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "4ee141c5-1525-4876-b59d-daac007d98f6",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 25.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "25"
+        },
+        "line_range": [
+          89,
+          90
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:20:38.614628"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 25.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 25.\\t(Ophævet).']\n   - section_info: {'paragraf': '25'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 25.\t(Ophævet).: § 25.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:20:38.614669",
+        "prompt_hash": "0939b66f79b90c4d7af33fc5204ee143",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "ce927a94-6ca2-4c6e-b810-7531d6e41452",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 26.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "26"
+        },
+        "line_range": [
+          91,
+          92
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:20:45.510726"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 26.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 26.\\t(Ophævet).']\n   - section_info: {'paragraf': '26'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 26.\t(Ophævet).: § 26.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:20:45.510801",
+        "prompt_hash": "74dbd438f388d2090edd237d63349a1b",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "64e076d5-151f-4c0f-aac7-077339a29100",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 27.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "27"
+        },
+        "line_range": [
+          93,
+          94
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:20:50.659820"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 27.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 27.\\t(Ophævet).']\n   - section_info: {'paragraf': '27'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 27.\t(Ophævet).: § 27.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:20:50.659898",
+        "prompt_hash": "2d7042ff2e08e69c20838cf0f7af2d1c",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "cfbbc957-0e68-4216-a361-6f019073d54f",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 28.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "28"
+        },
+        "line_range": [
+          95,
+          96
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:21:41.111526"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 28.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 28.\\t(Ophævet).']\n   - section_info: {'paragraf': '28'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 28.\t(Ophævet).: § 28.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:21:41.111557",
+        "prompt_hash": "0e599e17fc6e6bbd299ce209d8c1b2a4",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "53976586-ce7f-4546-958d-19d42e0b7302",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 29.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "29"
+        },
+        "line_range": [
+          97,
+          98
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:21:48.242106"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 29.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 29.\\t(Ophævet).']\n   - section_info: {'paragraf': '29'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 29.\t(Ophævet).: § 29.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:21:48.242435",
+        "prompt_hash": "8aef08c5ab233a4c9fd35a9862bcdc47",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "9d89220f-ce0e-4e81-af30-de7517343ac1",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 30.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "30"
+        },
+        "line_range": [
+          99,
+          100
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:22:38.751801"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 30.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 30.\\t(Ophævet).']\n   - section_info: {'paragraf': '30'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 30.\t(Ophævet).: § 30.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:22:38.752827",
+        "prompt_hash": "98e5d71977704decf5248e47cb057192",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "429ec33b-cc89-41f2-bf2c-23f459bf3c91",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 31.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "31"
+        },
+        "line_range": [
+          101,
+          102
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:22:45.653993"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 31.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 31.\\t(Ophævet).']\n   - section_info: {'paragraf': '31'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 31.\t(Ophævet).: § 31.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:22:45.654127",
+        "prompt_hash": "02dbc173bd20e4b8984da13ef59cc003",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "ef7e33f5-41c6-4524-bb60-eda58ad376dc",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 32.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "32"
+        },
+        "line_range": [
+          103,
+          104
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:22:50.827345"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 32.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 32.\\t(Ophævet).']\n   - section_info: {'paragraf': '32'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 32.\t(Ophævet).: § 32.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:22:50.827475",
+        "prompt_hash": "30008f1d7af22ed8648666610a6eabd2",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "5bc2c29c-4b94-4255-b2fa-100be2c43aa0",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 33.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "33"
+        },
+        "line_range": [
+          105,
+          106
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:23:41.069300"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 33.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 33.\\t(Ophævet).']\n   - section_info: {'paragraf': '33'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 33.\t(Ophævet).: § 33.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:23:41.069461",
+        "prompt_hash": "5207e581bff4ede79f7de7f1b6e626e4",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "ad60536d-cdc1-4acb-9c06-192215c24503",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 34.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "34"
+        },
+        "line_range": [
+          107,
+          109
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:23:47.926540"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 34.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 34.\\t(Ophævet).']\n   - section_info: {'paragraf': '34'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 34.\t(Ophævet).: § 34.\t(Ophævet).\nD.\tTilgang og afgang af skattepligtige mv....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:23:47.929072",
+        "prompt_hash": "a92f19c156b088aea801b3ea6ed01983",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "33717260-abe1-42a8-be2c-d6bdfb237391",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 35.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "35"
+        },
+        "line_range": [
+          110,
+          111
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:24:38.811340"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 35.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 35.\\t(Ophævet).']\n   - section_info: {'paragraf': '35'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 35.\t(Ophævet).: § 35.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:24:38.811375",
+        "prompt_hash": "c84e010686c0ee72b2b018e84e39e9eb",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "6b939e57-b33e-465d-b70b-5b7e1fa43a7d",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 36.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "36"
+        },
+        "line_range": [
+          112,
+          113
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:24:45.131054"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 36.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 36.\\t(Ophævet).']\n   - section_info: {'paragraf': '36'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 36.\t(Ophævet).: § 36.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:24:45.131235",
+        "prompt_hash": "2bbad137ab350f407ac2de86f36193cd",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "d4554263-5591-4dfc-8da7-6a95c15863fe",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 37.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "37"
+        },
+        "line_range": [
+          114,
+          116
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:24:50.791905"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 37.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 37.\\t(Ophævet).']\n   - section_info: {'paragraf': '37'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 37.\t(Ophævet).: § 37.\t(Ophævet).\nE.\tSkatteopkrævningen mv....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:24:50.792023",
+        "prompt_hash": "2a0f9eb0213520adc4b79d7adf25d475",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "86b74d3e-991e-4478-90a0-fce37fdd7507",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 38.\tI tilfælde, hvor der af stat eller kommune er givet henstand med skattens betaling, regnes udpantningsfristens begyndelse først fra det tidspunkt, da skatten efter den givne henstand skulle være betalt."
+        ],
+        "section_info": {
+          "paragraf": "38"
+        },
+        "line_range": [
+          117,
+          119
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:25:41.212396"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 38.\tI tilfælde, hvor der af stat eller kommune er givet henstand med skattens betaling, regnes udpantningsfristens begyndelse først fra det tidspunkt, da skatten efter den givne henstand skulle være betalt.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik ",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 38.\tI tilfælde, hvor der af stat eller kommune er givet henstand med skattens betaling, regnes udpantningsfristens begyndelse først fra det tidspunkt, da skatten efter den givne henstand skulle være betalt.: § 38.\tI tilfælde, hvor der af stat eller kommune er givet henstand med skattens betaling, regnes udpantningsfristens begyndelse først fra det tidspunkt, da skatten efter den givne henstand skulle være betalt.\nIngen kommune eller skatteansat kan ved at klage over skatteansættelsen eller, såfremt der sker udpantning for skatten, ved indsigelse for fogeden unddrage sig fra forpligtelsen til i rette tid at indbetale den alt forfaldne del af skatten, medmindre der forinden foreligger en af kompetent ...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:25:41.212895",
+        "prompt_hash": "a032d125119e16b72e15458dac40064a",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "423536ca-87cb-4dc7-9e55-25cfd4e8283e",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 39.\t- - -"
+        ],
+        "section_info": {
+          "paragraf": "39"
+        },
+        "line_range": [
+          120,
+          122
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:25:46.103753"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 39.\t- - -\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 39.\\t- - -']\n   - section_info: {'paragraf': '39'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 460 af 2",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 39.\t- - -: § 39.\t- - -\nF.\tStraffebestemmelser mv....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:25:46.103805",
+        "prompt_hash": "e9120274b6768766ae03775fd354834f",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "e6e2cd6a-dca7-418b-a7ae-e4488c1b90c0",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 40.\t- - -"
+        ],
+        "section_info": {
+          "paragraf": "40"
+        },
+        "line_range": [
+          123,
+          124
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:25:51.521204"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 40.\t- - -\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 40.\\t- - -']\n   - section_info: {'paragraf': '40'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 460 af 2",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 40.\t- - -: § 40.\t- - -...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:25:51.521263",
+        "prompt_hash": "51acf21664bab4c318055af480c39849",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "0284c321-efd1-40ff-ab7d-8f4dc0e084ac",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 41.\t- - -"
+        ],
+        "section_info": {
+          "paragraf": "41"
+        },
+        "line_range": [
+          125,
+          126
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:26:42.835059"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 41.\t- - -\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 41.\\t- - -']\n   - section_info: {'paragraf': '41'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 460 af 2",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 41.\t- - -: § 41.\t- - -...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:26:42.835373",
+        "prompt_hash": "336e27df4ad271c57f2b3666f9b7411e",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "794a6b10-2eda-4dbb-9387-98ae4c4d811d",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 42.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "42"
+        },
+        "line_range": [
+          127,
+          128
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:26:48.485182"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 42.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 42.\\t(Ophævet).']\n   - section_info: {'paragraf': '42'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 42.\t(Ophævet).: § 42.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:26:48.485217",
+        "prompt_hash": "103081e08ac64c7ce1fe0a9470e1660d",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "375aa6e2-ed88-4273-99c5-2744400def81",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 43.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "43"
+        },
+        "line_range": [
+          129,
+          130
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:27:38.676572"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 43.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 43.\\t(Ophævet).']\n   - section_info: {'paragraf': '43'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 43.\t(Ophævet).: § 43.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:27:38.677527",
+        "prompt_hash": "d6e1d9febd03fd0767cddcb4eabc995b",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "bfb369f4-d3f2-4177-a8a9-cbec032d9085",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 44.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "44"
+        },
+        "line_range": [
+          131,
+          132
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:27:45.830342"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 44.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 44.\\t(Ophævet).']\n   - section_info: {'paragraf': '44'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 44.\t(Ophævet).: § 44.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:27:45.830525",
+        "prompt_hash": "279362f3ebb4424249eab853a7e09a70",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "8491bc35-97d4-47b2-a76c-c4dcc109daa5",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 45.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "45"
+        },
+        "line_range": [
+          133,
+          134
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:27:50.800054"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 45.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 45.\\t(Ophævet).']\n   - section_info: {'paragraf': '45'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 45.\t(Ophævet).: § 45.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:27:50.800118",
+        "prompt_hash": "7a9008f240b89c5cb6881e374df3c459",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "9582c996-df5e-4a01-ac80-fded8c33c922",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 46.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "46"
+        },
+        "line_range": [
+          135,
+          136
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:28:41.531234"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 46.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 46.\\t(Ophævet).']\n   - section_info: {'paragraf': '46'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 46.\t(Ophævet).: § 46.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:28:41.531790",
+        "prompt_hash": "96c44d44ba4d31487b541ebbd72c34fb",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "acbc1eb2-6439-448e-8715-adb4acbd621d",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 47.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "47"
+        },
+        "line_range": [
+          137,
+          139
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:28:47.169348"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 47.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 47.\\t(Ophævet).']\n   - section_info: {'paragraf': '47'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 47.\t(Ophævet).: § 47.\t(Ophævet).\nG.\tAlmindelige bestemmelser...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:28:47.169607",
+        "prompt_hash": "4838f5b50009e779ed035d5072a1fd17",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "c62a2eda-044b-42de-9ca7-6d922e5bc827",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 48.\t- - -"
+        ],
+        "section_info": {
+          "paragraf": "48"
+        },
+        "line_range": [
+          140,
+          141
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:28:51.916273"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 48.\t- - -\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 48.\\t- - -']\n   - section_info: {'paragraf': '48'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 460 af 2",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 48.\t- - -: § 48.\t- - -...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:28:51.916415",
+        "prompt_hash": "09e134d98e274849f32088e084322355",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "81aee068-399a-43e6-9952-fb6d14b2c070",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 49.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "49"
+        },
+        "line_range": [
+          142,
+          143
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:29:46.262607"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 49.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 49.\\t(Ophævet).']\n   - section_info: {'paragraf': '49'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 49.\t(Ophævet).: § 49.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:29:46.262665",
+        "prompt_hash": "43806a09c69b4fa05abc56c695530d0b",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "83689c25-37b1-407e-a89e-7d24279b417c",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 50.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "50"
+        },
+        "line_range": [
+          144,
+          145
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:29:50.824218"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 50.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 50.\\t(Ophævet).']\n   - section_info: {'paragraf': '50'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 50.\t(Ophævet).: § 50.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:29:50.824329",
+        "prompt_hash": "c9b368c8642680e0e3a6e3f0e6dc2344",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "050ac612-ea39-4420-8ef9-1ccc6c7c2bcf",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 51.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "51"
+        },
+        "line_range": [
+          146,
+          147
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:30:42.933042"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 51.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 51.\\t(Ophævet).']\n   - section_info: {'paragraf': '51'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 51.\t(Ophævet).: § 51.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:30:42.933254",
+        "prompt_hash": "39f6ea171fcc46f798b921c1d662eb23",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "8d0f2e2b-399c-4205-8b78-1d51071739eb",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 52.\t- - - (Overgangsbestemmelse. Udeladt)."
+        ],
+        "section_info": {
+          "paragraf": "52"
+        },
+        "line_range": [
+          148,
+          149
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:30:49.216056"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 52.\t- - - (Overgangsbestemmelse. Udeladt).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 52.\\t- - - (Overgangsbestemmelse. Udeladt).']\n   - section_info: {'paragraf': '52'}\n ",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 52.\t- - - (Overgangsbestemmelse. Udeladt).: § 52.\t- - - (Overgangsbestemmelse. Udeladt)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:30:49.216976",
+        "prompt_hash": "0ea4eeeb4be982d20f839cee82900355",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "54042a3c-ee32-4fd7-8a2c-26f91fa652b4",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 53.\t(Ophævet)."
+        ],
+        "section_info": {
+          "paragraf": "53"
+        },
+        "line_range": [
+          150,
+          151
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:31:39.469490"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 53.\t(Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 53.\\t(Ophævet).']\n   - section_info: {'paragraf': '53'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 53.\t(Ophævet).: § 53.\t(Ophævet)....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:31:39.469872",
+        "prompt_hash": "fb81ae0f8c67b21420d14e07205c2858",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "287b094d-4c3a-49fb-a4af-6a7b692dcd04",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "paragraf",
+        "header_level": 2,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt)."
+        ],
+        "section_info": {
+          "paragraf": "54"
+        },
+        "line_range": [
+          152,
+          183
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:31:46.283890"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).']\n   - section_info: {'paragraf': '54'}\n ",
+      "quality_score": 0.1,
+      "note_references": [
+        {
+          "note_number": "1",
+          "char_offset": 45,
+          "context": "temmelse. Udeladt).\n(1)\tDen skattepligtige "
+        },
+        {
+          "note_number": "2",
+          "char_offset": 5183,
+          "context": "ikringsformidlere«.\n(2)\t2. Statsskatteloven"
+        }
+      ],
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).: § 54.\t- - - (Overgangsbestemmelse. Udeladt).\n(1)\tDen skattepligtige indkomst udgør de indtægter og udgifter, som indgår ved beregningen af indkomstskat til stat og kommune. Selv om den øvrige skattelovgivning indeholder talrige supplerende bestemmelser på både indkomst- og udgiftssiden, udgør SL§§ 4-6 fortsat hovedprincipperne for opgørelse af den skattepligtige indkomst.\nDen øvrige skattelovgivning indeholder ofte såvel direkte henvisninger til §§ 4-6, se f.eks. KGL § 17 og LL § 16, stk. 2, som...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:31:46.284440",
+        "prompt_hash": "1f8cb1fb8fc84ec7870f2366140bb8fb",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "87757ddb-59fa-4feb-81f8-c31192644a3e",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "3.\tDe skattepligtige indtægter."
+        ],
+        "section_info": {
+          "nummer": "3"
+        },
+        "line_range": [
+          184,
+          188
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:31:50.771087"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 3.\tDe skattepligtige indtægter.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '3.\\tDe ska",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 3.\tDe skattepligtige indtægter.: 3.\tDe skattepligtige indtægter.\n3.1.\tAfgrænsning og eksemplifikation. Den positive afgrænsning af indkomstbegrebet i § 4 indebærer, at udgangspunktet er, at samtlige realiserede økonomiske fordele må anses for skattepligtige uden hensyntagen til deres fremtrædelsesform og værdi. Det brede indkomstbegreb er herefter eksemplificeret i § 4, litra a-f.\n3.2.\tDen negative afgrænsning af indkomstbegrebet er, ud over § 5 og den øvrige kapitalgevinstbeskatningslovgivning, indeholdt i en række supplerende...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:31:50.771245",
+        "prompt_hash": "94eec657c4bbc854db04478e21b25f03",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "bc8b414f-4e9d-44f7-ae38-9d19f8370ea9",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "4.\tNærmere om indkomstbegrebet."
+        ],
+        "section_info": {
+          "nummer": "4"
+        },
+        "line_range": [
+          189,
+          367
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:32:43.232324"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 4.\tNærmere om indkomstbegrebet.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '4.\\tNærmer",
+      "quality_score": 0.1,
+      "note_references": [
+        {
+          "note_number": "3",
+          "char_offset": 5494,
+          "context": "ing se DJV C.B.3.7.\n(3)\tSkattepligt.\n3.1.\tF"
+        },
+        {
+          "note_number": "4",
+          "char_offset": 7669,
+          "context": " 5.\nSe DJV C.D.2.2.\n(4)\tAf begrebet årsindt"
+        },
+        {
+          "note_number": "5",
+          "char_offset": 14235,
+          "context": "gt skulle udskydes.\n(5)\tOrdene »hvad enten "
+        },
+        {
+          "note_number": "6",
+          "char_offset": 15946,
+          "context": ".\nSe DJV C.D.2.3.1.\n(6)\tIndkomsten er skatt"
+        },
+        {
+          "note_number": "7",
+          "char_offset": 21793,
+          "context": "168\nSe DJV C.A.3.7.\n(7)\tDa opregningen i li"
+        },
+        {
+          "note_number": "8",
+          "char_offset": 22410,
+          "context": "ed som lønmodtager.\n(8)\tReglen er teoretisk"
+        },
+        {
+          "note_number": "9",
+          "char_offset": 25593,
+          "context": "og SKM 2005 418 H).\n(9)\tBestemmelsen om ind"
+        },
+        {
+          "note_number": "10",
+          "char_offset": 25919,
+          "context": "eloven § 5, stk. 4.\n(10)\tModtager en lønmodt"
+        },
+        {
+          "note_number": "11",
+          "char_offset": 26329,
+          "context": "TfS 1988 300 (LSR).\n(11)\tGaver er som udgang"
+        },
+        {
+          "note_number": "12",
+          "char_offset": 26812,
+          "context": "A.6.1.1 og C.A.6.2.\n(12)\tRenter er indkomsts"
+        },
+        {
+          "note_number": "13",
+          "char_offset": 27887,
+          "context": " en rekonstruktion.\n(13)\tUdbytte er skattepl"
+        },
+        {
+          "note_number": "14",
+          "char_offset": 28881,
+          "context": " af TfS 2003 494 L.\n(14)\tBestemmelsen er anv"
+        },
+        {
+          "note_number": "15",
+          "char_offset": 30088,
+          "context": "else i SU 2005 80).\n(15)\tStatsskattelovens §"
+        },
+        {
+          "note_number": "16",
+          "char_offset": 32983,
+          "context": "og SKM 2013 320 HR.\n(16)\tUmiddelbart gælder "
+        },
+        {
+          "note_number": "17",
+          "char_offset": 33421,
+          "context": ", jf. U 1969 677 H.\n(17)\tNæring og spekulati"
+        },
+        {
+          "note_number": "18",
+          "char_offset": 41844,
+          "context": "undne omkostninger.\n(18)\tSpekulation\nHerved "
+        },
+        {
+          "note_number": "19",
+          "char_offset": 47899,
+          "context": "besiddelsestid etc.\n(19)\tDen særlige to-års "
+        },
+        {
+          "note_number": "20",
+          "char_offset": 48183,
+          "context": "af lovbestemmelsen.\n(20)\tGaver er som udgang"
+        },
+        {
+          "note_number": "21",
+          "char_offset": 48650,
+          "context": "aver DJV C.A.6.1-2.\n(21)\tDen formueforskydni"
+        },
+        {
+          "note_number": "22",
+          "char_offset": 49456,
+          "context": "SpO 1999 61 nr. 2).\n(22)\tDen skattemæssige b"
+        },
+        {
+          "note_number": "23",
+          "char_offset": 50081,
+          "context": "e DJV C.A.10.4.2.7.\n(23)\tEn modtaget erstatn"
+        },
+        {
+          "note_number": "24",
+          "char_offset": 50822,
+          "context": "te ad § 5, litra a.\n(24)\tGenerelt om § 6."
+        }
+      ],
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 4.\tNærmere om indkomstbegrebet.: 4.\tNærmere om indkomstbegrebet.\n4.1.\tRealiserede økonomiske fordele. Det fremgår af § 4 sammenholdt med § 5, at indkomsten efter § 4 være realiseret. Det indebærer, at værdistigning og -fald ikke skal medregnes til indkomstopgørelsen. Dette realisationsprincip kan imidlertid være fraveget i speciallovgivningen til fordel for et lagerbeskatningsprincip. Se DJV 2.1.3.2. Endvidere kan urealiserede værdiudsving på varelagre påvirke indkomstopgørelsen. Se note 15 til § 5.\nDet afgørende for om der ind...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:32:43.233258",
+        "prompt_hash": "f34b1650e0963e898dacabfb86396340",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "48bf59dd-bd4b-4c81-af0c-d9e106973e11",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "1.\tGenerelt om § 6 og forholdet til §§ 4 og 5."
+        ],
+        "section_info": {
+          "nummer": "1"
+        },
+        "line_range": [
+          368,
+          371
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:32:49.065324"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 1.\tGenerelt om § 6 og forholdet til §§ 4 og 5.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt)",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 1.\tGenerelt om § 6 og forholdet til §§ 4 og 5.: 1.\tGenerelt om § 6 og forholdet til §§ 4 og 5.\n§ 6\tfastslår, hvilke udgifter, der er fradragsberettigede ved opgørelse af nettoindkomsten. § 6 fastslår fradragsretten for bl.a. driftsomkostninger, ordinære afskrivninger, renter, vedligeholdelses- og forsikringsudgifter på indtægtsgivende aktiver, ligesom bestemmelsen efter praksis også omfatter driftstab.\n§ 6\tbygger på samme grundtanke, som gælder for §§ 4-5. De udgifter, der relaterer sig til den løbende drift, er fradragsberettigede. De udgift...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:32:49.065502",
+        "prompt_hash": "4537f27e7e13e2b808f3171f108bf723",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "c01fe837-919e-4557-80ac-4ca8cb0916c5",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "2.\tErhverv og lønmodtagerstatus."
+        ],
+        "section_info": {
+          "nummer": "2"
+        },
+        "line_range": [
+          372,
+          375
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:33:41.168514"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 2.\tErhverv og lønmodtagerstatus.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '2.\\tErhve",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 2.\tErhverv og lønmodtagerstatus.: 2.\tErhverv og lønmodtagerstatus.\n§ 6\tbygger ikke på en sondring mellem erhvervsmæssig aktivitet og lønmodtagerstatus. Også lønmodtagere har fradrag for de driftsomkostninger, der er forbundne med deres indtægtsgivende arbejde. Der gælder dog visse begræn- singer, idet der kun er fradrag for driftsomkostninger, der overstiger et reguleret grundbeløb (2010-niveau) på 5.500 kr., jf. ligningslovens § 9, stk. 1. Fradrag hos en lønmodtager gives endvidere ved skatteberegningen kun i den skattepligtige...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:33:41.168690",
+        "prompt_hash": "a07558d67c49deabfe2b2227ddde4220",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "53cfccbe-d8e6-4837-ad35-8b11d5718320",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "3.\tDriftstab."
+        ],
+        "section_info": {
+          "nummer": "3"
+        },
+        "line_range": [
+          376,
+          378
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:33:49.154014"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 3.\tDriftstab.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '3.\\tDriftstab.']\n   - sectio",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 3.\tDriftstab.: 3.\tDriftstab.\nDriftstab er ikke umiddelbart omfattet af ordlyden af § 6, men hjemlen til at fradrage driftstab ved opgørelse af den skattepligtige indkomst anses for at være § 6 eller dog dennes analogi, se nærmere herom sidste note til § 6, litra a....",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:33:49.154785",
+        "prompt_hash": "6459eb49e1853d0e231107aa5c57235d",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "4e2d820e-1c43-4361-8af8-048d9b454c26",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "4.\tUdvidende, begrænsende og præciserende regler."
+        ],
+        "section_info": {
+          "nummer": "4"
+        },
+        "line_range": [
+          379,
+          386
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:34:38.799965"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 4.\tUdvidende, begrænsende og præciserende regler.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udela",
+      "quality_score": 0.1,
+      "note_references": [
+        {
+          "note_number": "25",
+          "char_offset": 795,
+          "context": ".\nSe DJV C.C.2.2.2.\n(25)\tDriftsomkostningsbe"
+        }
+      ],
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 4.\tUdvidende, begrænsende og præciserende regler.: 4.\tUdvidende, begrænsende og præciserende regler.\n§\t6 er stort set uændret siden, statsskatteloven fremkom i 1903. I stedet har lovgivningsmagten anvendt den lovgivningsteknik, at man har etableret en lang række specialbestemmelser, der på lovgivningsområdet ændrer det resultat, som ville følge af § 6.\nEn lang række specialbestemmelser udvider fradragsmuligheden. Det gælder afskrivningsloven, pensionsbeskatningsloven, etableringskontoloven samt de utallige bestemmelser i ligningsloven, §§ 8-13 m...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:34:38.800009",
+        "prompt_hash": "a81ee7ca1e6833a153f11adc63cd2acd",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "006a3ee8-36dc-4eb7-a465-dd8aad04ee33",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "1.\tDen retlige standard."
+        ],
+        "section_info": {
+          "nummer": "1"
+        },
+        "line_range": [
+          387,
+          391
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:34:46.172646"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 1.\tDen retlige standard.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '1.\\tDen retlige s",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 1.\tDen retlige standard.: 1.\tDen retlige standard.\nOmkostningsbegrebet er en retlig standard, der udfyldes af domstolene og de retsanvendende myndigheder i øvrigt således, at driftsomkostningsbegrebet er dynamisk over tid. Driftsomkostningerne er positivt opregnede i indledningsbestemmelsen som de udgifter, deri årets løb er anvendt til at erhverve, sikre og vedligeholde indkomsten.\nSe DJV C.C.2.2.1.2.\nDen negative afgrænsning fremgår af § 6, 2. led, hvorefter bl.a. udgifter til privatforbrug og til udvidelse af driften ...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:34:46.172816",
+        "prompt_hash": "c3d35e7386e83a98e24b39e9b1bbcdd6",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "10c9b06b-e9d1-4dde-8037-d29dcd062a4c",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "2.\tForbindelsen til den indkomstskabende aktivitet."
+        ],
+        "section_info": {
+          "nummer": "2"
+        },
+        "line_range": [
+          392,
+          395
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:34:51.074822"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 2.\tForbindelsen til den indkomstskabende aktivitet.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Ude",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 2.\tForbindelsen til den indkomstskabende aktivitet.: 2.\tForbindelsen til den indkomstskabende aktivitet.\nDriftsomkostningsbegrebet forudsætter en nærmere forbindelse mellem udgiftens afholdelse og den indkomstskabende aktivitet. I praksis udtrykkes dette ved, at forbindelsen mellem indkomsten og udgiften skal være direkte, selv om en række synonyme betegnelser også ses i praksis.\nDet er endvidere fastslået i praksis, at der kun kan fradrages udgifter i medfør af § 6, som er afholdt for at erhverve, sikre og vedligeholde den skattepligtige indkomst...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:34:51.075037",
+        "prompt_hash": "b28a18216cfc2a96d14564620d11f5b6",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "0a27f924-997f-42e1-b89b-1c09d8237dbe",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "3.\tSærlige krav til forbindelsen mellem udgiften og indtægten."
+        ],
+        "section_info": {
+          "nummer": "3"
+        },
+        "line_range": [
+          396,
+          398
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:35:43.473532"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 3.\tSærlige krav til forbindelsen mellem udgiften og indtægten.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbeste",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 3.\tSærlige krav til forbindelsen mellem udgiften og indtægten.: 3.\tSærlige krav til forbindelsen mellem udgiften og indtægten.\nI almindelighed kan der ikke stilles krav om, at forbindelsen mellem indtægten og udgiften er normal, sædvanlig eller nødvendig. Det er som udgangspunkt skatteyderen selv, der vælger, hvilke udgifter han finder det hensigtsmæssigt at afholde som et led i driften. Er forbindelse mellem udgiftens afholdelse og indkomstskabende aktivitet imidlertid ringe, ses disse begreber anvendt som hjælpebegreber således, at normalitet, sædvanlighed...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:35:43.473718",
+        "prompt_hash": "f9b94fd12b8c3a2f1cd3aa233c222893",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "b2292839-515c-4bfd-9ba7-a0b7dddab478",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "4.\tKravet om igangværende virksomhed."
+        ],
+        "section_info": {
+          "nummer": "4"
+        },
+        "line_range": [
+          399,
+          402
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:35:49.143895"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 4.\tKravet om igangværende virksomhed.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '4.\\t",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 4.\tKravet om igangværende virksomhed.: 4.\tKravet om igangværende virksomhed.\n§ 6\tstiller kravet om, at en udgift kun bringes til fradrag, såfremt den indkomstskabende aktivitet er påbegyndt på det tidspunkt, hvor udgiften afholdes. Jf. U 1986 99 H. Udgifter, der har karakter af sædvanlige, løbende driftsudgifter, og som afholdes i tiden umiddelbart forud for starten af virksomheden, anerkendes dog som fradragsberettigede. Se DJV C.C.2.2.1.7.\nDen økonomiske aktivitet skal tillige være erhvervsmæssig, hvad enten aktiviteten knytter sig...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:35:49.144126",
+        "prompt_hash": "d3450604386734ffdbff4ca220fe55e3",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "e1ac0ee2-9eea-4232-89a4-9915dc7601c4",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "5.\tOpsatte driftsomkostninger"
+        ],
+        "section_info": {
+          "nummer": "5"
+        },
+        "line_range": [
+          403,
+          406
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:36:38.776448"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 5.\tOpsatte driftsomkostninger\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '5.\\tOpsatte ",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 5.\tOpsatte driftsomkostninger: 5.\tOpsatte driftsomkostninger\nOpsatte driftsomkostninger, der afholdes efter ophør af den økonomiske aktivitet, der kan begrunde fradraget for driftsomkostninger, vil som udgangspunkt ikke være fradragsberettigede. Praksis har dog i en række tilfælde godkendt fradrag for de såkaldte opsatte driftsomkostninger, når disse har en tæt forbindelse til den forudgående økonomiske aktivitet eller i øvrigt afholdes i tilknytning til ophør af den økonomiske aktivitet. Den ledende dom er U 1963 954 H.\nSe D...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:36:38.777686",
+        "prompt_hash": "53a2e0a8ae26888a252bff987bc73ca5",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "e25b2d51-59b3-45db-acae-093e6b5b99be",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "6.\tDriftsfremmede udgifter."
+        ],
+        "section_info": {
+          "nummer": "6"
+        },
+        "line_range": [
+          407,
+          410
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:36:46.174121"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 6.\tDriftsfremmede udgifter.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '6.\\tDriftsfrem",
+      "quality_score": 0.1,
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 6.\tDriftsfremmede udgifter.: 6.\tDriftsfremmede udgifter.\nEn række udgifter anses for at være driftsfremmede således, at de nægtes fradrag. Dette kan anses som et udslag af udgifternes usædvanlige og unormale karakter, hvorfor udgifterne ikke kan siges at være udslag af en naturlig driftsrisiko. Dette gælder bøder, private afgifter, udgifter til betaling af boet og godtgørelse i fagretlige tvister, returkommission og bestikkelse, jf. ligningslovens § 8 D samt ved erstatningsydelser. Det samme gælder i en vis udstrækning konf...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:36:46.174187",
+        "prompt_hash": "5971b87878b501ff82c8af226ed2422a",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    },
+    {
+      "metadata": {
+        "status": "fallback",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "law_id": "unknown",
+        "year": 2025,
+        "title": "Fallback Chunk",
+        "chunk_id": "b031735a-fc6a-4ee9-acd6-38ca07830d40",
+        "structure_id": "0",
+        "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+        "chunk_type": "punkt",
+        "header_level": 4,
+        "hierarchy_path": [
+          "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+          "7.\tNegativ afgrænsning."
+        ],
+        "section_info": {
+          "nummer": "7"
+        },
+        "line_range": [
+          411,
+          600
+        ],
+        "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+        "processed_at": "2025-07-08T22:36:51.790215"
+      },
+      "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 7.\tNegativ afgrænsning.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '7.\\tNegativ afgræn",
+      "quality_score": 0.1,
+      "note_references": [
+        {
+          "note_number": "26",
+          "char_offset": 841,
+          "context": " DJV C.C.2.2.1.3-4.\n(26)\tPeriodisering af dr"
+        },
+        {
+          "note_number": "27",
+          "char_offset": 5512,
+          "context": "se af virksomheden.\n(27)\tDet er skatteyderen"
+        },
+        {
+          "note_number": "28",
+          "char_offset": 9619,
+          "context": "sler til selskabet.\n(28)\tEtableringsomkostni"
+        },
+        {
+          "note_number": "29",
+          "char_offset": 50356,
+          "context": "deligt konstateret.\n(29)\tSom driftsomkostnin"
+        },
+        {
+          "note_number": "30",
+          "char_offset": 52518,
+          "context": "se DJV C.C.2.4.5.9.\n(30)\tBestemmelserne i li"
+        },
+        {
+          "note_number": "31",
+          "char_offset": 52592,
+          "context": "vstændig betydning.\n(31)\tRenter er fradragsb"
+        },
+        {
+          "note_number": "32",
+          "char_offset": 64006,
+          "context": "følge gældsbrevet).\n(32)\tUdgifter til vedlig"
+        },
+        {
+          "note_number": "33",
+          "char_offset": 65919,
+          "context": "TfS 1992 581 (LSR).\n(33)\tDet fremgår, at udg"
+        }
+      ],
+      "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 7.\tNegativ afgrænsning.: 7.\tNegativ afgrænsning.\nAf den negative begrebsbestemmelse, der følger af formuleringen af driftsomkostningsbegrebet samt § 6, andet led, fremgår det, at de udgifter, der relaterer sig til anlægsformuen, normalt ikke vil have driftsomkostningskarakter. Anlægsformuen består af de aktiver, som ikke er bestemt til videresalg eller direkte forbrug i forbindelse med driften.\nDet samme gælder de etableringsomkostninger, der afholdes forud for eller som led i etablering af virksomheden eller en udvidel...",
+      "_cache_metadata": {
+        "created": "2025-07-08T22:36:51.792695",
+        "prompt_hash": "c8e316d717c4540412d70cc8a0570942",
+        "version": "1.0"
+      },
+      "quality_report": {
+        "overall_score": 0.9428571428571428,
+        "checks": {
+          "structure": true,
+          "required_fields": true,
+          "content_quality": 0.8095238095238094,
+          "hierarchy": true,
+          "ai_analysis": true
+        },
+        "recommendations": []
+      }
+    }
+  ],
+  "quality_summary": {
+    "average_quality": 0.9430703624733475,
+    "min_quality": 0.9428571428571428,
+    "max_quality": 0.9571428571428571,
+    "total_chunks": 67,
+    "high_quality_chunks": 67,
+    "low_quality_chunks": 0
+  }
+}

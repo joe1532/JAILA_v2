@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9516d522-6bf8-4502-aa22-d7d6c6f1f067",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t6 B. (Ophævet).(59)",
+      "Stk. 7. Den skattepligtige skal senest ved rettidig afgivelse af oplysninger, jf. skattekontrollovens § 2, for det indkomstår, hvori ejendommen er afstået, oplyse told- og skatteforvaltningen om valget af beskatning efter stk. 1. Meddelelsen skal være vedlagt en kopi af det modtagne sælgerpantebrev og oplysning om den skattepligtige fortjeneste, jf. § 6. Meddelelsen skal endvidere indeholde oplysning om den fortjeneste, der vælges medregnet i efterfølgende indkomstår, det årlige beløb og antallet af år, fortjenesten vælges medregnet over. Hvis told- og skatteforvaltningen ændrer ansættelse vedrørende afståelse af fast ejendom, kan den skattepligtige begære reglen i stk. 1 anvendt, dog senest 3 måneder efter at meddelelsen om ansættelsesændringen er modtaget."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      153,
+      154
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:36:43.176216"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t6 B. (Ophævet).(59) → Stk. 7. Den skattepligtige skal senest ved rettidig afgivelse af oplysninger, jf. skattekontrollovens § 2, for det indkomstår, hvori ejendommen er afstået, oplyse told- og skatteforvaltningen om valget af beskatning efter stk. 1. Meddelelsen skal være vedlagt en kopi af det modtagne sælgerpanteb",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t6 B. (Ophævet).(59) → Stk. 7. Den skattepligtige skal senest ved rettidig afgivelse af oplysninger, jf. skattekontrollovens § 2, for det indkomstår, hvori ejendommen er afstået, oplyse told- og skatteforvaltningen om valget af beskatning efter stk. 1. Meddelelsen skal være vedlagt en kopi af det modtagne sælgerpantebrev og oplysning om den skattepligtige fortjeneste, jf. § 6. Meddelelsen skal endvidere indeholde oplysning om den fortjeneste, der vælges medregnet i efterfølgende indkomstår, det årlige beløb og antallet af år, fortjenesten vælges medregnet over. Hvis told- og skatteforvaltningen ændrer ansættelse vedrørende afståelse af fast ejendom, kan den skattepligtige begære reglen i stk. 1 anvendt, dog senest 3 måneder efter at meddelelsen om ansættelsesændringen er modtaget.: Stk. 7. Den skattepligtige skal senest ved rettidig afgivelse af oplysninger, jf. skattekontrollovens § 2, for det indkomstår, hvori ejendommen er afstået, oplyse told- og skatteforvaltningen om valget af beskatning efter stk. 1. Meddelelsen skal være vedlagt en kopi af det modtagne sælgerpantebrev og oplysning om den skattepligtige fortjeneste, jf. § 6. Meddelelsen skal endvidere indeholde oplysning om den fortjeneste, der vælges medregnet i efterfølgende indkomstår, det årlige beløb og antalle...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:36:43.176533",
+    "prompt_hash": "b2028636e656eeae527b0d7a8b4fa0a1",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "bc8b414f-4e9d-44f7-ae38-9d19f8370ea9",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+      "4.\tNærmere om indkomstbegrebet."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      189,
+      367
+    ],
+    "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+    "processed_at": "2025-07-08T22:32:43.232324"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 4.\tNærmere om indkomstbegrebet.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '4.\\tNærmer",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "3",
+      "char_offset": 5494,
+      "context": "ing se DJV C.B.3.7.\n(3)\tSkattepligt.\n3.1.\tF"
+    },
+    {
+      "note_number": "4",
+      "char_offset": 7669,
+      "context": " 5.\nSe DJV C.D.2.2.\n(4)\tAf begrebet årsindt"
+    },
+    {
+      "note_number": "5",
+      "char_offset": 14235,
+      "context": "gt skulle udskydes.\n(5)\tOrdene »hvad enten "
+    },
+    {
+      "note_number": "6",
+      "char_offset": 15946,
+      "context": ".\nSe DJV C.D.2.3.1.\n(6)\tIndkomsten er skatt"
+    },
+    {
+      "note_number": "7",
+      "char_offset": 21793,
+      "context": "168\nSe DJV C.A.3.7.\n(7)\tDa opregningen i li"
+    },
+    {
+      "note_number": "8",
+      "char_offset": 22410,
+      "context": "ed som lønmodtager.\n(8)\tReglen er teoretisk"
+    },
+    {
+      "note_number": "9",
+      "char_offset": 25593,
+      "context": "og SKM 2005 418 H).\n(9)\tBestemmelsen om ind"
+    },
+    {
+      "note_number": "10",
+      "char_offset": 25919,
+      "context": "eloven § 5, stk. 4.\n(10)\tModtager en lønmodt"
+    },
+    {
+      "note_number": "11",
+      "char_offset": 26329,
+      "context": "TfS 1988 300 (LSR).\n(11)\tGaver er som udgang"
+    },
+    {
+      "note_number": "12",
+      "char_offset": 26812,
+      "context": "A.6.1.1 og C.A.6.2.\n(12)\tRenter er indkomsts"
+    },
+    {
+      "note_number": "13",
+      "char_offset": 27887,
+      "context": " en rekonstruktion.\n(13)\tUdbytte er skattepl"
+    },
+    {
+      "note_number": "14",
+      "char_offset": 28881,
+      "context": " af TfS 2003 494 L.\n(14)\tBestemmelsen er anv"
+    },
+    {
+      "note_number": "15",
+      "char_offset": 30088,
+      "context": "else i SU 2005 80).\n(15)\tStatsskattelovens §"
+    },
+    {
+      "note_number": "16",
+      "char_offset": 32983,
+      "context": "og SKM 2013 320 HR.\n(16)\tUmiddelbart gælder "
+    },
+    {
+      "note_number": "17",
+      "char_offset": 33421,
+      "context": ", jf. U 1969 677 H.\n(17)\tNæring og spekulati"
+    },
+    {
+      "note_number": "18",
+      "char_offset": 41844,
+      "context": "undne omkostninger.\n(18)\tSpekulation\nHerved "
+    },
+    {
+      "note_number": "19",
+      "char_offset": 47899,
+      "context": "besiddelsestid etc.\n(19)\tDen særlige to-års "
+    },
+    {
+      "note_number": "20",
+      "char_offset": 48183,
+      "context": "af lovbestemmelsen.\n(20)\tGaver er som udgang"
+    },
+    {
+      "note_number": "21",
+      "char_offset": 48650,
+      "context": "aver DJV C.A.6.1-2.\n(21)\tDen formueforskydni"
+    },
+    {
+      "note_number": "22",
+      "char_offset": 49456,
+      "context": "SpO 1999 61 nr. 2).\n(22)\tDen skattemæssige b"
+    },
+    {
+      "note_number": "23",
+      "char_offset": 50081,
+      "context": "e DJV C.A.10.4.2.7.\n(23)\tEn modtaget erstatn"
+    },
+    {
+      "note_number": "24",
+      "char_offset": 50822,
+      "context": "te ad § 5, litra a.\n(24)\tGenerelt om § 6."
+    }
+  ],
+  "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 4.\tNærmere om indkomstbegrebet.: 4.\tNærmere om indkomstbegrebet.\n4.1.\tRealiserede økonomiske fordele. Det fremgår af § 4 sammenholdt med § 5, at indkomsten efter § 4 være realiseret. Det indebærer, at værdistigning og -fald ikke skal medregnes til indkomstopgørelsen. Dette realisationsprincip kan imidlertid være fraveget i speciallovgivningen til fordel for et lagerbeskatningsprincip. Se DJV 2.1.3.2. Endvidere kan urealiserede værdiudsving på varelagre påvirke indkomstopgørelsen. Se note 15 til § 5.\nDet afgørende for om der ind...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:32:43.233258",
+    "prompt_hash": "f34b1650e0963e898dacabfb86396340",
+    "version": "1.0"
+  }
+}

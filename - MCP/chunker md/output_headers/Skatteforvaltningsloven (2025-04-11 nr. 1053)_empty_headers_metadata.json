@@ -1,0 +1,13 @@
+{
+  "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+  "processed_at": "2025-07-08T21:00:03.356446",
+  "total_chunks": 861,
+  "chunk_types": {
+    "paragraf": 77,
+    "stykke": 238,
+    "punkt": 191,
+    "notes": 355
+  },
+  "note_chunks": 355,
+  "main_chunks": 506
+}

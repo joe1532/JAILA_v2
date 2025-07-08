@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f897bf8e-5a42-4a9d-9c59-5c3e0ad9f078",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 2.\t(3) Skatterådet bistår told- og skatteforvaltningen ved forvaltningen af lovgivning om vurdering af landets faste ejendomme, lov om registrering af køretøjer og lovgivning om skatter, bortset fra lovgivning om told.(4)",
+      "Stk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen forelægger for Skatterådet til afgørelse, jf. stk. 1.(5)"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      20,
+      21
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:11:40.904005"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 2.\t(3) Skatterådet bistår told- og skatteforvaltningen ved forvaltningen af lovgivning om vurdering af landets faste ejendomme, lov om registrering af køretøjer og lovgivning om skatter, bortset fra lovgivning om told.(4) → Stk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen forelægger for Skatterådet til afg",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "5",
+      "char_offset": 119,
+      "context": "gørelse, jf. stk. 1.(5)"
+    }
+  ],
+  "text_for_embedding": "§ 2.\t(3) Skatterådet bistår told- og skatteforvaltningen ved forvaltningen af lovgivning om vurdering af landets faste ejendomme, lov om registrering af køretøjer og lovgivning om skatter, bortset fra lovgivning om told.(4) → Stk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen forelægger for Skatterådet til afgørelse, jf. stk. 1.(5): Stk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen forelægger for Skatterådet til afgørelse, jf. stk. 1.(5)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:11:40.905147",
+    "prompt_hash": "6bfb316a80cbc8f10ab7fbe375926538",
+    "version": "1.0"
+  }
+}

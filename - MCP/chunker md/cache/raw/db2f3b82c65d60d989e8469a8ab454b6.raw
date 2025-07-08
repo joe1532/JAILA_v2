@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "87760c90-a4e1-4210-af83-5f25254e0588",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 5. (20) Anskaffelsessummen forhøjes med et tillæg på 10.000 kr. for anskaffelsesåret og hvert af de efterfølgende kalenderår, hvori den skattepligtige har ejet ejendommen. For ejendomme, som er omfattet af § 4, stk. 3, ydes tillægget fra og med 1993. Tillægget gives dog ikke for det kalenderår, hvori ejendommen afstås, medmindre afståelsen sker i samme kalenderår som anskaffelsen. Såfremt den skattepligtige kun afstår en del af en fast ejendom, nedsættes tillægget efter forholdet mellem anskaffelsessummen for hele ejendommen og anskaffelsessummen for den del af ejendommen, der afstås, jf. dog § 9, stk. 3.(21) Såfremt den skattepligtige ejede ejendommen i sameje med andre, udgør tillægget kun så stor en del af 10.000 kr. årlig, som svarer til den skattepligtiges andel af ejendommen.",
+      "Stk. 8. For ejendomme omfattet af § 4, stk. 3, 1., 2., eller 5. pkt., skal nedsættelse af anskaffelsessummen efter stk. 4, nr. 1, jf. stk. 5-7, med foretagne afskrivninger, herunder forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk. 5, 1. og 2. pkt., og forlods afskrivninger efter etableringskontoloven eller dagældende investeringsfondslov, jf. lovbekendtgørelse nr. 1152 af 7. oktober 2014, kun ske med afskrivninger m.v. foretaget i indkomståret 1993 eller senere. Nedsættelsespligtige beløb efter stk. 4, nr. 1, jf. stk. 5-7, henføres til indkomståret 1993 eller senere efter forholdet mellem de samlede foretagne afskrivninger m.v. på ejendommens bygninger og installationer og de afskrivninger m.v., der er foretaget i indkomståret 1993 eller senere. 1. pkt. finder tilsvarende anvendelse for nedsættelsespligtige beløb efter stk. 4, nr. 2-5, jf. stk. 5-7. Nedsættelse af anskaffelsessummen med vederlag for afståelse af en mælkekvote, jf. stk. 4, nr. 6, og stk. 5-7, skal kun ske for mælkekvoter afstået den 18. juni 1993 eller senere.(40)"
+    ],
+    "section_info": {
+      "stykke": "8"
+    },
+    "line_range": [
+      91,
+      92
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:25:38.834234"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 5. (20) Anskaffelsessummen forhøjes med et tillæg på 10.000 kr. for anskaffelsesåret og hvert af de efterfølgende kalenderår, hvori den skattepligtige har ejet ejendommen. For ejendomme, som er omfattet af § 4, stk. 3, ydes tillægget fra og med 1993. Tillægget gives dog ikke for det kalenderår, hvori ejendommen afstå",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "40",
+      "char_offset": 1089,
+      "context": "i 1993 eller senere.(40)"
+    }
+  ],
+  "text_for_embedding": "§ 5. (20) Anskaffelsessummen forhøjes med et tillæg på 10.000 kr. for anskaffelsesåret og hvert af de efterfølgende kalenderår, hvori den skattepligtige har ejet ejendommen. For ejendomme, som er omfattet af § 4, stk. 3, ydes tillægget fra og med 1993. Tillægget gives dog ikke for det kalenderår, hvori ejendommen afstås, medmindre afståelsen sker i samme kalenderår som anskaffelsen. Såfremt den skattepligtige kun afstår en del af en fast ejendom, nedsættes tillægget efter forholdet mellem anskaffelsessummen for hele ejendommen og anskaffelsessummen for den del af ejendommen, der afstås, jf. dog § 9, stk. 3.(21) Såfremt den skattepligtige ejede ejendommen i sameje med andre, udgør tillægget kun så stor en del af 10.000 kr. årlig, som svarer til den skattepligtiges andel af ejendommen. → Stk. 8. For ejendomme omfattet af § 4, stk. 3, 1., 2., eller 5. pkt., skal nedsættelse af anskaffelsessummen efter stk. 4, nr. 1, jf. stk. 5-7, med foretagne afskrivninger, herunder forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk. 5, 1. og 2. pkt., og forlods afskrivninger efter etableringskontoloven eller dagældende investeringsfondslov, jf. lovbekendtgørelse nr. 1152 af 7. oktober 2014, kun ske med afskrivninger m.v. foretaget i indkomståret 1993 eller senere. Nedsættelsespligtige beløb efter stk. 4, nr. 1, jf. stk. 5-7, henføres til indkomståret 1993 eller senere efter forholdet mellem de samlede foretagne afskrivninger m.v. på ejendommens bygninger og installationer og de afskrivninger m.v., der er foretaget i indkomståret 1993 eller senere. 1. pkt. finder tilsvarende anvendelse for nedsættelsespligtige beløb efter stk. 4, nr. 2-5, jf. stk. 5-7. Nedsættelse af anskaffelsessummen med vederlag for afståelse af en mælkekvote, jf. stk. 4, nr. 6, og stk. 5-7, skal kun ske for mælkekvoter afstået den 18. juni 1993 eller senere.(40): Stk. 8. For ejendomme omfattet af § 4, stk. 3, 1., 2., eller 5. pkt., skal nedsættelse af anskaffelsessummen efter stk. 4, nr. 1, jf. stk. 5-7, med foretagne afskrivninger, herunder forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk. 5, 1. og 2. pkt., og forlods afskrivninger efter etableringskontoloven eller dagældende investeringsfondslov, jf. lovbekendtgørelse nr. 1152 af 7. oktober 2014, kun ske med afskrivninger m.v. foretaget i indkomståret 1993...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:25:38.839836",
+    "prompt_hash": "db2f3b82c65d60d989e8469a8ab454b6",
+    "version": "1.0"
+  }
+}

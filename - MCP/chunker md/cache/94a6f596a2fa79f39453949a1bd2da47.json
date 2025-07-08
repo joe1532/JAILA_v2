@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "bbcca037-7507-44fe-8ea5-617ed495a6c4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe-",
+      "Stk. 2. Stk. 1 finder tilsvarende anvendelse ved erhvervelse af aktier i selskaber, der direkte eller indirekte i væsentligt omfang ejer fordringer som nævnt i stk. 1."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      124,
+      125
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:30:38.755788"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 2",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 2. Stk. 1 finder tilsvarende anvendelse ved erhvervelse af aktier i selskaber, der direkte eller indirekte i væsentligt omfang ejer fordringer som nævnt i stk. 1.: Stk. 2. Stk. 1 finder tilsvarende anvendelse ved erhvervelse af aktier i selskaber, der direkte eller indirekte i væsentligt omfang ejer fordringer som nævnt i stk. 1....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:30:38.756707",
+    "prompt_hash": "94a6f596a2fa79f39453949a1bd2da47",
+    "version": "1.0"
+  }
+}

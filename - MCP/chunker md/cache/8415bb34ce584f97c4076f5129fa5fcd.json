@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c20a1b50-44b6-4a79-b86b-00258326c375",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 2.\t(4) Erstatnings- og forsikringssummer sidestilles med salgssummer, jf. dog §§ 10 og 11.",
+      "Stk. 2. Overdragelse af fast ejendom som gave eller arveforskud sidestilles med salg. Erhvervelse af fast ejendom ved gave eller arveforskud sidestilles med køb.(5)"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      19,
+      20
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:11:49.790866"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 2.\t(4) Erstatnings- og forsikringssummer sidestilles med salgssummer, jf. dog §§ 10 og 11. → Stk. 2. Overdragelse af fast ejendom som gave eller arveforskud sidestilles med salg. Erhvervelse af fast ejendom ved gave eller arveforskud sidestilles med køb.(5)\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "5",
+      "char_offset": 161,
+      "context": "sidestilles med køb.(5)"
+    }
+  ],
+  "text_for_embedding": "§ 2.\t(4) Erstatnings- og forsikringssummer sidestilles med salgssummer, jf. dog §§ 10 og 11. → Stk. 2. Overdragelse af fast ejendom som gave eller arveforskud sidestilles med salg. Erhvervelse af fast ejendom ved gave eller arveforskud sidestilles med køb.(5): Stk. 2. Overdragelse af fast ejendom som gave eller arveforskud sidestilles med salg. Erhvervelse af fast ejendom ved gave eller arveforskud sidestilles med køb.(5)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:11:49.790940",
+    "prompt_hash": "8415bb34ce584f97c4076f5129fa5fcd",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "da448d07-c24a-4243-8824-3ba8e6872d46",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhvervede ejendom med fortjenesten. Reglerne i 1. pkt. gælder alene for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i ejerens eller den samlevede ægtefælles erhvervsvirksomhed, og det er kun den del af anskaffelsessummen, der vedrører den del af den erhvervede ejendom, som skal anvendes erhvervsmæssigt i ejerens eller den samlevende ægtefælles erhvervsvirksomhed, der kan nedsættes med fortjenesten. Stk. 3, 2. pkt., gælder tilsvarende. Udlejning af fast ejendom anses i denne forbindelse ikke for erhvervsvirksomhed. Den erhvervede ejendom anses ikke for udlejet, selv om den er udlejet på tidspunktet for erhvervelsen, hvis udlejningen er ophørt inden udløbet af fristerne i stk. 2, nr. 2.(50) Endvidere anses den del af den afståede ejendom henholdsvis den erhvervede ejendom, som udgør boligdelen, ikke i denne forbindelse for anvendt erhvervsmæssigt. Nedsættelsen efter 1. pkt. skal ske med hele den del af fortjenesten opgjort uden fradrag efter § 6, stk. 2, der vedrører den erhvervsmæssigt anvendte del af den afståede ejendom, dog højst med et beløb svarende til den del af den kontante anskaffelsessum for den erhvervede ejendom, der vedrører den del, der skal anvendes erhvervsmæssigt. Overstiger den opgjorte fortjeneste den kontante anskaffelsessum, beskattes den overskydende fortjeneste efter lovens almindelige regler.(51)"
+    ],
+    "section_info": {
+      "paragraf": "6"
+    },
+    "line_range": [
+      114,
+      115
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:29:41.143838"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhv",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "49",
+      "char_offset": 7,
+      "context": "§ 6 A. (49) Såfremt den skattep"
+    },
+    {
+      "note_number": "50",
+      "char_offset": 1058,
+      "context": "rne i stk. 2, nr. 2.(50) Endvidere anses den"
+    },
+    {
+      "note_number": "51",
+      "char_offset": 1701,
+      "context": " almindelige regler.(51)"
+    }
+  ],
+  "text_for_embedding": "§ 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhvervede ejendom med fortjenesten. Reglerne i 1. pkt. gælder alene for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i ejerens eller den samlevede ægtefælles erhvervsvirksomhed, og det er kun den del af anskaffelsessummen, der vedrører den del af den erhvervede ejendom, som skal anvendes erhvervsmæssigt i ejerens eller den samlevende ægtefælles erhvervsvirksomhed, der kan nedsættes med fortjenesten. Stk. 3, 2. pkt., gælder tilsvarende. Udlejning af fast ejendom anses i denne forbindelse ikke for erhvervsvirksomhed. Den erhvervede ejendom anses ikke for udlejet, selv om den er udlejet på tidspunktet for erhvervelsen, hvis udlejningen er ophørt inden udløbet af fristerne i stk. 2, nr. 2.(50) Endvidere anses den del af den afståede ejendom henholdsvis den erhvervede ejendom, som udgør boligdelen, ikke i denne forbindelse for anvendt erhvervsmæssigt. Nedsættelsen efter 1. pkt. skal ske med hele den del af fortjenesten opgjort uden fradrag efter § 6, stk. 2, der vedrører den erhvervsmæssigt anvendte del af den afståede ejendom, dog højst med et beløb svarende til den del af den kontante anskaffelsessum for den erhvervede ejendom, der vedrører den del, der skal anvendes erhvervsmæssigt. Overstiger den opgjorte fortjeneste den kontante anskaffelsessum, beskattes den overskydende fortjeneste efter lovens almindelige regler.(51): § 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhvervede ejendom med fortjenesten. Reglerne i 1. pkt. gælder alene for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i ejerens eller den...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:29:41.144261",
+    "prompt_hash": "2f1a46ede3aae15cc52dadfdf980c673",
+    "version": "1.0"
+  }
+}

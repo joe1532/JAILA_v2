@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "91782b54-3d8e-4b5e-82fb-1d23a3f686d6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 11.\t(42) Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren efter § 14, stk. 2, klager over:"
+    ],
+    "section_info": {
+      "paragraf": "11"
+    },
+    "line_range": [
+      172,
+      173
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:38:51.674584"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 11.\t(42) Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren efter § 14, stk. 2, klager over:\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 11.\\t(",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "42",
+      "char_offset": 6,
+      "context": "§ 11.\t(42) Landsskatteretten a"
+    }
+  ],
+  "text_for_embedding": "§ 11.\t(42) Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren efter § 14, stk. 2, klager over:: § 11.\t(42) Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren efter § 14, stk. 2, klager over:...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:38:51.674631",
+    "prompt_hash": "90599318d57ffa16c4c7b14f3df82a41",
+    "version": "1.0"
+  }
+}

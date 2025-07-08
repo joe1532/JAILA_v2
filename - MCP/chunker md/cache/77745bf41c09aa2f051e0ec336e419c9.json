@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "409bfc5f-b74a-437a-b286-b90147818c31",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 5\tA. Personer, der er skattepligtige efter kildeskattelovens § 1, kan ved opgørelsen af den skattepligtige indkomst nedskrive de i et indkomstår forfaldne, ikke betalte renteindtægter til 0, selv om renteindtægten ikke kan anses for uerholdelig. Det er dog en betingelse, at det pågældende rentetilgodehavende ikke er betalt inden for oplysningsfristen(56) efter skattekontrollovens §§ 10 og 11, jf. § 13, for det pågældende indkomstår, og at den manglende betaling er udtryk for skyldnerens misligholdelse(57). Nedskrivning efter 1. pkt. kan ikke ske, hvis den skattepligtige fordeler renteudgifter mv. og renteindtægter efter § 5, stk. 5(58). Når et tilgodehavende, der er nedskrevet efter 1. pkt., bliver betalt, medregnes betalingen ved opgørelsen af den skattepligtige indkomst for det indkomstår, hvori den finder sted. Hvis skattepligten efter kildeskattelovens § 1 ophører af anden grund end ved død, medregnes tilgodehavendet dog efter sin værdi(59) ved opgørelsen af den skattepligtige indkomst senest for det indkomstår, hvori skattepligten ophører."
+    ],
+    "section_info": {
+      "paragraf": "5"
+    },
+    "line_range": [
+      113,
+      114
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:28:50.796678"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5\tA. Personer, der er skattepligtige efter kildeskattelovens § 1, kan ved opgørelsen af den skattepligtige indkomst nedskrive de i et indkomstår forfaldne, ikke betalte renteindtægter til 0, selv om renteindtægten ikke kan anses for uerholdelig. Det er dog en betingelse, at det pågældende rentetilgodehavende ikke er betalt inden for o",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "56",
+      "char_offset": 354,
+      "context": "or oplysningsfristen(56) efter skattekontrol"
+    },
+    {
+      "note_number": "57",
+      "char_offset": 508,
+      "context": "erens misligholdelse(57). Nedskrivning efter"
+    },
+    {
+      "note_number": "58",
+      "char_offset": 641,
+      "context": "er efter § 5, stk. 5(58). Når et tilgodehave"
+    },
+    {
+      "note_number": "59",
+      "char_offset": 956,
+      "context": " dog efter sin værdi(59) ved opgørelsen af d"
+    }
+  ],
+  "text_for_embedding": "§ 5\tA. Personer, der er skattepligtige efter kildeskattelovens § 1, kan ved opgørelsen af den skattepligtige indkomst nedskrive de i et indkomstår forfaldne, ikke betalte renteindtægter til 0, selv om renteindtægten ikke kan anses for uerholdelig. Det er dog en betingelse, at det pågældende rentetilgodehavende ikke er betalt inden for oplysningsfristen(56) efter skattekontrollovens §§ 10 og 11, jf. § 13, for det pågældende indkomstår, og at den manglende betaling er udtryk for skyldnerens misligholdelse(57). Nedskrivning efter 1. pkt. kan ikke ske, hvis den skattepligtige fordeler renteudgifter mv. og renteindtægter efter § 5, stk. 5(58). Når et tilgodehavende, der er nedskrevet efter 1. pkt., bliver betalt, medregnes betalingen ved opgørelsen af den skattepligtige indkomst for det indkomstår, hvori den finder sted. Hvis skattepligten efter kildeskattelovens § 1 ophører af anden grund end ved død, medregnes tilgodehavendet dog efter sin værdi(59) ved opgørelsen af den skattepligtige indkomst senest for det indkomstår, hvori skattepligten ophører.: § 5\tA. Personer, der er skattepligtige efter kildeskattelovens § 1, kan ved opgørelsen af den skattepligtige indkomst nedskrive de i et indkomstår forfaldne, ikke betalte renteindtægter til 0, selv om renteindtægten ikke kan anses for uerholdelig. Det er dog en betingelse, at det pågældende rentetilgodehavende ikke er betalt inden for oplysningsfristen(56) efter skattekontrollovens §§ 10 og 11, jf. § 13, for det pågældende indkomstår, og at den manglende betaling er udtryk for skyldnerens mislig...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:28:50.796760",
+    "prompt_hash": "77745bf41c09aa2f051e0ec336e419c9",
+    "version": "1.0"
+  }
+}

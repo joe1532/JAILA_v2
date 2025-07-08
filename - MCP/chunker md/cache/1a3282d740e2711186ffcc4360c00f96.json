@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5ae5c4f6-438a-4bc7-9dd3-bd98c645ec3d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 8.\t(73) Fortjeneste ved afståelse af en- og tofamilieshuse(74) og ejerlejligheder skal ikke medregnes, hvis huset eller lejligheden har tjent til bolig for ejeren eller dennes husstand(75) i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har opfyldt betingelserne for at kunne afstås skattefrit efter nærværende stykke. Med hensyn til en- og tofamilieshuse gælder denne fritagelse dog kun, såfremt",
+      "3)\tudstykning ifølge erklæring fra told- og skatteforvaltningen vil medføre værdiforringelse på mere end 20 pct. af restarealet eller den bestående bebyggelse.(78)"
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      183,
+      184
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:41:50.447335"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 8.\t(73) Fortjeneste ved afståelse af en- og tofamilieshuse(74) og ejerlejligheder skal ikke medregnes, hvis huset eller lejligheden har tjent til bolig for ejeren eller dennes husstand(75) i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har opfyldt betingelserne for at kunne af",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "78",
+      "char_offset": 159,
+      "context": "estående bebyggelse.(78)"
+    }
+  ],
+  "text_for_embedding": "§ 8.\t(73) Fortjeneste ved afståelse af en- og tofamilieshuse(74) og ejerlejligheder skal ikke medregnes, hvis huset eller lejligheden har tjent til bolig for ejeren eller dennes husstand(75) i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har opfyldt betingelserne for at kunne afstås skattefrit efter nærværende stykke. Med hensyn til en- og tofamilieshuse gælder denne fritagelse dog kun, såfremt → 3)\tudstykning ifølge erklæring fra told- og skatteforvaltningen vil medføre værdiforringelse på mere end 20 pct. af restarealet eller den bestående bebyggelse.(78): 3)\tudstykning ifølge erklæring fra told- og skatteforvaltningen vil medføre værdiforringelse på mere end 20 pct. af restarealet eller den bestående bebyggelse.(78)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:41:50.447428",
+    "prompt_hash": "1a3282d740e2711186ffcc4360c00f96",
+    "version": "1.0"
+  }
+}

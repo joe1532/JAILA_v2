@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f1d471e7-6ee1-4390-8c29-2db291ba6534",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t6 B. (Ophævet).(59)",
+      "Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjeneste medregnes ved opgørelsen af den skattepligtige indkomst i følgende tilfælde:",
+      "4)\tVed ophør af sælgerens skattepligt, jf. kildeskattelovens § 10 eller selskabsskattelovens § 5, stk. 7. Den skattepligtige kan få henstand med betaling af skatten efter reglerne i stk. 10-14(66)."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      145,
+      146
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:34:49.880483"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t6 B. (Ophævet).(59) → Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjeneste medregnes ved opgørelsen af den skattepligtige indkomst i følgende tilfælde: → 4)\tVed ophør af sælgerens skattepligt, jf. kildeskattelovens § 10 eller selskabsskattelovens § 5, stk. 7. Den skattepligtige kan få henstand med be",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "66",
+      "char_offset": 192,
+      "context": "eglerne i stk. 10-14(66)."
+    }
+  ],
+  "text_for_embedding": "§\t6 B. (Ophævet).(59) → Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjeneste medregnes ved opgørelsen af den skattepligtige indkomst i følgende tilfælde: → 4)\tVed ophør af sælgerens skattepligt, jf. kildeskattelovens § 10 eller selskabsskattelovens § 5, stk. 7. Den skattepligtige kan få henstand med betaling af skatten efter reglerne i stk. 10-14(66).: 4)\tVed ophør af sælgerens skattepligt, jf. kildeskattelovens § 10 eller selskabsskattelovens § 5, stk. 7. Den skattepligtige kan få henstand med betaling af skatten efter reglerne i stk. 10-14(66)....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:34:49.880557",
+    "prompt_hash": "351c36960a4beac7030ad5690825efd7",
+    "version": "1.0"
+  }
+}

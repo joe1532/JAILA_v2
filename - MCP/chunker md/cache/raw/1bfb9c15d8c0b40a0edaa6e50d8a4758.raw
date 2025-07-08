@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e28dfd3e-6f5d-4a24-a84f-53b3c33fd22a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe-",
+      "Stk. 2. Stk. 1 finder tilsvarende anvendelse på faste ejendomme beliggende i en fremmed stat, Færøerne eller Grønland."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      159,
+      160
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:36:47.182896"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 2",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 2. Stk. 1 finder tilsvarende anvendelse på faste ejendomme beliggende i en fremmed stat, Færøerne eller Grønland.: Stk. 2. Stk. 1 finder tilsvarende anvendelse på faste ejendomme beliggende i en fremmed stat, Færøerne eller Grønland....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:36:47.183102",
+    "prompt_hash": "1bfb9c15d8c0b40a0edaa6e50d8a4758",
+    "version": "1.0"
+  }
+}

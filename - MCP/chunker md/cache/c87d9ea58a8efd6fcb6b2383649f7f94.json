@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "bc7b67ac-8aaf-4b93-8f0e-00b00fc28190",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t6 B. (Ophævet).(59)",
+      "Stk. 6. Udlejning af fast ejendom til et selskab, hvori ejeren af den faste ejendom eller dennes ægtefælle direkte eller indirekte har bestemmende indflydelse, anses for erhvervsmæssig virksomhed, når den bestemmende indflydelse i selskabet samtidig overdrages til erhververen af ejendommen. Det er en betingelse, at selskabet anvender ejendommen erhvervsmæssigt, jf. stk. 5. Ved bestemmende indflydelse forstås ejerskab eller rådighed over stemmerettigheder, således at der direkte eller indirekte ejes mere end 50 pct. af aktiekapitalen eller rådes over mere end 50 pct. af stemmerne."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      151,
+      152
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:35:51.664285"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t6 B. (Ophævet).(59) → Stk. 6. Udlejning af fast ejendom til et selskab, hvori ejeren af den faste ejendom eller dennes ægtefælle direkte eller indirekte har bestemmende indflydelse, anses for erhvervsmæssig virksomhed, når den bestemmende indflydelse i selskabet samtidig overdrages til erhververen af ejendommen. Det ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t6 B. (Ophævet).(59) → Stk. 6. Udlejning af fast ejendom til et selskab, hvori ejeren af den faste ejendom eller dennes ægtefælle direkte eller indirekte har bestemmende indflydelse, anses for erhvervsmæssig virksomhed, når den bestemmende indflydelse i selskabet samtidig overdrages til erhververen af ejendommen. Det er en betingelse, at selskabet anvender ejendommen erhvervsmæssigt, jf. stk. 5. Ved bestemmende indflydelse forstås ejerskab eller rådighed over stemmerettigheder, således at der direkte eller indirekte ejes mere end 50 pct. af aktiekapitalen eller rådes over mere end 50 pct. af stemmerne.: Stk. 6. Udlejning af fast ejendom til et selskab, hvori ejeren af den faste ejendom eller dennes ægtefælle direkte eller indirekte har bestemmende indflydelse, anses for erhvervsmæssig virksomhed, når den bestemmende indflydelse i selskabet samtidig overdrages til erhververen af ejendommen. Det er en betingelse, at selskabet anvender ejendommen erhvervsmæssigt, jf. stk. 5. Ved bestemmende indflydelse forstås ejerskab eller rådighed over stemmerettigheder, således at der direkte eller indirekte e...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:35:51.664347",
+    "prompt_hash": "c87d9ea58a8efd6fcb6b2383649f7f94",
+    "version": "1.0"
+  }
+}

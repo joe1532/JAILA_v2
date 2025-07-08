@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "85b8f908-9dfa-4cdc-a648-ed26debfccfb",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 6.\t(81) Ved opgørelsen af den skattepligtige indkomst kan kurstab ved indfrielse af kontantlån, der er optaget i et realkreditinstitut før 19. maj 1993, fradrages efter reglerne i stk. 2. Fradragsretten efter",
+      "Stk. 3. Foretages der hel eller delvis ekstraordinær indfrielse af det nye lån, jf. stk. 1, nedsættes de efter stk. 2 opgjorte årlige fradragsbeløb med en forholdsmæssig andel, jf. dog stk. 4. For kontantlån sker nedsættelsen med en forholdsmæssig andel, der svarer til forholdet mellem det ekstraordinære afdrag og kursværdien af pantebrevsrestgælden på indfrielsestidspunktet. For andre lån sker nedsættelsen med en forholdsmæssig andel, der svarer til forholdet mellem det til det ekstraordinære afdrag svarende obligationsafdrag og lånets obligationsrestgæld på indfrielsestidspunktet. Nedsættelsen sker med virkning fra sidste forfaldne termin inden indfrielsestidspunktet.(83)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      167,
+      168
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:38:38.971850"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 6.\t(81) Ved opgørelsen af den skattepligtige indkomst kan kurstab ved indfrielse af kontantlån, der er optaget i et realkreditinstitut før 19. maj 1993, fradrages efter reglerne i stk. 2. Fradragsretten efter → Stk. 3. Foretages der hel eller delvis ekstraordinær indfrielse af det nye lån, jf. stk. 1, nedsættes de efter stk. 2 opgjort",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "83",
+      "char_offset": 678,
+      "context": "frielsestidspunktet.(83)"
+    }
+  ],
+  "text_for_embedding": "§ 6.\t(81) Ved opgørelsen af den skattepligtige indkomst kan kurstab ved indfrielse af kontantlån, der er optaget i et realkreditinstitut før 19. maj 1993, fradrages efter reglerne i stk. 2. Fradragsretten efter → Stk. 3. Foretages der hel eller delvis ekstraordinær indfrielse af det nye lån, jf. stk. 1, nedsættes de efter stk. 2 opgjorte årlige fradragsbeløb med en forholdsmæssig andel, jf. dog stk. 4. For kontantlån sker nedsættelsen med en forholdsmæssig andel, der svarer til forholdet mellem det ekstraordinære afdrag og kursværdien af pantebrevsrestgælden på indfrielsestidspunktet. For andre lån sker nedsættelsen med en forholdsmæssig andel, der svarer til forholdet mellem det til det ekstraordinære afdrag svarende obligationsafdrag og lånets obligationsrestgæld på indfrielsestidspunktet. Nedsættelsen sker med virkning fra sidste forfaldne termin inden indfrielsestidspunktet.(83): Stk. 3. Foretages der hel eller delvis ekstraordinær indfrielse af det nye lån, jf. stk. 1, nedsættes de efter stk. 2 opgjorte årlige fradragsbeløb med en forholdsmæssig andel, jf. dog stk. 4. For kontantlån sker nedsættelsen med en forholdsmæssig andel, der svarer til forholdet mellem det ekstraordinære afdrag og kursværdien af pantebrevsrestgælden på indfrielsestidspunktet. For andre lån sker nedsættelsen med en forholdsmæssig andel, der svarer til forholdet mellem det til det ekstraordinære a...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:38:38.972023",
+    "prompt_hash": "0b8a7d1b4f5c2ab748b6a9bf88880a80",
+    "version": "1.0"
+  }
+}

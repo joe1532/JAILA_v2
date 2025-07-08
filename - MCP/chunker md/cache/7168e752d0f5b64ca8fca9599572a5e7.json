@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "32d6a3b1-0d72-4795-a0e7-50fb1d24a36a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 1.\tFortjeneste ved afståelse(1) af fast ejendom medregnes til den skattepligtige indkomst efter reglerne i denne lov.",
+      "Stk. 2. Loven gælder ikke for fortjeneste eller tab ved afståelse af fast ejendom, der er erhvervet som led i den skattepligtiges nærings- vej.(2)"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      13,
+      14
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:10:46.146933"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 1.\tFortjeneste ved afståelse(1) af fast ejendom medregnes til den skattepligtige indkomst efter reglerne i denne lov. → Stk. 2. Loven gælder ikke for fortjeneste eller tab ved afståelse af fast ejendom, der er erhvervet som led i den skattepligtiges nærings- vej.(2)\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "2",
+      "char_offset": 143,
+      "context": "gtiges nærings- vej.(2)"
+    }
+  ],
+  "text_for_embedding": "§ 1.\tFortjeneste ved afståelse(1) af fast ejendom medregnes til den skattepligtige indkomst efter reglerne i denne lov. → Stk. 2. Loven gælder ikke for fortjeneste eller tab ved afståelse af fast ejendom, der er erhvervet som led i den skattepligtiges nærings- vej.(2): Stk. 2. Loven gælder ikke for fortjeneste eller tab ved afståelse af fast ejendom, der er erhvervet som led i den skattepligtiges nærings- vej.(2)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:10:46.147372",
+    "prompt_hash": "7168e752d0f5b64ca8fca9599572a5e7",
+    "version": "1.0"
+  }
+}

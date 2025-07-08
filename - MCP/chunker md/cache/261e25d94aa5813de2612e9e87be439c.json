@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "4bc166b1-47d0-4766-ac1b-4b86f059e8ad",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om:",
+      "8)\tAnsættelse af anskaffelsessummer m.v. opgjort efter skattekontrollovens § 32, § 34, stk. 3-5, og § 35, stk. 2 og 3, for fysiske personer og dødsboer."
+    ],
+    "section_info": {
+      "nummer": "8"
+    },
+    "line_range": [
+      73,
+      74
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:21:38.645022"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om: → 8)\tAnsættelse af anskaffelsessummer m.v. opgjort efter skattekontrollovens § 32, § 34, stk. 3-5, og § 35, stk. 2 og 3, for fysiske personer og dødsboer.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:**",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om: → 8)\tAnsættelse af anskaffelsessummer m.v. opgjort efter skattekontrollovens § 32, § 34, stk. 3-5, og § 35, stk. 2 og 3, for fysiske personer og dødsboer.: 8)\tAnsættelse af anskaffelsessummer m.v. opgjort efter skattekontrollovens § 32, § 34, stk. 3-5, og § 35, stk. 2 og 3, for fysiske personer og dødsboer....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:21:38.650352",
+    "prompt_hash": "261e25d94aa5813de2612e9e87be439c",
+    "version": "1.0"
+  }
+}

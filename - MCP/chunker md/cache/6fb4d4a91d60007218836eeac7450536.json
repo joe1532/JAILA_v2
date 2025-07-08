@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "076dbfc0-1197-4eec-a4a6-98fc964b1cad",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 1.\tGevinst og tab ved afståelse af aktier medregnes ved opgørelsen af den skattepligtige indkomst efter reglerne i denne lov.(1)",
+      "Stk. 3. Endvidere finder lovens regler om aktier tilsvarende anvendelse på konvertible obligationer.(3)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      17,
+      18
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-08T22:38:42.947960"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 1.\tGevinst og tab ved afståelse af aktier medregnes ved opgørelsen af den skattepligtige indkomst efter reglerne i denne lov.(1) → Stk. 3. Endvidere finder lovens regler om aktier tilsvarende anvendelse på konvertible obligationer.(3)\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata**",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "3",
+      "char_offset": 100,
+      "context": "rtible obligationer.(3)"
+    }
+  ],
+  "text_for_embedding": "§ 1.\tGevinst og tab ved afståelse af aktier medregnes ved opgørelsen af den skattepligtige indkomst efter reglerne i denne lov.(1) → Stk. 3. Endvidere finder lovens regler om aktier tilsvarende anvendelse på konvertible obligationer.(3): Stk. 3. Endvidere finder lovens regler om aktier tilsvarende anvendelse på konvertible obligationer.(3)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:38:42.948096",
+    "prompt_hash": "6fb4d4a91d60007218836eeac7450536",
+    "version": "1.0"
+  }
+}

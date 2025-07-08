@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8acdb74a-a2f3-4916-8be3-88be63812ce7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t6 B. (Ophævet).(59)",
+      "Stk. 8. Er ejeren på tidspunktet for afståelsen af ejendommen skattepligtig til Danmark efter kildeskattelovens § 2, stk. 1, nr. 5, eller selskabsskattelovens § 2, stk. 1, litra b, og har denne hjemsted i et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv om gensidig bistand ved inddrivelse af fordringer i forbindelse med skatter, afgifter og andre foranstaltninger, er anvendelsen af stk. 1 betinget af, at der over for told- og skatteforvaltningen stilles betryggende sikkerhed for den udskudte beskatning efter stk. 1. Sikkerheden skal stå i passende forhold til skatten af den udskudte fortjeneste og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed. Har ejeren hjemsted i et land, der er"
+    ],
+    "section_info": {
+      "stykke": "8"
+    },
+    "line_range": [
+      155,
+      157
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:36:49.871478"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t6 B. (Ophævet).(59) → Stk. 8. Er ejeren på tidspunktet for afståelsen af ejendommen skattepligtig til Danmark efter kildeskattelovens § 2, stk. 1, nr. 5, eller selskabsskattelovens § 2, stk. 1, litra b, og har denne hjemsted i et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t6 B. (Ophævet).(59) → Stk. 8. Er ejeren på tidspunktet for afståelsen af ejendommen skattepligtig til Danmark efter kildeskattelovens § 2, stk. 1, nr. 5, eller selskabsskattelovens § 2, stk. 1, litra b, og har denne hjemsted i et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv om gensidig bistand ved inddrivelse af fordringer i forbindelse med skatter, afgifter og andre foranstaltninger, er anvendelsen af stk. 1 betinget af, at der over for told- og skatteforvaltningen stilles betryggende sikkerhed for den udskudte beskatning efter stk. 1. Sikkerheden skal stå i passende forhold til skatten af den udskudte fortjeneste og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed. Har ejeren hjemsted i et land, der er: Stk. 8. Er ejeren på tidspunktet for afståelsen af ejendommen skattepligtig til Danmark efter kildeskattelovens § 2, stk. 1, nr. 5, eller selskabsskattelovens § 2, stk. 1, litra b, og har denne hjemsted i et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv om gensidig bistand ved inddrivelse af fordringer i forbindelse med skatter, afgifter og andre foranstaltninger, er anvendelsen af stk. 1 betinget af, at der...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:36:49.871826",
+    "prompt_hash": "2e588954a8369c3b2a0441752147fe98",
+    "version": "1.0"
+  }
+}

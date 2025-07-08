@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ae6cae55-b1d1-4388-abdb-63344eea1410",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhvervede ejendom med fortjenesten. Reglerne i 1. pkt. gælder alene for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i ejerens eller den samlevede ægtefælles erhvervsvirksomhed, og det er kun den del af anskaffelsessummen, der vedrører den del af den erhvervede ejendom, som skal anvendes erhvervsmæssigt i ejerens eller den samlevende ægtefælles erhvervsvirksomhed, der kan nedsættes med fortjenesten. Stk. 3, 2. pkt., gælder tilsvarende. Udlejning af fast ejendom anses i denne forbindelse ikke for erhvervsvirksomhed. Den erhvervede ejendom anses ikke for udlejet, selv om den er udlejet på tidspunktet for erhvervelsen, hvis udlejningen er ophørt inden udløbet af fristerne i stk. 2, nr. 2.(50) Endvidere anses den del af den afståede ejendom henholdsvis den erhvervede ejendom, som udgør boligdelen, ikke i denne forbindelse for anvendt erhvervsmæssigt. Nedsættelsen efter 1. pkt. skal ske med hele den del af fortjenesten opgjort uden fradrag efter § 6, stk. 2, der vedrører den erhvervsmæssigt anvendte del af den afståede ejendom, dog højst med et beløb svarende til den del af den kontante anskaffelsessum for den erhvervede ejendom, der vedrører den del, der skal anvendes erhvervsmæssigt. Overstiger den opgjorte fortjeneste den kontante anskaffelsessum, beskattes den overskydende fortjeneste efter lovens almindelige regler.(51)",
+      "Stk. 4. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget af, at den erhvervede faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland. Hvis ejeren på nedsættelsestidspunktet er skattepligtig til Danmark efter kildeskattelovens § 1, selskabsskattelovens § 1 eller fondsbeskatningslovens § 1 uden at være hjemmehørende i en fremmed stat, på Færøerne eller i Grønland i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst, kan der dog ske nedsættelse af anskaffelsessummen, når den erhvervede faste ejendom er beliggende i en stat, der er medlem af EU/EØS, på Færøerne eller i Grønland.(53) Det er en betingelse for nedsættelse af anskaffelsessummen efter 2. pkt., at den fremmede stat, Færøerne eller Grønland udveksler oplysninger"
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      124,
+      126
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:31:42.928639"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhv",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "53",
+      "char_offset": 630,
+      "context": "ne eller i Grønland.(53) Det er en betingels"
+    },
+    {
+      "note_number": "54",
+      "char_offset": 961,
+      "context": "stand i skattesager.(54) Den fortjeneste, de"
+    },
+    {
+      "note_number": "55",
+      "char_offset": 1510,
+      "context": " erhvervede ejendom.(55)"
+    }
+  ],
+  "text_for_embedding": "§ 6 A. (49) Såfremt den skattepligtige erhverver en ejendom, der er omfattet af lovens regler, med undtagelse af ejendomme, der er omfattet af § 8, kan den skattepligtige i stedet for at medregne fortjeneste ved afståelse af fast ejendom til den skattepligtige indkomst, vælge at nedsætte anskaffelsessummen for den erhvervede ejendom med fortjenesten. Reglerne i 1. pkt. gælder alene for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i ejerens eller den samlevede ægtefælles erhvervsvirksomhed, og det er kun den del af anskaffelsessummen, der vedrører den del af den erhvervede ejendom, som skal anvendes erhvervsmæssigt i ejerens eller den samlevende ægtefælles erhvervsvirksomhed, der kan nedsættes med fortjenesten. Stk. 3, 2. pkt., gælder tilsvarende. Udlejning af fast ejendom anses i denne forbindelse ikke for erhvervsvirksomhed. Den erhvervede ejendom anses ikke for udlejet, selv om den er udlejet på tidspunktet for erhvervelsen, hvis udlejningen er ophørt inden udløbet af fristerne i stk. 2, nr. 2.(50) Endvidere anses den del af den afståede ejendom henholdsvis den erhvervede ejendom, som udgør boligdelen, ikke i denne forbindelse for anvendt erhvervsmæssigt. Nedsættelsen efter 1. pkt. skal ske med hele den del af fortjenesten opgjort uden fradrag efter § 6, stk. 2, der vedrører den erhvervsmæssigt anvendte del af den afståede ejendom, dog højst med et beløb svarende til den del af den kontante anskaffelsessum for den erhvervede ejendom, der vedrører den del, der skal anvendes erhvervsmæssigt. Overstiger den opgjorte fortjeneste den kontante anskaffelsessum, beskattes den overskydende fortjeneste efter lovens almindelige regler.(51) → Stk. 4. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget af, at den erhvervede faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland. Hvis ejeren på nedsættelsestidspunktet er skattepligtig til Danmark efter kildeskattelovens § 1, selskabsskattelovens § 1 eller fondsbeskatningslovens § 1 uden at være hjemmehørende i en fremmed stat, på Færøerne eller i Grønland i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst, kan der dog ske nedsættelse af anskaffelsessummen, når den erhvervede faste ejendom er beliggende i en stat, der er medlem af EU/EØS, på Færøerne eller i Grønland.(53) Det er en betingelse for nedsættelse af anskaffelsessummen efter 2. pkt., at den fremmede stat, Færøerne eller Grønland udveksler oplysninger: Stk. 4. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget af, at den erhvervede faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland. Hvis ejeren på nedsættelsestidspunktet er skattepligtig til Danmark efter kildeskattelovens § 1, selskabsskattelovens § 1 eller fondsbeskatningslovens § 1 uden at være hjemmehørende i en fremmed stat, på Færøerne eller i Grønland i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst, kan der dog ske nedsættelse af an...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:31:42.929355",
+    "prompt_hash": "217f51b5ed4f7e08fbd0d8f2e6ea64a6",
+    "version": "1.0"
+  }
+}

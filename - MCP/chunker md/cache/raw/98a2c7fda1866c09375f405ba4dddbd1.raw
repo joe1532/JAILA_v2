@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "24a61189-6406-4c23-843b-dc4048402fb7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43)",
+      "Stk. 6. Har den skattepligtige i et indkomstår konstateret en skattepligtig fortjeneste ved afståelse af en del af en fast ejendom, jf. § 3 A, og konstaterer den skattepligtige i det første eller andet indkomstår efter afståelsen et fradragsberettiget tab ved et eller flere yderligere delsalg, jf. § 3 A, af den oprindelig samme ejendom eller ved afståelse af den resterende del af den oprindelig samme ejendom, kan den skattepligtige modregne tabet i denne fortjeneste, i det omfang fortjenesten ikke allerede er udnyttet ved modregning efter stk. 3 eller ved nedsættelse af anskaffelsessummen efter reglerne i § 6 A eller § 6 C.(47) Tabet skal modregnes i en skattepligtig fortjeneste som nævnt i 1. pkt. for det tidligst mulige forudgående indkomstår. Reglerne i 1. og 2. pkt. finder tilsvarende anvendelse, når den faste ejendom, hvorpå der er konstateret et fradragsberettiget tab, er udstykket fra den faste ejendom, hvorpå den skattepligtige inden for de to senest forudgående indkomstår har konstateret en skattepligtig fortjeneste.(48) Reglerne i 1.-3. pkt. finder ikke anvendelse for fast ejendom, der udstykkes i ejerlejligheder."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      112,
+      113
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:28:50.746481"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43) → Stk. 6. Har den skattepligtige i et indkomstår konstateret en skattepligtig fortjeneste ved afståelse af en del af en fast ejendom, jf. § 3 A, og konstaterer den skattepligtige i",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "47",
+      "char_offset": 631,
+      "context": "i § 6 A eller § 6 C.(47) Tabet skal modregne"
+    },
+    {
+      "note_number": "48",
+      "char_offset": 1041,
+      "context": "pligtig fortjeneste.(48) Reglerne i 1.-3. pk"
+    }
+  ],
+  "text_for_embedding": "§ 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43) → Stk. 6. Har den skattepligtige i et indkomstår konstateret en skattepligtig fortjeneste ved afståelse af en del af en fast ejendom, jf. § 3 A, og konstaterer den skattepligtige i det første eller andet indkomstår efter afståelsen et fradragsberettiget tab ved et eller flere yderligere delsalg, jf. § 3 A, af den oprindelig samme ejendom eller ved afståelse af den resterende del af den oprindelig samme ejendom, kan den skattepligtige modregne tabet i denne fortjeneste, i det omfang fortjenesten ikke allerede er udnyttet ved modregning efter stk. 3 eller ved nedsættelse af anskaffelsessummen efter reglerne i § 6 A eller § 6 C.(47) Tabet skal modregnes i en skattepligtig fortjeneste som nævnt i 1. pkt. for det tidligst mulige forudgående indkomstår. Reglerne i 1. og 2. pkt. finder tilsvarende anvendelse, når den faste ejendom, hvorpå der er konstateret et fradragsberettiget tab, er udstykket fra den faste ejendom, hvorpå den skattepligtige inden for de to senest forudgående indkomstår har konstateret en skattepligtig fortjeneste.(48) Reglerne i 1.-3. pkt. finder ikke anvendelse for fast ejendom, der udstykkes i ejerlejligheder.: Stk. 6. Har den skattepligtige i et indkomstår konstateret en skattepligtig fortjeneste ved afståelse af en del af en fast ejendom, jf. § 3 A, og konstaterer den skattepligtige i det første eller andet indkomstår efter afståelsen et fradragsberettiget tab ved et eller flere yderligere delsalg, jf. § 3 A, af den oprindelig samme ejendom eller ved afståelse af den resterende del af den oprindelig samme ejendom, kan den skattepligtige modregne tabet i denne fortjeneste, i det omfang fortjenesten ik...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:28:50.746753",
+    "prompt_hash": "98a2c7fda1866c09375f405ba4dddbd1",
+    "version": "1.0"
+  }
+}

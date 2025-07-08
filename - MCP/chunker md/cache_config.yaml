@@ -1,4 +1,4 @@
-# Cache Configuration
+# Cache Manager Configuration
 cache_dir: "cache"
 raw_cache_dir: "cache/raw"
 max_cache_size_mb: 500

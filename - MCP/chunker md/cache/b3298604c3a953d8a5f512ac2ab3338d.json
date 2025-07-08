@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9584ccfa-a216-4a24-8fdb-f48708e29bc5",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 4A. (19)Er den afståede ejendom erhvervet før den 19. maj 1993, kan den skattepligtige regulere den faktiske, kontantomregnede anskaffelsessum fra anskaffelsesåret, dog tidligst fra 1975 og til og med 1993. Reguleringen foretages med følgende procentsatser:"
+    ],
+    "section_info": {
+      "paragraf": "4A"
+    },
+    "line_range": [
+      43,
+      44
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:16:41.315650"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 4A. (19)Er den afståede ejendom erhvervet før den 19. maj 1993, kan den skattepligtige regulere den faktiske, kontantomregnede anskaffelsessum fra anskaffelsesåret, dog tidligst fra 1975 og til og med 1993. Reguleringen foretages med følgende procentsatser:\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JS",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "19",
+      "char_offset": 6,
+      "context": "§ 4A. (19)Er den afståede ejen"
+    }
+  ],
+  "text_for_embedding": "§ 4A. (19)Er den afståede ejendom erhvervet før den 19. maj 1993, kan den skattepligtige regulere den faktiske, kontantomregnede anskaffelsessum fra anskaffelsesåret, dog tidligst fra 1975 og til og med 1993. Reguleringen foretages med følgende procentsatser:: § 4A. (19)Er den afståede ejendom erhvervet før den 19. maj 1993, kan den skattepligtige regulere den faktiske, kontantomregnede anskaffelsessum fra anskaffelsesåret, dog tidligst fra 1975 og til og med 1993. Reguleringen foretages med følgende procentsatser:...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:16:41.317002",
+    "prompt_hash": "b3298604c3a953d8a5f512ac2ab3338d",
+    "version": "1.0"
+  }
+}

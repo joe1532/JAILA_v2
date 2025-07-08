@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9a6a31e9-fd4f-483d-8321-80a80afdd0f4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 7.\t(89)Til den skattepligtige indkomst medregnes ikke:",
+      "1)\tGaver, der hidrører fra indsamlede bidrag,(90) forudsat at gaven alene har karakter af en anerkendelse af modtagerens fortjenester eller er ydet i anledning af modtagerens alvorlige sygdom eller tilskadekomst eller er ydet til personer, der har været udsat for en ulykke, forbrydelse eller katastrofe, eller til disses efterladte.(91) Det er ligeledes en forudsætning, at gaven er oppebåret én gang for alle og ikke har karakter af vederlag, samt at indsamlingen ikke er sket på modtagerens initiativ."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      183,
+      184
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:41:42.597630"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 7.\t(89)Til den skattepligtige indkomst medregnes ikke: → 1)\tGaver, der hidrører fra indsamlede bidrag,(90) forudsat at gaven alene har karakter af en anerkendelse af modtagerens fortjenester eller er ydet i anledning af modtagerens alvorlige sygdom eller tilskadekomst eller er ydet til personer, der har været udsat for en ulykke, forb",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "90",
+      "char_offset": 45,
+      "context": "a indsamlede bidrag,(90) forudsat at gaven a"
+    },
+    {
+      "note_number": "91",
+      "char_offset": 333,
+      "context": "l disses efterladte.(91) Det er ligeledes en"
+    }
+  ],
+  "text_for_embedding": "§ 7.\t(89)Til den skattepligtige indkomst medregnes ikke: → 1)\tGaver, der hidrører fra indsamlede bidrag,(90) forudsat at gaven alene har karakter af en anerkendelse af modtagerens fortjenester eller er ydet i anledning af modtagerens alvorlige sygdom eller tilskadekomst eller er ydet til personer, der har været udsat for en ulykke, forbrydelse eller katastrofe, eller til disses efterladte.(91) Det er ligeledes en forudsætning, at gaven er oppebåret én gang for alle og ikke har karakter af vederlag, samt at indsamlingen ikke er sket på modtagerens initiativ.: 1)\tGaver, der hidrører fra indsamlede bidrag,(90) forudsat at gaven alene har karakter af en anerkendelse af modtagerens fortjenester eller er ydet i anledning af modtagerens alvorlige sygdom eller tilskadekomst eller er ydet til personer, der har været udsat for en ulykke, forbrydelse eller katastrofe, eller til disses efterladte.(91) Det er ligeledes en forudsætning, at gaven er oppebåret én gang for alle og ikke har karakter af vederlag, samt at indsamlingen ikke er sket på modtagerens initia...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:41:42.598355",
+    "prompt_hash": "81981a109444bda0bb42854c0b4bb500",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "52a5b57c-4200-4bc8-a7a6-82efe21bac3d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t6 B. (Ophævet).(59)",
+      "Stk. 13. For selskaber m.v. afdrages henstandsbeløbet over de første 5 indkomstår efter skattepligtsophøret med en femtedel af det henstandsbeløb, der udgjorde henstandssaldoen ved henstandssaldoens etablering. Den resterende henstandssaldo forfalder helt eller delvis til betaling senest i de tilfælde, der er omfattet af stk. 3, nr. 1-3. Reglerne i selskabsskattelovens § 26, stk. 6 og 7, finder tilsvarende anvendelse med hensyn til fristen for betaling af afdrag og forrentning af henstandssaldoen."
+    ],
+    "section_info": {
+      "stykke": "13"
+    },
+    "line_range": [
+      165,
+      166
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:38:41.266922"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t6 B. (Ophævet).(59) → Stk. 13. For selskaber m.v. afdrages henstandsbeløbet over de første 5 indkomstår efter skattepligtsophøret med en femtedel af det henstandsbeløb, der udgjorde henstandssaldoen ved henstandssaldoens etablering. Den resterende henstandssaldo forfalder helt eller delvis til betaling senest i de ti",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t6 B. (Ophævet).(59) → Stk. 13. For selskaber m.v. afdrages henstandsbeløbet over de første 5 indkomstår efter skattepligtsophøret med en femtedel af det henstandsbeløb, der udgjorde henstandssaldoen ved henstandssaldoens etablering. Den resterende henstandssaldo forfalder helt eller delvis til betaling senest i de tilfælde, der er omfattet af stk. 3, nr. 1-3. Reglerne i selskabsskattelovens § 26, stk. 6 og 7, finder tilsvarende anvendelse med hensyn til fristen for betaling af afdrag og forrentning af henstandssaldoen.: Stk. 13. For selskaber m.v. afdrages henstandsbeløbet over de første 5 indkomstår efter skattepligtsophøret med en femtedel af det henstandsbeløb, der udgjorde henstandssaldoen ved henstandssaldoens etablering. Den resterende henstandssaldo forfalder helt eller delvis til betaling senest i de tilfælde, der er omfattet af stk. 3, nr. 1-3. Reglerne i selskabsskattelovens § 26, stk. 6 og 7, finder tilsvarende anvendelse med hensyn til fristen for betaling af afdrag og forrentning af henstandssaldoe...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:38:41.269649",
+    "prompt_hash": "93cedcb12e204113656d4a73f1125940",
+    "version": "1.0"
+  }
+}

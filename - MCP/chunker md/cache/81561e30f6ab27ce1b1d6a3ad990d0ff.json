@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2842aae7-af41-44d5-96aa-a47f1522c759",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 4.\t(10) Fortjeneste ved afståelse af fast ejendom opgøres som forskellen mellem på den ene side afståelsessummen omregnet efter stk. 4 og på den anden side anskaffelsessummen opgjort efter stk. 2 eller stk. 3 og reguleret efter § 5 eller § 5 A, jf. dog stk. 8.(11) Stk. 2. Anskaffelsessummen omregnes til kontantværdi, der beregnes ved, at den kontante del af anskaffelsessummen lægges sammen med kursværdien af ejendommens gældsposter på anskaffelsestidspunktet.",
+      "Stk. 5. Ved afståelse af fast ejendom skal sælger og køber i købsaftale, skøde eller på anden skriftlig måde foretage en fordeling af den samlede kontantomregnede afståelsessum på grund, bygninger, ejerbolig, herunder stuehus samt mælkekvoter omfattet af denne lov.(15) En mælkekvote som nævnt i 1. pkt., der er udløbet, anses for afstået på tidspunktet for kvotens udløb med en afståelsessum på nul.(16)"
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      34,
+      35
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:14:46.961292"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 4.\t(10) Fortjeneste ved afståelse af fast ejendom opgøres som forskellen mellem på den ene side afståelsessummen omregnet efter stk. 4 og på den anden side anskaffelsessummen opgjort efter stk. 2 eller stk. 3 og reguleret efter § 5 eller § 5 A, jf. dog stk. 8.(11) Stk. 2. Anskaffelsessummen omregnes til kontantværdi,",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "15",
+      "char_offset": 265,
+      "context": "fattet af denne lov.(15) En mælkekvote som n"
+    },
+    {
+      "note_number": "16",
+      "char_offset": 400,
+      "context": "fståelsessum på nul.(16)"
+    }
+  ],
+  "text_for_embedding": "§ 4.\t(10) Fortjeneste ved afståelse af fast ejendom opgøres som forskellen mellem på den ene side afståelsessummen omregnet efter stk. 4 og på den anden side anskaffelsessummen opgjort efter stk. 2 eller stk. 3 og reguleret efter § 5 eller § 5 A, jf. dog stk. 8.(11) Stk. 2. Anskaffelsessummen omregnes til kontantværdi, der beregnes ved, at den kontante del af anskaffelsessummen lægges sammen med kursværdien af ejendommens gældsposter på anskaffelsestidspunktet. → Stk. 5. Ved afståelse af fast ejendom skal sælger og køber i købsaftale, skøde eller på anden skriftlig måde foretage en fordeling af den samlede kontantomregnede afståelsessum på grund, bygninger, ejerbolig, herunder stuehus samt mælkekvoter omfattet af denne lov.(15) En mælkekvote som nævnt i 1. pkt., der er udløbet, anses for afstået på tidspunktet for kvotens udløb med en afståelsessum på nul.(16): Stk. 5. Ved afståelse af fast ejendom skal sælger og køber i købsaftale, skøde eller på anden skriftlig måde foretage en fordeling af den samlede kontantomregnede afståelsessum på grund, bygninger, ejerbolig, herunder stuehus samt mælkekvoter omfattet af denne lov.(15) En mælkekvote som nævnt i 1. pkt., der er udløbet, anses for afstået på tidspunktet for kvotens udløb med en afståelsessum på nul.(16)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:14:46.963670",
+    "prompt_hash": "81561e30f6ab27ce1b1d6a3ad990d0ff",
+    "version": "1.0"
+  }
+}

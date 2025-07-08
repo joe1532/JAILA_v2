@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "99f55cd1-6e5f-4565-a282-c395416765d4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om:",
+      "4)\tAnsættelse af underskud eller tab, der kun kan modregnes i skattepligtig indkomst fra kilder af samme art, som underskuddet eller tabet vedrører."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      65,
+      66
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:19:45.523926"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om: → 4)\tAnsættelse af underskud eller tab, der kun kan modregnes i skattepligtig indkomst fra kilder af samme art, som underskuddet eller tabet vedrører.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om: → 4)\tAnsættelse af underskud eller tab, der kun kan modregnes i skattepligtig indkomst fra kilder af samme art, som underskuddet eller tabet vedrører.: 4)\tAnsættelse af underskud eller tab, der kun kan modregnes i skattepligtig indkomst fra kilder af samme art, som underskuddet eller tabet vedrører....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:19:45.524010",
+    "prompt_hash": "ea0e2ac8a4451e9d58857002c411e2cf",
+    "version": "1.0"
+  }
+}

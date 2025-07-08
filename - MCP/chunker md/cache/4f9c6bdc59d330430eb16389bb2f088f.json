@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "45d7ca41-7ba4-4b52-9906-59f800bae09f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe-",
+      "Stk. 2. (71) Såfremt en skattepligtig i en kontrolleret transaktion, jf. skattekontrollovens kapitel 4, udlejer afskrivningsberettigede aktiver til en udenlandsk fysisk eller juridisk person og den udenlandske fysiske eller juridiske person efter udenlandske regler kan afskrive på samme aktiv, kan underskud fra sådan udlejning ikke fratrækkes i anden skattepligtig indkomst, men kan fremføres til modregning i positiv skattepligtig indkomst fra samme udlejning i et senere indkomstår. Tilsvarende gælder også for forskudsafskrivninger efter afskrivningsloven på aktiver, der udlejes efter færdiggørelsen eller leveringen.",
+      "12)\tVanuatu."
+    ],
+    "section_info": {
+      "nummer": "12"
+    },
+    "line_range": [
+      154,
+      155
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:35:50.772445"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 2",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 2. (71) Såfremt en skattepligtig i en kontrolleret transaktion, jf. skattekontrollovens kapitel 4, udlejer afskrivningsberettigede aktiver til en udenlandsk fysisk eller juridisk person og den udenlandske fysiske eller juridiske person efter udenlandske regler kan afskrive på samme aktiv, kan underskud fra sådan udlejning ikke fratrækkes i anden skattepligtig indkomst, men kan fremføres til modregning i positiv skattepligtig indkomst fra samme udlejning i et senere indkomstår. Tilsvarende gælder også for forskudsafskrivninger efter afskrivningsloven på aktiver, der udlejes efter færdiggørelsen eller leveringen. → 12)\tVanuatu.: 12)\tVanuatu....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:35:50.772520",
+    "prompt_hash": "4f9c6bdc59d330430eb16389bb2f088f",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e09122f0-d716-49b2-b2be-c8a7ada2866d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t9. (32)Et medlem, der mister sin valgbarhed, skal udtræde af det pågældende ankenævn. Et medlem, der har været fraværende fra nævnets møder i en sammenhængende periode på over 6 måneder, og som ikke er meddelt orlov efter stk. 2, 2. pkt., skal udtræde af nævnet.",
+      "Stk. 4. Udtræder et medlem af et vurderingsankenævn efter stk. 1 eller 2 af nævnet, eller meddeles et medlem orlov, udnævner skatteministeren eller den, som ministeren bemyndiger dertil, et nyt medlem til vurderingsankenævnet for den resterende del af den igangværende funktionsperiode henholdsvis orlovsperiode, jf. § 8, stk. 2. Udnævnelsen sker på baggrund af indstilling fra kommunalbestyrelsen, Finans Danmark eller Dansk Ejendomsmæglerforening, afhængigt af hvem af disse der har indstillet det medlem, der udtræder af nævnet eller meddeles orlov. Ved indstillingen og udnævnelsen finder § 8, stk. 4 og 6, tilsvarende anvendelse."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      145,
+      146
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:33:51.657123"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t9. (32)Et medlem, der mister sin valgbarhed, skal udtræde af det pågældende ankenævn. Et medlem, der har været fraværende fra nævnets møder i en sammenhængende periode på over 6 måneder, og som ikke er meddelt orlov efter stk. 2, 2. pkt., skal udtræde af nævnet. → Stk. 4. Udtræder et medlem af et vurderingsankenævn efter s",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t9. (32)Et medlem, der mister sin valgbarhed, skal udtræde af det pågældende ankenævn. Et medlem, der har været fraværende fra nævnets møder i en sammenhængende periode på over 6 måneder, og som ikke er meddelt orlov efter stk. 2, 2. pkt., skal udtræde af nævnet. → Stk. 4. Udtræder et medlem af et vurderingsankenævn efter stk. 1 eller 2 af nævnet, eller meddeles et medlem orlov, udnævner skatteministeren eller den, som ministeren bemyndiger dertil, et nyt medlem til vurderingsankenævnet for den resterende del af den igangværende funktionsperiode henholdsvis orlovsperiode, jf. § 8, stk. 2. Udnævnelsen sker på baggrund af indstilling fra kommunalbestyrelsen, Finans Danmark eller Dansk Ejendomsmæglerforening, afhængigt af hvem af disse der har indstillet det medlem, der udtræder af nævnet eller meddeles orlov. Ved indstillingen og udnævnelsen finder § 8, stk. 4 og 6, tilsvarende anvendelse.: Stk. 4. Udtræder et medlem af et vurderingsankenævn efter stk. 1 eller 2 af nævnet, eller meddeles et medlem orlov, udnævner skatteministeren eller den, som ministeren bemyndiger dertil, et nyt medlem til vurderingsankenævnet for den resterende del af den igangværende funktionsperiode henholdsvis orlovsperiode, jf. § 8, stk. 2. Udnævnelsen sker på baggrund af indstilling fra kommunalbestyrelsen, Finans Danmark eller Dansk Ejendomsmæglerforening, afhængigt af hvem af disse der har indstillet det ...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:33:51.657211",
+    "prompt_hash": "39a26e25848b8f068bce0a08dca70e01",
+    "version": "1.0"
+  }
+}

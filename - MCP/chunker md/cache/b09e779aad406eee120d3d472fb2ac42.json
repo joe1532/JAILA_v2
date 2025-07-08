@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d2d54394-436f-45bf-a39a-8e65c857850b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 7.\tVed jordombytning(70) som led i en jordfordelingssag efter lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven) samt ved jordombytning som led i en ekspropriation efter lov nr. 186 af 4. juni 1964, efter lov om offentlige veje eller efter lov om planlægning kan den skattepligtige forlange, at der ved opgørelsen af fortjenesten ses bort fra den afståelse af ubebygget areal, der efter værdiforholdene på tidspunktet for jordombytningen modsvares af modtaget ubebygget areal. Skatteministeren fastsætter regler om opgørelsen af fortjenesten. Ved senere afståelse af et tilbyttet areal, der efter værdiforholdene på tidspunktet for jordbyttet blev modsvaret af afgivet areal, opgøres anskaffelsessummen for det tilbyttede areal, som om det var erhvervet på samme tidspunkt og for samme beløb som det i sin tid afgivne areal. Udgifter til vedligeholdelse og forbedring, der inden jordombytningen er afholdt vedrørende det i sin tid afgivne areal, tages herved i betragtning i det i § 5, stk. 2, angivne omfang. For ejendomme, hvor der er foretaget jordombytning før den 19. maj 1993, opgøres anskaffelsessummen for det tilbyttede areal efter reglerne i § 4, stk. 3. Ved opgørelsen af anskaffelsessummen efter § 4, stk. 3, 3. pkt., opgøres anskaffelsessummen for det tilbyttede areal, som om det var erhvervet på samme tidspunkt og for samme beløb som det i sin tid afgivne areal. Hertil kan lægges udgifter til vedligeholdelse og forbedring, der inden jordombytningen er afholdt vedrørende det i sin tid afgivne areal, og tilsvarende udgifter, der er afholdt på det tilbyttede areal inden den 1. januar 1993. Udgifter som nævnt i § 5, stk. 2, 4.-7. pkt., medregnes ikke.",
+      "Stk. 3. For ejendomme, der har fået afløst jordrentepligt, opgøres anskaffelsessummen som afløsningssummen for jordrenten med et tillæg for bygningsværdien. Skatteministeren fastsætter regler om beregning af dette tillæg.(71) Anskaffelsessummen omregnes efter § 4, stk. 1, og reguleres efter § 5 og § 5 A.(72) For ejendomme, der har fået afløst jordrentepligt før den 19. maj 1993, opgøres anskaffelsessummen efter reglerne i § 4, stk. 3. Ved opgørelsen af anskaffelsessummen efter § 4, stk. 3, 3. pkt., benyttes afløsningssummen for jordrenten med et tillæg for bygningsværdien samt udgifter til vedligeholdelse og forbedring, der er afholdt inden den",
+      "1. januar 1993. Udgifter som nævnt i § 5, stk. 2, 4.-7. pkt., medregnes ikke."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      175,
+      176
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:40:38.898059"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 7.\tVed jordombytning(70) som led i en jordfordelingssag efter lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven) samt ved jordombytning som led i en ekspropriation efter lov nr. 186 af 4. juni 1964, efter lov om offentlige veje eller efter lov om plan",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 7.\tVed jordombytning(70) som led i en jordfordelingssag efter lov om jordfordeling og offentligt køb og salg af fast ejendom til jordbrugsmæssige formål m.m. (jordfordelingsloven) samt ved jordombytning som led i en ekspropriation efter lov nr. 186 af 4. juni 1964, efter lov om offentlige veje eller efter lov om planlægning kan den skattepligtige forlange, at der ved opgørelsen af fortjenesten ses bort fra den afståelse af ubebygget areal, der efter værdiforholdene på tidspunktet for jordombytningen modsvares af modtaget ubebygget areal. Skatteministeren fastsætter regler om opgørelsen af fortjenesten. Ved senere afståelse af et tilbyttet areal, der efter værdiforholdene på tidspunktet for jordbyttet blev modsvaret af afgivet areal, opgøres anskaffelsessummen for det tilbyttede areal, som om det var erhvervet på samme tidspunkt og for samme beløb som det i sin tid afgivne areal. Udgifter til vedligeholdelse og forbedring, der inden jordombytningen er afholdt vedrørende det i sin tid afgivne areal, tages herved i betragtning i det i § 5, stk. 2, angivne omfang. For ejendomme, hvor der er foretaget jordombytning før den 19. maj 1993, opgøres anskaffelsessummen for det tilbyttede areal efter reglerne i § 4, stk. 3. Ved opgørelsen af anskaffelsessummen efter § 4, stk. 3, 3. pkt., opgøres anskaffelsessummen for det tilbyttede areal, som om det var erhvervet på samme tidspunkt og for samme beløb som det i sin tid afgivne areal. Hertil kan lægges udgifter til vedligeholdelse og forbedring, der inden jordombytningen er afholdt vedrørende det i sin tid afgivne areal, og tilsvarende udgifter, der er afholdt på det tilbyttede areal inden den 1. januar 1993. Udgifter som nævnt i § 5, stk. 2, 4.-7. pkt., medregnes ikke. → Stk. 3. For ejendomme, der har fået afløst jordrentepligt, opgøres anskaffelsessummen som afløsningssummen for jordrenten med et tillæg for bygningsværdien. Skatteministeren fastsætter regler om beregning af dette tillæg.(71) Anskaffelsessummen omregnes efter § 4, stk. 1, og reguleres efter § 5 og § 5 A.(72) For ejendomme, der har fået afløst jordrentepligt før den 19. maj 1993, opgøres anskaffelsessummen efter reglerne i § 4, stk. 3. Ved opgørelsen af anskaffelsessummen efter § 4, stk. 3, 3. pkt., benyttes afløsningssummen for jordrenten med et tillæg for bygningsværdien samt udgifter til vedligeholdelse og forbedring, der er afholdt inden den → 1. januar 1993. Udgifter som nævnt i § 5, stk. 2, 4.-7. pkt., medregnes ikke.: 1. januar 1993. Udgifter som nævnt i § 5, stk. 2, 4.-7. pkt., medregnes ikke....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:40:38.898136",
+    "prompt_hash": "b09e779aad406eee120d3d472fb2ac42",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5a0390b5-b6fa-49ef-89dd-bc4caee8a71b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl"
+  },
+  "embedding_text": "\nChunk følgende lovtekst til MCP-format med følgende krav:\n\n1. Metadata skal indeholde:\n   - law_id: ID for loven\n   - year: År for loven\n   - title: Titel på loven\n   - chunk_id: Unik ID for chunken\n   - structure_id: Hierarkisk ID (f.eks. \"1.2.3\")\n   - summary: Kort sammendrag af indholdet\n\n2. Embedding text skal være velstruktureret og søgbar\n\n3. Chunk størrelse mellem 100 og 2000 tegn\n\nParagraph 1:\n---\nsource_file: Skatteforvaltningsloven (2025-04-11 nr. 1053).docx\nconverted_at: 2025-07-08T1",
+  "quality_score": 0.1,
+  "_cache_metadata": {
+    "created": "2025-07-08T21:36:13.788029",
+    "prompt_hash": "43e12e22da97396948adb0d8dbe47c7a",
+    "version": "1.0"
+  }
+}

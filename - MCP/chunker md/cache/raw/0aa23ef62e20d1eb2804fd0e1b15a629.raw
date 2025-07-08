@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "22b93a5b-3f5b-4e13-b589-949cc73d056e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld, jf. § 8, stk. 3, litra a og b.",
+      "Stk. 10. Stk. 9 finder tilsvarende anvendelse i følgende tilfælde:",
+      "2) V\ted nedbringelse eller indfrielse af en fordring i forbindelse med et tilskud efter selskabsskattelovens § 31 D eller et kapitalindskud til debitorselskabet m.v. som anført i selskabsskattelovens § 12 C, stk. 1. Renter, der er påløbet på tidspunktet for nedbringelsen eller indfrielsen af fordringen, kan fradrages ved opgørelsen af den skattepligtige indkomst med en andel, der svarer til forholdet mellem fordringens kursværdi og fordringens pålydende værdi på tidspunktet for nedbringelsen eller indfrielsen, jf. dog stk. 9, 2. pkt. Ved opgørelse af fordringens kursværdi bortses fra det foretagne tilskud eller kapitalindskud.(54)"
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      109,
+      110
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:27:50.754701"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den sk",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "54",
+      "char_offset": 634,
+      "context": "ller kapitalindskud.(54)"
+    }
+  ],
+  "text_for_embedding": "§ 5.\t(39)Renteudgifter fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori renten forfalder til betaling, jf. dog stk. 2, 5, 6, 7 og 8. Det samme gælder for udgifter til løbende provisioner eller præmier for lån, som den skattepligtige optager, og for præmier og lignende løbende ydelser for kaution for den skattepligtiges gæld, jf. § 8, stk. 3, litra a og b. → Stk. 10. Stk. 9 finder tilsvarende anvendelse i følgende tilfælde: → 2) V\ted nedbringelse eller indfrielse af en fordring i forbindelse med et tilskud efter selskabsskattelovens § 31 D eller et kapitalindskud til debitorselskabet m.v. som anført i selskabsskattelovens § 12 C, stk. 1. Renter, der er påløbet på tidspunktet for nedbringelsen eller indfrielsen af fordringen, kan fradrages ved opgørelsen af den skattepligtige indkomst med en andel, der svarer til forholdet mellem fordringens kursværdi og fordringens pålydende værdi på tidspunktet for nedbringelsen eller indfrielsen, jf. dog stk. 9, 2. pkt. Ved opgørelse af fordringens kursværdi bortses fra det foretagne tilskud eller kapitalindskud.(54): 2) V\ted nedbringelse eller indfrielse af en fordring i forbindelse med et tilskud efter selskabsskattelovens § 31 D eller et kapitalindskud til debitorselskabet m.v. som anført i selskabsskattelovens § 12 C, stk. 1. Renter, der er påløbet på tidspunktet for nedbringelsen eller indfrielsen af fordringen, kan fradrages ved opgørelsen af den skattepligtige indkomst med en andel, der svarer til forholdet mellem fordringens kursværdi og fordringens pålydende værdi på tidspunktet for nedbringelsen ell...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:27:50.754931",
+    "prompt_hash": "0aa23ef62e20d1eb2804fd0e1b15a629",
+    "version": "1.0"
+  }
+}

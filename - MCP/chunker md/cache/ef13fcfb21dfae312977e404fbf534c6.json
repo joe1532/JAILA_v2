@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "bea19174-d282-46b0-bde4-76dbe70f4538",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 5.\tTil indkomsten henregnes ikke:"
+    ],
+    "section_info": {
+      "paragraf": "5"
+    },
+    "line_range": [
+      28,
+      35
+    ],
+    "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+    "processed_at": "2025-07-08T22:12:38.583644"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 5.\tTil indkomsten henregnes ikke:\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 5.\\tTil indkomsten henregnes ikke:']\n   - section_info: {'paragraf': '5'}\n   - law_title: Kild",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "15",
+      "char_offset": 55,
+      "context": "\na)\tformueforøgelse,(15) der fremkommer ved,"
+    },
+    {
+      "note_number": "16",
+      "char_offset": 270,
+      "context": "om hidrører fra salg(16) af den skattepligti"
+    },
+    {
+      "note_number": "17",
+      "char_offset": 344,
+      "context": "ttet værdipa- pirer)(17) for så vidt disse s"
+    },
+    {
+      "note_number": "18",
+      "char_offset": 641,
+      "context": "n fradrages i denne.(18) Ved salg af fast ej"
+    },
+    {
+      "note_number": "19",
+      "char_offset": 719,
+      "context": "ntlige værdipapirer,(19) der er indkøbt efte"
+    },
+    {
+      "note_number": "20",
+      "char_offset": 1027,
+      "context": "som hidrører fra arv(20) og forskud på falde"
+    },
+    {
+      "note_number": "21",
+      "char_offset": 1089,
+      "context": "dgåelse af ægteskab,(21) udbetaling af livsf"
+    },
+    {
+      "note_number": "22",
+      "char_offset": 1125,
+      "context": "af livsforsikringer,(22) brandforsikringer o"
+    },
+    {
+      "note_number": "23",
+      "char_offset": 1161,
+      "context": "ringer og des- lige;(23)\nc)\tde indtægter, de"
+    }
+  ],
+  "text_for_embedding": "§ 5.\tTil indkomsten henregnes ikke:: § 5.\tTil indkomsten henregnes ikke:\na)\tformueforøgelse,(15) der fremkommer ved, at de formuegenstande, en skattepligtig ejer, stiger i værdi - medens der på den anden side ikke gives fradrag i indkomsten for deres synken i værdi -, eller indtægter, som hidrører fra salg(16) af den skattepligtiges ejendele (herunder indbefattet værdipa- pirer)(17) for så vidt disse salg ikke henhører til vedkommendes næringsvej, for eksempel handelsvirksomhed med faste ejendomme, eller er foretaget i spekulations...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:12:38.584148",
+    "prompt_hash": "ef13fcfb21dfae312977e404fbf534c6",
+    "version": "1.0"
+  }
+}

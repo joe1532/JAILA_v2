@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3661000d-588a-4ebd-9f0d-afe155b3a52d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 2.\t(2) Skattepligtige,",
+      "4)\tder har et fast driftssted beliggende i udlandet,"
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      20,
+      21
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:12:40.930359"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 2.\t(2) Skattepligtige, → 4)\tder har et fast driftssted beliggende i udlandet,\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 2.\\t(2) Skattepligtige,', '4)\\tder har et fast driftssted be",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 2.\t(2) Skattepligtige, → 4)\tder har et fast driftssted beliggende i udlandet,: 4)\tder har et fast driftssted beliggende i udlandet,...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:12:40.933805",
+    "prompt_hash": "b063890d374bc41193fe8f255d2322ea",
+    "version": "1.0"
+  }
+}

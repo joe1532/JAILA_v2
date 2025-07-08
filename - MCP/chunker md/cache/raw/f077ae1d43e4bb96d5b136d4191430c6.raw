@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "652b7e9b-f702-4fc6-9cf8-745334a19fa9",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om:",
+      "9)\tBehandling af anmodninger efter skattekontrollovens § 29, stk. 4, 2. pkt., § 30, § 34, stk. 2, og § 35, stk. 2, for fysiske personer og dødsboer."
+    ],
+    "section_info": {
+      "nummer": "9"
+    },
+    "line_range": [
+      75,
+      76
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:21:45.472648"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om: → 9)\tBehandling af anmodninger efter skattekontrollovens § 29, stk. 4, 2. pkt., § 30, § 34, stk. 2, og § 35, stk. 2, for fysiske personer og dødsboer.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5.\t(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende fysiske personer og dødsboer om: → 9)\tBehandling af anmodninger efter skattekontrollovens § 29, stk. 4, 2. pkt., § 30, § 34, stk. 2, og § 35, stk. 2, for fysiske personer og dødsboer.: 9)\tBehandling af anmodninger efter skattekontrollovens § 29, stk. 4, 2. pkt., § 30, § 34, stk. 2, og § 35, stk. 2, for fysiske personer og dødsboer....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:21:45.472778",
+    "prompt_hash": "f077ae1d43e4bb96d5b136d4191430c6",
+    "version": "1.0"
+  }
+}

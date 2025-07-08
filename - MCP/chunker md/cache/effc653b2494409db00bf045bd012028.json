@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "65354182-e109-42e6-8c3d-4a72d77e8aad",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t6 B. (Ophævet).(59)",
+      "Stk. 9. Anvendelse af reglerne i stk. 1 er betinget af, at den faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland. Hvis ejeren på afståelsestidspunktet er skattepligtig til Danmark efter kildeskattelovens § 1, selskabsskattelovens § 1 eller fondsbeskatningslovens § 1 uden at være hjemmehørende i en fremmed stat, på Færøerne eller i Grønland i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst, kan reglerne i stk. 1 dog anvendes, når den faste ejendom er beliggende i en stat, der er medlem af EU/EØS, på Færøerne eller i Grønland. Det er en betingelse, at den fremmede stat, Færøerne eller Grønland udveksler oplysninger med de danske myndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager(68). Stk. 10. Den skattepligtige kan få henstand(69) med betaling af skatten af fortjeneste, der følger af beskatningen efter stk. 3, nr. 4, når den skattepligtige er skattemæssigt hjemmehørende i et land, der er medlem af EU/EØS, Færøerne eller Grønland, når den fremmede stat, Færøerne eller Grønland udveksler oplysninger med de danske myndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager."
+    ],
+    "section_info": {
+      "stykke": "9"
+    },
+    "line_range": [
+      158,
+      159
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:37:38.787641"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t6 B. (Ophævet).(59) → Stk. 9. Anvendelse af reglerne i stk. 1 er betinget af, at den faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland. Hvis ejeren på afståelsestidspunktet er skattepligtig til Danmark efter kildeskattelovens § 1, selskabsskattelovens § 1 eller fondsbeskatningslovens § ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "68",
+      "char_offset": 850,
+      "context": "istand i skattesager(68). Stk. 10. Den skatt"
+    },
+    {
+      "note_number": "69",
+      "char_offset": 899,
+      "context": "tige kan få henstand(69) med betaling af ska"
+    }
+  ],
+  "text_for_embedding": "§\t6 B. (Ophævet).(59) → Stk. 9. Anvendelse af reglerne i stk. 1 er betinget af, at den faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland. Hvis ejeren på afståelsestidspunktet er skattepligtig til Danmark efter kildeskattelovens § 1, selskabsskattelovens § 1 eller fondsbeskatningslovens § 1 uden at være hjemmehørende i en fremmed stat, på Færøerne eller i Grønland i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst, kan reglerne i stk. 1 dog anvendes, når den faste ejendom er beliggende i en stat, der er medlem af EU/EØS, på Færøerne eller i Grønland. Det er en betingelse, at den fremmede stat, Færøerne eller Grønland udveksler oplysninger med de danske myndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager(68). Stk. 10. Den skattepligtige kan få henstand(69) med betaling af skatten af fortjeneste, der følger af beskatningen efter stk. 3, nr. 4, når den skattepligtige er skattemæssigt hjemmehørende i et land, der er medlem af EU/EØS, Færøerne eller Grønland, når den fremmede stat, Færøerne eller Grønland udveksler oplysninger med de danske myndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager.: Stk. 9. Anvendelse af reglerne i stk. 1 er betinget af, at den faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland. Hvis ejeren på afståelsestidspunktet er skattepligtig til Danmark efter kildeskattelovens § 1, selskabsskattelovens § 1 eller fondsbeskatningslovens § 1 uden at være hjemmehørende i en fremmed stat, på Færøerne eller i Grønland i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst, kan reglerne i stk. 1 dog anvendes, når den faste ejendom er ...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:37:38.788061",
+    "prompt_hash": "effc653b2494409db00bf045bd012028",
+    "version": "1.0"
+  }
+}

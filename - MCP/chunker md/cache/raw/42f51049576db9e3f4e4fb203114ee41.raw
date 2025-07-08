@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "92cf4ba6-195d-4032-b781-ac253e467ea8",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 7.\t(89)Til den skattepligtige indkomst medregnes ikke:",
+      "2)\tHædersgaver udbetalt i henhold til lov nr. 93 af 20. marts 1940 om udbetaling af hædersgaver til danske sømænd og fiskere og deres efterladte."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      185,
+      186
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:41:47.913168"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 7.\t(89)Til den skattepligtige indkomst medregnes ikke: → 2)\tHædersgaver udbetalt i henhold til lov nr. 93 af 20. marts 1940 om udbetaling af hædersgaver til danske sømænd og fiskere og deres efterladte.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - c",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 7.\t(89)Til den skattepligtige indkomst medregnes ikke: → 2)\tHædersgaver udbetalt i henhold til lov nr. 93 af 20. marts 1940 om udbetaling af hædersgaver til danske sømænd og fiskere og deres efterladte.: 2)\tHædersgaver udbetalt i henhold til lov nr. 93 af 20. marts 1940 om udbetaling af hædersgaver til danske sømænd og fiskere og deres efterladte....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:41:47.913280",
+    "prompt_hash": "42f51049576db9e3f4e4fb203114ee41",
+    "version": "1.0"
+  }
+}

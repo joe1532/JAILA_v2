@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "15e43f1e-0a47-4085-9175-43e057d5d9fd",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen."
+    ],
+    "section_info": {
+      "paragraf": "4"
+    },
+    "line_range": [
+      34,
+      35
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:14:41.030381"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_l",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "8",
+      "char_offset": 5,
+      "context": "§ 4.\t(8) For at Skatterådet "
+    }
+  ],
+  "text_for_embedding": "§ 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen.: § 4.\t(8) For at Skatterådet kan træffe en afgørelse, skal mindst halvdelen af medlemmerne, heriblandt formanden eller næstformanden, deltage i afgørelsen....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:14:41.030983",
+    "prompt_hash": "3b71a05d34dfb3770da15df20aa97cf1",
+    "version": "1.0"
+  }
+}

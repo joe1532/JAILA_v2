@@ -1,0 +1,13 @@
+{
+  "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+  "processed_at": "2025-07-08T21:00:03.445863",
+  "total_chunks": 1470,
+  "chunk_types": {
+    "paragraf": 74,
+    "punkt": 233,
+    "stykke": 346,
+    "notes": 817
+  },
+  "note_chunks": 817,
+  "main_chunks": 653
+}

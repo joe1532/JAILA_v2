@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8cb7d694-2141-4424-9c06-e5ebadf48cb7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 7.\t(89)Til den skattepligtige indkomst medregnes ikke:",
+      "4)\tHædersgaver udbetalt i henhold til lov nr. 378 af 10. juli 1940 om udbetaling af hædersgaver til efterladte efter faldne og til sårede den 9. april 1940."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      189,
+      190
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:42:47.218544"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 7.\t(89)Til den skattepligtige indkomst medregnes ikke: → 4)\tHædersgaver udbetalt i henhold til lov nr. 378 af 10. juli 1940 om udbetaling af hædersgaver til efterladte efter faldne og til sårede den 9. april 1940.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 7.\t(89)Til den skattepligtige indkomst medregnes ikke: → 4)\tHædersgaver udbetalt i henhold til lov nr. 378 af 10. juli 1940 om udbetaling af hædersgaver til efterladte efter faldne og til sårede den 9. april 1940.: 4)\tHædersgaver udbetalt i henhold til lov nr. 378 af 10. juli 1940 om udbetaling af hædersgaver til efterladte efter faldne og til sårede den 9. april 1940....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:42:47.218812",
+    "prompt_hash": "39e52e8d48898785d8163e2ef7ce77c4",
+    "version": "1.0"
+  }
+}

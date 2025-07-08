@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "67c33b09-587a-48ce-8c7f-9bafe4938789",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 7.\t(27) Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser om:",
+      "2)\tFastsættelse af den afgiftspligtige værdi af brugte køretøjer efter registreringsafgiftslovens § 4, stk. 6, § 5, stk. 7, og § 10(28)."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      106,
+      107
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:27:42.776812"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 7.\t(27) Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser om: → 2)\tFastsættelse af den afgiftspligtige værdi af brugte køretøjer efter registreringsafgiftslovens § 4, stk. 6, § 5, stk. 7, og § 10(28).\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeho",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "28",
+      "char_offset": 131,
+      "context": "§ 5, stk. 7, og § 10(28)."
+    }
+  ],
+  "text_for_embedding": "§ 7.\t(27) Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser om: → 2)\tFastsættelse af den afgiftspligtige værdi af brugte køretøjer efter registreringsafgiftslovens § 4, stk. 6, § 5, stk. 7, og § 10(28).: 2)\tFastsættelse af den afgiftspligtige værdi af brugte køretøjer efter registreringsafgiftslovens § 4, stk. 6, § 5, stk. 7, og § 10(28)....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:27:42.777218",
+    "prompt_hash": "f6723d478aed7060e487d7e991e8df4e",
+    "version": "1.0"
+  }
+}

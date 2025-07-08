@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ae81ead4-ded8-472b-8259-04700ff81299",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t9. (32)Et medlem, der mister sin valgbarhed, skal udtræde af det pågældende ankenævn. Et medlem, der har været fraværende fra nævnets møder i en sammenhængende periode på over 6 måneder, og som ikke er meddelt orlov efter stk. 2, 2. pkt., skal udtræde af nævnet.",
+      "Stk. 3. Når et medlem efter stk. 1 eller 2 udtræder af nævnet eller meddeles orlov, indtræder suppleanten i nævnet. Hvis et medlem eller en suppleant er udtrådt permanent, udnævnes enny suppleant for den resterende del af funktionsperioden. Ved udnævnelsen finder § 8, stk. 3, 5 og 6, tilsvarende anvendelse. 1.-3. pkt. gælder ikke for vurderingsankenævn."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      143,
+      144
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:33:46.351699"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t9. (32)Et medlem, der mister sin valgbarhed, skal udtræde af det pågældende ankenævn. Et medlem, der har været fraværende fra nævnets møder i en sammenhængende periode på over 6 måneder, og som ikke er meddelt orlov efter stk. 2, 2. pkt., skal udtræde af nævnet. → Stk. 3. Når et medlem efter stk. 1 eller 2 udtræder af nævn",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t9. (32)Et medlem, der mister sin valgbarhed, skal udtræde af det pågældende ankenævn. Et medlem, der har været fraværende fra nævnets møder i en sammenhængende periode på over 6 måneder, og som ikke er meddelt orlov efter stk. 2, 2. pkt., skal udtræde af nævnet. → Stk. 3. Når et medlem efter stk. 1 eller 2 udtræder af nævnet eller meddeles orlov, indtræder suppleanten i nævnet. Hvis et medlem eller en suppleant er udtrådt permanent, udnævnes enny suppleant for den resterende del af funktionsperioden. Ved udnævnelsen finder § 8, stk. 3, 5 og 6, tilsvarende anvendelse. 1.-3. pkt. gælder ikke for vurderingsankenævn.: Stk. 3. Når et medlem efter stk. 1 eller 2 udtræder af nævnet eller meddeles orlov, indtræder suppleanten i nævnet. Hvis et medlem eller en suppleant er udtrådt permanent, udnævnes enny suppleant for den resterende del af funktionsperioden. Ved udnævnelsen finder § 8, stk. 3, 5 og 6, tilsvarende anvendelse. 1.-3. pkt. gælder ikke for vurderingsankenævn....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:33:46.352418",
+    "prompt_hash": "70449a0ce3eb6903475fdbc411cd5f0c",
+    "version": "1.0"
+  }
+}

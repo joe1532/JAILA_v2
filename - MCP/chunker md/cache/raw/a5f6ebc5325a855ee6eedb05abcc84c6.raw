@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "bf6b3cb7-6d71-4052-87bd-882de3d02099",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 6.\t(21) Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser efter:"
+    ],
+    "section_info": {
+      "paragraf": "6"
+    },
+    "line_range": [
+      85,
+      86
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:23:48.250894"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 6.\t(21) Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser efter:\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 6.\\t(21) Vurderingsanken",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "21",
+      "char_offset": 5,
+      "context": "§ 6.\t(21) Vurderingsankenævne"
+    }
+  ],
+  "text_for_embedding": "§ 6.\t(21) Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser efter:: § 6.\t(21) Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser efter:...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:23:48.250986",
+    "prompt_hash": "a5f6ebc5325a855ee6eedb05abcc84c6",
+    "version": "1.0"
+  }
+}

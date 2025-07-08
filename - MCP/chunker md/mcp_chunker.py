@@ -2,8 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Robust MCP-Specifik LBKG Chunker med Fallback, Validation og Intelligent Cache
-Håndterer alle Gemini fejl gracefully og validerer output kvalitet
-Implementerer nøjagtig note-håndtering fra chunkerlbkg.py
+Håndterer alle AI fejl gracefully og validerer output kvalitet
 """
 
 import os
@@ -13,11 +12,10 @@ import uuid
 import yaml
 import logging
 from pathlib import Path
-import markdown
 from typing import Dict, List, Optional, Tuple
 from datetime import datetime
 import hashlib
-import google.generativeai as genai
+import openai
 import time
 import jsonschema
 from jsonschema import validate, ValidationError
@@ -25,323 +23,171 @@ from dataclasses import dataclass, field
 from threading import Lock
 from collections import defaultdict
 import asyncio
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from tqdm import tqdm
+import multiprocessing
 
-# ============= NOTE HANDLING FUNCTIONS FROM CHUNKERLBKG.PY =============
+# Markdown parsing classes
+@dataclass
+class MarkdownChunk:
+    """Represents a markdown-based legal chunk"""
+    header_level: int
+    header_text: str
+    content: str
+    line_start: int
+    line_end: int
+    hierarchy_path: List[str]
+    chunk_type: str  # "afsnit", "paragraf", "stykke", "punkt", "note"
+    section_info: Dict[str, str]
+    note_references: List[Dict[str, str]]
 
-def parse_notes(paragraphs):
-    """Parser noter fra paragraffer - EKSAKT som i chunkerlbkg.py"""
-    notes = {}
-    note_re = re.compile(r'^\((\d+)\)\s*(.+)')
-    for p in paragraphs:
-        m = note_re.match(p)
-        if m:
-            notes[m.group(1)] = m.group(2).strip()
-    return notes
+@dataclass 
+class MarkdownSection:
+    """Represents a hierarchical section in markdown"""
+    level: int
+    title: str
+    content: str
+    subsections: List['MarkdownSection']
+    line_start: int
+    line_end: int
 
-def remove_note_references(text: str, chunk_id: str) -> Tuple[str, List[Dict]]:
-    """
-    Fjerner notehenvisninger i parentes fra teksten og returnerer:
-    - En ren tekst til embeddings (uden parentes-noter)
-    - Liste over note-referencer med deres position og genereret note_id
+class MarkdownLegalParser:
+    """Parser for Danish legal documents in markdown format"""
     
-    EKSAKT som i chunkerlbkg.py
-    """
-    note_refs = []
-    clean_text_parts = []  # Til embeddings (uden noter)
-    last_index = 0
-
-    # Søg efter notemønstret (X) hvor X er et tal
-    for match in re.finditer(r'\((\d+)\)', text):
-        start, end = match.span()
-        note_number = match.group(1)
-        note_id = f"note_{chunk_id}_{note_number}"
-
-        # Tilføj tekst før henvisningen
-        text_before = text[last_index:start]
-        clean_text_parts.append(text_before)
+    def __init__(self):
+        self.header_patterns = {
+            1: r'^#\s*$',  # Main sections
+            2: r'^##\s*$',  # Paragraphs  
+            3: r'^###\s*$',  # Subsections (stk.)
+            4: r'^####\s*$'  # Points/numbers
+        }
+        self.note_pattern = r'\((\d+)\)'
+        self.paragraph_pattern = r'§\s*(\d+[A-Z]*)'
+        self.stk_pattern = r'Stk\.\s*(\d+)'
         
-        # Clean-versionen får ikke notehenvisningen overhovedet
-
-        # Registrér note-reference med kontekst
-        context_start = max(0, start - 30)  # Op til 30 tegn før noten
-        context_end = min(len(text), end + 30)  # Op til 30 tegn efter noten
+    def parse_document(self, content: str) -> List[MarkdownChunk]:
+        """Parse markdown document into hierarchical chunks"""
+        lines = content.split('\n')
+        chunks = []
+        current_hierarchy = ['', '', '', '']  # Track current path at each level
         
-        note_refs.append({
-            "note_number": note_number,
-            "note_id": note_id,
-            "char_offset": len(''.join(clean_text_parts)),  # Position i den rene tekst
-            "context": text[context_start:context_end].strip()
-        })
-
-        last_index = end
-
-    # Tilføj evt. resttekst
-    text_after = text[last_index:]
-    clean_text_parts.append(text_after)
-    
-    clean_text = ''.join(clean_text_parts)  # Til embeddings
-
-    return clean_text, note_refs
-
-def tag_domsreferencer(text):
-    """Tilføjer <dom> tags omkring domreferencer i teksten - EKSAKT som i chunkerlbkg.py"""
-    # Udvidede mønstre til at fange flere formater
-    patterns = [
-        r'\bSKM\.? ?(?:\d{4}[\.-])? ?\d+(?:[ \.]?\d+)? ?[A-ZÆØÅ]+\b',  # SKM 2023 7 HR, SKM.2023.7.HR, SKM 2003 405 HR
-        r'\bTfS\.? ?(?:\d{4}[\.-])? ?\d+(?:[ \.]?[A-ZÆØÅ]+)?(?:[ \.]?\d+)?(?:[ \.]?[A-ZÆØÅ]+)?',  # TfS 1998 354 H, TfS.1998.354.H, TfS 1995 137 LSR
-        r'\bU\.? ?(?:\d{4}[\.-])? ?\d+(?:[\.\/]\d+)?(?:[ \.]?[A-ZÆØÅ]+)?(?:[ \.]?\d+)?',  # U 2004.234, U.2004/234H
-        r'\bLSR\.? ?(?:\d{4}[\.-])? ?\d+(?:[ \.]?[A-ZÆØÅ]+)?(?:[ \.]?\d+)?(?:[ \.]?[A-ZÆØÅ]+)?',  # LSR 2022 42, LSR.2022.42.SR
-        r'\b(?:Vestre|Østre|Højesterets)\.? ?[Ll]andsrets? ?[Dd]om af \d{1,2}\.? ?[a-zæøå]+ \d{4}\b',  # Vestre Landsrets Dom af 12. juni 2018
-        r'\b(?:Højesterets|HR)\.? ?[Dd]om af \d{1,2}\.? ?[a-zæøå]+ \d{4}\b'  # Højesterets Dom af 4. marts 2022
-    ]
-    combined_pattern = re.compile('|'.join(patterns), re.IGNORECASE)
-
-    def replacer(match):
-        raw = match.group(0)
-        dom_id = re.sub(r'\s+', '', raw).replace("/", ".").replace(" ", "")
-        return f'<dom id="{dom_id}">{raw}</dom>'
-
-    return combined_pattern.sub(replacer, text)
-
-def extract_dom_references(text):
-    """Udtrækker domsreferencer fra teksten - EKSAKT som i chunkerlbkg.py"""
-    references = []
-    dom_pattern = re.compile(r'<dom\s+id="([^"]+)">([^<]+)</dom>')
-    
-    for match in dom_pattern.finditer(text):
-        dom_id = match.group(1)
-        dom_text = match.group(2)
-        references.append({"id": dom_id, "text": dom_text})
-    
-    return references
-
-def tag_jv_referencer(text):
-    """Tilføjer <jv> tags omkring JV-referencer - EKSAKT som i chunkerlbkg.py"""
-    # Mønstre til at fange JV-referencer baseret på dit eksempel
-    patterns = [
-        # Den juridiske vejledning 2025-1 - A.A Processuelle regler for Skatteforvaltningens opgaver
-        r'\bDen juridiske vejledning \d{4}-\d+ - [A-Z]\.[A-Z](?:\.[A-Z])* [^\n\r]+',
-        
-        # Vejledning om Den juridiske vejledning 2025-1
-        r'\bVejledning om Den juridiske vejledning \d{4}-\d+',
-        
-        # Kortere former som "JV 2025-1 A.A"
-        r'\bJV\.? ?\d{4}-\d+ [A-Z]\.[A-Z](?:\.[A-Z])*(?:\s+[^\n\r,\.;]+)?',
-        
-        # "Den juridiske vejledning" efterfulgt af år og sektion
-        r'\bDen juridiske vejledning,? ?\d{4}-\d+,? ?[A-Z]\.[A-Z](?:\.[A-Z])*(?:\s+[^\n\r,\.;]+)?',
-        
-        # Generisk "JV" reference
-        r'\bJV\.? ?\d{4}-\d+(?:\s+[A-Z]\.[A-Z](?:\.[A-Z])*)?(?:\s+[^\n\r,\.;]+)?'
-    ]
-    
-    combined_pattern = re.compile('|'.join(patterns), re.IGNORECASE)
-
-    def replacer(match):
-        raw = match.group(0).strip()
-        
-        # Generer et unikt ID baseret på JV-referencen
-        jv_id = re.sub(r'\s+', '_', raw)  # Erstat mellemrum med underscore
-        jv_id = re.sub(r'[^\w\-_\.]', '', jv_id)  # Fjern specielle tegn undtagen punktum, bindestreg og underscore
-        jv_id = jv_id.lower()  # Konverter til små bogstaver
-        
-        # Generer link URL til den relevante JV-bestemmelse
-        # Udtræk år og sektion fra referencen
-        year_match = re.search(r'(\d{4})-(\d+)', raw)
-        section_match = re.search(r'([A-Z]\.[A-Z](?:\.[A-Z])*)', raw, re.IGNORECASE)
-        
-        link_url = ""
-        if year_match and section_match:
-            year = year_match.group(1)
-            version = year_match.group(2)
-            section = section_match.group(1).upper()
+        i = 0
+        while i < len(lines):
+            line = lines[i].strip()
             
-            # Generer link til SKAT's JV (dette kan tilpasses til den faktiske URL-struktur)
-            link_url = f"https://skat.dk/display.aspx?oid={year}-{version}-{section}"
-        
-        return f'<jv id="{jv_id}" link="{link_url}">{raw}</jv>'
-
-    return combined_pattern.sub(replacer, text)
-
-def extract_jv_references(text):
-    """Udtrækker JV-referencer fra teksten - EKSAKT som i chunkerlbkg.py"""
-    references = []
-    jv_pattern = re.compile(r'<jv\s+id="([^"]+)"(?:\s+link="([^"]*)")?>([^<]+)</jv>')
-    
-    for match in jv_pattern.finditer(text):
-        jv_id = match.group(1)
-        jv_link = match.group(2) if match.group(2) else ""
-        jv_text = match.group(3)
-        references.append({
-            "id": jv_id, 
-            "text": jv_text,
-            "link": jv_link
-        })
-    
-    return references
-
-def process_chunk_with_notes(chunk):
-    """
-    Behandler en chunk og dens noter for domsreferencer.
-    Returnerer altid en liste af chunks, hvor den første er hovedchunken
-    og de efterfølgende er note-chunks (hvis der er nogen).
-    
-    EKSAKT som i chunkerlbkg.py
-    """
-    # Opret en liste til resultater
-    result_chunks = []
-    
-    # Håndter tom chunk
-    if not chunk:
-        return result_chunks
-    
-    # Kopier chunken, så vi ikke ændrer den originale
-    chunk_copy = chunk.copy() if isinstance(chunk, dict) else {"text": str(chunk), "type": "tekst", "chunk_id": str(uuid.uuid4())}
-    
-    # Sikre at chunk_copy har et chunk_id
-    if "chunk_id" not in chunk_copy:
-        chunk_copy["chunk_id"] = str(uuid.uuid4())
-    
-    # Tag domsreferencer og JV-referencer i hovedteksten
-    if "text" in chunk_copy and isinstance(chunk_copy["text"], str):
-        # Tag først domsreferencer
-        chunk_copy["text"] = tag_domsreferencer(chunk_copy["text"])
-        
-        # Tag derefter JV-referencer
-        chunk_copy["text"] = tag_jv_referencer(chunk_copy["text"])
-        
-        # Tilføj type, hvis den ikke findes
-        if "type" not in chunk_copy:
-            chunk_copy["type"] = "paragraf"
-        
-        # Udtræk domsreferencer fra hovedteksten
-        dom_refs = extract_dom_references(chunk_copy["text"])
-        
-        # Gem dom_references som liste af tekster
-        if dom_refs:
-            chunk_copy["dom_references"] = [ref["text"] for ref in dom_refs]
-        
-        # Udtræk JV-referencer fra hovedteksten
-        jv_refs = extract_jv_references(chunk_copy["text"])
-        
-        # Gem jv_references som liste af objekter med text og link
-        if jv_refs:
-            chunk_copy["jv_references"] = jv_refs
-        
-        # Behandl notehenvisninger i teksten
-        if "chunk_id" in chunk_copy:
-            # Gem den oprindelige tekst med parentes-noter
-            original_text = chunk_copy["text"]
-            
-            # Fjern notehenvisninger fra teksten
-            clean_text, note_refs = remove_note_references(original_text, chunk_copy["chunk_id"])
-            
-            # Brug ren tekst uden noter som primær tekst
-            chunk_copy["text"] = clean_text
-            
-            # Gem note-referencer hvis der er nogen
-            if note_refs:
-                chunk_copy["note_references"] = note_refs
-    
-    # Behandl noter hvis der er nogen
-    note_chunks = []
-    if "notes" in chunk_copy and chunk_copy["notes"]:
-        if isinstance(chunk_copy["notes"], dict):
-            for note_number, note_text in chunk_copy["notes"].items():
-                if isinstance(note_text, str):
-                    # Tag domsreferencer i noten
-                    tagged_note_text = tag_domsreferencer(note_text)
-                    
-                    # Tag også JV-referencer i noten
-                    tagged_note_text = tag_jv_referencer(tagged_note_text)
-                    
-                    # Udtræk domsreferencer fra note
-                    note_dom_refs = extract_dom_references(tagged_note_text)
-                    dom_references = [ref["text"] for ref in note_dom_refs] if note_dom_refs else []
-                    
-                    # Udtræk JV-referencer fra note
-                    note_jv_refs = extract_jv_references(tagged_note_text)
-                    jv_references = note_jv_refs if note_jv_refs else []
-                    
-                    # Udtræk paragraf-reference fra hovedchunken
-                    paragraph_ref = ""
-                    if "paragraph" in chunk_copy:
-                        paragraph_ref = chunk_copy["paragraph"]
-                    elif "header" in chunk_copy:
-                        paragraph_ref = chunk_copy["header"]
-                    
-                    # Opret en separat chunk for denne note
-                    note_chunk_id = str(uuid.uuid4())
-                    note_chunk = {
-                        "chunk_id": note_chunk_id,
-                        "type": "notes",
-                        "note_number": note_number,  # Gem notenummeret eksplicit
-                        "text": tagged_note_text,  # Ren tekst bruges også til embeddings
-                        "related_paragraph_chunk_id": chunk_copy["chunk_id"],
-                        "related_paragraph_text": chunk_copy["text"][:100] + "...",  # Preview af paragrafteksten
-                        "related_paragraph_ref": paragraph_ref,  # Paragraf-reference som noten hører til
-                        "dom_references": dom_references,
-                        "jv_references": jv_references
-                    }
-                    
-                    # Kopier relevante felter fra hovedchunken
-                    for field in ["paragraph", "section", "title", "law_number", "status", "date"]:
-                        if field in chunk_copy:
-                            note_chunk[field] = chunk_copy[field]
-                    
-                    # Kopier stk og nr fra hovedchunken
-                    if "stk" in chunk_copy:
-                        if isinstance(chunk_copy["stk"], list):
-                            note_chunk["stk"] = ",".join(chunk_copy["stk"]) if chunk_copy["stk"] else ""
-                        elif isinstance(chunk_copy["stk"], str):
-                            note_chunk["stk"] = chunk_copy["stk"]
-                    else:
-                        note_chunk["stk"] = ""
-                        
-                    if "nr" in chunk_copy:
-                        if isinstance(chunk_copy["nr"], list):
-                            note_chunk["nr"] = ",".join(chunk_copy["nr"]) if chunk_copy["nr"] else ""
-                        elif isinstance(chunk_copy["nr"], str):
-                            note_chunk["nr"] = chunk_copy["nr"]
-                    else:
-                        note_chunk["nr"] = ""
-                    
-                    # Tilføj note_chunk til note_chunks liste
-                    note_chunks.append(note_chunk)
-        
-        # Hvis der er note-chunks, tilføj dem til resultatet
-        if note_chunks:
-            # Opdater hovedchunkens related_note_chunks med ID'er på note-chunks
-            chunk_copy["related_note_chunks"] = [nc["chunk_id"] for nc in note_chunks]
-        
-        # Fjern notes-feltet fra hovedchunken (kun beholder referencer)
-        if "notes" in chunk_copy:
-            del chunk_copy["notes"]
-    
-    # Forbedrer note-referencer hvis der er både note-referencer og note-chunks
-    if "note_references" in chunk_copy and note_chunks:
-        # Opdater note-referencer med chunk_id for note-chunks
-        for ref in chunk_copy["note_references"]:
-            note_number = ref.get("note_number")
-            if note_number:
-                # Find den tilsvarende note-chunk
-                for note_chunk in note_chunks:
-                    if note_chunk.get("note_number") == note_number:
-                        # Tilføj direkte reference til note-chunken
-                        ref["note_chunk_id"] = note_chunk["chunk_id"]
+            # Check for markdown headers
+            header_level = self._get_header_level(line)
+            if header_level > 0:
+                # Found header, process the chunk
+                chunk_start = i
+                content_start = i + 1
+                
+                # Skip empty line after header if present
+                if content_start < len(lines) and not lines[content_start].strip():
+                    content_start += 1
+                
+                # Find content until next header or end
+                content_lines = []
+                j = content_start
+                
+                while j < len(lines):
+                    if self._get_header_level(lines[j].strip()) > 0:
                         break
+                    content_lines.append(lines[j])
+                    j += 1
+                
+                # Extract content and create chunk
+                chunk_content = '\n'.join(content_lines).strip()
+                if chunk_content:  # Only create chunk if there's content
+                    
+                    # Get header content (next non-empty line after header marker)
+                    header_text = ""
+                    if content_start < len(lines):
+                        header_text = lines[content_start].strip()
+                    
+                    # Update hierarchy path
+                    current_hierarchy[header_level - 1] = header_text
+                    for k in range(header_level, 4):
+                        current_hierarchy[k] = ''
+                    
+                    # Determine chunk type and extract section info
+                    chunk_type, section_info = self._analyze_chunk_type(header_text, header_level)
+                    
+                    # Detect note references
+                    note_refs = self._extract_note_references(chunk_content)
+                    
+                    chunk = MarkdownChunk(
+                        header_level=header_level,
+                        header_text=header_text,
+                        content=chunk_content,
+                        line_start=chunk_start,
+                        line_end=j-1,
+                        hierarchy_path=[h for h in current_hierarchy if h],
+                        chunk_type=chunk_type,
+                        section_info=section_info,
+                        note_references=note_refs
+                    )
+                    chunks.append(chunk)
+                
+                i = j - 1  # Continue from where we left off
+            
+            i += 1
+        
+        return chunks
     
-    # Tilføj hovedchunken først til resultatet
-    result_chunks.append(chunk_copy)
+    def _get_header_level(self, line: str) -> int:
+        """Get markdown header level (1-4) or 0 if not a header"""
+        for level, pattern in self.header_patterns.items():
+            if re.match(pattern, line):
+                return level
+        return 0
     
-    # Tilføj note-chunks til resultatet
-    if note_chunks:
-        result_chunks.extend(note_chunks)
+    def _analyze_chunk_type(self, header_text: str, level: int) -> Tuple[str, Dict[str, str]]:
+        """Analyze chunk type and extract section information"""
+        section_info = {}
+        
+        if level == 1:
+            # Main section (AFSNIT)
+            chunk_type = "afsnit"
+            if "AFSNIT" in header_text:
+                section_info["afsnit"] = header_text
+                
+        elif level == 2:
+            # Paragraph (§)
+            chunk_type = "paragraf"
+            para_match = re.search(self.paragraph_pattern, header_text)
+            if para_match:
+                section_info["paragraf"] = para_match.group(1)
+                
+        elif level == 3:
+            # Subsection (Stk.)
+            chunk_type = "stykke"
+            stk_match = re.search(self.stk_pattern, header_text)
+            if stk_match:
+                section_info["stykke"] = stk_match.group(1)
+                
+        elif level == 4:
+            # Point/number
+            chunk_type = "punkt"
+            # Extract number if present
+            if re.match(r'^\d+', header_text):
+                section_info["nummer"] = re.match(r'^(\d+)', header_text).group(1)
+        
+        else:
+            chunk_type = "ukategoriseret"
+            
+        return chunk_type, section_info
     
-    return result_chunks
-
-# ============= ORIGINAL MCP CHUNKER CLASSES =============
+    def _extract_note_references(self, content: str) -> List[Dict[str, str]]:
+        """Extract note references from content"""
+        note_refs = []
+        for match in re.finditer(self.note_pattern, content):
+            note_refs.append({
+                "note_number": match.group(1),
+                "char_offset": match.start(),
+                "context": content[max(0, match.start()-20):match.end()+20]
+            })
+        return note_refs
 
 # Konfiguration
 @dataclass
@@ -352,17 +198,20 @@ class ChunkerConfig:
     cache_dir: str = "cache"
     raw_cache_dir: str = "cache/raw"
     schema_dir: str = "schemas"
-    model_name: str = "gemini-1.5-pro-latest"
+    model_name: str = "gpt-4.1-nano-2025-04-14"
     max_retries: int = 3
     retry_delay: float = 1.0
-    rate_limit_requests_per_minute: int = 30
-    rate_limit_tokens_per_minute: int = 50000
+    rate_limit_requests_per_minute: int = 60
+    rate_limit_tokens_per_minute: int = 100000
     chunk_size_min: int = 100
     chunk_size_max: int = 2000
     log_level: str = "INFO"
     enable_async: bool = True
     max_workers: int = 4
-    no_ai_mode: bool = False
+    enable_parallel_processing: bool = True
+    enable_resume: bool = True
+    batch_size: int = 10
+    progress_bar: bool = True
     
     @classmethod
     def from_file(cls, config_path: str) -> 'ChunkerConfig':
@@ -408,6 +257,51 @@ class ProcessingMetrics:
             "start_time": self.start_time.isoformat()
         }
 
+@dataclass
+class BatchProgress:
+    """Progress tracking for batch processing"""
+    total_documents: int = 0
+    processed_documents: int = 0
+    total_chunks: int = 0
+    processed_chunks: int = 0
+    failed_chunks: int = 0
+    current_document: str = ""
+    estimated_time_remaining: float = 0.0
+    
+    def update_document(self, document_name: str, total_chunks: int):
+        """Update progress for new document"""
+        self.current_document = document_name
+        self.total_chunks += total_chunks
+        
+    def update_chunk(self, success: bool = True):
+        """Update progress for processed chunk"""
+        self.processed_chunks += 1
+        if not success:
+            self.failed_chunks += 1
+    
+    def complete_document(self):
+        """Mark document as completed"""
+        self.processed_documents += 1
+        self.current_document = ""
+    
+    def get_progress_dict(self) -> Dict:
+        """Get progress as dictionary"""
+        return {
+            "documents": {
+                "processed": self.processed_documents,
+                "total": self.total_documents,
+                "percentage": (self.processed_documents / max(self.total_documents, 1)) * 100
+            },
+            "chunks": {
+                "processed": self.processed_chunks,
+                "total": self.total_chunks,
+                "failed": self.failed_chunks,
+                "percentage": (self.processed_chunks / max(self.total_chunks, 1)) * 100
+            },
+            "current_document": self.current_document,
+            "estimated_time_remaining": self.estimated_time_remaining
+        }
+
 class RateLimiter:
     """Rate limiter for API calls"""
     
@@ -448,7 +342,7 @@ class RateLimiter:
             return max(0, 60 - (time.time() - self.request_times[0]))
 
 class IntelligentCacheManager:
-    """Intelligent cache system til Gemini responses"""
+    """Intelligent cache system til OpenAI responses"""
     
     def __init__(self, config: ChunkerConfig):
         self.config = config
@@ -588,12 +482,11 @@ class RobustFallbackHandler:
             config.rate_limit_tokens_per_minute
         )
         
-        # Setup Gemini
-        api_key = os.getenv("GEMINI_API_KEY")
+        # Setup OpenAI
+        api_key = os.getenv("OPENAI_API_KEY")
         if not api_key:
-            raise ValueError("GEMINI_API_KEY environment variable not set")
-        genai.configure(api_key=api_key)
-        self.model = genai.GenerativeModel(config.model_name)
+            raise ValueError("OPENAI_API_KEY environment variable not set")
+        self.client = openai.OpenAI(api_key=api_key)
         
         # Error tracking
         self.error_counts = defaultdict(int)
@@ -616,8 +509,8 @@ class RobustFallbackHandler:
                 self.logger.error(f"Error loading schema {schema_file}: {e}")
         return schemas
 
-    def safe_gemini_call(self, prompt: str, schema_name: str = "chunk") -> Optional[Dict]:
-        """Make safe Gemini API call with retries and rate limiting"""
+    def safe_openai_call(self, prompt: str, schema_name: str = "chunk") -> Optional[Dict]:
+        """Make safe OpenAI API call with retries and rate limiting"""
         for attempt in range(self.config.max_retries):
             try:
                 # Wait for rate limit
@@ -628,13 +521,21 @@ class RobustFallbackHandler:
                         time.sleep(wait_time)
                 
                 # Make API call
-                self.logger.debug(f"Making Gemini API call (attempt {attempt + 1})")
-                response = self.model.generate_content(prompt)
+                self.logger.debug(f"Making OpenAI API call (attempt {attempt + 1})")
+                response = self.client.chat.completions.create(
+                    model=self.config.model_name,
+                    messages=[
+                        {"role": "system", "content": "Du er en ekspert i dansk lovgivning. Returner kun valid JSON."},
+                        {"role": "user", "content": prompt}
+                    ],
+                    temperature=0.1,
+                    max_tokens=2000
+                )
                 
-                if not response.text:
-                    raise ValueError("Empty response from Gemini")
+                if not response.choices or not response.choices[0].message.content:
+                    raise ValueError("Empty response from OpenAI")
                     
-                raw_text = response.text
+                raw_text = response.choices[0].message.content
                 self.logger.debug(f"Received response: {len(raw_text)} characters")
                 
                 # Process response
@@ -810,12 +711,8 @@ class ChunkQualityValidator:
         # Content complexity score
         complexity_score = min(1.0, len(content.split()) / 50)  # Aim for ~50 words minimum
         
-        # Danish legal content indicators
-        legal_indicators = [
-            "§", "stk.", "nr.", "jf.", "lov", "bekendtgørelse", "artikel",
-            "litra", "lovbek", "cirkulære", "vejledning", "afgørelse",
-            "skattepligtig", "fradrag", "beskatning", "indkomst"
-        ]
+        # Legal content indicators
+        legal_indicators = ["§", "stk.", "nr.", "jf.", "lov", "bekendtgørelse", "artikel"]
         legal_score = sum(1 for indicator in legal_indicators if indicator in content.lower()) / len(legal_indicators)
         
         return (length_score + complexity_score + legal_score) / 3
@@ -878,6 +775,213 @@ class ChunkQualityValidator:
         
         return recommendations
 
+class BatchRunner:
+    """Batch runner with progress tracking and parallel processing"""
+    
+    def __init__(self, config: ChunkerConfig):
+        self.config = config
+        self.logger = logging.getLogger(__name__)
+        self.progress = BatchProgress()
+        self.resume_file = Path(config.output_dir) / "batch_resume.json"
+        self.processed_files = set()
+        
+        # Load resume data if available
+        if config.enable_resume and self.resume_file.exists():
+            self._load_resume_data()
+    
+    def _load_resume_data(self):
+        """Load resume data from previous run"""
+        try:
+            with open(self.resume_file, 'r', encoding='utf-8') as f:
+                resume_data = json.load(f)
+                self.processed_files = set(resume_data.get('processed_files', []))
+                self.logger.info(f"Loaded resume data: {len(self.processed_files)} files already processed")
+        except Exception as e:
+            self.logger.error(f"Error loading resume data: {e}")
+    
+    def _save_resume_data(self):
+        """Save resume data for future runs"""
+        try:
+            resume_data = {
+                'processed_files': list(self.processed_files),
+                'last_update': datetime.now().isoformat()
+            }
+            with open(self.resume_file, 'w', encoding='utf-8') as f:
+                json.dump(resume_data, f, indent=2, ensure_ascii=False)
+        except Exception as e:
+            self.logger.error(f"Error saving resume data: {e}")
+    
+    def run_batch(self, chunker: 'MCPChunkerRobust') -> Dict:
+        """Run batch processing with progress tracking"""
+        input_path = Path(self.config.input_dir)
+        if not input_path.exists():
+            self.logger.error(f"Input directory {input_path} does not exist")
+            return {"error": f"Input directory {input_path} does not exist"}
+        
+        # Get all markdown files
+        all_files = list(input_path.glob("*.md"))
+        if not all_files:
+            self.logger.warning("No .md files found in input directory")
+            return {"warning": "No .md files found"}
+        
+        # Filter out already processed files if resume is enabled
+        if self.config.enable_resume:
+            remaining_files = [f for f in all_files if f.name not in self.processed_files]
+            if len(remaining_files) != len(all_files):
+                self.logger.info(f"Resuming: {len(remaining_files)} files remaining, {len(self.processed_files)} already processed")
+            files_to_process = remaining_files
+        else:
+            files_to_process = all_files
+        
+        if not files_to_process:
+            self.logger.info("All files already processed!")
+            return {"message": "All files already processed"}
+        
+        # Initialize progress
+        self.progress.total_documents = len(files_to_process)
+        
+        # Choose processing method
+        if self.config.enable_parallel_processing and len(files_to_process) > 1:
+            return self._run_parallel_batch(chunker, files_to_process)
+        else:
+            return self._run_sequential_batch(chunker, files_to_process)
+    
+    def _run_sequential_batch(self, chunker: 'MCPChunkerRobust', files: List[Path]) -> Dict:
+        """Run sequential batch processing with progress bar"""
+        results = []
+        
+        with tqdm(total=len(files), desc="Processing documents", 
+                 disable=not self.config.progress_bar) as pbar:
+            
+            for file_path in files:
+                pbar.set_description(f"Processing {file_path.name}")
+                
+                try:
+                    # Update progress
+                    self.progress.current_document = file_path.name
+                    
+                    # Process document
+                    result = chunker.process_document(file_path)
+                    results.append(result)
+                    
+                    # Update progress
+                    self.progress.complete_document()
+                    self.processed_files.add(file_path.name)
+                    
+                    # Save resume data periodically
+                    if self.config.enable_resume:
+                        self._save_resume_data()
+                    
+                    # Update progress bar
+                    pbar.update(1)
+                    pbar.set_postfix({
+                        'Success': len([r for r in results if 'error' not in r]),
+                        'Errors': len([r for r in results if 'error' in r])
+                    })
+                    
+                except Exception as e:
+                    self.logger.error(f"Error processing {file_path}: {e}")
+                    results.append({"error": str(e), "file": str(file_path)})
+                    pbar.update(1)
+        
+        return self._generate_batch_report(results)
+    
+    def _run_parallel_batch(self, chunker: 'MCPChunkerRobust', files: List[Path]) -> Dict:
+        """Run parallel batch processing with progress bar"""
+        results = []
+        max_workers = min(self.config.max_workers, len(files))
+        
+        with tqdm(total=len(files), desc="Processing documents (parallel)", 
+                 disable=not self.config.progress_bar) as pbar:
+            
+            with ThreadPoolExecutor(max_workers=max_workers) as executor:
+                # Submit all tasks
+                future_to_file = {
+                    executor.submit(chunker.process_document, file_path): file_path 
+                    for file_path in files
+                }
+                
+                # Process completed tasks
+                for future in as_completed(future_to_file):
+                    file_path = future_to_file[future]
+                    
+                    try:
+                        result = future.result()
+                        results.append(result)
+                        
+                        # Update progress
+                        self.progress.complete_document()
+                        self.processed_files.add(file_path.name)
+                        
+                        # Save resume data periodically
+                        if self.config.enable_resume:
+                            self._save_resume_data()
+                        
+                        # Update progress bar
+                        pbar.update(1)
+                        pbar.set_postfix({
+                            'Success': len([r for r in results if 'error' not in r]),
+                            'Errors': len([r for r in results if 'error' in r]),
+                            'Workers': max_workers
+                        })
+                        
+                    except Exception as e:
+                        self.logger.error(f"Error processing {file_path}: {e}")
+                        results.append({"error": str(e), "file": str(file_path)})
+                        pbar.update(1)
+        
+        return self._generate_batch_report(results)
+    
+    def _generate_batch_report(self, results: List[Dict]) -> Dict:
+        """Generate comprehensive batch processing report"""
+        successful = [r for r in results if 'error' not in r]
+        failed = [r for r in results if 'error' in r]
+        
+        total_chunks = sum(r.get('chunks', 0) for r in successful)
+        
+        report = {
+            "batch_summary": {
+                "total_files": len(results),
+                "successful_files": len(successful),
+                "failed_files": len(failed),
+                "total_chunks_generated": total_chunks,
+                "success_rate": len(successful) / max(len(results), 1) * 100,
+                "processing_mode": "parallel" if self.config.enable_parallel_processing else "sequential",
+                "resume_enabled": self.config.enable_resume
+            },
+            "progress": self.progress.get_progress_dict(),
+            "results": results,
+            "failed_files": [r for r in results if 'error' in r],
+            "completed_at": datetime.now().isoformat()
+        }
+        
+        # Save batch report
+        report_file = Path(self.config.output_dir) / "batch_report.json"
+        try:
+            with open(report_file, "w", encoding="utf-8") as f:
+                json.dump(report, f, indent=2, ensure_ascii=False)
+            self.logger.info(f"Batch report saved to: {report_file}")
+        except Exception as e:
+            self.logger.error(f"Error saving batch report: {e}")
+        
+        # Clean up resume file on successful completion
+        if self.config.enable_resume and len(failed) == 0:
+            try:
+                self.resume_file.unlink(missing_ok=True)
+                self.logger.info("Batch completed successfully, removed resume file")
+            except Exception as e:
+                self.logger.error(f"Error removing resume file: {e}")
+        
+        return report
+    
+    def get_status(self) -> Dict:
+        """Get current batch processing status"""
+        return {
+            "progress": self.progress.get_progress_dict(),
+            "processed_files": list(self.processed_files),
+            "resume_available": self.resume_file.exists() if self.config.enable_resume else False
+        }
+
 class MCPChunkerRobust:
     """Robust dokumentchunker til lovdata"""
     
@@ -888,6 +992,7 @@ class MCPChunkerRobust:
         self.validator = ChunkQualityValidator(config)
         self.metrics = ProcessingMetrics()
         self.logger = self._setup_logging()
+        self.markdown_parser = MarkdownLegalParser()
         
         # Ensure output directory exists
         Path(config.output_dir).mkdir(exist_ok=True)
@@ -908,48 +1013,49 @@ class MCPChunkerRobust:
         return logger
     
     def process_document(self, filepath: Path) -> Dict:
-        """Process a single markdown document"""
+        """Process a single markdown document using hierarchical parsing"""
         start_time = time.time()
         self.logger.info(f"Processing document: {filepath}")
         
         try:
             # Read markdown file
             with open(filepath, 'r', encoding='utf-8') as f:
-                markdown_content = f.read()
+                content = f.read()
             
-            # Preprocess legal content to add markdown headers
-            preprocessed_content = self._preprocess_legal_content(markdown_content)
-            
-            # Parse markdown into sections
-            sections = self._parse_markdown_sections(preprocessed_content)
-            chunks = []
+            # Parse markdown structure
+            markdown_chunks = self.markdown_parser.parse_document(content)
             
             self.metrics.total_documents += 1
+            processed_chunks = []
             
-            for i, section in enumerate(sections):
-                if not self._is_relevant_section(section):
-                    continue
-                
+            # Process with progress bar if enabled and many chunks
+            if self.config.progress_bar and len(markdown_chunks) > 20:
+                chunks_iter = tqdm(enumerate(markdown_chunks), total=len(markdown_chunks), 
+                                 desc=f"Processing {filepath.name}", leave=False)
+            else:
+                chunks_iter = enumerate(markdown_chunks)
+            
+            for i, md_chunk in chunks_iter:
                 self.metrics.total_chunks += 1
                 
                 try:
-                    chunk = self._process_section_to_chunk(section, i)
+                    chunk = self._process_markdown_chunk_to_legal_chunk(md_chunk, i, filepath.name)
                     if chunk:
-                        chunks.append(chunk)
+                        processed_chunks.append(chunk)
                         self.metrics.successful_chunks += 1
                     else:
                         self.metrics.failed_chunks += 1
                 except Exception as e:
-                    self.logger.error(f"Error processing section {i}: {e}")
+                    self.logger.error(f"Error processing chunk {i}: {e}")
                     self.metrics.failed_chunks += 1
             
             # Save results
-            result = self._save_processing_result(filepath.name, chunks)
+            result = self._save_processing_result(filepath.name, processed_chunks)
             
             processing_time = time.time() - start_time
             self.metrics.processing_time += processing_time
             
-            self.logger.info(f"Document processed: {len(chunks)} chunks in {processing_time:.1f}s")
+            self.logger.info(f"Document processed: {len(processed_chunks)} chunks in {processing_time:.1f}s")
             
             return result
             
@@ -958,189 +1064,9 @@ class MCPChunkerRobust:
             self.metrics.failed_chunks += 1
             return {"error": str(e), "file": str(filepath)}
 
-    def _preprocess_legal_content(self, content: str) -> str:
-        """
-        Preprocess legal content to add markdown headers for better chunking.
-        Converts legal structure (AFSNIT, §, stk.) to markdown headers.
-        """
-        lines = content.split('\n')
-        processed_lines = []
-        
-        for line in lines:
-            # Skip YAML front matter
-            if line.strip().startswith('---'):
-                processed_lines.append(line)
-                continue
-                
-            # Convert AFSNIT to # header (level 1)
-            afsnit_match = re.match(r'^(AFSNIT\s+[IVXLCDM]+)\s*\.?\s*(.*)', line, re.IGNORECASE)
-            if afsnit_match:
-                afsnit_text = afsnit_match.group(1).strip()
-                afsnit_desc = afsnit_match.group(2).strip()
-                if afsnit_desc:
-                    processed_lines.append(f"# {afsnit_text}. {afsnit_desc}")
-                else:
-                    processed_lines.append(f"# {afsnit_text}")
-                continue
-            
-            # Convert § paragraphs to ## header (level 2)
-            paragraph_match = re.match(r'^§\s*(\d+[A-Za-z]?)\s*\.?\s*(.*)', line)
-            if paragraph_match:
-                para_num = paragraph_match.group(1)
-                para_text = paragraph_match.group(2).strip()
-                if para_text:
-                    # Extract first part of paragraph text for header
-                    header_text = para_text[:80] + "..." if len(para_text) > 80 else para_text
-                    processed_lines.append(f"## § {para_num}. {header_text}")
-                else:
-                    processed_lines.append(f"## § {para_num}")
-                continue
-            
-            # Convert Stk. to ### header (level 3)
-            stk_match = re.match(r'^Stk\.\s*(\d+)\s*\.?\s*(.*)', line, re.IGNORECASE)
-            if stk_match:
-                stk_num = stk_match.group(1)
-                stk_text = stk_match.group(2).strip()
-                if stk_text:
-                    # Extract first part for header
-                    header_text = stk_text[:60] + "..." if len(stk_text) > 60 else stk_text
-                    processed_lines.append(f"### Stk. {stk_num}. {header_text}")
-                else:
-                    processed_lines.append(f"### Stk. {stk_num}")
-                # Also add the original line as content
-                processed_lines.append(line)
-                continue
-            
-            # Convert lovtitle to # header if it appears standalone
-            if re.match(r'^[A-ZÆØÅ][a-zæøåA-ZÆØÅ\s]+loven?\s*$', line.strip()) and len(line.strip()) < 50:
-                processed_lines.append(f"# {line.strip()}")
-                continue
-            
-            # Keep other lines unchanged
-            processed_lines.append(line)
-        
-        return '\n'.join(processed_lines)
-
-    def _parse_markdown_sections(self, content: str) -> List[Dict]:
-        """Parse markdown content into logical sections, recognizing both headers and legal paragraphs"""
-        sections = []
-        current_section = {
-            "header": "",
-            "level": 0,
-            "content": "",
-            "structure_id": ""
-        }
-        
-        lines = content.split('\n')
-        section_counter = {'1': 0, '2': 0, '3': 0, '4': 0, '5': 0, '6': 0}
-        paragraph_counter = 0
-        
-        for line in lines:
-            # Check for markdown headers first
-            header_match = re.match(r'^(#{1,6})\s+(.+)$', line)
-            # Check for legal paragraphs (§ 1., § 2., etc.)
-            paragraph_match = re.match(r'^§\s*(\d+[A-Za-z]?)\s*\.?\s*(.*)', line)
-            # Check for legal sections (AFSNIT I., AFSNIT II., etc.)
-            section_match = re.match(r'^(AFSNIT\s+[IVXLCDM]+)\s*\.?\s*(.*)', line, re.IGNORECASE)
-            
-            if header_match:
-                # Save previous section if it has content
-                if current_section["content"].strip():
-                    sections.append(current_section.copy())
-                
-                # Start new section
-                level = len(header_match.group(1))
-                header_text = header_match.group(2).strip()
-                
-                # Update counters
-                section_counter[str(level)] += 1
-                # Reset lower level counters
-                for i in range(level + 1, 7):
-                    section_counter[str(i)] = 0
-                
-                # Build structure ID
-                structure_parts = []
-                for i in range(1, level + 1):
-                    if section_counter[str(i)] > 0:
-                        structure_parts.append(str(section_counter[str(i)]))
-                structure_id = '.'.join(structure_parts)
-                
-                current_section = {
-                    "header": header_text,
-                    "level": level,
-                    "content": line + '\n',
-                    "structure_id": structure_id
-                }
-            elif paragraph_match:
-                # Save previous section if it has content
-                if current_section["content"].strip():
-                    sections.append(current_section.copy())
-                
-                # Start new section for legal paragraph
-                paragraph_counter += 1
-                paragraph_num = paragraph_match.group(1)
-                paragraph_text = paragraph_match.group(2).strip() if paragraph_match.group(2) else ""
-                
-                header_text = f"§ {paragraph_num}"
-                if paragraph_text:
-                    header_text += f" - {paragraph_text}"
-                
-                current_section = {
-                    "header": header_text,
-                    "level": 2,  # Treat paragraphs as level 2
-                    "content": line + '\n',
-                    "structure_id": str(paragraph_counter)
-                }
-            elif section_match:
-                # Save previous section if it has content
-                if current_section["content"].strip():
-                    sections.append(current_section.copy())
-                
-                # Start new section for legal section
-                section_text = section_match.group(1).strip()
-                section_desc = section_match.group(2).strip() if section_match.group(2) else ""
-                
-                header_text = section_text
-                if section_desc:
-                    header_text += f" - {section_desc}"
-                
-                current_section = {
-                    "header": header_text,
-                    "level": 1,  # Treat sections as level 1
-                    "content": line + '\n',
-                    "structure_id": f"section_{len(sections) + 1}"
-                }
-            else:
-                # Add line to current section
-                current_section["content"] += line + '\n'
-        
-        # Add final section
-        if current_section["content"].strip():
-            sections.append(current_section)
-        
-        return sections
-    
-    def _is_relevant_section(self, section: Dict) -> bool:
-        """Check if section is relevant for chunking"""
-        content = section.get("content", "")
-        
-        # Skip empty sections
-        if not content.strip():
-            return False
-        
-        # Skip very short sections (less than 50 chars)
-        if len(content.strip()) < 50:
-            return False
-        
-        # Skip sections that are just headers
-        if section.get("header") and len(content.strip()) < len(section["header"]) + 10:
-            return False
-        
-        return True
-    
-    def _process_section_to_chunk(self, section: Dict, section_index: int) -> Optional[Dict]:
-        """Process a single markdown section to chunk"""
-        prompt = self._build_markdown_chunk_prompt(section, section_index)
+    def _process_markdown_chunk_to_legal_chunk(self, md_chunk: MarkdownChunk, chunk_index: int, filename: str) -> Optional[Dict]:
+        """Process a markdown chunk to legal chunk with AI analysis"""
+        prompt = self._build_hierarchical_chunk_prompt(md_chunk, chunk_index, filename)
         
         # Try cache first
         cached = self.cache.get_cached_analysis(prompt)
@@ -1148,26 +1074,14 @@ class MCPChunkerRobust:
             self.metrics.cached_chunks += 1
             return cached
         
-        # Check if no-AI mode is enabled
-        if getattr(self.config, 'no_ai_mode', False):
-            # Generate fallback response without AI call
-            result = self._generate_fallback_chunk(section, section_index)
-            if result:
-                # Save to cache for consistency
-                self.cache.save_analysis_to_cache(prompt, result)
-                # Validate quality
-                quality_report = self.validator.validate_chunk_quality(result)
-                result["quality_report"] = quality_report
-                return result
-            else:
-                self.metrics.api_errors += 1
-                return None
-        
         # Call AI
         self.metrics.api_calls += 1
-        result = self.fallback.safe_gemini_call(prompt)
+        result = self.fallback.safe_openai_call(prompt)
         
         if result:
+            # Enhance with hierarchical metadata
+            result = self._enhance_with_hierarchical_metadata(result, md_chunk, filename)
+            
             # Save to cache
             self.cache.save_analysis_to_cache(prompt, result)
             self.cache.save_raw_response(prompt, json.dumps(result, indent=2, ensure_ascii=False))
@@ -1181,117 +1095,114 @@ class MCPChunkerRobust:
             self.metrics.api_errors += 1
             return None
 
-    def _generate_fallback_chunk(self, section: Dict, section_index: int) -> Dict:
-        """Generate a fallback chunk without AI analysis"""
-        header = section.get("header", "")
-        content = section.get("content", "")
-        structure_id = section.get("structure_id", "")
-        level = section.get("level", 0)
-        
-        # Extract basic law info from content
-        law_id = "unknown"
-        year = datetime.now().year
-        title = header if header else "Ukendt sektion"
-        
-        # Try to extract year from content
-        year_match = re.search(r'(\d{4})', content)
-        if year_match:
-            year = int(year_match.group(1))
-        
-        # Clean content for embedding
-        clean_content = re.sub(r'^#{1,6}\s+', '', content)  # Remove header markers
-        clean_content = clean_content.strip()
-        
-        # Limit content size
-        if len(clean_content) > self.config.chunk_size_max:
-            clean_content = clean_content[:self.config.chunk_size_max] + "..."
-        
-        return {
-            "metadata": {
-                "law_id": law_id,
-                "year": year,
-                "title": title,
-                "chunk_id": str(uuid.uuid4()),
-                "structure_id": structure_id,
-                "summary": f"Fallback chunk for {title}",
-                "status": "fallback"
-            },
-            "embedding_text": clean_content,
-            "quality_score": 0.5  # Medium quality for fallback
-        }
-
-    def _build_markdown_chunk_prompt(self, section: Dict, section_index: int) -> str:
-        """Build comprehensive prompt for markdown chunking"""
-        header = section.get("header", "")
-        content = section.get("content", "")
-        structure_id = section.get("structure_id", "")
-        level = section.get("level", 0)
+    def _build_hierarchical_chunk_prompt(self, md_chunk: MarkdownChunk, chunk_index: int, filename: str) -> str:
+        """Build comprehensive prompt for hierarchical markdown chunking"""
+        hierarchy_text = " → ".join(md_chunk.hierarchy_path)
         
         return f"""
-Chunk følgende juridiske markdown sektion til MCP-format med følgende krav:
+Analyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:
 
-1. VIGTIG: BEVAR ALLE juridiske henvisninger præcist:
-   - § henvisninger (f.eks. "§ 2, stk. 1, nr. 3")  
-   - Lovforkortelser (f.eks. "LL § 16, stk. 2", "KGL § 17")
-   - Fodnoter og numre (f.eks. "(1)", "(2)", "nr. 1-5")
-   - Kombinerede henvisninger (f.eks. "jf. § 6b")
+**DOKUMENT:** {filename}
+**HIERARKI:** {hierarchy_text}
+**CHUNK TYPE:** {md_chunk.chunk_type}
+**HEADER NIVEAU:** {md_chunk.header_level}
 
-2. Metadata skal indeholde:
-   - law_id: ID for loven (udled fra indholdet)
-   - year: År for loven (udled fra indholdet)  
-   - title: Titel på sektionen
-   - chunk_id: Generer unik UUID
-   - structure_id: "{structure_id}"
-   - summary: Kort sammendrag af sektionens juridiske indhold
+**KRAV TIL JSON OUTPUT:**
+1. **metadata** skal indeholde:
+   - chunk_id: Unik UUID
+   - chunk_type: "{md_chunk.chunk_type}"
+   - header_level: {md_chunk.header_level}
+   - hierarchy_path: {md_chunk.hierarchy_path}
+   - section_info: {md_chunk.section_info}
+   - law_title: Kildeskatteloven
+   - law_number: "LBK nr. 460 af 2025-04-11"
+   - date: "2025-04-11"
+   - status: "gældende"
+   - summary: Kort, præcis sammendrag
+   - keywords: Liste af relevante nøgleord
+   - entities: Liste af juridiske enheder
+   - rule_type: "hovedregel", "undtagelse", "definition", eller "procedure"
+   - rule_type_confidence: 1-100
+   - rule_type_explanation: Kort forklaring
 
-3. Embedding text skal:
-   - Bevare alle juridiske strukturer (§, stk., nr., litra)
-   - Være søgbar for juridiske begreber
-   - Indeholde komplette henvisninger
-   - Størrelse mellem {self.config.chunk_size_min} og {self.config.chunk_size_max} tegn
+2. **text_for_embedding** skal være velstruktureret og søgbar
+3. **note_references** skal være: {md_chunk.note_references}
 
-Markdown sektion {section_index + 1}:
-Header: {header}
-Level: {level}
-Structure ID: {structure_id}
-Content:
-{content}
+**CHUNK INDHOLD:**
+{md_chunk.content}
 
-Returner kun valid JSON der matcher chunk schema. BEVAR alle juridiske referencer og nummerering.
+Returner kun valid JSON uden markdown formatting.
 """
 
+    def _enhance_with_hierarchical_metadata(self, result: Dict, md_chunk: MarkdownChunk, filename: str) -> Dict:
+        """Enhance AI result with hierarchical metadata"""
+        if "metadata" not in result:
+            result["metadata"] = {}
+        
+        # Add hierarchical information
+        result["metadata"].update({
+            "chunk_type": md_chunk.chunk_type,
+            "header_level": md_chunk.header_level,
+            "hierarchy_path": md_chunk.hierarchy_path,
+            "section_info": md_chunk.section_info,
+            "line_range": [md_chunk.line_start, md_chunk.line_end],
+            "source_file": filename,
+            "processed_at": datetime.now().isoformat()
+        })
+        
+        # Ensure note references are preserved
+        if md_chunk.note_references:
+            result["note_references"] = md_chunk.note_references
+        
+        # Add hierarchical text for embedding if not present
+        if "text_for_embedding" not in result:
+            hierarchy_text = " → ".join(md_chunk.hierarchy_path)
+            result["text_for_embedding"] = f"{hierarchy_text}: {md_chunk.content[:500]}..."
+        
+        return result
 
+    def _is_relevant_paragraph(self, text: str) -> bool:
+        """Check if paragraph is relevant for chunking"""
+        # Skip empty paragraphs
+        if not text.strip():
+            return False
+        
+        # Skip very short paragraphs
+        if len(text.strip()) < 20:
+            return False
+        
+        # Skip paragraphs that are just numbers or symbols
+        if re.match(r'^[\d\s\.\-\(\)]+$', text.strip()):
+            return False
+        
+        return True
 
     def _save_processing_result(self, filename: str, chunks: List[Dict]) -> Dict:
-        """Save processing results in JSONL format (one JSON per line)"""
+        """Save processing results with metadata"""
         base = Path(filename).stem
-        output_file = Path(self.config.output_dir) / f"{base}_chunks.jsonl"
+        output_file = Path(self.config.output_dir) / f"{base}_chunks.json"
         
-        try:
-            # Save chunks in JSONL format - one JSON object per line
-            with open(output_file, "w", encoding="utf-8") as f:
-                for chunk in chunks:
-                    f.write(json.dumps(chunk, ensure_ascii=False) + '\n')
-            
-            # Also save metadata separately
-            metadata_file = Path(self.config.output_dir) / f"{base}_metadata.json"
-            metadata = {
+        # Prepare comprehensive result
+        result = {
+            "metadata": {
                 "source_file": filename,
                 "processed_at": datetime.now().isoformat(),
                 "total_chunks": len(chunks),
                 "processing_config": {
                     "model": self.config.model_name,
                     "chunk_size_range": [self.config.chunk_size_min, self.config.chunk_size_max]
-                },
-                "quality_summary": self._generate_quality_summary(chunks)
-            }
-            
-            with open(metadata_file, "w", encoding="utf-8") as f:
-                json.dump(metadata, f, indent=2, ensure_ascii=False)
+                }
+            },
+            "chunks": chunks,
+            "quality_summary": self._generate_quality_summary(chunks)
+        }
+        
+        try:
+            with open(output_file, "w", encoding="utf-8") as f:
+                json.dump(result, f, indent=2, ensure_ascii=False)
             
             self.logger.info(f"Results saved to: {output_file}")
-            self.logger.info(f"Metadata saved to: {metadata_file}")
-            return {"success": True, "output_file": str(output_file), "metadata_file": str(metadata_file), "chunks": len(chunks)}
+            return {"success": True, "output_file": str(output_file), "chunks": len(chunks)}
             
         except Exception as e:
             self.logger.error(f"Error saving results: {e}")
@@ -1317,52 +1228,9 @@ Returner kun valid JSON der matcher chunk schema. BEVAR alle juridiske reference
         }
 
     def process_all_documents(self) -> Dict:
-        """Process all documents in input directory"""
-        input_path = Path(self.config.input_dir)
-        if not input_path.exists():
-            self.logger.error(f"Input directory {input_path} does not exist")
-            return {"error": f"Input directory {input_path} does not exist"}
-        
-        doc_files = list(input_path.glob("*.md"))
-        if not doc_files:
-            self.logger.warning("No .md files found in input directory")
-            return {"warning": "No .md files found"}
-        
-        self.logger.info(f"Processing {len(doc_files)} documents")
-        
-        results = []
-        for doc_file in doc_files:
-            try:
-                result = self.process_document(doc_file)
-                results.append(result)
-            except Exception as e:
-                self.logger.error(f"Error processing {doc_file}: {e}")
-                results.append({"error": str(e), "file": str(doc_file)})
-        
-        # Generate final report
-        final_report = self._generate_final_report(results)
-        return final_report
-
-    def _generate_final_report(self, results: List[Dict]) -> Dict:
-        """Generate comprehensive final report"""
-        report = {
-            "summary": self.metrics.to_dict(),
-            "cache_stats": self.cache.get_cache_stats(),
-            "error_stats": self.fallback.get_error_statistics(),
-            "processing_results": results,
-            "completed_at": datetime.now().isoformat()
-        }
-        
-        # Save report
-        report_file = Path(self.config.output_dir) / "processing_report.json"
-        try:
-            with open(report_file, "w", encoding="utf-8") as f:
-                json.dump(report, f, indent=2, ensure_ascii=False)
-            self.logger.info(f"Processing report saved to: {report_file}")
-        except Exception as e:
-            self.logger.error(f"Error saving report: {e}")
-        
-        return report
+        """Process all documents using batch runner"""
+        batch_runner = BatchRunner(self.config)
+        return batch_runner.run_batch(self)
 
     def get_status(self) -> Dict:
         """Get current processing status"""
@@ -1383,13 +1251,18 @@ Returner kun valid JSON der matcher chunk schema. BEVAR alle juridiske reference
 def main():
     import argparse
     
-    parser = argparse.ArgumentParser(description="MCP Chunker - Robust dokumentchunker")
+    parser = argparse.ArgumentParser(description="MCP Chunker - Robust dokumentchunker med batch processing")
     parser.add_argument("--config", default="chunker_config.yaml", help="Configuration file")
     parser.add_argument("--input", help="Input directory (overrides config)")
     parser.add_argument("--output", help="Output directory (overrides config)")
     parser.add_argument("--verbose", "-v", action="store_true", help="Verbose logging")
     parser.add_argument("--status", action="store_true", help="Show current status")
     parser.add_argument("--no-ai", action="store_true", help="Run without AI - generate fallback chunks only")
+    parser.add_argument("--no-parallel", action="store_true", help="Disable parallel processing")
+    parser.add_argument("--no-progress", action="store_true", help="Disable progress bar")
+    parser.add_argument("--no-resume", action="store_true", help="Disable resume functionality")
+    parser.add_argument("--workers", type=int, help="Number of parallel workers")
+    parser.add_argument("--batch-size", type=int, help="Batch size for processing")
     
     args = parser.parse_args()
     
@@ -1403,18 +1276,30 @@ def main():
         config.output_dir = args.output
     if args.verbose:
         config.log_level = "DEBUG"
-    if getattr(args, 'no_ai', False):
-        config.no_ai_mode = True
+    if args.no_parallel:
+        config.enable_parallel_processing = False
+    if args.no_progress:
+        config.progress_bar = False
+    if args.no_resume:
+        config.enable_resume = False
+    if args.workers:
+        config.max_workers = args.workers
+    if args.batch_size:
+        config.batch_size = args.batch_size
     
     # Create chunker
     chunker = MCPChunkerRobust(config)
     
     try:
         if args.status:
+            # Show status including batch progress
             status = chunker.get_status()
+            if config.enable_resume:
+                batch_runner = BatchRunner(config)
+                status["batch_status"] = batch_runner.get_status()
             print(json.dumps(status, indent=2, ensure_ascii=False))
         else:
-            # Process all documents
+            # Process all documents using batch runner
             result = chunker.process_all_documents()
             print(json.dumps(result, indent=2, ensure_ascii=False))
     

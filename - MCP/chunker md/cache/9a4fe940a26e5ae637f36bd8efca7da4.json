@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2ea35991-d517-435d-8ab6-0126250cf7f7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t10. (33) Et skatteankenævn vælger en formand og en eller to næstformænd blandt nævnets medlemmer. Et motorankenævn vælger en formand og en næstformand blandt nævnets medlemmer. Stk. 2. For at et ankenævn kan træffe en afgørelse, skal mindst halvdelen af nævnets medlemmer eller deres suppleanter, herunder formanden eller en næstformand, deltage i afgørelsen.",
+      "Stk. 2. (37) Den ledende vurderingsankenævnsformand kan efter indstilling fra skatteankeforvaltningen bestemme, at ansatte i skat- teankeforvaltningen skal deltage i afgørelsen af en klage i vurderingsankenævnsformandens sted. I sådanne tilfælde har den pågældende samme beføjelser som en ankenævnsformand."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      160,
+      161
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:36:50.756587"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t10. (33) Et skatteankenævn vælger en formand og en eller to næstformænd blandt nævnets medlemmer. Et motorankenævn vælger en formand og en næstformand blandt nævnets medlemmer. Stk. 2. For at et ankenævn kan træffe en afgørelse, skal mindst halvdelen af nævnets medlemmer eller deres suppleanter, herunder formanden eller en",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "37",
+      "char_offset": 8,
+      "context": "Stk. 2. (37) Den ledende vurderi"
+    }
+  ],
+  "text_for_embedding": "§\t10. (33) Et skatteankenævn vælger en formand og en eller to næstformænd blandt nævnets medlemmer. Et motorankenævn vælger en formand og en næstformand blandt nævnets medlemmer. Stk. 2. For at et ankenævn kan træffe en afgørelse, skal mindst halvdelen af nævnets medlemmer eller deres suppleanter, herunder formanden eller en næstformand, deltage i afgørelsen. → Stk. 2. (37) Den ledende vurderingsankenævnsformand kan efter indstilling fra skatteankeforvaltningen bestemme, at ansatte i skat- teankeforvaltningen skal deltage i afgørelsen af en klage i vurderingsankenævnsformandens sted. I sådanne tilfælde har den pågældende samme beføjelser som en ankenævnsformand.: Stk. 2. (37) Den ledende vurderingsankenævnsformand kan efter indstilling fra skatteankeforvaltningen bestemme, at ansatte i skat- teankeforvaltningen skal deltage i afgørelsen af en klage i vurderingsankenævnsformandens sted. I sådanne tilfælde har den pågældende samme beføjelser som en ankenævnsformand....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:36:50.756653",
+    "prompt_hash": "9a4fe940a26e5ae637f36bd8efca7da4",
+    "version": "1.0"
+  }
+}

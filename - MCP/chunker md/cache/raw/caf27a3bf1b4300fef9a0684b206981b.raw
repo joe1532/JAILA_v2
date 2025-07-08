@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "be0cae79-dc9e-4799-b88a-333d5a23c884",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 8.\t(30)Skatteministeren bestemmer landets inddeling i henholdsvis skatte-, vurderings- og motorankenævnskredse, antallet af medlemmer i de enkelte ankenævn, samt hvilke kommuner der har indstillingsret efter stk. 3 og4 til pladserne i skatte- og vurderingsankenævn. Ved fordelingen af pladserne skal der tages hensyn til, at alle kommuner skal have mindst én plads i skatteankenævnet. Stk. 2. Den ordinære funktionsperiode for ankenævn er på 4 år, således at funktionsperioden begynder den 1. juli i det år, hvor den kommunale valgperiode begynder.",
+      "Stk. 3. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af skatteankenævn og en suppleant for hvert af disse medlemmer efter indstilling fra kommunalbestyrelserne i de kommuner, som skatteankenævnskredsen omfatter. Kun personer, der er valgbare til en kommunalbestyrelse, kan indstilles af den pågældende kommunalbestyrelse. Hver kommunalbestyrelse skal indstille én person til hver af kommunens pladser i nævnet og én person som suppleant for denne. Ved indstillingen finder § 25 i lov om kommunernes styrelse tilsvarende anvendelse. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner de indstillede personer til henholdsvis medlem og suppleant. Ministeren kan dog under særlige omstændigheder undlade at udnævne en indstillet person og anmode den indstillingsberettigede kommunalbestyrelse eller organisation m.fl. om at indstille en anden person. Skatteministeren eller den, som ministeren bemyndiger hertil, udnævner efter indstilling et antal særlige medlemmer. Skatteministeren udnævner desuden et antal særlige medlemmer. De særlige medlemmer skal have skattefaglig indsigt og relevant uddannelse. De særlige medlemmer er geografisk ubundne. Kun personer, der er valgbare til en kommunalbestyrelse her i landet, kan indstilles. Ved indstillingen skal generelt tilstræbes, at medlemmerne udgør et repræsentativt udsnit af befolkningen."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      120,
+      121
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:29:45.533847"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 8.\t(30)Skatteministeren bestemmer landets inddeling i henholdsvis skatte-, vurderings- og motorankenævnskredse, antallet af medlemmer i de enkelte ankenævn, samt hvilke kommuner der har indstillingsret efter stk. 3 og4 til pladserne i skatte- og vurderingsankenævn. Ved fordelingen af pladserne skal der tages hensyn til, at",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 8.\t(30)Skatteministeren bestemmer landets inddeling i henholdsvis skatte-, vurderings- og motorankenævnskredse, antallet af medlemmer i de enkelte ankenævn, samt hvilke kommuner der har indstillingsret efter stk. 3 og4 til pladserne i skatte- og vurderingsankenævn. Ved fordelingen af pladserne skal der tages hensyn til, at alle kommuner skal have mindst én plads i skatteankenævnet. Stk. 2. Den ordinære funktionsperiode for ankenævn er på 4 år, således at funktionsperioden begynder den 1. juli i det år, hvor den kommunale valgperiode begynder. → Stk. 3. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af skatteankenævn og en suppleant for hvert af disse medlemmer efter indstilling fra kommunalbestyrelserne i de kommuner, som skatteankenævnskredsen omfatter. Kun personer, der er valgbare til en kommunalbestyrelse, kan indstilles af den pågældende kommunalbestyrelse. Hver kommunalbestyrelse skal indstille én person til hver af kommunens pladser i nævnet og én person som suppleant for denne. Ved indstillingen finder § 25 i lov om kommunernes styrelse tilsvarende anvendelse. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner de indstillede personer til henholdsvis medlem og suppleant. Ministeren kan dog under særlige omstændigheder undlade at udnævne en indstillet person og anmode den indstillingsberettigede kommunalbestyrelse eller organisation m.fl. om at indstille en anden person. Skatteministeren eller den, som ministeren bemyndiger hertil, udnævner efter indstilling et antal særlige medlemmer. Skatteministeren udnævner desuden et antal særlige medlemmer. De særlige medlemmer skal have skattefaglig indsigt og relevant uddannelse. De særlige medlemmer er geografisk ubundne. Kun personer, der er valgbare til en kommunalbestyrelse her i landet, kan indstilles. Ved indstillingen skal generelt tilstræbes, at medlemmerne udgør et repræsentativt udsnit af befolkningen.: Stk. 3. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af skatteankenævn og en suppleant for hvert af disse medlemmer efter indstilling fra kommunalbestyrelserne i de kommuner, som skatteankenævnskredsen omfatter. Kun personer, der er valgbare til en kommunalbestyrelse, kan indstilles af den pågældende kommunalbestyrelse. Hver kommunalbestyrelse skal indstille én person til hver af kommunens pladser i nævnet og én person som suppleant for denne. Ved indstillinge...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:29:45.534056",
+    "prompt_hash": "caf27a3bf1b4300fef9a0684b206981b",
+    "version": "1.0"
+  }
+}

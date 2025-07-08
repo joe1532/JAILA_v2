@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a78616fc-43bd-4cfe-adbf-3e5f63ed8ff7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43)",
+      "Stk. 4. Tab ved afståelse af ejendomme, som er omfattet af § 8, kan ikke fradrages, mens tab ved afståelse af ejendomme, som er omfattet af § 9, ikke kan fradrages, for så vidt angår den del af tabet, som vedrører stuehuset med tilhørende grund og have eller ejerboligen. Er tabet opgjort på grundlag af anskaffelsessummen efter § 4, stk. 3, 3. pkt., kan tabet ikke overstige det tab, der kan opgøres ved anvendelse af ejendomsværdien efter § 4, stk. 3, 1. og 2. pkt.(46)"
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      108,
+      109
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:28:38.798632"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43) → Stk. 4. Tab ved afståelse af ejendomme, som er omfattet af § 8, kan ikke fradrages, mens tab ved afståelse af ejendomme, som er omfattet af § 9, ikke kan fradrages, for så vidt a",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "46",
+      "char_offset": 467,
+      "context": "tk. 3, 1. og 2. pkt.(46)"
+    }
+  ],
+  "text_for_embedding": "§ 6. Den opgjorte fortjeneste ved afståelse af fast ejendom medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2- 6.(43) → Stk. 4. Tab ved afståelse af ejendomme, som er omfattet af § 8, kan ikke fradrages, mens tab ved afståelse af ejendomme, som er omfattet af § 9, ikke kan fradrages, for så vidt angår den del af tabet, som vedrører stuehuset med tilhørende grund og have eller ejerboligen. Er tabet opgjort på grundlag af anskaffelsessummen efter § 4, stk. 3, 3. pkt., kan tabet ikke overstige det tab, der kan opgøres ved anvendelse af ejendomsværdien efter § 4, stk. 3, 1. og 2. pkt.(46): Stk. 4. Tab ved afståelse af ejendomme, som er omfattet af § 8, kan ikke fradrages, mens tab ved afståelse af ejendomme, som er omfattet af § 9, ikke kan fradrages, for så vidt angår den del af tabet, som vedrører stuehuset med tilhørende grund og have eller ejerboligen. Er tabet opgjort på grundlag af anskaffelsessummen efter § 4, stk. 3, 3. pkt., kan tabet ikke overstige det tab, der kan opgøres ved anvendelse af ejendomsværdien efter § 4, stk. 3, 1. og 2. pkt.(46)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:28:38.798896",
+    "prompt_hash": "4bb9dbe796e794604685c583c6d61a58",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1f2240c8-0fe0-4791-aaef-96a5c14afa85",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 12.\t(43)Landsskatteretten består af en ledende retsformand, et antal øvrige retsformænd, 34 ordinære medlemmer og 4 særligt motorsagkyndige medlemmer."
+    ],
+    "section_info": {
+      "paragraf": "12"
+    },
+    "line_range": [
+      184,
+      185
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:41:38.653959"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 12.\t(43)Landsskatteretten består af en ledende retsformand, et antal øvrige retsformænd, 34 ordinære medlemmer og 4 særligt motorsagkyndige medlemmer.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_lev",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "43",
+      "char_offset": 6,
+      "context": "§ 12.\t(43)Landsskatteretten be"
+    }
+  ],
+  "text_for_embedding": "§ 12.\t(43)Landsskatteretten består af en ledende retsformand, et antal øvrige retsformænd, 34 ordinære medlemmer og 4 særligt motorsagkyndige medlemmer.: § 12.\t(43)Landsskatteretten består af en ledende retsformand, et antal øvrige retsformænd, 34 ordinære medlemmer og 4 særligt motorsagkyndige medlemmer....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:41:38.654110",
+    "prompt_hash": "0786ea611ce0f796e087eebf1e9162eb",
+    "version": "1.0"
+  }
+}

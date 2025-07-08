@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c01fe837-919e-4557-80ac-4ca8cb0916c5",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+      "2.\tErhverv og lønmodtagerstatus."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      372,
+      375
+    ],
+    "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+    "processed_at": "2025-07-08T22:33:41.168514"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 2.\tErhverv og lønmodtagerstatus.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '2.\\tErhve",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 2.\tErhverv og lønmodtagerstatus.: 2.\tErhverv og lønmodtagerstatus.\n§ 6\tbygger ikke på en sondring mellem erhvervsmæssig aktivitet og lønmodtagerstatus. Også lønmodtagere har fradrag for de driftsomkostninger, der er forbundne med deres indtægtsgivende arbejde. Der gælder dog visse begræn- singer, idet der kun er fradrag for driftsomkostninger, der overstiger et reguleret grundbeløb (2010-niveau) på 5.500 kr., jf. ligningslovens § 9, stk. 1. Fradrag hos en lønmodtager gives endvidere ved skatteberegningen kun i den skattepligtige...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:33:41.168690",
+    "prompt_hash": "a07558d67c49deabfe2b2227ddde4220",
+    "version": "1.0"
+  }
+}

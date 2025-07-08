@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "69a6a815-fa16-43b6-9e16-4efbb2bc8959",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, og som ikke er reelt under hensyntagen til alle relevante faktiske forhold og omstændigheder(29). Et arrangement kan omfatte flere trin eller dele.",
+      "Stk. 7. (32)Told- og skatteforvaltningen(33) skal forelægge sager om anvendelse af stk. 1-5(34) for Skatterådet til afgørelse(35). Fristerne i skatteforvaltningslovens § 26, stk. 1, 2. pkt., og § 27, stk. 2, 2. pkt., for foretagelse eller ændring af ansættelser, der er en direkte(36) følge af anvendelsen af stk. 1-5, forlænges med 1 måned og anses for afbrudt ved told- og skatteforvaltningens fremsendelse(37) til Skatterådet og den skattepligtige af indstilling til afgørelse."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      57,
+      58
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:18:45.627642"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, o",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "32",
+      "char_offset": 8,
+      "context": "Stk. 7. (32)Told- og skatteforva"
+    },
+    {
+      "note_number": "33",
+      "char_offset": 40,
+      "context": " skatteforvaltningen(33) skal forelægge sage"
+    },
+    {
+      "note_number": "34",
+      "char_offset": 91,
+      "context": "vendelse af stk. 1-5(34) for Skatterådet til"
+    },
+    {
+      "note_number": "35",
+      "char_offset": 125,
+      "context": "erådet til afgørelse(35). Fristerne i skatte"
+    },
+    {
+      "note_number": "36",
+      "char_offset": 280,
+      "context": "r, der er en direkte(36) følge af anvendelse"
+    },
+    {
+      "note_number": "37",
+      "char_offset": 408,
+      "context": "ningens fremsendelse(37) til Skatterådet og "
+    }
+  ],
+  "text_for_embedding": "§ 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, og som ikke er reelt under hensyntagen til alle relevante faktiske forhold og omstændigheder(29). Et arrangement kan omfatte flere trin eller dele. → Stk. 7. (32)Told- og skatteforvaltningen(33) skal forelægge sager om anvendelse af stk. 1-5(34) for Skatterådet til afgørelse(35). Fristerne i skatteforvaltningslovens § 26, stk. 1, 2. pkt., og § 27, stk. 2, 2. pkt., for foretagelse eller ændring af ansættelser, der er en direkte(36) følge af anvendelsen af stk. 1-5, forlænges med 1 måned og anses for afbrudt ved told- og skatteforvaltningens fremsendelse(37) til Skatterådet og den skattepligtige af indstilling til afgørelse.: Stk. 7. (32)Told- og skatteforvaltningen(33) skal forelægge sager om anvendelse af stk. 1-5(34) for Skatterådet til afgørelse(35). Fristerne i skatteforvaltningslovens § 26, stk. 1, 2. pkt., og § 27, stk. 2, 2. pkt., for foretagelse eller ændring af ansættelser, der er en direkte(36) følge af anvendelsen af stk. 1-5, forlænges med 1 måned og anses for afbrudt ved told- og skatteforvaltningens fremsendelse(37) til Skatterådet og den skattepligtige af indstilling til afgørelse....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:18:45.627711",
+    "prompt_hash": "1a9d225ee4bf6f8eb781aef202926fcb",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3cb4c68a-252c-4c06-9a6c-8fce68a56386",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 2.\t(3) Skatterådet bistår told- og skatteforvaltningen ved forvaltningen af lovgivning om vurdering af landets faste ejendomme, lov om registrering af køretøjer og lovgivning om skatter, bortset fra lovgivning om told.(4)"
+    ],
+    "section_info": {
+      "paragraf": "2"
+    },
+    "line_range": [
+      18,
+      19
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:10:46.266217"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 2.\t(3) Skatterådet bistår told- og skatteforvaltningen ved forvaltningen af lovgivning om vurdering af landets faste ejendomme, lov om registrering af køretøjer og lovgivning om skatter, bortset fra lovgivning om told.(4)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indehold",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "3",
+      "char_offset": 5,
+      "context": "§ 2.\t(3) Skatterådet bistår "
+    },
+    {
+      "note_number": "4",
+      "char_offset": 220,
+      "context": " lovgivning om told.(4)"
+    }
+  ],
+  "text_for_embedding": "§ 2.\t(3) Skatterådet bistår told- og skatteforvaltningen ved forvaltningen af lovgivning om vurdering af landets faste ejendomme, lov om registrering af køretøjer og lovgivning om skatter, bortset fra lovgivning om told.(4): § 2.\t(3) Skatterådet bistår told- og skatteforvaltningen ved forvaltningen af lovgivning om vurdering af landets faste ejendomme, lov om registrering af køretøjer og lovgivning om skatter, bortset fra lovgivning om told.(4)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:10:46.266256",
+    "prompt_hash": "d7159f301a6098f1067ebe1c18eac536",
+    "version": "1.0"
+  }
+}

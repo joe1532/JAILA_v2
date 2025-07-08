@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e44050fc-68ad-42e9-9d54-f41c40158981",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe-",
+      "Stk. 3. Erhvervelse af fordringer for lånte midler efter stk. 1 anses for at foreligge, hvis den skattepligtige i forbindelse med erhvervelsen har optaget lån, der står i åbenbart misforhold til det kapitalbehov, som den skattepligtiges øvrige virksomhed betinger, eller hvis sammenhængen mellem erhvervelse og låneoptagelse klart fremgår af omstændighederne ved erhvervelsen. Opnåelse af usædvanlig kredit sidestilles med låneoptagelse."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      126,
+      128
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:30:47.184342"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 3",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "69",
+      "char_offset": 445,
+      "context": "neoptagelse.\n§ 5\tG. (69) Skattepligtige omfa"
+    },
+    {
+      "note_number": "70",
+      "char_offset": 678,
+      "context": "gning af dansk skat.(70)"
+    }
+  ],
+  "text_for_embedding": "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 3. Erhvervelse af fordringer for lånte midler efter stk. 1 anses for at foreligge, hvis den skattepligtige i forbindelse med erhvervelsen har optaget lån, der står i åbenbart misforhold til det kapitalbehov, som den skattepligtiges øvrige virksomhed betinger, eller hvis sammenhængen mellem erhvervelse og låneoptagelse klart fremgår af omstændighederne ved erhvervelsen. Opnåelse af usædvanlig kredit sidestilles med låneoptagelse.: Stk. 3. Erhvervelse af fordringer for lånte midler efter stk. 1 anses for at foreligge, hvis den skattepligtige i forbindelse med erhvervelsen har optaget lån, der står i åbenbart misforhold til det kapitalbehov, som den skattepligtiges øvrige virksomhed betinger, eller hvis sammenhængen mellem erhvervelse og låneoptagelse klart fremgår af omstændighederne ved erhvervelsen. Opnåelse af usædvanlig kredit sidestilles med låneoptagelse.\n§ 5\tG. (69) Skattepligtige omfattet af kildeskattelovens § 1 e...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:30:47.184838",
+    "prompt_hash": "47ea34ef41ee599ad68bbd87f537496c",
+    "version": "1.0"
+  }
+}

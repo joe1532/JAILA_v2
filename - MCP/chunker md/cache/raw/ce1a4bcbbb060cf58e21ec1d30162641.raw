@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2a2fac07-de79-4b8f-abae-6b2f7cbbe007",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe-",
+      "Stk. 3. Stk. 1 finder ikke anvendelse, hvis den skattepligtige godtgør, at betalingens retmæssige modtager er skattemæssigt hjemmehørende i en stat, der er medlem af EU eller EØS, eller som har indgået en dobbeltbeskatningsoverenskomst med Danmark.(78)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      156,
+      158
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:36:41.252522"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 3",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "78",
+      "char_offset": 248,
+      "context": "nskomst med Danmark.(78)\n§ 5\tI. (79) Afskriv"
+    },
+    {
+      "note_number": "79",
+      "char_offset": 260,
+      "context": "Danmark.(78)\n§ 5\tI. (79) Afskrivninger eller"
+    },
+    {
+      "note_number": "80",
+      "char_offset": 803,
+      "context": "af samme indkomstår.(80)"
+    }
+  ],
+  "text_for_embedding": "§ 5\tB. (60) Ved indtræden eller ophør af skattepligt efter kildeskattelovens § 1 af anden grund end ved død fordeles renteindtægter over den periode, de vedrører, på den måde, som er nævnt i § 5, stk. 7, ved opgørelsen af den skattepligtige indkomst. Tilsvarende gælder, hvis en skattepligtig efter bestemmelserne i en dobbeltbe- → Stk. 3. Stk. 1 finder ikke anvendelse, hvis den skattepligtige godtgør, at betalingens retmæssige modtager er skattemæssigt hjemmehørende i en stat, der er medlem af EU eller EØS, eller som har indgået en dobbeltbeskatningsoverenskomst med Danmark.(78): Stk. 3. Stk. 1 finder ikke anvendelse, hvis den skattepligtige godtgør, at betalingens retmæssige modtager er skattemæssigt hjemmehørende i en stat, der er medlem af EU eller EØS, eller som har indgået en dobbeltbeskatningsoverenskomst med Danmark.(78)\n§ 5\tI. (79) Afskrivninger eller udgifter, som efter skatteyderens valg efter de almindelige regler kan vælges fradraget i det pågældende indkomstår eller i senere indkomstår, skal fradrages ved opgørelsen af den skattepligtige indkomst fra et fast...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:36:41.252811",
+    "prompt_hash": "ce1a4bcbbb060cf58e21ec1d30162641",
+    "version": "1.0"
+  }
+}

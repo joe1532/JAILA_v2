@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "60341014-8904-481e-b360-a68465e0f630",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 8.\t(30)Skatteministeren bestemmer landets inddeling i henholdsvis skatte-, vurderings- og motorankenævnskredse, antallet af medlemmer i de enkelte ankenævn, samt hvilke kommuner der har indstillingsret efter stk. 3 og4 til pladserne i skatte- og vurderingsankenævn. Ved fordelingen af pladserne skal der tages hensyn til, at alle kommuner skal have mindst én plads i skatteankenævnet. Stk. 2. Den ordinære funktionsperiode for ankenævn er på 4 år, således at funktionsperioden begynder den 1. juli i det år, hvor den kommunale valgperiode begynder.",
+      "Stk. 5. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af motorankenævn og en suppleant for hvert af disse medlemmer. Mindst to af medlemmerne udnævnes efter indstilling fra hovedorganisationerne af bilejere. Ét af de indstillede medlemmer og dennes suppleant skal være teknisk kyndige, og ét af de indstillede medlemmer og dennes suppleant skal være handelskyndige. De resterende medlemmer udnævnes efter indstilling fra forhandlerorganisationerne i bilbranchen. Organisationerne skal indstille én person til hver plads som medlem af nævnet og én person som suppleant for denne. Kun personer, der er valgbare til en kommunalbestyrelse her i landet, kan indstilles. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner de indstillede personer til henholdsvis medlem og suppleant. Ministeren kan dog under særlige omstændigheder undlade at udnævne en indstillet person og anmode organisationen om at indstille en anden person. Ved indstillingen skal generelt tilstræbes, at medlemmerne udgør et repræsentativt udsnit af befolkningen."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      125,
+      126
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:30:41.098394"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 8.\t(30)Skatteministeren bestemmer landets inddeling i henholdsvis skatte-, vurderings- og motorankenævnskredse, antallet af medlemmer i de enkelte ankenævn, samt hvilke kommuner der har indstillingsret efter stk. 3 og4 til pladserne i skatte- og vurderingsankenævn. Ved fordelingen af pladserne skal der tages hensyn til, at",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 8.\t(30)Skatteministeren bestemmer landets inddeling i henholdsvis skatte-, vurderings- og motorankenævnskredse, antallet af medlemmer i de enkelte ankenævn, samt hvilke kommuner der har indstillingsret efter stk. 3 og4 til pladserne i skatte- og vurderingsankenævn. Ved fordelingen af pladserne skal der tages hensyn til, at alle kommuner skal have mindst én plads i skatteankenævnet. Stk. 2. Den ordinære funktionsperiode for ankenævn er på 4 år, således at funktionsperioden begynder den 1. juli i det år, hvor den kommunale valgperiode begynder. → Stk. 5. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af motorankenævn og en suppleant for hvert af disse medlemmer. Mindst to af medlemmerne udnævnes efter indstilling fra hovedorganisationerne af bilejere. Ét af de indstillede medlemmer og dennes suppleant skal være teknisk kyndige, og ét af de indstillede medlemmer og dennes suppleant skal være handelskyndige. De resterende medlemmer udnævnes efter indstilling fra forhandlerorganisationerne i bilbranchen. Organisationerne skal indstille én person til hver plads som medlem af nævnet og én person som suppleant for denne. Kun personer, der er valgbare til en kommunalbestyrelse her i landet, kan indstilles. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner de indstillede personer til henholdsvis medlem og suppleant. Ministeren kan dog under særlige omstændigheder undlade at udnævne en indstillet person og anmode organisationen om at indstille en anden person. Ved indstillingen skal generelt tilstræbes, at medlemmerne udgør et repræsentativt udsnit af befolkningen.: Stk. 5. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af motorankenævn og en suppleant for hvert af disse medlemmer. Mindst to af medlemmerne udnævnes efter indstilling fra hovedorganisationerne af bilejere. Ét af de indstillede medlemmer og dennes suppleant skal være teknisk kyndige, og ét af de indstillede medlemmer og dennes suppleant skal være handelskyndige. De resterende medlemmer udnævnes efter indstilling fra forhandlerorganisationerne i bilbranchen. Or...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:30:41.098962",
+    "prompt_hash": "71acb0f2af2226ea1a9b97eb762741ce",
+    "version": "1.0"
+  }
+}

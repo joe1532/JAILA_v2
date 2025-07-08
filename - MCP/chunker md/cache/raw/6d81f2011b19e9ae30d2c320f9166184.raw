@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ffb76579-f70d-4ffa-b5b8-53ad8692fc46",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 8.\t(73) Fortjeneste ved afståelse af en- og tofamilieshuse(74) og ejerlejligheder skal ikke medregnes, hvis huset eller lejligheden har tjent til bolig for ejeren eller dennes husstand(75) i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har opfyldt betingelserne for at kunne afstås skattefrit efter nærværende stykke. Med hensyn til en- og tofamilieshuse gælder denne fritagelse dog kun, såfremt",
+      "Stk. 4. (81) Fortjeneste eller tab ved afståelse, herunder ved udlodning af likvidationsprovenu i det kalenderår, hvori selskabet m.v. endeligt opløses, af aktier, andelsbeviser og lignende værdipapirer, der er forbundet med brugsret til en beboelseslejlighed i en ejendom med flere beboelseslejligheder, medregnes ikke ved opgørelsen af skattepligtig indkomst efter aktieavancebeskatningsloven, hvis lejligheden har tjent til bolig for ejeren af værdipapiret eller dennes husstand i en del af eller hele den periode, hvori denne har ejet værdipapiret, og hvor betingelserne for at kunne afstå værdipapiret skattefrit efter nærværende stykke har været opfyldt. Stk. 1, 2. pkt., finder tilsvarende anvendelse, såfremt der hører et bestemt grundareal til lejligheden."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      189,
+      190
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:42:51.483830"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** § 8.\t(73) Fortjeneste ved afståelse af en- og tofamilieshuse(74) og ejerlejligheder skal ikke medregnes, hvis huset eller lejligheden har tjent til bolig for ejeren eller dennes husstand(75) i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har opfyldt betingelserne for at kunne af",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "81",
+      "char_offset": 8,
+      "context": "Stk. 4. (81) Fortjeneste eller t"
+    }
+  ],
+  "text_for_embedding": "§ 8.\t(73) Fortjeneste ved afståelse af en- og tofamilieshuse(74) og ejerlejligheder skal ikke medregnes, hvis huset eller lejligheden har tjent til bolig for ejeren eller dennes husstand(75) i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har opfyldt betingelserne for at kunne afstås skattefrit efter nærværende stykke. Med hensyn til en- og tofamilieshuse gælder denne fritagelse dog kun, såfremt → Stk. 4. (81) Fortjeneste eller tab ved afståelse, herunder ved udlodning af likvidationsprovenu i det kalenderår, hvori selskabet m.v. endeligt opløses, af aktier, andelsbeviser og lignende værdipapirer, der er forbundet med brugsret til en beboelseslejlighed i en ejendom med flere beboelseslejligheder, medregnes ikke ved opgørelsen af skattepligtig indkomst efter aktieavancebeskatningsloven, hvis lejligheden har tjent til bolig for ejeren af værdipapiret eller dennes husstand i en del af eller hele den periode, hvori denne har ejet værdipapiret, og hvor betingelserne for at kunne afstå værdipapiret skattefrit efter nærværende stykke har været opfyldt. Stk. 1, 2. pkt., finder tilsvarende anvendelse, såfremt der hører et bestemt grundareal til lejligheden.: Stk. 4. (81) Fortjeneste eller tab ved afståelse, herunder ved udlodning af likvidationsprovenu i det kalenderår, hvori selskabet m.v. endeligt opløses, af aktier, andelsbeviser og lignende værdipapirer, der er forbundet med brugsret til en beboelseslejlighed i en ejendom med flere beboelseslejligheder, medregnes ikke ved opgørelsen af skattepligtig indkomst efter aktieavancebeskatningsloven, hvis lejligheden har tjent til bolig for ejeren af værdipapiret eller dennes husstand i en del af eller ...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:42:51.484100",
+    "prompt_hash": "6d81f2011b19e9ae30d2c320f9166184",
+    "version": "1.0"
+  }
+}

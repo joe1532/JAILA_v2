@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3d2171e8-2db1-475d-a6cd-2aa3b201678f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 2\tB. (Ophævet)."
+    ],
+    "section_info": {
+      "paragraf": "2"
+    },
+    "line_range": [
+      42,
+      44
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:15:48.220418"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 2\tB. (Ophævet).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 2\\tB. (Ophævet).']\n   - section_info: {'paragraf': '2'}\n   - law_title: Kildeskatteloven\n   - law_number: \"LBK nr. 4",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "23",
+      "char_offset": 35,
+      "context": ").\n§ 2\tC. (Ophævet).(23)"
+    }
+  ],
+  "text_for_embedding": "§ 2\tB. (Ophævet).: § 2\tB. (Ophævet).\n§ 2\tC. (Ophævet).(23)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:15:48.220630",
+    "prompt_hash": "79f1b7401b7a68f2c733d2a26fffed37",
+    "version": "1.0"
+  }
+}

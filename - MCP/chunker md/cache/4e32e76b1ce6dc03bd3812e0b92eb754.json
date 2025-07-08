@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3dd7b078-beb1-4ed4-9909-c228ad2a5a50",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, og som ikke er reelt under hensyntagen til alle relevante faktiske forhold og omstændigheder(29). Et arrangement kan omfatte flere trin eller dele.",
+      "Stk. 2. Ved anvendelsen af stk. 1 betragtes arrangementer eller serier af arrangementer som værende ikke-reelle, i det omfang de ikke er tilrettelagt af velbegrundede kommercielle årsager, der afspejler den økonomiske virkelighed.(30)"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      47,
+      48
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:16:45.441619"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, o",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "30",
+      "char_offset": 230,
+      "context": "nomiske virkelighed.(30)"
+    }
+  ],
+  "text_for_embedding": "§ 3.\t(24)Skattepligtige selskaber og foreninger m.v.(25) skal ved indkomstopgørelsen og skatteberegningen se bort fra arrangemen- ter(26) eller serier af arrangementer, der er tilrettelagt med det hovedformål, eller der som et af hovedformålene(27) har at opnå en skattefordel(28), som virker mod formålet og hensigten med skatteretten, og som ikke er reelt under hensyntagen til alle relevante faktiske forhold og omstændigheder(29). Et arrangement kan omfatte flere trin eller dele. → Stk. 2. Ved anvendelsen af stk. 1 betragtes arrangementer eller serier af arrangementer som værende ikke-reelle, i det omfang de ikke er tilrettelagt af velbegrundede kommercielle årsager, der afspejler den økonomiske virkelighed.(30): Stk. 2. Ved anvendelsen af stk. 1 betragtes arrangementer eller serier af arrangementer som værende ikke-reelle, i det omfang de ikke er tilrettelagt af velbegrundede kommercielle årsager, der afspejler den økonomiske virkelighed.(30)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:16:45.441807",
+    "prompt_hash": "4e32e76b1ce6dc03bd3812e0b92eb754",
+    "version": "1.0"
+  }
+}

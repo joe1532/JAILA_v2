@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b7831208-a96e-4c98-8079-652b590cc7cb",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 2.\t(2) Skattepligtige,",
+      "Stk. 3. Ved koncernforbundne juridiske personer forstås juridiske personer, hvor samme kreds af selskabsdeltagere har bestemmende indflydelse, eller hvor der er fælles ledelse.(11)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      31,
+      32
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-08T22:13:48.152404"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 2.\t(2) Skattepligtige, → Stk. 3. Ved koncernforbundne juridiske personer forstås juridiske personer, hvor samme kreds af selskabsdeltagere har bestemmende indflydelse, eller hvor der er fælles ledelse.(11)\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n  ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "11",
+      "char_offset": 176,
+      "context": "r er fælles ledelse.(11)"
+    }
+  ],
+  "text_for_embedding": "§ 2.\t(2) Skattepligtige, → Stk. 3. Ved koncernforbundne juridiske personer forstås juridiske personer, hvor samme kreds af selskabsdeltagere har bestemmende indflydelse, eller hvor der er fælles ledelse.(11): Stk. 3. Ved koncernforbundne juridiske personer forstås juridiske personer, hvor samme kreds af selskabsdeltagere har bestemmende indflydelse, eller hvor der er fælles ledelse.(11)...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:13:48.152519",
+    "prompt_hash": "ecf8bf9d7239dc4976c836cc9db8c20a",
+    "version": "1.0"
+  }
+}

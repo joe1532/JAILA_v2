@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e477bb01-97c5-4eb1-a2de-3cb1180324f1",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t5 A. (41) Den skattepligtige kan regulere anskaffelsessummen efter § 4, stk. 2, med den procent beregnet med en decimal, hvormed reguleringstallet i personskattelovens § 20 er ændret fra anskaffelsesåret til indkomståret 2009 ganget med ændringen fra indkomståret 2013 til afståelsesåret for ejendomme, der på afståelsestidspunktet efter ejendomsvurderingsloven anses for landbrugs- eller skove- jendom.(42) For ejendomme, der er omfattet af § 4, stk. 3, reguleres anskaffelsessummen fra og med kalenderåret 1993.",
+      "Stk. 3. Det beløb, som anskaffelsessummen forhøjes med efter §"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      98,
+      100
+    ],
+    "source_file": "Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md",
+    "processed_at": "2025-07-08T22:26:44.766130"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers.md\n**HIERARKI:** §\t5 A. (41) Den skattepligtige kan regulere anskaffelsessummen efter § 4, stk. 2, med den procent beregnet med en decimal, hvormed reguleringstallet i personskattelovens § 20 er ændret fra anskaffelsesåret til indkomståret 2009 ganget med ændringen fra indkomståret 2013 til afståelsesåret for ejendomme, der på afståels",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t5 A. (41) Den skattepligtige kan regulere anskaffelsessummen efter § 4, stk. 2, med den procent beregnet med en decimal, hvormed reguleringstallet i personskattelovens § 20 er ændret fra anskaffelsesåret til indkomståret 2009 ganget med ændringen fra indkomståret 2013 til afståelsesåret for ejendomme, der på afståelsestidspunktet efter ejendomsvurderingsloven anses for landbrugs- eller skove- jendom.(42) For ejendomme, der er omfattet af § 4, stk. 3, reguleres anskaffelsessummen fra og med kalenderåret 1993. → Stk. 3. Det beløb, som anskaffelsessummen forhøjes med efter §: Stk. 3. Det beløb, som anskaffelsessummen forhøjes med efter §\n5, stk. 2, reguleres efter stk. 1 fra kalenderåret for vedligeholdelsesarbejdets eller forbedringens fuldførelse til det kalenderår, hvori ejendommen afstås....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:26:44.766922",
+    "prompt_hash": "06c7a997726b95fc31fa6b555b36c049",
+    "version": "1.0"
+  }
+}

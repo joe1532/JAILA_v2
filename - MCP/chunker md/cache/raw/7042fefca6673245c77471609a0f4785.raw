@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9ae89307-a099-4abc-9791-90092f7a024a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 20.\tInden den 15. januar forfattes der efter et af ministeren for skatter og afgifter foreskrevet og udsendt skema en mandtalsliste over alle de personer, dødsboer, selskaber og foreninger, der skal sættes i skat i kommunen, jf. § 21. Den affattes i købstæderne og i Marstal af ligningskommissionen og ligningsmændene, hvor sådanne er valgt, og i de øvrige kommuner af disses bestyrelser, som med hensyn til indkomst- og formueskatten fungerer som ligningsmyndighed, ligeledes i forening med ligningsmændene, hvor sådanne er valgt. Hvor et landdistrikt, som ikke har eget sogneråd, er forenet med købstad, tiltrædes dennes ligningskommission af et blandt distriktets beboere af amtsrådet valgt medlem. Såfremt et landdistrikts størrelse og folketal giver anledning dertil samtidig med, at distriktsrådet efter dets sammensætning skønnes at afgive samme garanti som et sogneråd, skal amtsrådet imidlertid kunne bemyndige distriktsrådet til iøvrigt efter de i nærværende lov give regler at foretage ansættelsen og de dermed i forbindelse stående arbejder i landdistriktet. Det skal have sin forblivende ved de af amtsrådene alt tidligere givne bemyndigelser af den omhandlede art."
+    ],
+    "section_info": {
+      "paragraf": "20"
+    },
+    "line_range": [
+      74,
+      78
+    ],
+    "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+    "processed_at": "2025-07-08T22:18:38.754369"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 20.\tInden den 15. januar forfattes der efter et af ministeren for skatter og afgifter foreskrevet og udsendt skema en mandtalsliste over alle de personer, dødsboer, selskaber og foreninger, der skal sættes i skat i kommunen, jf. § 21. Den affattes i købstæderne og i Marstal af ligningskommissionen og ligningsmændene, hvor sådanne ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 20.\tInden den 15. januar forfattes der efter et af ministeren for skatter og afgifter foreskrevet og udsendt skema en mandtalsliste over alle de personer, dødsboer, selskaber og foreninger, der skal sættes i skat i kommunen, jf. § 21. Den affattes i købstæderne og i Marstal af ligningskommissionen og ligningsmændene, hvor sådanne er valgt, og i de øvrige kommuner af disses bestyrelser, som med hensyn til indkomst- og formueskatten fungerer som ligningsmyndighed, ligeledes i forening med ligningsmændene, hvor sådanne er valgt. Hvor et landdistrikt, som ikke har eget sogneråd, er forenet med købstad, tiltrædes dennes ligningskommission af et blandt distriktets beboere af amtsrådet valgt medlem. Såfremt et landdistrikts størrelse og folketal giver anledning dertil samtidig med, at distriktsrådet efter dets sammensætning skønnes at afgive samme garanti som et sogneråd, skal amtsrådet imidlertid kunne bemyndige distriktsrådet til iøvrigt efter de i nærværende lov give regler at foretage ansættelsen og de dermed i forbindelse stående arbejder i landdistriktet. Det skal have sin forblivende ved de af amtsrådene alt tidligere givne bemyndigelser af den omhandlede art.: § 20.\tInden den 15. januar forfattes der efter et af ministeren for skatter og afgifter foreskrevet og udsendt skema en mandtalsliste over alle de personer, dødsboer, selskaber og foreninger, der skal sættes i skat i kommunen, jf. § 21. Den affattes i købstæderne og i Marstal af ligningskommissionen og ligningsmændene, hvor sådanne er valgt, og i de øvrige kommuner af disses bestyrelser, som med hensyn til indkomst- og formueskatten fungerer som ligningsmyndighed, ligeledes i forening med lignin...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:18:38.754528",
+    "prompt_hash": "7042fefca6673245c77471609a0f4785",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "dbafb100-7225-41e5-8fea-c4d444be4a7e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 6.\t(21) Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser efter:",
+      "Stk. 2. (24)Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. § 10 a, stk. 2, kan på vegne af vurde-"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      96,
+      99
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:25:48.494769"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 6.\t(21) Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser efter: → Stk. 2. (24)Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. § 10 a, stk. 2, kan på vegne af vurde-\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal in",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "24",
+      "char_offset": 8,
+      "context": "Stk. 2. (24)Formanden for vurder"
+    },
+    {
+      "note_number": "25",
+      "char_offset": 208,
+      "context": "fter stk. 1.\n§ 6\tb. (25) Vurderingsankenævne"
+    }
+  ],
+  "text_for_embedding": "§ 6.\t(21) Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser efter: → Stk. 2. (24)Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. § 10 a, stk. 2, kan på vegne af vurde-: Stk. 2. (24)Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. § 10 a, stk. 2, kan på vegne af vurde-\nringsankenævnet henvise en klage til Landsskatteretten efter stk. 1.\n§ 6\tb. (25) Vurderingsankenævnet kan henvise klager omfattet af § 6til afgørelse i skatteankeforvaltningen, når klagen i overvejende grad angår en tvist om de registrerede oplysninger, der er lagt til grund for den påklagede afgørelse....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:25:48.497306",
+    "prompt_hash": "4932530d5a78376b7b81291f348f2fcc",
+    "version": "1.0"
+  }
+}

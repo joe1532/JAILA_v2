@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "031a6a53-2414-4cae-bf94-bd174cd09082",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 3.\t(7) Skatterådet består af 19 medlemmer. Folketinget vælger 6 medlemmer, og skatteministeren udnævner 13 medlemmer. Blandt de medlemmer, som skatteministeren udnævner, skal 4 medlemmer være repræsentanter for henholdsvis landbruget, industrien eller håndværket, handelen og lønmodtagerne, og 4 medlemmer udnæv nes efter indstilling fra KL (Kommunernes Landsforening). Skatteministeren kan under særlige omstændigheder undlade at udnævne en indstillet person og anmode om, at der indstilles en anden person.",
+      "Stk. 5. Skatteministeren kan under ganske særlige omstændigheder afskedige et medlem af Skatterådet."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      32,
+      33
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-08T22:13:49.375544"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 3.\t(7) Skatterådet består af 19 medlemmer. Folketinget vælger 6 medlemmer, og skatteministeren udnævner 13 medlemmer. Blandt de medlemmer, som skatteministeren udnævner, skal 4 medlemmer være repræsentanter for henholdsvis landbruget, industrien eller håndværket, handelen og lønmodtagerne, og 4 medlemmer udnæv nes efter in",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 3.\t(7) Skatterådet består af 19 medlemmer. Folketinget vælger 6 medlemmer, og skatteministeren udnævner 13 medlemmer. Blandt de medlemmer, som skatteministeren udnævner, skal 4 medlemmer være repræsentanter for henholdsvis landbruget, industrien eller håndværket, handelen og lønmodtagerne, og 4 medlemmer udnæv nes efter indstilling fra KL (Kommunernes Landsforening). Skatteministeren kan under særlige omstændigheder undlade at udnævne en indstillet person og anmode om, at der indstilles en anden person. → Stk. 5. Skatteministeren kan under ganske særlige omstændigheder afskedige et medlem af Skatterådet.: Stk. 5. Skatteministeren kan under ganske særlige omstændigheder afskedige et medlem af Skatterådet....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:13:49.375613",
+    "prompt_hash": "28356583c02be8d18894055de8152f13",
+    "version": "1.0"
+  }
+}

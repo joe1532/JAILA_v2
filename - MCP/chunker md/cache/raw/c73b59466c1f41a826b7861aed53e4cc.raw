@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "24b3b278-a24b-414a-ae15-452e153455f6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 2.\tGevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v. i det kalenderår, hvori selskabet m.v. endeligt opløses, behandles efter reglerne i denne lov.(5) 1. pkt. finder dog ikke anvendelse ved udlodning af likvidationsprovenu, som er skattepligtigt for foreninger og selskaber efter selskabsskattelovens § 5 B, stk. 4,(6) og fusionsskattelovens § 12, stk. 3, og i de tilfælde, hvor udlodning af likvidationsprovenu efter ligningslovens § 16 A, stk.",
+      "Stk. 3. Gevinst og tab ved afståelse af aktier til det selskab m.v., der har udstedt aktierne, behandles efter reglerne i denne lov i følgende tilfælde:",
+      "3)\tVed afståelse af aktier m.v., der omfattes af §§ 19 A, 19 B eller 19 C, eller ved afståelse af investeringsbeviser."
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      33,
+      34
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-08T22:41:42.534018"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 2.\tGevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v. i det kalenderår, hvori selskabet m.v. endeligt opløses, behandles efter reglerne i denne lov.(5) 1. pkt. finder dog ikke anvendelse ved udlodning af likvidationsprovenu, som er skattepligtigt for foreninger og selskaber efter selskabsskattel",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 2.\tGevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v. i det kalenderår, hvori selskabet m.v. endeligt opløses, behandles efter reglerne i denne lov.(5) 1. pkt. finder dog ikke anvendelse ved udlodning af likvidationsprovenu, som er skattepligtigt for foreninger og selskaber efter selskabsskattelovens § 5 B, stk. 4,(6) og fusionsskattelovens § 12, stk. 3, og i de tilfælde, hvor udlodning af likvidationsprovenu efter ligningslovens § 16 A, stk. → Stk. 3. Gevinst og tab ved afståelse af aktier til det selskab m.v., der har udstedt aktierne, behandles efter reglerne i denne lov i følgende tilfælde: → 3)\tVed afståelse af aktier m.v., der omfattes af §§ 19 A, 19 B eller 19 C, eller ved afståelse af investeringsbeviser.: 3)\tVed afståelse af aktier m.v., der omfattes af §§ 19 A, 19 B eller 19 C, eller ved afståelse af investeringsbeviser....",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:41:42.536292",
+    "prompt_hash": "c73b59466c1f41a826b7861aed53e4cc",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e1ac0ee2-9eea-4232-89a4-9915dc7601c4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 54.\t- - - (Overgangsbestemmelse. Udeladt).",
+      "5.\tOpsatte driftsomkostninger"
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      403,
+      406
+    ],
+    "source_file": "Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md",
+    "processed_at": "2025-07-08T22:36:38.776448"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Statsskatteloven (1922-04-10 nr. 149)_empty_headers.md\n**HIERARKI:** § 54.\t- - - (Overgangsbestemmelse. Udeladt). → 5.\tOpsatte driftsomkostninger\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 54.\\t- - - (Overgangsbestemmelse. Udeladt).', '5.\\tOpsatte ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 54.\t- - - (Overgangsbestemmelse. Udeladt). → 5.\tOpsatte driftsomkostninger: 5.\tOpsatte driftsomkostninger\nOpsatte driftsomkostninger, der afholdes efter ophør af den økonomiske aktivitet, der kan begrunde fradraget for driftsomkostninger, vil som udgangspunkt ikke være fradragsberettigede. Praksis har dog i en række tilfælde godkendt fradrag for de såkaldte opsatte driftsomkostninger, når disse har en tæt forbindelse til den forudgående økonomiske aktivitet eller i øvrigt afholdes i tilknytning til ophør af den økonomiske aktivitet. Den ledende dom er U 1963 954 H.\nSe D...",
+  "_cache_metadata": {
+    "created": "2025-07-08T22:36:38.777686",
+    "prompt_hash": "53a2e0a8ae26888a252bff987bc73ca5",
+    "version": "1.0"
+  }
+}
