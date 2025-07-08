@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. Uanset stk. 3 udgør et fast forretningssted ikke et fast dri...",
+    "chunk_id": "1a1f4e23-0615-4eb7-860c-534b534c92fa",
+    "structure_id": "2.2.3",
+    "summary": "Fallback chunk for Stk. 4. Uanset stk. 3 udgør et fast forretningssted ikke et fast dri...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Uanset stk. 3 udgør et fast forretningssted ikke et fast dri...\nStk. 4. Uanset stk. 3 udgør et fast forretningssted ikke et fast driftssted efter stk. 1, nr. 4, når det faste forretningssted anvendes eller opretholdes udelukkende med henblik på udøvelse af virksomhed af forberedende eller hjælpende karakter.(36) 1. pkt. finder ikke anvendelse, hvis de funktioner, som personen eller dødsboet udøver på det i 1. pkt. omhandlede faste forretningssted, indgår blandt flere gensidigt supplerende funktioner i en samlet udøvelse af erhvervsvirksomhed, der ikke er af forberedende eller hjælpende karakter, og som personen eller dødsboet, disses nærtstående, jf. ligningslovens § 2, stk. 2, 5. og 6. pkt., eller fysiske eller juridiske personer, hvormed personen eller dødsboet har en forbindelse som omhandlet i ligningslovens § 2, udøver gennem faste forretningssteder her i landet.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:14:25.627997",
+    "prompt_hash": "e9d3bf1b55dd0047880df58c845762b9",
+    "version": "1.0"
+  }
+}

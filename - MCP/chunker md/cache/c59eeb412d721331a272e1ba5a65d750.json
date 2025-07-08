@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Ukendt sektion",
+    "chunk_id": "07dd697d-d506-4644-b98a-0c3752d1074b",
+    "structure_id": "",
+    "summary": "Fallback chunk for Ukendt sektion",
+    "status": "fallback"
+  },
+  "embedding_text": "---\ntitle: Untitled\nauthor: Unknown\ncreated: 2025-05-21T19:01:00+00:00\nmodified: 2025-06-15T20:36:00+00:00\nrevision: 5\nparagraph_count: 1641\nword_count: 103682\n---\n\n\nLovbekendtgørelse 2025-04-11 nr. 460",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:14:25.624563",
+    "prompt_hash": "c59eeb412d721331a272e1ba5a65d750",
+    "version": "1.0"
+  }
+}

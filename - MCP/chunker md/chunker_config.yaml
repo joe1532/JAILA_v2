@@ -1,0 +1,30 @@
+# MCP Chunker Configuration
+input_dir: "input"
+output_dir: "output"
+cache_dir: "cache"
+raw_cache_dir: "cache/raw"
+schema_dir: "schemas"
+
+# Gemini API Settings
+model_name: "gemini-1.5-pro-latest"
+max_retries: 3
+retry_delay: 30.0  # Longer delay due to strict rate limits
+
+# Rate Limiting - Gemini 1.5 Pro Free Tier Limits
+# NOTE: Daily limit is 50 requests per day
+rate_limit_requests_per_minute: 2
+rate_limit_tokens_per_minute: 32000
+
+# Alternative faster model (higher limits but less capable):
+# model_name: "gemini-1.5-flash"  # Flash has much higher limits
+
+# Chunk Size Limits
+chunk_size_min: 100
+chunk_size_max: 2000
+
+# Logging
+log_level: "INFO"
+
+# Async Processing
+enable_async: true
+max_workers: 4 

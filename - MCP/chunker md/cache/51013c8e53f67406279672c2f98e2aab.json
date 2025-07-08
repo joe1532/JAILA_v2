@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 9. Skattepligten i medfør af stk. 1, nr. 1, 2, 5, 7 og 9-27, og...",
+    "chunk_id": "566340fa-2b2b-42e2-8be6-24a8ec2105c9",
+    "structure_id": "2.2.8",
+    "summary": "Fallback chunk for Stk. 9. Skattepligten i medfør af stk. 1, nr. 1, 2, 5, 7 og 9-27, og...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Skattepligten i medfør af stk. 1, nr. 1, 2, 5, 7 og 9-27, og...\nStk. 9. Skattepligten i medfør af stk. 1, nr. 1, 2, 5, 7 og 9-27, og stk. 2 omfatter alene de dér nævnte indtægter.(43) Udgifter kan kun fratrækkes, i det omfang de vedrører disse indtægter, jf. dog stk. 2, 4. og 5. pkt., afsnit I A og pensionsbeskatningslovens § 49.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:14:25.629315",
+    "prompt_hash": "51013c8e53f67406279672c2f98e2aab",
+    "version": "1.0"
+  }
+}

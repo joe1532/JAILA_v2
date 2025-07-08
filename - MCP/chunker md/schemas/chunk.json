@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Legal Document Chunk Schema",
+  "description": "Schema for validating legal document chunks",
+  "required": ["metadata", "embedding_text"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["law_id", "year", "title", "chunk_id"],
+      "properties": {
+        "law_id": {
+          "type": "string",
+          "description": "Unique identifier for the law"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1800,
+          "maximum": 2100,
+          "description": "Year of the law"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Title of the law or section"
+        },
+        "chunk_id": {
+          "type": "string",
+          "pattern": "^[a-f0-9-]+$",
+          "description": "Unique identifier for this chunk"
+        },
+        "structure_id": {
+          "type": "string",
+          "pattern": "^\\d+(\\.\\d+)*$",
+          "description": "Hierarchical structure identifier"
+        },
+        "summary": {
+          "type": "string",
+          "description": "Brief summary of the chunk content"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["processed", "fallback", "error"],
+          "description": "Processing status"
+        }
+      }
+    },
+    "embedding_text": {
+      "type": "string",
+      "minLength": 10,
+      "description": "Text content for embedding and search"
+    },
+    "quality_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Quality score for the chunk"
+    },
+    "quality_report": {
+      "type": "object",
+      "properties": {
+        "overall_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "checks": {
+          "type": "object"
+        },
+        "recommendations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+} 

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Loven omfatter følgende områder:",
+    "chunk_id": "8c26654a-1648-45a4-9819-c8eed6af2b93",
+    "structure_id": "1.1.2",
+    "summary": "Fallback chunk for Stk. 2. Loven omfatter følgende områder:",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Loven omfatter følgende områder:\nStk. 2. Loven omfatter følgende områder:\n1. Digitale personlige rettigheder (1)\n2. Databeskyttelse og privatlivets fred (2)\n3. Digital tilgængelighed (3)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:14:25.632344",
+    "prompt_hash": "93de92a68c8617425aad38663aca5250",
+    "version": "1.0"
+  }
+}

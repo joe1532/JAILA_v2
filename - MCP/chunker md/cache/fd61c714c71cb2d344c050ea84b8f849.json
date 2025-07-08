@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 4. Ret til databeskyttelse",
+    "chunk_id": "2574d371-6413-41e6-9aa6-e1e719bc2fb4",
+    "structure_id": "1.2.3",
+    "summary": "Fallback chunk for § 4. Ret til databeskyttelse",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 4. Ret til databeskyttelse\n\nPersoner har ret til kontrol over deres persondata i overensstemmelse med Den juridiske vejledning 2025-1 - C.A.1.2 om databeskyttelse (9).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:14:25.633087",
+    "prompt_hash": "fd61c714c71cb2d344c050ea84b8f849",
+    "version": "1.0"
+  }
+}

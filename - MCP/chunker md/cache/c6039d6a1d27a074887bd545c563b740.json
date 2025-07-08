@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 1. Lovens formål",
+    "chunk_id": "e3a8cbf7-73dd-4ba8-8141-4d5ef5eb5b5b",
+    "structure_id": "1.1.1",
+    "summary": "Fallback chunk for § 1. Lovens formål",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 1. Lovens formål\n\nDenne lov har til formål at regulere digitale rettigheder og sikre borgernes beskyttelse i det digitale rum.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:14:25.632117",
+    "prompt_hash": "c6039d6a1d27a074887bd545c563b740",
+    "version": "1.0"
+  }
+}

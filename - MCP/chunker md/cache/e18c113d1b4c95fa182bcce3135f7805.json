@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. Stk. 5 finder ikke anvendelse, når repræsentanten driver erh...",
+    "chunk_id": "d8a4451e-4aac-4967-be32-9fdf06b223b1",
+    "structure_id": "2.2.5",
+    "summary": "Fallback chunk for Stk. 6. Stk. 5 finder ikke anvendelse, når repræsentanten driver erh...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Stk. 5 finder ikke anvendelse, når repræsentanten driver erh...\nStk. 6. Stk. 5 finder ikke anvendelse, når repræsentanten driver erhvervsvirksomhed her i landet som uafhængig repræsentant og handler for personen eller dødsboet inden for rammerne af denne erhvervsvirksomhed.(39) Handler repræsentanten udelukkende eller næsten udelukkende på vegne af en eller flere nærtstående, jf. ligningslovens § 2, stk. 2, 5. og 6. pkt., eller fysiske eller juridiske personer, hvormed repræsentanten har en forbindelse som omhandlet i ligningslovens § 2, anses repræsentanten ikke for at være en uafhængig repræsentant.(40)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:14:25.628547",
+    "prompt_hash": "e18c113d1b4c95fa182bcce3135f7805",
+    "version": "1.0"
+  }
+}
