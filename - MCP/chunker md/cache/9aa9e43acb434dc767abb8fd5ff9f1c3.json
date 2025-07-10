@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 36",
+  "subsection": "stk. 8",
+  "main_rule": "år efter indkomstårets udløb for skattepligtige, der er omfattet af aktieavancebeskatningslovens § 36, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 36",
+    "§ 15",
+    "stk. 8",
+    "stk. 1",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. (113)Fristerne i stk. 1 og 2 udløber først i det 6. år efter...",
+    "chunk_id": "be52a83a-c290-4b3f-bd56-bddc21490d99",
+    "structure_id": "3.13.7",
+    "summary": "Fallback chunk for Stk. 8. (113)Fristerne i stk. 1 og 2 udløber først i det 6. år efter...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (113)Fristerne i stk. 1 og 2 udløber først i det 6. år efter...\nStk. 8. (113)Fristerne i stk. 1 og 2 udløber først i det 6. år efter indkomstårets udløb for skattepligtige, der er omfattet af aktieavancebeskatningslovens § 36, stk. 6, 3. pkt., eller fusionsskattelovens § 15 a, stk. 1, 5. pkt., eller § 15 c, stk. 1, 5. pkt., for så vidt angår overdragelse af aktier, aktiver og passiver som led i en aktieombytning, spaltning eller tilførsel af aktiver.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.898712",
+    "prompt_hash": "9aa9e43acb434dc767abb8fd5ff9f1c3",
+    "version": "1.0"
+  }
+}

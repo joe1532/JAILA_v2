@@ -1,0 +1,55 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 161",
+  "subsection": "stk. 7",
+  "main_rule": "Ændring af en vurdering efter stk. 3 og 4 tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget, hvis dette accepteres af alle klageberettigede.",
+  "conditions": [
+    "accept fra alle klageberettigede"
+  ],
+  "exceptions": [
+    "hvis ikke alle klageberettigede accepterer"
+  ],
+  "related_sections": [
+    "stk. 3",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattemæssig virkning",
+    "vurdering",
+    "klageberettigede"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2025,
+    "title": "Ændring af vurdering og skattemæssig virkning",
+    "chunk_id": "d4f7e8c2-5b6a-4f9b-9c3e-8f2b7e9d4c1a",
+    "structure_id": "3.21.6",
+    "summary": "Ændring af vurdering efter stk. 3 og 4 får skattemæssig virkning fra det oprindelige vurderingstidspunkt, hvis alle klageberettigede accepterer. Ellers fra ændringstidspunktet."
+  },
+  "embedding_text": "Ændring af en vurdering efter stk. 3 og 4 tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget, hvis dette accepteres af alle klageberettigede. Hvis ikke alle accepterer, tillægges virkning fra ændringstidspunktet.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattemæssig virkning",
+    "klageberettigede",
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9750000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klageberettigede",
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattemæssig virkning",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:00:43.329260",
+    "prompt_hash": "bf3b4f42a17463435f27a85f953a5a74",
+    "version": "1.0"
+  }
+}

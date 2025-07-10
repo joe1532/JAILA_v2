@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d6f9ddf6-8e43-4598-b9d4-a38db9327dbd",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "Stk. 8. Indkomst i et fast driftssted her i landet opgøres som den indkomst, som driftsstedet kunne have opnået, herunder ved dets interne transaktioner med andre dele af det foretagende, som driftsstedet er en del af, hvis det havde været et særskilt og uafhængigt foretagende, der var beskæftiget med samme eller lignende virksomhed under samme eller lignende vilkår, under hensyn til de funktioner, der udføres, de aktiver, der anvendes, og de risici, der påtages af det pågældende foretagende gennem driftsstedet.(42) Hvis der er indgået en dobbeltbeskatningsoverenskomst med den fremmede stat, Færøerne eller Grønland, hvor det pågældende foretagende er hjemmehørende, og denne overenskomsts artikel om fortjeneste ved erhvervsvirksomhed ikke er formuleret i overensstemmelse med 1. pkt., opgøres indkomsten i driftsstedet dog i overensstemmelse med den pågældende artikel."
+    ],
+    "section_info": {
+      "stykke": "8"
+    },
+    "line_range": [
+      107,
+      108
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:16:06.831432"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 8. Indkomst i et fast driftssted her i landet opgøres som den ind",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "42",
+      "char_offset": 517,
+      "context": "gennem driftsstedet.(42) Hvis der er indgået"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 8. Indkomst i et fast driftssted her i landet opgøres som den indkomst, som driftsstedet kunne have opnået, herunder ved dets interne transaktioner med andre dele af det foretagende, som driftsstedet er en del af, hvis det havde været et særskilt og uafhængigt foretagende, der var beskæftiget med samme eller lignende virksomhed under samme eller lignende vilkår, under hensyn til de funktioner, der udføres, de aktiver, der anvendes, og de risici, der påtages af det pågældende foretagende gennem driftsstedet.(42) Hvis der er indgået en dobbeltbeskatningsoverenskomst med den fremmede stat, Færøerne eller Grønland, hvor det pågældende foretagende er hjemmehørende, og denne overenskomsts artikel om fortjeneste ved erhvervsvirksomhed ikke er formuleret i overensstemmelse med 1. pkt., opgøres indkomsten i driftsstedet dog i overensstemmelse med den pågældende artikel.: Stk. 8. Indkomst i et fast driftssted her i landet opgøres som den indkomst, som driftsstedet kunne have opnået, herunder ved dets interne transaktioner med andre dele af det foretagende, som driftsstedet er en del af, hvis det havde været et særskilt og uafhængigt foretagende, der var beskæftiget med samme eller lignende virksomhed under samme eller lignende vilkår, under hensyn til de funktioner, der udføres, de aktiver, der anvendes, og de risici, der påtages af det pågældende foretagende gen...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:06.835476",
+    "prompt_hash": "a0ff938cdc932e80e98375f957beabe4",
+    "version": "1.0"
+  }
+}

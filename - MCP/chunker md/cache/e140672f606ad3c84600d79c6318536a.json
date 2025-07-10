@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ecf507ab-a631-46a0-9b33-196e0a730981",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov.",
+      "2.\tDet forudsættes, at bestemmelsen kun anvendes undtagelsesvist. Reglen er formuleret med direkte henvisning til lovens § 47, og at det er denne bestemmelse i 47 sammenholdt med retsplejelovens § 343 der finder anvendelse, når Skatterådet har tilladt afholdelse af syn og skøn i en sag som forelægges rådet til afgørelse. Efter sammenhæng mellem bestemmelsen og § 47 samt lovens § 52, stk. 3, følger det af sidstnævnte, at told- og skatteforvaltningen som sekretariat for Skatterådet kan træffe afgørelse om udgifter til professionel bistand mv. ved syn og skøn skal dækkes fuldt ud - med prøvelsesadgang til Landsskatteretten. Særligt om syn og skøn er ved \"skatterådsaftalen\", jf. SKM 2022 501 SKTST bestemt følgende punkter:"
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      1184,
+      1185
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:27:02.108517"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 2.\tDet forudsættes, at bestemmelsen kun anvendes undtagelsesvist. Re",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 2.\tDet forudsættes, at bestemmelsen kun anvendes undtagelsesvist. Reglen er formuleret med direkte henvisning til lovens § 47, og at det er denne bestemmelse i 47 sammenholdt med retsplejelovens § 343 der finder anvendelse, når Skatterådet har tilladt afholdelse af syn og skøn i en sag som forelægges rådet til afgørelse. Efter sammenhæng mellem bestemmelsen og § 47 samt lovens § 52, stk. 3, følger det af sidstnævnte, at told- og skatteforvaltningen som sekretariat for Skatterådet kan træffe afgørelse om udgifter til professionel bistand mv. ved syn og skøn skal dækkes fuldt ud - med prøvelsesadgang til Landsskatteretten. Særligt om syn og skøn er ved \"skatterådsaftalen\", jf. SKM 2022 501 SKTST bestemt følgende punkter:: 2.\tDet forudsættes, at bestemmelsen kun anvendes undtagelsesvist. Reglen er formuleret med direkte henvisning til lovens § 47, og at det er denne bestemmelse i 47 sammenholdt med retsplejelovens § 343 der finder anvendelse, når Skatterådet har tilladt afholdelse af syn og skøn i en sag som forelægges rådet til afgørelse. Efter sammenhæng mellem bestemmelsen og § 47 samt lovens § 52, stk. 3, følger det af sidstnævnte, at told- og skatteforvaltningen som sekretariat for Skatterådet kan træffe afgø...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:27:02.108766",
+    "prompt_hash": "e140672f606ad3c84600d79c6318536a",
+    "version": "1.0"
+  }
+}

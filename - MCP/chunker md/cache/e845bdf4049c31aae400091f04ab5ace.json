@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 67",
+  "subsection": "stk. 8",
+  "main_rule": "En ansat, der overføres efter § 67, kan, medmindre den ansat..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 67",
+    "§ 24",
+    "§ 23",
+    "stk. 8",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. En ansat, der overføres efter § 67, kan, medmindre den ansat...",
+    "chunk_id": "b7b7fc87-b396-454c-8925-7d69774c20fc",
+    "structure_id": "5.12.7",
+    "summary": "Fallback chunk for Stk. 8. En ansat, der overføres efter § 67, kan, medmindre den ansat...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. En ansat, der overføres efter § 67, kan, medmindre den ansat...\nStk. 8. En ansat, der overføres efter § 67, kan, medmindre den ansattes ønsker fuldt ud imødekommes, forlange at få en skriftlig begrundelse for overførslen til Skatteministeriet. Begrundelsen skal gives af den myndighed, hvorfra der overføres ansatte, i overensstemmelse med reglerne i forvaltningslovens § 24. En begæring herom skal fremsættes inden 14 dage efter, at den ansatte har modtaget skriftlig orientering om overførslen. Begæringen skal behandles i overensstemmelse med reglerne i forvaltningslovens § 23, stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:37.005979",
+    "prompt_hash": "e845bdf4049c31aae400091f04ab5ace",
+    "version": "1.0"
+  }
+}

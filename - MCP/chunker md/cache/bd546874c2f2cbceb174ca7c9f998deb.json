@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 4",
+  "main_rule": "Gaver, der er fradraget efter § 8 S, kan ikke fradrages efte..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Gaver, der er fradraget efter § 8 S, kan ikke fradrages efte...",
+    "chunk_id": "4286da44-442f-4dc2-b14f-761c677356eb",
+    "structure_id": "52.3",
+    "summary": "Fallback chunk for Stk. 4. Gaver, der er fradraget efter § 8 S, kan ikke fradrages efte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Gaver, der er fradraget efter § 8 S, kan ikke fradrages efte...\nStk. 4. Gaver, der er fradraget efter § 8 S, kan ikke fradrages efter stk. 1 og 2(271).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.376897",
+    "prompt_hash": "bd546874c2f2cbceb174ca7c9f998deb",
+    "version": "1.0"
+  }
+}

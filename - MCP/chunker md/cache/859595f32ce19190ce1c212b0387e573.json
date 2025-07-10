@@ -1,0 +1,63 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 31 C",
+  "subsection": "stk. 4",
+  "main_rule": "Et investeringsselskab omfatter ikke et selskab, som udelukkende ejer aktier, tegningsretter og aktieretter i et andet selskab, hvis alle aktionærerne ved erhvervelsen af aktierne var ansat i det andet selskab eller koncernforbundne selskaber.",
+  "conditions": [
+    "aktionærerne var ansat i det andet selskab",
+    "aktionærerne var ansat i koncernforbundne selskaber"
+  ],
+  "exceptions": [
+    "det andet selskab er et investeringsselskab",
+    "selskabet kan eje kontanter op til 15 pct. af regnskabsmæssige aktiver"
+  ],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [
+    "selskabsskattelovens § 31 C"
+  ],
+  "legal_concepts": [
+    "investeringsselskab",
+    "aktier",
+    "tegningsretter",
+    "aktieretter",
+    "koncernforbundne selskaber"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2025,
+    "title": "Aktier og investeringsbeviser i investeringsselskaber",
+    "chunk_id": "d3f8e5b2-8f1e-4a2b-9b8d-5f3c9f6e7a1c",
+    "structure_id": "26.3",
+    "summary": "Regler for investeringsselskaber, der udelukkende ejer aktier i andre selskaber, og betingelser for undtagelser."
+  },
+  "embedding_text": "Stk. 4. Et investeringsselskab som nævnt i stk. 1, nr. 2, 4. pkt., omfatter ikke et selskab m.v., som udelukkende ejer aktier, tegningsretter og aktieretter i et andet selskab, hvis alle aktionærerne i det førstnævnte selskab ved erhvervelsen af aktierne var ansat i det andet selskab eller i andre selskaber, der er koncernforbundet med det andet selskab, jf. selskabsskattelovens § 31 C, medmindre det andet eller et af de andre selskaber selv er et investeringsselskab, jf. stk. 1. Uanset 1. pkt. kan selskabet også eje kontanter, herunder anbringelse på en anfordringskonto, inden for en ramme på 15 pct. af selskabets regnskabsmæssige aktiver opgjort gennemsnitligt i løbet af regnskabsåret.",
+  "quality_score": 0.9,
+  "practical_examples": [
+    "anbringelse på en anfordringskonto, inden for en ramme på 15 pct"
+  ],
+  "tags": [
+    "investeringsselskab",
+    "selskabsskattelov",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9750000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskattelov"
+    ],
+    "øvrige": [
+      "investeringsselskab",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:31:49.364722",
+    "prompt_hash": "859595f32ce19190ce1c212b0387e573",
+    "version": "1.0"
+  }
+}

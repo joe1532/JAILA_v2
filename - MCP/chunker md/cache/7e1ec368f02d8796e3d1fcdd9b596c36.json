@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "(46)Er et medlem fraværende i en samlet periode på over 6 må..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (46)Er et medlem fraværende i en samlet periode på over 6 må...",
+    "chunk_id": "e44c0464-df5a-493f-a60d-21b7ce27c237",
+    "structure_id": "2.16.4",
+    "summary": "Fallback chunk for Stk. 6. (46)Er et medlem fraværende i en samlet periode på over 6 må...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (46)Er et medlem fraværende i en samlet periode på over 6 må...\nStk. 6. (46)Er et medlem fraværende i en samlet periode på over 6 måneder, uden at der er meddelt medlemmet orlov efter 2. pkt., ophører den pågældende med at være medlem af Landsskatteretten, og der vælges eller udnævnes i så fald i overensstemmelse med reglerne i stk. 3 og 4 et nyt medlem for den resterende del af funktionsperioden. Skatteministeren kan efter anmodning meddele et medlem, der er valgt eller udnævnt efter stk. 3 eller 4, orlov fra Landsskatteretten i en periode på indtil 12 måneder regnet fra den dato, hvorfra medlemmet har anmodet om, at orlov meddeles, og der vælges eller udnævnes i så fald i overensstemmelse med reglerne i stk. 3 og 4 et midlertidigt medlem af retten for orlovsperioden. Yderligere orlov kan ikke meddeles. Hvis et medlem udtræder af Landsskatteretten af årsager, der ikke er nævnt i 1. pkt., vælges eller udnævnes der i overensstemmelse med reglerne i stk. 3 og 4 et nyt medlem for den resterende del af funktionsperioden.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:30.202920",
+    "prompt_hash": "7e1ec368f02d8796e3d1fcdd9b596c36",
+    "version": "1.0"
+  }
+}

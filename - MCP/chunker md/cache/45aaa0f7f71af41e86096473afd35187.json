@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 15",
+  "subsection": "stk. 6",
+  "main_rule": "3, 4 eller 5, har pligt til at modtage skatteministerens udnævnelse, medmindre de er afskåret herfra efter § 15",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 15",
+    "stk. 6",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Personer, som indstilles til udnævnelse efter stk. 3, 4 elle...",
+    "chunk_id": "3e7934a6-20f4-4a19-b443-0fca4e2bfefd",
+    "structure_id": "2.11.4",
+    "summary": "Fallback chunk for Stk. 6. Personer, som indstilles til udnævnelse efter stk. 3, 4 elle...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Personer, som indstilles til udnævnelse efter stk. 3, 4 elle...\nStk. 6. Personer, som indstilles til udnævnelse efter stk. 3, 4 eller 5, har pligt til at modtage skatteministerens udnævnelse, medmindre de er afskåret herfra efter § 15. Følgende personer kan dog meddele skatteministeren, at de ikke ønsker at modtage udnævnelsen:\n1)\tPersoner, der ved funktionsperiodens begyndelse er fyldt 60 år.\n2)\tPersoner, der har været medlem af et skatte-, vurderings- eller motorankenævn i to hele sammenhængende funktionsperioder.\n3)\tPersoner, der ikke har dansk indfødsret.\n4)\tPersoner, der på grund af deres helbredstilstand, varetagelse af andet offentligt hverv, forretninger el.lign. har rimelig grund til at ønske sig fritaget for hvervet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:29.496022",
+    "prompt_hash": "45aaa0f7f71af41e86096473afd35187",
+    "version": "1.0"
+  }
+}

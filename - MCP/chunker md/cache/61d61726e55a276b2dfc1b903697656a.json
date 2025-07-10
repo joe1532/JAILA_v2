@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d881ff2d-d64c-4f45-b5de-8dd979028466",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 35. § 34, bortset fra stk. 1, nr. 1, finder tilsvarende anvendelse ved overdragelse af aktier til en medarbejder, når medarbejderen inden for de seneste 5 år har været beskæftiget i et antal timer svarende til fuldtidsbeskæftigelse i sammenlagt mindst 3 år i det selskab m.v., der har udstedt aktierne. Overdragelse af aktier efter § 34, bortset fra stk. 1, nr. 1, kan også ske, når medarbejderen inden for de seneste 5 år har været beskæftiget i et antal timer svarende til fuldtidsbeskæftigelse i sammenlagt mindst 3 år i et eller flere selskaber, der er koncernforbundne, jf. kursgevinstlovens § 4, stk. 2, med det selskab, der har udstedt aktierne. Ved opgørelsen af timeantallet efter 2. pkt. kan antallet af timer, hvor medarbejderen har været beskæftiget i to eller flere koncernforbundne selskaber, lægges sammen. Det er en betingelse, at selskaberne er koncernforbundne i såvel den periode, hvor medarbejderen efter 1. pkt. skal have været beskæftiget i et antal timer svarende til fuldtidsbeskæftigelse i sammenlagt mindst 3 år i selskabet, som på det tidspunkt, hvor aktierne overdrages.(195)",
+      "Stk. 3. Hvis det selskab m.v., som har udstedt de overdragne aktier som nævnt i stk. 1, er etableret ved omdannelse af en personligt"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      490,
+      492
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:13:10.393302"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 35. § 34, bortset fra stk. 1, nr. 1, finder tilsvarende anvendelse ved overdragelse af aktier til en medarbejder, når medarbejderen inden for de seneste 5 år har været beskæftiget i et antal timer svarende til fuldtidsbeskæftigelse i sammenlagt mindst 3 år i det selskab m.v., der har udstedt aktierne. Overdragelse af ak",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "197",
+      "char_offset": 348,
+      "context": "igelse efter stk. 1.(197)"
+    }
+  ],
+  "text_for_embedding": "§ 35. § 34, bortset fra stk. 1, nr. 1, finder tilsvarende anvendelse ved overdragelse af aktier til en medarbejder, når medarbejderen inden for de seneste 5 år har været beskæftiget i et antal timer svarende til fuldtidsbeskæftigelse i sammenlagt mindst 3 år i det selskab m.v., der har udstedt aktierne. Overdragelse af aktier efter § 34, bortset fra stk. 1, nr. 1, kan også ske, når medarbejderen inden for de seneste 5 år har været beskæftiget i et antal timer svarende til fuldtidsbeskæftigelse i sammenlagt mindst 3 år i et eller flere selskaber, der er koncernforbundne, jf. kursgevinstlovens § 4, stk. 2, med det selskab, der har udstedt aktierne. Ved opgørelsen af timeantallet efter 2. pkt. kan antallet af timer, hvor medarbejderen har været beskæftiget i to eller flere koncernforbundne selskaber, lægges sammen. Det er en betingelse, at selskaberne er koncernforbundne i såvel den periode, hvor medarbejderen efter 1. pkt. skal have været beskæftiget i et antal timer svarende til fuldtidsbeskæftigelse i sammenlagt mindst 3 år i selskabet, som på det tidspunkt, hvor aktierne overdrages.(195) → Stk. 3. Hvis det selskab m.v., som har udstedt de overdragne aktier som nævnt i stk. 1, er etableret ved omdannelse af en personligt: Stk. 3. Hvis det selskab m.v., som har udstedt de overdragne aktier som nævnt i stk. 1, er etableret ved omdannelse af en personligt\nejet virksomhed inden for de seneste 5 år, kan antallet af timer, hvor medarbejderen har været beskæftiget i denne virksomhed, medregnes ved opgørelsen af antal timer svarende til fuldtidsbeskæftigelse efter stk. 1.(197)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:13:10.393411",
+    "prompt_hash": "61d61726e55a276b2dfc1b903697656a",
+    "version": "1.0"
+  }
+}

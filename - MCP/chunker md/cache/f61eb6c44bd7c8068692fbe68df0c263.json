@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Told- og skatteforvaltningen drager omsorg for, at det på sk..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomst"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Told- og skatteforvaltningen drager omsorg for, at det på sk...",
+    "chunk_id": "10329b1a-8211-41f7-922b-4c908bfc06cd",
+    "structure_id": "6.9.2",
+    "summary": "Fallback chunk for Stk. 3. Told- og skatteforvaltningen drager omsorg for, at det på sk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen drager omsorg for, at det på sk...\nStk. 3. Told- og skatteforvaltningen drager omsorg for, at det på skattekortet anføres, hvilket beløb der skal fradrages i A-indkomst for henholdsvis en måned, 14 dage, en uge og en dag, forinden indeholdelse foretages. Fradragsbeløbene udgør forholdsmæssige andele af summen af de fradrag, der må forventes at ville tilkomme den skattepligtige ved den endelige indkomstopgørelse og skatteberegning for det pågældende år. På bikort anføres intet fradragsbeløb.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.356324",
+    "prompt_hash": "f61eb6c44bd7c8068692fbe68df0c263",
+    "version": "1.0"
+  }
+}

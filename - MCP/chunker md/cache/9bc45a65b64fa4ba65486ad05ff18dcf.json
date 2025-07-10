@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a67ca977-0b78-452b-80e6-2bc3af6d05db",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 2.\tFølgende afgørelser truffet af Skatteankestyrelsen kan påklages til Skatteministeriets departement:",
+      "2.\tAfgørelser om uansøgt afsked."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      1515,
+      1516
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:33:06.950276"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 2.\tFølgende afgørelser truffet af Skatteankestyrelsen kan påklages til Skatteministeriets departement: → 2.\tAfgørelser om uansøgt afsked.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarch",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 2.\tFølgende afgørelser truffet af Skatteankestyrelsen kan påklages til Skatteministeriets departement: → 2.\tAfgørelser om uansøgt afsked.: 2.\tAfgørelser om uansøgt afsked....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:33:06.950356",
+    "prompt_hash": "9bc45a65b64fa4ba65486ad05ff18dcf",
+    "version": "1.0"
+  }
+}

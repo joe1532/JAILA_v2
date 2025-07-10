@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8838f038-273b-4fef-8f9e-64c4566bd039",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 30.\t(81) § 29 anvendes ikke på",
+      "Stk. 5. Uanset reglerne i stk. 1, nr. 7, finder § 29 dog anvendelse for skattepligtige, der udøver næring ved køb og salg af fordringer og finansielle kontrakter eller driver næringsvirksomhed ved finansiering."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      273,
+      274
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:57:59.402068"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 30.\t(81) § 29 anvendes ikke på → Stk. 5. Uanset reglerne i stk. 1, nr. 7, finder § 29 dog anvendelse for skattepligtige, der udøver næring ved køb og salg af fordringer og finansielle kontrakter eller driver næringsvirksomhed ved finansiering.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 30.\t(81) § 29 anvendes ikke på → Stk. 5. Uanset reglerne i stk. 1, nr. 7, finder § 29 dog anvendelse for skattepligtige, der udøver næring ved køb og salg af fordringer og finansielle kontrakter eller driver næringsvirksomhed ved finansiering.: Stk. 5. Uanset reglerne i stk. 1, nr. 7, finder § 29 dog anvendelse for skattepligtige, der udøver næring ved køb og salg af fordringer og finansielle kontrakter eller driver næringsvirksomhed ved finansiering....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:57:59.402256",
+    "prompt_hash": "6afee6de52b0d230449fbd449b76ab92",
+    "version": "1.0"
+  }
+}

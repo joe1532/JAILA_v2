@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e7966a93-8cad-49bc-9c3b-94c7d71fcded",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 17\tB. (716)Beløb, der udbetales efter ejendomsskattelovens § 30, medregnes ikke ved opgørelsen af modtagerens skattepligtige indkomst og giver ikke anledning til ændring af modtagerens indkomstansættelser for tidligere indkomstår."
+    ],
+    "section_info": {
+      "paragraf": "17"
+    },
+    "line_range": [
+      1270,
+      1273
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:28:02.317064"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 17\tB. (716)Beløb, der udbetales efter ejendomsskattelovens § 30, medregnes ikke ved opgørelsen af modtagerens skattepligtige indkomst og giver ikke anledning til ændring af modtagerens indkomstansættelser for tidligere indkomstår.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "716",
+      "char_offset": 8,
+      "context": "§ 17\tB. (716)Beløb, der udbetales"
+    },
+    {
+      "note_number": "717",
+      "char_offset": 241,
+      "context": "indkomstår.\n§ 17\tC. (717) Udgifter til depotg"
+    },
+    {
+      "note_number": "718",
+      "char_offset": 598,
+      "context": "e indkomst.\n§ 17\tD. (718)Gevinster, som bortl"
+    }
+  ],
+  "text_for_embedding": "§ 17\tB. (716)Beløb, der udbetales efter ejendomsskattelovens § 30, medregnes ikke ved opgørelsen af modtagerens skattepligtige indkomst og giver ikke anledning til ændring af modtagerens indkomstansættelser for tidligere indkomstår.: § 17\tB. (716)Beløb, der udbetales efter ejendomsskattelovens § 30, medregnes ikke ved opgørelsen af modtagerens skattepligtige indkomst og giver ikke anledning til ændring af modtagerens indkomstansættelser for tidligere indkomstår.\n§ 17\tC. (717) Udgifter til depotgebyrer, boksleje, kontooversigter samt administration i øvrigt vedrørende værdipapirer og bankindeståender, der er anvendt til at erhverve, sikre og vedligeholde kapitalindkomst, jf. personskattelovens § 4, eller aktieindkomst, jf. pe...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:02.317168",
+    "prompt_hash": "e6ecd422c162546ed3ddd00f319eea85",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8980b84c-668d-403a-8156-71056a9468d3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)",
+      "Stk. 4. Kildeskattelovens § 33 C, stk. 3, 4, 7, 8 og 13, finder tilsvarende anvendelse på aktier.(183)"
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      475,
+      476
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:10:14.399671"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → Stk. 4. Kildeskattelovens § 33 C, stk. 3, 4, 7, 8 og 13, finder tilsvarende anvendelse på aktier.(183)\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "183",
+      "char_offset": 97,
+      "context": "nvendelse på aktier.(183)"
+    }
+  ],
+  "text_for_embedding": "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → Stk. 4. Kildeskattelovens § 33 C, stk. 3, 4, 7, 8 og 13, finder tilsvarende anvendelse på aktier.(183): Stk. 4. Kildeskattelovens § 33 C, stk. 3, 4, 7, 8 og 13, finder tilsvarende anvendelse på aktier.(183)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:10:14.400065",
+    "prompt_hash": "6489e1fb8e413a815b47365f80735e63",
+    "version": "1.0"
+  }
+}

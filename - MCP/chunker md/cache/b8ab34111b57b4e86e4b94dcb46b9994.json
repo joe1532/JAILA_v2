@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 48",
+  "subsection": "stk. 6",
+  "main_rule": "(189)Personer, som tidligere har været omfattet af denne par..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 48",
+    "§ 2",
+    "stk. 6",
+    "stk. 3",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (189)Personer, som tidligere har været omfattet af denne par...",
+    "chunk_id": "e8a11ded-24bd-46d1-8e4e-4b3ba37aa0be",
+    "structure_id": "6.13.5",
+    "summary": "Fallback chunk for Stk. 6. (189)Personer, som tidligere har været omfattet af denne par...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (189)Personer, som tidligere har været omfattet af denne par...\nStk. 6. (189)Personer, som tidligere har været omfattet af denne paragraf og § 48 F, anses for at opfylde betingelserne i stk. 3, nr. 1, selv om de pågældende inden for de seneste 10 år har været skattepligtige efter § 2, stk. 1, nr. 1, af vederlag, der er udbetalt på baggrund af en ansættelsesperiode, som har dannet grundlag for beskatning efter § 48 F.(190)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.322736",
+    "prompt_hash": "b8ab34111b57b4e86e4b94dcb46b9994",
+    "version": "1.0"
+  }
+}

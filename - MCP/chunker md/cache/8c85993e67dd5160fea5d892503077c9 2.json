@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Finder forvaltningen, at der er nærliggende risiko for, at d...",
+    "chunk_id": "b3c39c5b-f890-45af-aa1f-f4c3ecddf1bd",
+    "structure_id": "7.54.2",
+    "summary": "Fallback chunk for Stk. 2. Finder forvaltningen, at der er nærliggende risiko for, at d...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Finder forvaltningen, at der er nærliggende risiko for, at d...\nStk. 2. Finder forvaltningen, at der er nærliggende risiko for, at den skattepligtige også vil begå væsentlige fejl ved anvendelse af\nTastSelv for det efterfølgende indkomstår, kan forvaltningen tillige afskære den skattepligtige fra at anvende TastSelv for dette ind- komstår(220).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.403447",
+    "prompt_hash": "8c85993e67dd5160fea5d892503077c9",
+    "version": "1.0"
+  }
+}

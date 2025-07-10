@@ -1,0 +1,42 @@
+{
+  "law": "statens uddannelsesstøtte e",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "Stipendier i øvrigt efter lov om statens uddannelsesstøtte e..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "statens_uddannelsesstøtte_e",
+    "year": 2025,
+    "title": "Stk. 6. Stipendier i øvrigt efter lov om statens uddannelsesstøtte e...",
+    "chunk_id": "2816dfe3-4f13-428d-b11c-a420744b8262",
+    "structure_id": "34.4",
+    "summary": "Fallback chunk for Stk. 6. Stipendier i øvrigt efter lov om statens uddannelsesstøtte e...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Stipendier i øvrigt efter lov om statens uddannelsesstøtte e...\nStk. 6. Stipendier i øvrigt efter lov om statens uddannelsesstøtte er ikke indkomstskattefri.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.939339",
+    "prompt_hash": "8aac921d7d696a8f96b1cfc81e90530c",
+    "version": "1.0"
+  }
+}

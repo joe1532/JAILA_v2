@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "For en fritidsbolig beliggende uden for Danmark er betingel-..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 2",
+    "nr. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. For en fritidsbolig beliggende uden for Danmark er betingel-...",
+    "chunk_id": "4e47aa98-24fa-439a-b8bc-0be1d0958511",
+    "structure_id": "73.7",
+    "summary": "Fallback chunk for Stk. 8. For en fritidsbolig beliggende uden for Danmark er betingel-...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. For en fritidsbolig beliggende uden for Danmark er betingel-...\nStk. 8. For en fritidsbolig beliggende uden for Danmark er betingel- seni stk. 2, nr. 3, opfyldt, hvis arbejdet er udført af en virksomhed, der er momsregistreret i et EU/EØS-land, eller af en person, der ved indkomstårets udløb er fyldt 18 år og er fuldt skattepligtig i et EU/EØS-land. Er fritidsboligen beliggende i et ikke-EU/EØS-land, er betingelsen i stk. 2, nr. 3, tillige opfyldt, hvis arbejdet er udført af en virksomhed i det pågældende land og virksomheden er momsregistreret eller registreret i forhold til andre omsætningsafgifter eller i forhold til indkomstskatter vedrørende det pågældende arbejde, eller af en person, der ved indkomstårets udløb er fyldt 18 år og er fuldt skattepligtig i det pågældende land. Det er en betingelse efter 1. og 2. pkt., at det land, hvor fritidsboligen er beliggende, skal udveksle oplysninger med de danske myndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.049997",
+    "prompt_hash": "80298747c87a6b0c8669a410e1f4b158",
+    "version": "1.0"
+  }
+}

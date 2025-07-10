@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "58dff8cc-1a9e-48ce-81ad-c53d58be779c",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 11.\t(90) Afgår en her i landet skattepligtig person ved døden, ophører personens skattepligt efter denne lov. For beskatningen i forbindelse med dødsfaldet gælder dødsboskatteloven."
+    ],
+    "section_info": {
+      "paragraf": "11"
+    },
+    "line_range": [
+      222,
+      223
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:35:39.195683"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 11.\t(90) Afgår en her i landet skattepligtig person ved døden, ophører personens skattepligt efter denne lov. For beskatningen i forbindelse med dødsfaldet gælder dødsboskatteloven.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** s",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "90",
+      "char_offset": 6,
+      "context": "§ 11.\t(90) Afgår en her i land"
+    }
+  ],
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 11.\t(90) Afgår en her i landet skattepligtig person ved døden, ophører personens skattepligt efter denne lov. For beskatningen i forbindelse med dødsfaldet gælder dødsboskatteloven.: § 11.\t(90) Afgår en her i landet skattepligtig person ved døden, ophører personens skattepligt efter denne lov. For beskatningen i forbindelse med dødsfaldet gælder dødsboskatteloven....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:35:39.195816",
+    "prompt_hash": "9f6d721ca71780c18efc77dcc848a7f7",
+    "version": "1.0"
+  }
+}

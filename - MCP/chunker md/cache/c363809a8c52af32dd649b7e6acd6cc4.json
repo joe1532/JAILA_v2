@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f1616eb5-3799-462a-ac03-229e202541c0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t33 A. I tilfælde, hvor aktier skifter skattemæssig status, jf. stk. 2, skal aktierne anses for afstået og anskaffet igen til handelsværdien på tidspunktet for skift af skattemæssig status.(172)",
+      "Stk. 2. Ved skift af skattemæssig status, jf. stk. 1, forstås, at gevinst og tab på aktierne enten"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      447,
+      448
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:05:15.786912"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t33 A. I tilfælde, hvor aktier skifter skattemæssig status, jf. stk. 2, skal aktierne anses for afstået og anskaffet igen til handelsværdien på tidspunktet for skift af skattemæssig status.(172) → Stk. 2. Ved skift af skattemæssig status, jf. stk. 1, forstås, at gevinst og tab på aktierne enten\n**CHUNK TYPE:** stykke\n**H",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t33 A. I tilfælde, hvor aktier skifter skattemæssig status, jf. stk. 2, skal aktierne anses for afstået og anskaffet igen til handelsværdien på tidspunktet for skift af skattemæssig status.(172) → Stk. 2. Ved skift af skattemæssig status, jf. stk. 1, forstås, at gevinst og tab på aktierne enten: Stk. 2. Ved skift af skattemæssig status, jf. stk. 1, forstås, at gevinst og tab på aktierne enten...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:05:15.787227",
+    "prompt_hash": "c363809a8c52af32dd649b7e6acd6cc4",
+    "version": "1.0"
+  }
+}

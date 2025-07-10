@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "97955328-fe43-429c-9f06-bf97cca184a3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147)",
+      "Stk. 4. (150) § 18 har virkning for tab, der vedrører tiden efter den 30. november 1994."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      435,
+      436
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:26:04.696395"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 4. (150) § 18 har virkning for tab, der vedrører tiden efter den 30. november 1994.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OU",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "150",
+      "char_offset": 8,
+      "context": "Stk. 4. (150) § 18 har virkning f"
+    }
+  ],
+  "text_for_embedding": "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 4. (150) § 18 har virkning for tab, der vedrører tiden efter den 30. november 1994.: Stk. 4. (150) § 18 har virkning for tab, der vedrører tiden efter den 30. november 1994....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:26:04.696509",
+    "prompt_hash": "656aca909792dbad97d356ec460646ad",
+    "version": "1.0"
+  }
+}

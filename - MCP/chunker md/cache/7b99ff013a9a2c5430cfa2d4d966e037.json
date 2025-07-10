@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e00c0caf-a4be-47cf-b23b-ee043495137e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 8.\t(83) For de i § 1, nr. 2, nævnte personer indtræder skattepligten fra begyndelsen af det ophold her i landet, der begrunder skattepligten.",
+      "Stk. 2. (84) For personer, der som turister eller i studieøjemed tager ophold her i landet, som under deres ophold ikke driver selvstændig erhvervsvirksomhed her, og som vedvarende er indkomstskatteplig-"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      201,
+      203
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:32:03.347427"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 8.\t(83) For de i § 1, nr. 2, nævnte personer indtræder skattepligten fra begyndelsen af det ophold her i landet, der begrunder skattepligten. → Stk. 2. (84) For personer, der som turister eller i studieøjemed tager ophold her i landet, som under deres ophold ikke driver s",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "84",
+      "char_offset": 8,
+      "context": "Stk. 2. (84) For personer, der s"
+    }
+  ],
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 8.\t(83) For de i § 1, nr. 2, nævnte personer indtræder skattepligten fra begyndelsen af det ophold her i landet, der begrunder skattepligten. → Stk. 2. (84) For personer, der som turister eller i studieøjemed tager ophold her i landet, som under deres ophold ikke driver selvstændig erhvervsvirksomhed her, og som vedvarende er indkomstskatteplig-: Stk. 2. (84) For personer, der som turister eller i studieøjemed tager ophold her i landet, som under deres ophold ikke driver selvstændig erhvervsvirksomhed her, og som vedvarende er indkomstskatteplig-\ntige til deres hjemland efter reglerne for derboende personer, indtræder skattepligt i henhold til § 1, nr. 2, først, når opholdet her med eller uden afbrydelse har strakt sig over mere end 365 dage inden for et samlet tidsrum af 2 år....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:32:03.347556",
+    "prompt_hash": "7b99ff013a9a2c5430cfa2d4d966e037",
+    "version": "1.0"
+  }
+}

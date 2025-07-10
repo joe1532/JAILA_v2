@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 37",
+  "subsection": "stk. 2",
+  "main_rule": "af fordringer, der indgår på beholdningsoversigten, foretages der en opgørelse af gevinst eller tab",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 37",
+    "stk. 2",
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ved afståelse eller indfrielse m.v. af fordringer, der indgå...",
+    "chunk_id": "25f7df90-09db-4370-aa1a-bb6d9d151eb3",
+    "structure_id": "44.1",
+    "summary": "Fallback chunk for Stk. 2. Ved afståelse eller indfrielse m.v. af fordringer, der indgå...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved afståelse eller indfrielse m.v. af fordringer, der indgå...\nStk. 2. Ved afståelse eller indfrielse m.v. af fordringer, der indgår på beholdningsoversigten, foretages der en opgørelse af gevinst eller tab. Opgørelsen sker pr. fordring, der er afstået eller indfriet m.v., og foretages på grundlag af fordringens anskaffelsessum og afståelses- eller indfrielsessummen m.v.(116) Ved fordringens anskaffelsessum forstås den anskaffelsessum, der indgik ved beregningen efter § 37, stk. 4. Ved afståelse eller indfrielse m.v. af fordringer, som er registreret i en værdipapircentral inden for samme fondskode eller er udstedt på samme vilkår af samme udsteder, anses de først erhvervede fordringer for de først afståede eller indfriede m.v. Ved afståelse eller indfrielse m.v. med gevinst finder reglen i stk. 3 anvendelse, og ved afståelse eller indfrielse m.v. med tab finder reglen i stk. 4 anvendelse. 1.-5. pkt. finder tilsvarende\nanvendelse for kontrakter, der indgår på beholdningsoversig- ten.(117)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.927181",
+    "prompt_hash": "fa9295e3c1fe0ab4e9029d5ff382a126",
+    "version": "1.0"
+  }
+}

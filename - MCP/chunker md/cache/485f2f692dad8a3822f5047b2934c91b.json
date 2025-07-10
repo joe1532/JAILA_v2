@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Told- og skatteforvaltningen kan give tilladelse til omlægni..",
+  "conditions": [
+    "godkendelse af et indkomstår, der afviger fra kalenderåret, at det begynder den første i en måned"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægni...",
+    "chunk_id": "2bc3d567-24bb-4ea1-866b-342a54da0c0a",
+    "structure_id": "4.2.2",
+    "summary": "Fallback chunk for Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægni...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægni...\nStk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægning af et tidligere benyttet indkomstår begrundet i andre forhold end dem, som er nævnt i stk. 2, hos den skattepligtige. Ansøgning herom skal indsendes inden udløbet af det indkomstår, der ønskes omlagt. Det således valgte indkomstår kan ikke senere fraviges uden tilladelse fra told- og skatteforvaltningen. Det er en betingelse for godkendelse af et indkomstår, der afviger fra kalenderåret, at det begynder den første i en måned.(93)",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "valgte indkomstår kan ikke senere fraviges uden tilladelse fra told- og skatteforvaltningen"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.731448",
+    "prompt_hash": "485f2f692dad8a3822f5047b2934c91b",
+    "version": "1.0"
+  }
+}

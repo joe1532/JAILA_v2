@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "243f7cca-c0fe-4135-9fea-e38ef3b098de",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37.",
+      "Stk. 7. (69)Pengeinstitutter, realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ved opgørelsen af den skattepligtige indkomst fradrage beløb, der ved indkomstårets udløb er nedskrevet på udlån og hensat til tab på garantier m.v. efter de for instituttet gældende regnskabsretlige regler. For herværende filialer af udenlandske kreditinstitutter, der er hjemmehørende i et land inden for EU/EØS, skal beløbet dog opgøres efter de regnskabsretlige regler, der gælder for tilsvarende kreditinstitutter undergivet Finanstilsynets tilsyn. Nedskrivninger og hensatte beløb kan dog kun fradrages, i det omfang de vedrører tab, der er fradragsberettiget efter skattelovgivningens almindelige regler. Ved opgørelsen af den skattepligtige indkomst skal medregnes de fradragsberettigede nedskrivninger og hensatte beløb, jf. 1. pkt., for det forudgående indkomstår."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      179,
+      180
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:42:01.789319"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 7. (69)Pengeinstitutter, realkreditinstitutter, der er omfattet a",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "69",
+      "char_offset": 8,
+      "context": "Stk. 7. (69)Pengeinstitutter, re"
+    }
+  ],
+  "text_for_embedding": "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 7. (69)Pengeinstitutter, realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ved opgørelsen af den skattepligtige indkomst fradrage beløb, der ved indkomstårets udløb er nedskrevet på udlån og hensat til tab på garantier m.v. efter de for instituttet gældende regnskabsretlige regler. For herværende filialer af udenlandske kreditinstitutter, der er hjemmehørende i et land inden for EU/EØS, skal beløbet dog opgøres efter de regnskabsretlige regler, der gælder for tilsvarende kreditinstitutter undergivet Finanstilsynets tilsyn. Nedskrivninger og hensatte beløb kan dog kun fradrages, i det omfang de vedrører tab, der er fradragsberettiget efter skattelovgivningens almindelige regler. Ved opgørelsen af den skattepligtige indkomst skal medregnes de fradragsberettigede nedskrivninger og hensatte beløb, jf. 1. pkt., for det forudgående indkomstår.: Stk. 7. (69)Pengeinstitutter, realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ved opgørelsen af den skattepligtige indkomst fradrage beløb, der ved indkomstårets udløb er nedskrevet på udlån og hensat til tab på garantier m.v. efter de for instituttet gældende regnskabsretlige regler. For herværende filialer af udenlandske kreditinstitutter, d...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:42:01.789390",
+    "prompt_hash": "f7114336cc0f2ead84436cf66ba2d47d",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "eller derunder bortfalder, når udbetaling over Nemkontosystemet ikke har kunnet finde sted inden for en periode på 3 måneder",
+  "conditions": [
+    "udbetaling o",
+    "udbetaling over Nemkontosystemet ikke har kunnet finde sted inden for en periode på 3 måneder"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Beløb på 200 kr. eller derunder bortfalder, når udbetaling o...",
+    "chunk_id": "01ef661b-5f86-4075-bc5f-5da62105495e",
+    "structure_id": "6.45.2",
+    "summary": "Fallback chunk for Stk. 3. Beløb på 200 kr. eller derunder bortfalder, når udbetaling o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Beløb på 200 kr. eller derunder bortfalder, når udbetaling o...\nStk. 3. Beløb på 200 kr. eller derunder bortfalder, når udbetaling over Nemkontosystemet ikke har kunnet finde sted inden for en periode på 3 måneder.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:10.406482",
+    "prompt_hash": "7fffd14b69c09254bad36f885c91c37e",
+    "version": "1.0"
+  }
+}

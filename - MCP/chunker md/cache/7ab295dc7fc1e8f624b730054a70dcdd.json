@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "",
+  "main_rule": "Omsættelige investeringsbeviser anses altid for investeringsbeviser, der er opta..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 3. Omsættelige investeringsbeviser anses altid for investeringsbeviser, der er opta...",
+    "chunk_id": "eb840086-ff3a-417a-ba34-f6296f25bc7d",
+    "structure_id": "3",
+    "summary": "Fallback chunk for § 3. Omsættelige investeringsbeviser anses altid for investeringsbeviser, der er opta...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 3. Omsættelige investeringsbeviser anses altid for investeringsbeviser, der er opta...\nDefinition af hovedaktionæraktier",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:15.616979",
+    "prompt_hash": "7ab295dc7fc1e8f624b730054a70dcdd",
+    "version": "1.0"
+  }
+}

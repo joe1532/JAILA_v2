@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Schema validation failed: '' does not match '^\\\\d+(\\\\.\\\\d+)*$'",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "88677c95-949b-4857-bce5-c2ccbe0ba7bd",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl"
+  },
+  "embedding_text": "\nChunk følgende juridiske markdown sektion til MCP-optimeret format med følgende krav:\n\n1. VIGTIG: BEVAR ALLE juridiske henvisninger præcist:\n   - § henvisninger (f.eks. \"§ 2, stk. 1, nr. 3\")  \n   - Lovforkortelser (f.eks. \"LL § 16, stk. 2\", \"KGL § 17\")\n   - Fodnoter og numre (f.eks. \"(1)\", \"(2)\", \"nr. 1-5\")\n   - Kombinerede henvisninger (f.eks. \"jf. § 6b\")\n\n2. MCP-OPTIMEREDE FELTER (NYT - MEGET VIGTIGT):\n   - law: Lovens navn (f.eks. \"Ligningsloven\", \"Kildeskatteloven\")\n   - section: § nummer (",
+  "quality_score": 0.1,
+  "law": "",
+  "section": "",
+  "subsection": "",
+  "main_rule": "---\nsource_file: Skatteforvaltningsloven (2025-04-11 nr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "nr. 1053"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "ansættelse",
+    "klage",
+    "genoptagelse"
+  ],
+  "tag_confidence": 0.9,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse",
+      "klage",
+      "genoptagelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:15.689691",
+    "prompt_hash": "356f4b0428100c310752d0f24b65a8f2",
+    "version": "1.0"
+  }
+}

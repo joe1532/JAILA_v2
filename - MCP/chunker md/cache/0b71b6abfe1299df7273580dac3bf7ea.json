@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "7-12, når de er samlevende i hele indkomståret og dette udgør en periode af et helt år(64)",
+  "conditions": [
+    "de er samlevende i hele indkomståret og dette udgør en periode af et helt år(64)"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. For ægtefæller beregnes skatten efter stk. 7-12, når de er s...",
+    "chunk_id": "c1925889-434b-4a34-ad4f-bc0ee06f5419",
+    "structure_id": "9.4",
+    "summary": "Fallback chunk for Stk. 6. For ægtefæller beregnes skatten efter stk. 7-12, når de er s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. For ægtefæller beregnes skatten efter stk. 7-12, når de er s...\nStk. 6. For ægtefæller beregnes skatten efter stk. 7-12, når de er samlevende i hele indkomståret og dette udgør en periode af et helt år(64).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.666610",
+    "prompt_hash": "0b71b6abfe1299df7273580dac3bf7ea",
+    "version": "1.0"
+  }
+}

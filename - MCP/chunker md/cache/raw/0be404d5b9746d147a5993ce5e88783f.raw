@@ -1,0 +1,47 @@
+{
+  "law": "Virksomhedsoverdragelsesloven",
+  "section": "§ 2",
+  "subsection": "stk. 7",
+  "main_rule": "Repræsentanterne for de ansatte har tavshedspligt vedrørende den orientering, der er givet i medfør af stk. 1.",
+  "conditions": [],
+  "exceptions": [
+    "Oplysninger om overførslen af en ansat kan videregives til den ansatte, som oplysningen vedrører."
+  ],
+  "related_sections": [
+    "§ 2, stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "tavshedspligt",
+    "overførsel af ansatte"
+  ],
+  "metadata": {
+    "law_id": "virksomhedsoverdragelsesloven",
+    "year": 2023,
+    "title": "Tavshedspligt for repræsentanter",
+    "chunk_id": "d3b07384-d9a0-4e6b-8f3d-9f1b1e7e1c3f",
+    "structure_id": "5.12.6",
+    "summary": "Repræsentanterne for de ansatte har tavshedspligt om orientering givet i medfør af stk. 1, men oplysninger om overførsel kan videregives til den berørte ansatte."
+  },
+  "embedding_text": "Stk. 7. Repræsentanterne for de ansatte har tavshedspligt vedrørende den orientering, der er givet i medfør af stk. 1. Oplysninger om overførslen af en ansat kan dog videregives til den ansatte, som oplysningen vedrører.",
+  "quality_score": 0.95,
+  "tags": [
+    "tavshedspligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "tavshedspligt",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:19:34.618582",
+    "prompt_hash": "0be404d5b9746d147a5993ce5e88783f",
+    "version": "1.0"
+  }
+}

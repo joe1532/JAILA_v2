@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 48",
+  "subsection": "stk. 5",
+  "main_rule": "(211)Beløbet tilbagebetales ikke, uanset at klagen indbringe..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 48",
+    "stk. 5",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (211)Beløbet tilbagebetales ikke, uanset at klagen indbringe...",
+    "chunk_id": "17d8021f-3550-46ad-89d4-0316c4533c36",
+    "structure_id": "4.3.4",
+    "summary": "Fallback chunk for Stk. 5. (211)Beløbet tilbagebetales ikke, uanset at klagen indbringe...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (211)Beløbet tilbagebetales ikke, uanset at klagen indbringe...\nStk. 5. (211)Beløbet tilbagebetales ikke, uanset at klagen indbringes for domstolene efter § 48, stk. 2, eller at klagen tilbagekaldes, medmindre tilbagekaldelsen sker, i forbindelse med at den myndighed, der har truffet den påklagede afgørelse, genoptager sagen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.702522",
+    "prompt_hash": "70e2c8acf49adde9e4890c40133858e9",
+    "version": "1.0"
+  }
+}

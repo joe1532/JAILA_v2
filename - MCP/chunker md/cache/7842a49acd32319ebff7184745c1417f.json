@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "2 eller 3, kan fradrages i de følgende indkomstårs nettogevinster på kontrakter og derefter i nettogevinster på aktier efter reglerne i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomstår"
+  ],
+  "tags": [
+    "tab",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (101)Tab, der ikke er fradraget efter stk. 2 eller 3, kan fr...",
+    "chunk_id": "be132169-9d63-495f-93b0-681efc056802",
+    "structure_id": "36.3",
+    "summary": "Fallback chunk for Stk. 4. (101)Tab, der ikke er fradraget efter stk. 2 eller 3, kan fr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (101)Tab, der ikke er fradraget efter stk. 2 eller 3, kan fr...\nStk. 4. (101)Tab, der ikke er fradraget efter stk. 2 eller 3, kan fradrages i de følgende indkomstårs nettogevinster på kontrakter og derefter i nettogevinster på aktier efter reglerne i stk. 2, 2.-4. pkt., og stk. 3. Tab kan kun fremføres til et senere indkomstår, hvis det ikke kan rummes i skattepligtig nettogevinst på finansielle kontrakter i et tidligere indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.812749",
+    "prompt_hash": "7842a49acd32319ebff7184745c1417f",
+    "version": "1.0"
+  }
+}

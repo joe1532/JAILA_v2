@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 5",
+  "main_rule": "3 afgør formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf",
+  "conditions": [
+    "vurderingsankenævnet bemyndiger den pågældende hertil"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "stk. 5",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (40) Uanset stk. 3 afgør formanden for vurderingsankenævnet ...",
+    "chunk_id": "53329b1a-8241-4fc5-876f-ed77b29a4788",
+    "structure_id": "2.14.4",
+    "summary": "Fallback chunk for Stk. 5. (40) Uanset stk. 3 afgør formanden for vurderingsankenævnet ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (40) Uanset stk. 3 afgør formanden for vurderingsankenævnet ...\nStk. 5. (40) Uanset stk. 3 afgør formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. stk. 2, klager omfattet af § 6, stk. 1, jf. dog § 6, stk. 2, jf. § 6 a, stk. 1, og § 6 b, stk. 1, når vurderingsankenævnet bemyndiger den pågældende hertil.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.292360",
+    "prompt_hash": "689a7acf2bdc54104802613c8e11b537",
+    "version": "1.0"
+  }
+}

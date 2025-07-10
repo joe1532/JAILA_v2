@@ -1,0 +1,42 @@
+{
+  "law": "Skatteloven",
+  "section": "Kapitel 7",
+  "subsection": "",
+  "main_rule": "Regler for sagsbehandling vedrørende sagsfremstilling og agterskrivelse.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "sagsbehandling",
+    "sagsfremstilling",
+    "agterskrivelse"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Sagsfremstilling og agterskrivelse",
+    "chunk_id": "d3b07384-d9a0-4f1b-9c1b-8f1b9c1b9c1b",
+    "structure_id": "3",
+    "summary": "Regler for sagsbehandling vedrørende sagsfremstilling og agterskrivelse i kapitel 7."
+  },
+  "embedding_text": "Kapitel 7 omhandler regler for sagsbehandling, herunder sagsfremstilling og agterskrivelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "sagsfremstilling",
+    "agterskrivelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "sagsfremstilling",
+      "agterskrivelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:50:06.910182",
+    "prompt_hash": "c1df0fe1f0c1fcbcd27e773a82008e1c",
+    "version": "1.0"
+  }
+}

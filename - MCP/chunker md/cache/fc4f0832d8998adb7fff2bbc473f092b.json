@@ -1,0 +1,62 @@
+{
+  "law": "",
+  "section": "§ 75",
+  "subsection": "stk. 1",
+  "main_rule": "(341) På samme måde som anført i § 74 straffes den, som forsætligt eller groft u..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 75",
+    "§ 74",
+    "§ 45",
+    "§ 48",
+    "§ 49",
+    "§ 51",
+    "§ 52",
+    "§ 53",
+    "§ 33",
+    "§ 86",
+    "stk. 1",
+    "stk. 7",
+    "stk. 3",
+    "stk. 5",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 75. (341) På samme måde som anført i § 74 straffes den, som forsætligt eller groft u...",
+    "chunk_id": "dddd2bc4-4568-4889-9717-1533af7561b8",
+    "structure_id": "9.3",
+    "summary": "Fallback chunk for § 75. (341) På samme måde som anført i § 74 straffes den, som forsætligt eller groft u...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 75. (341) På samme måde som anført i § 74 straffes den, som forsætligt eller groft u...\n1) m\todtager A-indkomst eller arbejdsmarkedsbidragspligtig indkomst, uden at der er indeholdt A-skat eller arbejdsmar- kedsbidrag,(342)\n2)\ta\tfgiver urigtige eller vildledende oplysninger til brug for af\ngørelse efter § 45, stk. 1 og 3, § 48, stk. 7, § 49 B, stk. 3, § 51, § 52, stk. 5, eller § 53 eller i forbindelse med en af de i disse bestemmelser nævnte ansøgninger eller anmodninger fortier oplysninger af betydning for sagens afgørelse,\n3) a\tfgiver urigtige eller vildledende oplysninger til brug ved beregning af passivposter efter § 33 D(343) eller i forbindelse\nmed en sådan beregning fortier oplysninger af betydning for denne eller\n4) u\tndlader at afgive oplysninger om de i § 86, stk. 4 og 5, nævnte forhold eller afgiver urigtige og vildledende oplysninger om de i § 86, stk. 4 og 5, nævnte forhold.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.080040",
+    "prompt_hash": "fc4f0832d8998adb7fff2bbc473f092b",
+    "version": "1.0"
+  }
+}

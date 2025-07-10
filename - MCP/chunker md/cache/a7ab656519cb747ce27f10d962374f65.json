@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Told- og skatteforvaltningen fastsætter en frist på 1 uge fo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Told- og skatteforvaltningen fastsætter en frist på 1 uge fo...",
+    "chunk_id": "0c0debda-52c6-447f-9a69-5a5246687740",
+    "structure_id": "10.9.1",
+    "summary": "Fallback chunk for Stk. 2. Told- og skatteforvaltningen fastsætter en frist på 1 uge fo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Told- og skatteforvaltningen fastsætter en frist på 1 uge fo...\nStk. 2. Told- og skatteforvaltningen fastsætter en frist på 1 uge for arbejdsgiverens bemærkninger til den påtænkte afgørelse efter stk.\n1. E\tfter udløbet af den fastsatte frist underretter told- og skatteforvaltningen arbejdsgiveren om den trufne afgørelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.394887",
+    "prompt_hash": "a7ab656519cb747ce27f10d962374f65",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "§ 39",
+  "subsection": "",
+  "main_rule": "Loven træder i kraft dagen efter bekendtgørelsen i Lovtiden- de.(122)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 39",
+    "§ 40"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 39. (Ophævet).",
+    "chunk_id": "8cbcfcd8-494d-46c5-ba26-1d340e2ad625",
+    "structure_id": "46",
+    "summary": "Fallback chunk for § 39. (Ophævet).",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 39. (Ophævet).\nKap. 8. Ikrafttrædelses- og overgangsbestemmelser § 40. Loven træder i kraft dagen efter bekendtgørelsen i Lovtiden- de.(122)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.065274",
+    "prompt_hash": "b725be9e883ee38fe83fa638e28bebd1",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Det er en betingelse for skattefriheden for forsikringspræmi..",
+  "conditions": [
+    "skattefriheden for forsikringspræmi",
+    "skattefriheden for forsikringspræmier efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Det er en betingelse for skattefriheden for forsikringspræmi...",
+    "chunk_id": "485d7927-6d31-4c6e-acbf-2d87c7377383",
+    "structure_id": "160.4",
+    "summary": "Fallback chunk for Stk. 5. Det er en betingelse for skattefriheden for forsikringspræmi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Det er en betingelse for skattefriheden for forsikringspræmi...\nStk. 5. Det er en betingelse for skattefriheden for forsikringspræmier efter stk. 1, 3. pkt., at det af forsikringsbetingelserne fremgår, at forsikringen kun dækker behandling efter stk. 1, der opfylder kravene i stk. 4.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.976466",
+    "prompt_hash": "d724fd3bce732e1c1b0c03fe4d417edc",
+    "version": "1.0"
+  }
+}

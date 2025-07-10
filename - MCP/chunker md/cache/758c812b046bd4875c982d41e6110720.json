@@ -1,0 +1,48 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 265",
+  "subsection": "stk. 5",
+  "main_rule": "Afgørelse af, om udgifter som nævnt i stk. 3, der er afholdt, skal godtgøres fuldt ud, træffes af skatteankeforvaltningen, et skatteankenævn, Landsskatteretten eller Skatterådet i en sag for myndigheden.",
+  "conditions": [],
+  "exceptions": [
+    "jf. dog stk. 6"
+  ],
+  "related_sections": [
+    "stk. 3",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "godtgørelse",
+    "skatteankeforvaltning",
+    "Landsskatteretten",
+    "Skatterådet"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Afgørelse af udgifter",
+    "chunk_id": "d4f8e2b5-3c9a-4f7b-9f3b-8e2d9f7c5a6b",
+    "structure_id": "4.28.4",
+    "summary": "Afgørelse om fuld godtgørelse af udgifter træffes af relevante skatteinstanser, med undtagelse som nævnt i stk. 6."
+  },
+  "embedding_text": "Stk. 5. Afgørelse af, om udgifter som nævnt i stk. 3, der er afholdt, skal godtgøres fuldt ud, træffes af skatteankeforvaltningen, et skatteankenævn, Landsskatteretten eller Skatterådet i en sag for myndigheden, jf. dog stk. 6.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatteankeforvaltning",
+    "landsskatteretten"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteankeforvaltning",
+      "landsskatteretten"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:12:09.470358",
+    "prompt_hash": "758c812b046bd4875c982d41e6110720",
+    "version": "1.0"
+  }
+}

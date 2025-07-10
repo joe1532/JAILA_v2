@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "",
+  "main_rule": "(237) Ved opgørelsen af den skattepligtige indkomst skal spildevands- og vand..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "§ 20"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "§ 7. Z. (237) Ved opgørelsen af den skattepligtige indkomst skal spildevands- og vand...",
+    "chunk_id": "5319d571-daa7-4b16-8444-afe19cdb0c53",
+    "structure_id": "48",
+    "summary": "Fallback chunk for § 7. Z. (237) Ved opgørelsen af den skattepligtige indkomst skal spildevands- og vand...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 7. Z. (237) Ved opgørelsen af den skattepligtige indkomst skal spildevands- og vand...\noverstiger ikke et grundbeløb på 3.100 kr. (2010-niveau) årligt. Grundbeløbet reguleres efter personskattelovens § 20.\n2) U\tdgifter i forbindelse med børnepasningen fradrages ikke i den skattepligtige indkomst(240).\n3) B\tørnepasseren deltager i en ordning, som skal være administreret af kommunen eller en frivillig social organisation. Det skal af foreningen eller fondens vedtægter bl.a. fremgå, at ordningen er rettet mod syge børn. Den kommune, hvori ordningen fungerer, skal have ordningen, herunder sædvanlige vedtægtsmæssige oplysninger, registreret som en reser- vebedsteforældreordning(241).",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "sædvanlige vedtægtsmæssige oplysninger, registreret som en reser- vebedsteforældreordning(241)"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.227380",
+    "prompt_hash": "9b20d6a38a3a13354f32634c3c37c8cd",
+    "version": "1.0"
+  }
+}

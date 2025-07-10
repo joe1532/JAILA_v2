@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 4",
+  "main_rule": "Deltagere i et fællesskab som nævnt i ejendomsskattelovens §..",
+  "conditions": [],
+  "exceptions": [
+    "renter af indestående prioriteter samt reservefonds- og administrationsbidrag til realkreditinstitutter ikke fradrage ejendommens udgifter, herunder afskrivninger på særlige installationer, hvis denne udelukkende tjener til bolig for deltagerne"
+  ],
+  "related_sections": [
+    "§ 3",
+    "stk. 4",
+    "stk. 1",
+    "nr. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "renter",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Deltagere i et fællesskab som nævnt i ejendomsskattelovens §...",
+    "chunk_id": "080d1bd8-68c0-440e-8927-bc52d3e5ed62",
+    "structure_id": "112.3",
+    "summary": "Fallback chunk for Stk. 4. Deltagere i et fællesskab som nævnt i ejendomsskattelovens §...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Deltagere i et fællesskab som nævnt i ejendomsskattelovens §...\nStk. 4. Deltagere i et fællesskab som nævnt i ejendomsskattelovens § 3, stk. 1, nr. 8, kan bortset fra renter af indestående prioriteter samt reservefonds- og administrationsbidrag til realkreditinstitutter ikke fradrage ejendommens udgifter, herunder afskrivninger på særlige installationer, hvis denne udelukkende tjener til bolig for deltagerne. Er en del af ejendommen udlejet, kan deltagerne ikke side 25\nfradrage den efter 3. pkt. beregnede del af ejendommens udgifter, herunder afskrivninger på særlige installationer. Denne del beregnes som summen af de ved vurderingen fremkomne værdier af de af deltagerne beboede lejligheder i ejendommen divideret med summen af samme værdi og den ved vurderingen fremkomne værdi af den øvrige del af ejendommen.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "afskrivninger på særlige installationer, hvis denne udelukkende tjener til bolig for deltagerne",
+    "afskrivninger på særlige installationer"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.251750",
+    "prompt_hash": "c3a214e5b22b628ce35c1968b58b41c6",
+    "version": "1.0"
+  }
+}

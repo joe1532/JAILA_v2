@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3014e998-8b2b-4f57-9959-86b678b0d2d1",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation.",
+      "Stk. 3. (197)Klagen skal være skriftlig og begrundet, og den afgørelse, der påklages, skal følge med klagen. Er der udarbejdet en sagsfremstilling til brug for afgørelsen, skal også sagsfremstillingen følge med klagen. Klagen skal være modtaget i skatteankeforvalt- ningen senest 3 måneder efter modtagelsen af den afgørelse, der klages over."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      597,
+      598
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:06:23.349640"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektr",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "197",
+      "char_offset": 8,
+      "context": "Stk. 3. (197)Klagen skal være skr"
+    }
+  ],
+  "text_for_embedding": "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation. → Stk. 3. (197)Klagen skal være skriftlig og begrundet, og den afgørelse, der påklages, skal følge med klagen. Er der udarbejdet en sagsfremstilling til brug for afgørelsen, skal også sagsfremstillingen følge med klagen. Klagen skal være modtaget i skatteankeforvalt- ningen senest 3 måneder efter modtagelsen af den afgørelse, der klages over.: Stk. 3. (197)Klagen skal være skriftlig og begrundet, og den afgørelse, der påklages, skal følge med klagen. Er der udarbejdet en sagsfremstilling til brug for afgørelsen, skal også sagsfremstillingen følge med klagen. Klagen skal være modtaget i skatteankeforvalt- ningen senest 3 måneder efter modtagelsen af den afgørelse, der klages over....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:06:23.351247",
+    "prompt_hash": "aa36dc286bc4db2da807d11818c510a8",
+    "version": "1.0"
+  }
+}

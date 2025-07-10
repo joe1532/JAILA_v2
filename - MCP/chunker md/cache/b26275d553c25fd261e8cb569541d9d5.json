@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "1 gælder også ved afståelse afen anpart af en fast ejendom med flere beboelseslejligheder, såfremt anparten er forbundet med brugsret til en beboelseslejlighed i ejendommen, og lejligheden har tjent til bolig for ejeren af anparten eller dennes husstand i en del af eller hele den periode, hvori denne har ejet anparten, og hvor betingelserne for at kunne afstå anparten skattefrit efter nærværende stykke har været opfyldt",
+  "conditions": [
+    "anparten er forbundet med brugsret til en beboelseslejlighed i ejendommen, og lejligheden har tjent til bolig for ejeren af anparten eller dennes husstand i en del af eller hele den periode, hvori denne har ejet anparten, og hvor betingelserne for at kunne afstå anparten skattefrit efter nærværende stykke har været opfyldt"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (80) Reglerne i stk. 1 gælder også ved afståelse afen anpart...",
+    "chunk_id": "81241ea3-4416-4599-84c1-a0a69a29e60e",
+    "structure_id": "16.2",
+    "summary": "Fallback chunk for Stk. 3. (80) Reglerne i stk. 1 gælder også ved afståelse afen anpart...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (80) Reglerne i stk. 1 gælder også ved afståelse afen anpart...\nStk. 3. (80) Reglerne i stk. 1 gælder også ved afståelse afen anpart af en fast ejendom med flere beboelseslejligheder, såfremt anparten er forbundet med brugsret til en beboelseslejlighed i ejendommen, og lejligheden har tjent til bolig for ejeren af anparten eller dennes husstand i en del af eller hele den periode, hvori denne har ejet anparten, og hvor betingelserne for at kunne afstå anparten skattefrit efter nærværende stykke har været opfyldt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.212985",
+    "prompt_hash": "b26275d553c25fd261e8cb569541d9d5",
+    "version": "1.0"
+  }
+}

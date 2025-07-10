@@ -1,0 +1,53 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 10 a",
+  "subsection": "stk. 2",
+  "main_rule": "Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen kan på vegne af vurderingsankenævnet henvise en klage til skatteankeforvaltningen.",
+  "conditions": [
+    "henvisning af klage",
+    "på vegne af vurderingsankenævnet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [
+    "§ 10 a, stk. 2"
+  ],
+  "legal_concepts": [
+    "vurderingsankenævn",
+    "skatteankeforvaltning",
+    "klage"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2025,
+    "title": "Stk. 2. (26)Formanden for vurderingsankenævnet eller en ansat i skat...",
+    "chunk_id": "b3f5c9e2-4d3b-4f8b-9f3e-2c9d5f8e7a1b",
+    "structure_id": "2.9.1",
+    "summary": "Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen kan henvise klager til skatteankeforvaltningen."
+  },
+  "embedding_text": "Stk. 2. (26)Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. § 10 a, stk. 2, kan på vegne af vurderingsankenævnet henvise en klage til skatteankeforvaltningen efter stk. 1.",
+  "quality_score": 0.9,
+  "tags": [
+    "vurderingsankenævn",
+    "klage",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "vurderingsankenævn",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:43:43.376684",
+    "prompt_hash": "cd63dd3badd2eef86c6e371f803851bf",
+    "version": "1.0"
+  }
+}

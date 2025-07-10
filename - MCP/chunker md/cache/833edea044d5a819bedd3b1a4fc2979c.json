@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Ved kapital- og venturefonde forstås investeringsenheder, de..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Ved kapital- og venturefonde forstås investeringsenheder, de...",
+    "chunk_id": "4704b94a-99f1-43f0-b125-e499c3c3b75d",
+    "structure_id": "129.2",
+    "summary": "Fallback chunk for Stk. 3. Ved kapital- og venturefonde forstås investeringsenheder, de...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Ved kapital- og venturefonde forstås investeringsenheder, de...\nStk. 3. Ved kapital- og venturefonde forstås investeringsenheder, der investerer i aktier med henblik på helt eller delvis at erhverve et eller flere selskaber m.v. med henblik på at deltage i ledelsen og driften af disse. Ved infrastrukturfonde forstås investeringsenheder, der tilvejebringer kapital med henblik på direkte eller indirekte investering i etablering eller udbygning af infrastrukturanlæg og - faciliteter og varetagelse af ejerskab til og eventuelt drift af sådanne anlæg og faciliteter.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.470487",
+    "prompt_hash": "833edea044d5a819bedd3b1a4fc2979c",
+    "version": "1.0"
+  }
+}

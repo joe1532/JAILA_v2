@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8fa39cdf-85f4-43f7-8f66-6c1b9c2e088d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "13)\tErhverver indkomst her fra landet i form af stipendier, der udbetales i henhold til lov om statens uddannelsesstøtte."
+    ],
+    "section_info": {
+      "nummer": "13"
+    },
+    "line_range": [
+      57,
+      58
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:06:13.615667"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 13)\tErhverver indkomst her fra landet i form af stipendier, der udbeta",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 13)\tErhverver indkomst her fra landet i form af stipendier, der udbetales i henhold til lov om statens uddannelsesstøtte.: 13)\tErhverver indkomst her fra landet i form af stipendier, der udbetales i henhold til lov om statens uddannelsesstøtte....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:13.616032",
+    "prompt_hash": "b75a0a5ce647b547141a0f40c3f9bbf3",
+    "version": "1.0"
+  }
+}

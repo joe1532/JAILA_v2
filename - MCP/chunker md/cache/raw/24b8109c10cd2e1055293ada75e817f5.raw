@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "6df0a817-62fd-4cd6-ae95-e940f8ae2e4e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 33.\t(166)Hvis en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, eller et investeringsselskab, jf. § 19, skifter skattemæssig status, uden at selskabet m.v. opløses, skal deltagernes andele af selskabet m.v. anses for afstået og anskaffet igen til handelsværdien på det tidspunkt, som ændringen har virkning fra, jf. dog § 23, stk. 9. For danske selskaber m.v. følger virkningstidspunktet for ændringen af selskabsskattelovens § 5 F. For et udenlandsk selskab m.v., der hverken er omfattet af selskabsskattelovens §§ 1 eller 2, har ændringen virkning fra den 1. januar i året efter det kalenderår, hvori den handling, som indebærer, at selskabet skifter skattemæssig status, er indtrådt.(167) Ved skift af skattemæssig status forstås, at gevinst og tab på den skattepligtiges aktier og andele m.v. i selskabet m.v. efter det tidspunkt, hvor skiftet har virkning fra, beskattes efter andre regler end de regler, der fandt anvendelse indtil dette tidspunkt, jf. dog stk. 3. Stk. 2. Stk. 1 finder ligeledes anvendelse, når et selskab omfattet af selskabsskattelovens øvrige skattepligtsbestemmelser skifter skattemæssig status til et investeringsselskab omfattet af selskabsskattelovens § 3, stk. 1, nr. 19.(168)",
+      "Stk. 5. I det første år, hvor årets gevinst eller tab på aktier, der er udstedt af et investeringsselskab, omfattes af §§ 19 A, 19 B eller 19 C, jf. stk. 2, nedsættes værdien af andele i investeringsselskabet ved indkomstårets begyndelse med den faktiske udlodning foretaget efter statusskifte, i det omfang den vedrører tiden før statusskiftet. På tilsvarende måde nedsættes anskaffelsessummen af andele, når et investeringsselskab, jf. § 19, skifter skattemæssig status. Ved statusskifte fra investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, til investeringsselskab nedsættes værdien af andelene mindst med minimumsindkomsten.(171)"
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      437,
+      438
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:03:12.031678"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 33.\t(166)Hvis en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, eller et investeringsselskab, jf. § 19, skifter skattemæssig status, uden at selskabet m.v. opløses, skal deltagernes andele af selskabet m.v. ans",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "171",
+      "char_offset": 650,
+      "context": " minimumsindkomsten.(171)"
+    }
+  ],
+  "text_for_embedding": "§ 33.\t(166)Hvis en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, eller et investeringsselskab, jf. § 19, skifter skattemæssig status, uden at selskabet m.v. opløses, skal deltagernes andele af selskabet m.v. anses for afstået og anskaffet igen til handelsværdien på det tidspunkt, som ændringen har virkning fra, jf. dog § 23, stk. 9. For danske selskaber m.v. følger virkningstidspunktet for ændringen af selskabsskattelovens § 5 F. For et udenlandsk selskab m.v., der hverken er omfattet af selskabsskattelovens §§ 1 eller 2, har ændringen virkning fra den 1. januar i året efter det kalenderår, hvori den handling, som indebærer, at selskabet skifter skattemæssig status, er indtrådt.(167) Ved skift af skattemæssig status forstås, at gevinst og tab på den skattepligtiges aktier og andele m.v. i selskabet m.v. efter det tidspunkt, hvor skiftet har virkning fra, beskattes efter andre regler end de regler, der fandt anvendelse indtil dette tidspunkt, jf. dog stk. 3. Stk. 2. Stk. 1 finder ligeledes anvendelse, når et selskab omfattet af selskabsskattelovens øvrige skattepligtsbestemmelser skifter skattemæssig status til et investeringsselskab omfattet af selskabsskattelovens § 3, stk. 1, nr. 19.(168) → Stk. 5. I det første år, hvor årets gevinst eller tab på aktier, der er udstedt af et investeringsselskab, omfattes af §§ 19 A, 19 B eller 19 C, jf. stk. 2, nedsættes værdien af andele i investeringsselskabet ved indkomstårets begyndelse med den faktiske udlodning foretaget efter statusskifte, i det omfang den vedrører tiden før statusskiftet. På tilsvarende måde nedsættes anskaffelsessummen af andele, når et investeringsselskab, jf. § 19, skifter skattemæssig status. Ved statusskifte fra investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, til investeringsselskab nedsættes værdien af andelene mindst med minimumsindkomsten.(171): Stk. 5. I det første år, hvor årets gevinst eller tab på aktier, der er udstedt af et investeringsselskab, omfattes af §§ 19 A, 19 B eller 19 C, jf. stk. 2, nedsættes værdien af andele i investeringsselskabet ved indkomstårets begyndelse med den faktiske udlodning foretaget efter statusskifte, i det omfang den vedrører tiden før statusskiftet. På tilsvarende måde nedsættes anskaffelsessummen af andele, når et investeringsselskab, jf. § 19, skifter skattemæssig status. Ved statusskifte fra invest...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:03:12.032060",
+    "prompt_hash": "24b8109c10cd2e1055293ada75e817f5",
+    "version": "1.0"
+  }
+}

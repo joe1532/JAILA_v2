@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 38",
+  "subsection": "stk. 1",
+  "main_rule": "(114) Personer kan få henstand med betaling af den beregnede skat, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 38",
+    "§ 37",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 38. (114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk...",
+    "chunk_id": "68f54ff3-1b0b-4446-8b84-2254d385548d",
+    "structure_id": "43",
+    "summary": "Fallback chunk for § 38. (114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 38. (114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk...\ni en dobbeltbeskatningsoverenskomst er blevet hjemmehørende uden for Danmark, jf. § 37, stk. 1, 2. pkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.811616",
+    "prompt_hash": "580f13166aa44c13e74f01cfac79d50e",
+    "version": "1.0"
+  }
+}

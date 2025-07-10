@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "",
+  "main_rule": "Aktier, der erhverves ved konvertering af en konvertibel obligation, anses fo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 29. A. Aktier, der erhverves ved konvertering af en konvertibel obligation, anses fo...",
+    "chunk_id": "d0a01ec7-b00d-4297-a1df-11f8f0de5a63",
+    "structure_id": "43",
+    "summary": "Fallback chunk for § 29. A. Aktier, der erhverves ved konvertering af en konvertibel obligation, anses fo...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 29. A. Aktier, der erhverves ved konvertering af en konvertibel obligation, anses fo...\nOverdragelse m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.732480",
+    "prompt_hash": "29a4cb26609c8fd9fd91a7b873826880",
+    "version": "1.0"
+  }
+}

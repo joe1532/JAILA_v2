@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "134c6913-ef85-4bdb-ba84-84912cdfb321",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, efter reglerne i stk. 2-6. Fradragsretten er betinget af, at",
+      "Stk. 3. Fradragsretten for udgifter til medicin, som afholdes i forbindelse med en behandling for misbrug af medicin, alkohol eller andre rusmidler, er begrænset til udgifter afholdt i en periode på højst 6 måneder fra første behandlingsdag bortset fra udgifter afholdt under indlæggelse på hospital, klinik el.lign. Tilsvarende gælder for fradragsretten for forsikringspræmier, i det omfang medicinudgifter dækkes af forsikringen ud over den nævnte periode. Stk. 4. Det er en betingelse for fradragsretten for ydelser, som afholdes efter stk. 2, 1. pkt., til behandling for misbrug af medicin, alkohol eller andre rusmidler, at der foreligger en skriftlig lægeerklæring om, at den pågældende har behov for behandlingen."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      1375,
+      1376
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T16:00:44.075409"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, efter reglerne i stk. 2-6. Fradragsretten er betinget af, at → Stk. 3. Fradragsretten for udgifter til medicin, som afholdes i forbindelse med en behandling for misbrug af medicin, alkohol eller andre rusmidler, er begrænset til udgifter afholdt i en periode på højst 6 måneder fra første behandlingsdag bortset fra udgifter afholdt under indlæggelse på hospital, klinik el.lign. Tilsvarende gælder for fradragsretten for forsikringspræmier, i det omfang medicinudgifter dækkes af forsikringen ud over den nævnte periode. Stk. 4. Det er en betingelse for fradragsretten for ydelser, som afholdes efter stk. 2, 1. pkt., til behandling for misbrug af medicin, alkohol eller andre rusmidler, at der foreligger en skriftlig lægeerklæring om, at den pågældende har behov for behandlingen.: Stk. 3. Fradragsretten for udgifter til medicin, som afholdes i forbindelse med en behandling for misbrug af medicin, alkohol eller andre rusmidler, er begrænset til udgifter afholdt i en periode på højst 6 måneder fra første behandlingsdag bortset fra udgifter afholdt under indlæggelse på hospital, klinik el.lign. Tilsvarende gælder for fradragsretten for forsikringspræmier, i det omfang medicinudgifter dækkes af forsikringen ud over den nævnte periode. Stk. 4. Det er en betingelse for fradrags...",
+  "_cache_metadata": {
+    "created": "2025-07-10T16:00:44.075630",
+    "prompt_hash": "245ae2de3031439ef9ecde656c4940ee",
+    "version": "1.0"
+  }
+}

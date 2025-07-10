@@ -1,0 +1,40 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 46",
+  "subsection": "",
+  "main_rule": "Paragraffen er ophævet.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 46"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "domstolsprøvelse"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Domstolsprøvelse m.v.",
+    "chunk_id": "d3b07384-d9a1-4f9e-8f5b-6c9e8e9f8b7c",
+    "structure_id": "4.23",
+    "summary": "§ 46 i Ligningsloven er ophævet og omhandler domstolsprøvelse."
+  },
+  "embedding_text": "§ 46. (Ophævet). Kapitel 17 Domstolsprøvelse m.v.",
+  "quality_score": 0.9,
+  "tags": [
+    "domstolsprøvelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "domstolsprøvelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:10:03.731464",
+    "prompt_hash": "8c531289da3e702b23f3a45cee2b65ae",
+    "version": "1.0"
+  }
+}

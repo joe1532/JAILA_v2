@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "170739d7-9e94-4abf-9f12-58716fb4205e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og nr. 2, 7 og 10-27, når den udbetales af:",
+      "2)\tEn fysisk eller juridisk person, der ikke har hjemting her i landet, medmindre indkomsten optjenes af en person, der opholder sig her i landet i en eller flere perioder, der tilsammen overstiger 183 dage inden for en 12-måneders-periode. Hvis den, for hvis regning udbetalingen foretages ikke har hjemting her i landet, men udbetalingen foretages afen fysisk eller juridisk person, som er skattepligtig efter stk. 1, nr. 4, eller selskabsskattelovens § 2, stk. 1, litra a, omfattes indkomsten dog af stk. 1, nr. 1, 1.-7. pkt., og nr. 2, 7 og 10-27."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      122,
+      123
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:18:27.017993"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og nr",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og nr. 2, 7 og 10-27, når den udbetales af: → 2)\tEn fysisk eller juridisk person, der ikke har hjemting her i landet, medmindre indkomsten optjenes af en person, der opholder sig her i landet i en eller flere perioder, der tilsammen overstiger 183 dage inden for en 12-måneders-periode. Hvis den, for hvis regning udbetalingen foretages ikke har hjemting her i landet, men udbetalingen foretages afen fysisk eller juridisk person, som er skattepligtig efter stk. 1, nr. 4, eller selskabsskattelovens § 2, stk. 1, litra a, omfattes indkomsten dog af stk. 1, nr. 1, 1.-7. pkt., og nr. 2, 7 og 10-27.: 2)\tEn fysisk eller juridisk person, der ikke har hjemting her i landet, medmindre indkomsten optjenes af en person, der opholder sig her i landet i en eller flere perioder, der tilsammen overstiger 183 dage inden for en 12-måneders-periode. Hvis den, for hvis regning udbetalingen foretages ikke har hjemting her i landet, men udbetalingen foretages afen fysisk eller juridisk person, som er skattepligtig efter stk. 1, nr. 4, eller selskabsskattelovens § 2, stk. 1, litra a, omfattes indkomsten dog ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:18:27.024939",
+    "prompt_hash": "c052e86e6b64996e27e73cfbdbe4a134",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§§ 5 og 6",
+  "subsection": "stk. 5",
+  "main_rule": "Myndigheden kan genoptage og ændre afgørelsen, hvis klageren er enig heri.",
+  "conditions": [
+    "ændring af ejendomsværdien eller grundværdien større end 20 pct."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse",
+    "ejendomsværdi",
+    "grundværdi"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 1999,
+    "title": "Genoptagelse af afgørelser",
+    "chunk_id": "d3b07384-d9a0-4f8b-9f1d-8f8d6c6b5d2f",
+    "structure_id": "4.1.3",
+    "summary": "Myndigheden kan genoptage og ændre afgørelsen, hvis klageren er enig, og ændringen overstiger 20 pct. af ejendomsværdien eller grundværdien."
+  },
+  "embedding_text": "Stk. 5. Hvis den myndighed, der har truffet afgørelsen, på grundlag af klagen finder anledning dertil, kan myndigheden uanset de almindelige frister for genoptagelse af myndighedens afgørelse efter denne lov genoptage og ændre afgørelsen, hvis klageren er enig heri. Det er en betingelse for genoptagelse efter 1. pkt. af vurderinger foretaget efter ejendomsvurderingslovens §§ 5 og 6, at genoptagelsen vil resultere i en ændring af ejendomsværdien eller grundværdien, der er større end 20 pct. Genoptages sagen efter 1. pkt., tillægges genoptagelsen skattemæssig virkning fra tidspunktet, hvor den afgørelse, som genoptagelsen vedrører, blev foretaget. Ved genoptagelse efter 1. pkt. anses klagen for tilbagekaldt.",
+  "quality_score": 0.9,
+  "tags": [
+    "ejendomsvurdering",
+    "skattemæssig virkning",
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9750000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "ejendomsvurdering",
+      "skattemæssig virkning",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:04:41.722710",
+    "prompt_hash": "0b52fe9e169fb338cd1766417f41b287",
+    "version": "1.0"
+  }
+}

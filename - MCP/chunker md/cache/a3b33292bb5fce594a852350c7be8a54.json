@@ -1,0 +1,51 @@
+{
+  "law": "Skattelovgivningen",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Skatteministeren kan bestemme, at told- og skatteforvaltningens og spillemyndighedens afgørelser ikke kan påklages til anden administrativ myndighed.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klageadgang",
+    "administrativ myndighed",
+    "personalesager"
+  ],
+  "metadata": {
+    "law_id": "skattelovgivningen",
+    "year": 2023,
+    "title": "Skatteministerens beføjelser vedrørende klageadgang",
+    "chunk_id": "d3b07384-d9a1-4c3b-8f8b-3d6f7e8e9c3a",
+    "structure_id": "2.18.1",
+    "summary": "Skatteministeren kan fastsætte regler om klageadgang over afgørelser fra told- og skatteforvaltningen samt spillemyndigheden, herunder tidsfrister for klager."
+  },
+  "embedding_text": "Stk. 2. (53) Skatteministeren kan bestemme, at told- og skatteforvaltningens og spillemyndighedens afgørelser ikke kan påklages til anden administrativ myndighed. Skatteministeren kan fastsætte regler om retten til at klage over told- og skatteforvaltningens, spillemyndighedens og skatteankeforvaltningens afgørelser i personalesager, herunder fastsætte regler om tidsfrister for indgivelse af klage.",
+  "quality_score": 0.9,
+  "practical_examples": [
+    "fastsætte regler om tidsfrister for indgivelse af klage"
+  ],
+  "tags": [
+    "tidsfrister",
+    "klage",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "tidsfrister",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:42.205803",
+    "prompt_hash": "a3b33292bb5fce594a852350c7be8a54",
+    "version": "1.0"
+  }
+}

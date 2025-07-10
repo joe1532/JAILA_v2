@@ -1,0 +1,50 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 33",
+  "subsection": "stk. 3",
+  "main_rule": "Den myndighed, der har truffet afgørelse i en klagesag, kan imødekomme en anmodning om genoptagelse.",
+  "conditions": [
+    "betingelserne i stk. 1 ikke er opfyldt"
+  ],
+  "exceptions": [
+    "ganske særlige omstændigheder"
+  ],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klagesag",
+    "genoptagelse",
+    "særlige omstændigheder"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Genoptagelse af klagesager",
+    "chunk_id": "d3b07384-d9a1-4f3b-9b0d-8f7c8e9f0c3e",
+    "structure_id": "4.7.2",
+    "summary": "Myndigheden kan genoptage en klagesag under særlige omstændigheder, selvom betingelserne i stk. 1 ikke er opfyldt."
+  },
+  "embedding_text": "Stk. 3. Den myndighed, der har truffet afgørelse i en klagesag, kan imødekomme en anmodning om genoptagelse, selv om betingelserne i stk. 1 ikke er opfyldt, hvis myndigheden skønner, at ganske særlige omstændigheder taler derfor.",
+  "quality_score": 0.95,
+  "tags": [
+    "klagesag",
+    "særlige omstændigheder"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klagesag"
+    ],
+    "øvrige": [
+      "særlige omstændigheder"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:53.018541",
+    "prompt_hash": "beae449002981ad17774a34c805a4144",
+    "version": "1.0"
+  }
+}

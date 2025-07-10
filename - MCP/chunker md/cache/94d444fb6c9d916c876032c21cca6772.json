@@ -1,0 +1,47 @@
+{
+  "law": "beskatning af fortjeneste ved afståelse af aktier m",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Lov om beskatning af fortjeneste ved afståelse af aktier m.v..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "nr. 835"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "beskatning_af_fortjeneste_ved_afståelse_af_aktier_m",
+    "year": 2005,
+    "title": "Stk. 2. Lov om beskatning af fortjeneste ved afståelse af aktier m.v...",
+    "chunk_id": "8d207878-5749-451f-8fa1-3fa061d8db6c",
+    "structure_id": "65.1",
+    "summary": "Fallback chunk for Stk. 2. Lov om beskatning af fortjeneste ved afståelse af aktier m.v...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Lov om beskatning af fortjeneste ved afståelse af aktier m.v...\nStk. 2. Lov om beskatning af fortjeneste ved afståelse af aktier m.v. (aktieavancebeskatningsloven), jf. lovbekendtgørelse nr. 835 af 29. august 2005, ophæves med virkning for afståelser, der finder sted den 1. januar 2006 eller senere.\nOvergangsregler\nSelskaber m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:19.356800",
+    "prompt_hash": "94d444fb6c9d916c876032c21cca6772",
+    "version": "1.0"
+  }
+}

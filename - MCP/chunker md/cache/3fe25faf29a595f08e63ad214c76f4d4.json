@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Told- og skatteforvaltningen træffer efter anmodning afgørel..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Told- og skatteforvaltningen træffer efter anmodning afgørel...",
+    "chunk_id": "586d88fc-6fb8-4c87-b2bc-40770ac54caa",
+    "structure_id": "8.3.1",
+    "summary": "Fallback chunk for Stk. 2. Told- og skatteforvaltningen træffer efter anmodning afgørel...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Told- og skatteforvaltningen træffer efter anmodning afgørel...\nStk. 2. Told- og skatteforvaltningen træffer efter anmodning afgørelse om, hvorvidt udbetalte godtgørelser som nævnt i stk. 1 er skattepligtige.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.574199",
+    "prompt_hash": "3fe25faf29a595f08e63ad214c76f4d4",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 3",
+  "subsection": "",
+  "main_rule": "Omsættelige investeringsbeviser anses altid for investeringsbeviser, der er optaget til handel på et reguleret marked.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "investeringsbeviser",
+    "omsættelige værdipapirer"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Definition af hovedaktionæraktier",
+    "chunk_id": "d3b07384-d9a0-4f3b-8f9a-1f2e3c4b5a6d",
+    "structure_id": "3",
+    "summary": "§ 3 fastslår, at omsættelige investeringsbeviser altid betragtes som investeringsbeviser, der er optaget til handel på et reguleret marked."
+  },
+  "embedding_text": "§ 3. Omsættelige investeringsbeviser anses altid for investeringsbeviser, der er optaget til handel på et reguleret marked. Definition af hovedaktionæraktier.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsbeviser",
+    "hovedaktionæraktier"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "investeringsbeviser",
+      "hovedaktionæraktier"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:24:06.027858",
+    "prompt_hash": "da50194593cb59a09782147fb98c599d",
+    "version": "1.0"
+  }
+}

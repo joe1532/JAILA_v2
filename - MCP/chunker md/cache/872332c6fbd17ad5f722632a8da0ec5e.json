@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Har barnet modtaget en indtægtsnydelse eller formue som gave..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Har barnet modtaget en indtægtsnydelse eller formue som gave...",
+    "chunk_id": "74b0781d-e36e-4aa2-b6c0-647ff248c150",
+    "structure_id": "1.6.1",
+    "summary": "Fallback chunk for Stk. 2. Har barnet modtaget en indtægtsnydelse eller formue som gave...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Har barnet modtaget en indtægtsnydelse eller formue som gave...\nStk. 2. Har barnet modtaget en indtægtsnydelse eller formue som gave(56) fra sine forældre, stedforældre eller plejeforældre, beskattes indtægtsnydelsen eller formueafkastet hos giveren, hvis denne er fuldt skattepligtig her til landet. Dette gælder dog kun til udløbet af det kalenderår, i hvilket barnet fylder 18 år, eller til barnet indgår ægteskab.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.516258",
+    "prompt_hash": "872332c6fbd17ad5f722632a8da0ec5e",
+    "version": "1.0"
+  }
+}

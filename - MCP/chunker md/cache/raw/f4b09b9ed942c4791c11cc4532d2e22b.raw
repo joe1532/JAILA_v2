@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2b199988-3a58-4a4b-ba36-6c10ffbfacc2",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 48.\t(266)En afgørelse truffet af skattemyndighederne kan indbringes for domstolene eller påklages, medmindre andet er bestemt efter anden lovgivning. Dog kan vurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 30. august 2013, som ændret ved § 1 i lov nr. 1635 af 26. december 2013, lov nr. 1535 af 27. december 2014 og § 1 i lov nr. 61 af 16. januar 2017 og afgørelser vedrørende disse efter samme lov, vurderinger og afgørelser efter ejendomsvurderingsloven og afgørelser om vurderinger efter reglerne i denne lovs kapitel 12 først indbringes for domstolene, når de er blevet prøvet eller afvist af den administrative klageinstans."
+    ],
+    "section_info": {
+      "paragraf": "48"
+    },
+    "line_range": [
+      753,
+      754
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:32:04.737374"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 48.\t(266)En afgørelse truffet af skattemyndighederne kan indbringes for domstolene eller påklages, medmindre andet er bestemt efter anden lovgivning. Dog kan vurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 3",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "266",
+      "char_offset": 6,
+      "context": "§ 48.\t(266)En afgørelse truffet"
+    }
+  ],
+  "text_for_embedding": "§ 48.\t(266)En afgørelse truffet af skattemyndighederne kan indbringes for domstolene eller påklages, medmindre andet er bestemt efter anden lovgivning. Dog kan vurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 30. august 2013, som ændret ved § 1 i lov nr. 1635 af 26. december 2013, lov nr. 1535 af 27. december 2014 og § 1 i lov nr. 61 af 16. januar 2017 og afgørelser vedrørende disse efter samme lov, vurderinger og afgørelser efter ejendomsvurderingsloven og afgørelser om vurderinger efter reglerne i denne lovs kapitel 12 først indbringes for domstolene, når de er blevet prøvet eller afvist af den administrative klageinstans.: § 48.\t(266)En afgørelse truffet af skattemyndighederne kan indbringes for domstolene eller påklages, medmindre andet er bestemt efter anden lovgivning. Dog kan vurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 30. august 2013, som ændret ved § 1 i lov nr. 1635 af 26. december 2013, lov nr. 1535 af 27. december 2014 og § 1 i lov nr. 61 af 16. januar 2017 og afgørelser vedrørende diss...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:32:04.737561",
+    "prompt_hash": "f4b09b9ed942c4791c11cc4532d2e22b",
+    "version": "1.0"
+  }
+}

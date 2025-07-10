@@ -1,0 +1,42 @@
+{
+  "law": "Ukendt lov",
+  "section": "§ 19",
+  "subsection": "stk. 2",
+  "main_rule": "Bestemmelserne i § 19, stk. 1 og 2 og stk. 3, 1. pkt., finder tilsvarende anvendelse.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19, stk. 1",
+    "§ 19, stk. 2",
+    "§ 19, stk. 3, 1. pkt."
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "anvendelse"
+  ],
+  "metadata": {
+    "law_id": "ukendt_lov",
+    "year": 2023,
+    "title": "Stk. 2. (214) Bestemmelserne i § 19, stk. 1 og 2 og stk. 3, 1. pkt.,...",
+    "chunk_id": "d3b07384-d9a0-4f5b-8c3f-2f3e4b5a6c7d",
+    "structure_id": "4.4.1",
+    "summary": "Bestemmelserne i § 19, stk. 1 og 2 og stk. 3, 1. pkt., anvendes tilsvarende."
+  },
+  "embedding_text": "Stk. 2. (214) Bestemmelserne i § 19, stk. 1 og 2 og stk. 3, 1. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "ansættelse"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:13.673292",
+    "prompt_hash": "883cf66d7f8980f87c8fda320462e548",
+    "version": "1.0"
+  }
+}

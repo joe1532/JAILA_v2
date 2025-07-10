@@ -1,0 +1,45 @@
+{
+  "law": "skattemæssige afskrivninger m",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "1 og 2 kan udgifter til anskaffelse af maskiner, inventar og lignende driftsmidler, skibe og fast ejendom kun fradrages eller afskrives efter lov om skattemæssige afskrivninger m.v.(280)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "skattemæssige_afskrivninger_m",
+    "year": 2025,
+    "title": "Stk. 3. Uanset stk. 1 og 2 kan udgifter til anskaffelse af maskiner,...",
+    "chunk_id": "97240515-4674-4259-af32-c7618e92f881",
+    "structure_id": "53.2",
+    "summary": "Fallback chunk for Stk. 3. Uanset stk. 1 og 2 kan udgifter til anskaffelse af maskiner,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Uanset stk. 1 og 2 kan udgifter til anskaffelse af maskiner,...\nStk. 3. Uanset stk. 1 og 2 kan udgifter til anskaffelse af maskiner, inventar og lignende driftsmidler, skibe og fast ejendom kun fradrages eller afskrives efter lov om skattemæssige afskrivninger m.v.(280)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.537344",
+    "prompt_hash": "8d7de5b44bc5a6d4175d4361e07c6771",
+    "version": "1.0"
+  }
+}

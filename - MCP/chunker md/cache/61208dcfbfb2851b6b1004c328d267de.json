@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 5",
+  "subsection": "stk. 6",
+  "main_rule": "1, finder reglerne i §§ 5 A, 12, 13 A, 19 B, 19 C og 44 ikke anvendelse",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "§ 17",
+    "stk. 6",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. I tilfælde, der er omfattet af stk. 1, finder reglerne i §§ ...",
+    "chunk_id": "c35b1373-3c54-4c91-8b0f-d3d14bae8159",
+    "structure_id": "34.5",
+    "summary": "Fallback chunk for Stk. 6. I tilfælde, der er omfattet af stk. 1, finder reglerne i §§ ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. I tilfælde, der er omfattet af stk. 1, finder reglerne i §§ ...\nStk. 6. I tilfælde, der er omfattet af stk. 1, finder reglerne i §§ 5 A, 12, 13 A, 19 B, 19 C og 44 ikke anvendelse. Stk. 1 finder ikke anvendelse i de i § 17 nævnte tilfælde.(115)\nKapitel 6\nOpgørelse af gevinst og tab\nSelskaber m.v. og personer",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.818892",
+    "prompt_hash": "61208dcfbfb2851b6b1004c328d267de",
+    "version": "1.0"
+  }
+}

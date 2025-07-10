@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Hvis et medlem er uenig i en afgørelse, der er truffet af de..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Hvis et medlem er uenig i en afgørelse, der er truffet af de...",
+    "chunk_id": "45aef723-4013-4e09-8b1c-38ddf575332c",
+    "structure_id": "2.13.2",
+    "summary": "Fallback chunk for Stk. 4. Hvis et medlem er uenig i en afgørelse, der er truffet af de...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Hvis et medlem er uenig i en afgørelse, der er truffet af de...\nStk. 4. Hvis et medlem er uenig i en afgørelse, der er truffet af det pågældende ankenævn, kan medlemmet kræve sine indvendinger mod afgørelsen tilført beslutningsprotokollen og en kopi af protokollatet indsendt til Skatterådet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:29.740136",
+    "prompt_hash": "5a8ccae24b3f283d83edcfc35b27a718",
+    "version": "1.0"
+  }
+}

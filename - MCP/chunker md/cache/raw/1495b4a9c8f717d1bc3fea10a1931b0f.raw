@@ -1,0 +1,52 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 37",
+  "subsection": "stk. 4",
+  "main_rule": "Tab, der ikke kan fradrages efter stk. 3, fradrages i de følgende indkomstårs gevinster på realisationsbeskattede aktier efter stk. 1.",
+  "conditions": [
+    "Tab kan kun overføres til fradrag i senere indkomstår, hvis det ikke kan rummes i nettogevinster på realisationsbeskattede aktier omfattet af stk. 1 i et tidligere indkomstår."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "tab",
+    "fradrag",
+    "realisationsbeskattede aktier",
+    "lagerprincippet"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Stk. 4. Tab, der ikke kan fradrages efter stk. 3, fradrages i de følgende indkomstårs gevinster",
+    "chunk_id": "9b1d9c4e-8f3b-4c9b-9f2b-3e2f9c4d8b7a",
+    "structure_id": "13.3",
+    "summary": "Regler for fradrag af tab på realisationsbeskattede aktier i senere indkomstår."
+  },
+  "embedding_text": "Stk. 4. Tab, der ikke kan fradrages efter stk. 3, fradrages i de følgende indkomstårs gevinster på realisationsbeskattede aktier efter stk. 1. Tab kan kun overføres til fradrag i senere indkomstår, hvis det ikke kan rummes i nettogevinster på realisationsbeskattede aktier omfattet af stk. 1 i et tidligere indkomstår. Ved skifte til lagerprincippet kan fremførte tab fradrages i nettogevinster omfattet af stk. 1.",
+  "quality_score": 0.95,
+  "tags": [
+    "lagerprincippet",
+    "fradrag",
+    "tab"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "lagerprincippet"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:30:43.234971",
+    "prompt_hash": "1495b4a9c8f717d1bc3fea10a1931b0f",
+    "version": "1.0"
+  }
+}

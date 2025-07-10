@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "For fratrædelsesgodtgørelser(226) er det en betingelse for s..",
+  "conditions": [
+    "skattefriheden efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. For fratrædelsesgodtgørelser(226) er det en betingelse for s...",
+    "chunk_id": "25d269c0-571e-40a5-a799-970d5da66348",
+    "structure_id": "44.1",
+    "summary": "Fallback chunk for Stk. 2. For fratrædelsesgodtgørelser(226) er det en betingelse for s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For fratrædelsesgodtgørelser(226) er det en betingelse for s...\nStk. 2. For fratrædelsesgodtgørelser(226) er det en betingelse for skattefriheden efter stk. 1, at\n1)\tden skattepligtige person, der modtager godtgørelsen, fuldstændig ophører med at være ansat i den udbetalende virk- somhed,(227) og at\n2)\tgodtgørelsesbeløbet udbetales i tidsmæssig tilknytning til fratrædelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.357545",
+    "prompt_hash": "302ff1cd7321a4571491cb31f95e60d1",
+    "version": "1.0"
+  }
+}

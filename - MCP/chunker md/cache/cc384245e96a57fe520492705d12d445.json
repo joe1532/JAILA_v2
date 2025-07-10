@@ -1,0 +1,43 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 4",
+  "subsection": "stk. 4",
+  "main_rule": "Afgørelse af, om udgifter som nævnt i stk. 3, der vil blive afholdt, skal godtgøres fuldt ud.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "godtgørelse",
+    "udgifter"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Afgørelse af udgifter",
+    "chunk_id": "d3b07384-d9a1-4c3e-8f3b-9f8b8f9f8b8f",
+    "structure_id": "4.28.3",
+    "summary": "Afgørelse om fuld godtgørelse af udgifter træffes af relevante skatteinstanser."
+  },
+  "embedding_text": "Stk. 4. Afgørelse af, om udgifter som nævnt i stk. 3, der vil blive afholdt, skal godtgøres fuldt ud, træffes af: 1) Told- og skatteforvaltningen i en sag for Skatterådet. 2) Skatteankeforvaltningen i en sag for skatteankeforvaltningen, et skatteankenævn eller Landsskatteretten.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatteankeforvaltning",
+    "landsskatteretten"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteankeforvaltning",
+      "landsskatteretten"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:12:01.987087",
+    "prompt_hash": "cc384245e96a57fe520492705d12d445",
+    "version": "1.0"
+  }
+}

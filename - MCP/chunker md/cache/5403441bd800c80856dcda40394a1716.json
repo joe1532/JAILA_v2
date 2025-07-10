@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "773671aa-b02c-4488-a313-286ad019fd7f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 2. Til udbytte henregnes:",
+      "4)\tUdbytteskat, der tilbagebetales fra en fremmed stat, Færøerne eller Grønland vedrørende aktier, der tilhører et selskab, et investeringsinstitut med minimumsbeskatning eller en investeringsforening bortset fra en kontoførende investeringsforening, og som ikke tilfalder selskabet, instituttet eller inve- steringsforeningen.(653)"
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      1029,
+      1030
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:45:07.782741"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 2. Til udbytte henregnes: → 4)\tUdbytteskat, der tilbagebetales fra en fremmed stat, Færøerne eller Grønland vedrørende aktier, der tilhører et selskab, et investeringsinstitut med mi",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "653",
+      "char_offset": 327,
+      "context": " steringsforeningen.(653)"
+    }
+  ],
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 2. Til udbytte henregnes: → 4)\tUdbytteskat, der tilbagebetales fra en fremmed stat, Færøerne eller Grønland vedrørende aktier, der tilhører et selskab, et investeringsinstitut med minimumsbeskatning eller en investeringsforening bortset fra en kontoførende investeringsforening, og som ikke tilfalder selskabet, instituttet eller inve- steringsforeningen.(653): 4)\tUdbytteskat, der tilbagebetales fra en fremmed stat, Færøerne eller Grønland vedrørende aktier, der tilhører et selskab, et investeringsinstitut med minimumsbeskatning eller en investeringsforening bortset fra en kontoførende investeringsforening, og som ikke tilfalder selskabet, instituttet eller inve- steringsforeningen.(653)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:45:07.783605",
+    "prompt_hash": "5403441bd800c80856dcda40394a1716",
+    "version": "1.0"
+  }
+}

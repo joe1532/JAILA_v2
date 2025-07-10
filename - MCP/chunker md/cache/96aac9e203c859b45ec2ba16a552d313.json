@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Ved opkrævning af beløb efter denne lov opkræves kun hele kr..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Ved opkrævning af beløb efter denne lov opkræves kun hele kr...",
+    "chunk_id": "456534a0-1928-4724-84cd-f5f8a675a1a4",
+    "structure_id": "6.45.3",
+    "summary": "Fallback chunk for Stk. 4. Ved opkrævning af beløb efter denne lov opkræves kun hele kr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Ved opkrævning af beløb efter denne lov opkræves kun hele kr...\nStk. 4. Ved opkrævning af beløb efter denne lov opkræves kun hele kronebeløb. Tilsvarende gælder ved opkrævning af rater efter stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.108008",
+    "prompt_hash": "96aac9e203c859b45ec2ba16a552d313",
+    "version": "1.0"
+  }
+}

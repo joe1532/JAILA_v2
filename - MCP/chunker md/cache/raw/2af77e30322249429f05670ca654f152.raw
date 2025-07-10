@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d0e77814-c032-45ae-9858-6ec7e5e01869",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.:",
+      "6)\tTab på hybride gældslignende instrumenter udstedt af selska"
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      1125,
+      1127
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:01:10.339825"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.: → 6)\tTab på hybride gældslignende instrumenter udstedt af selska\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:**",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "683",
+      "char_offset": 98,
+      "context": " af statsskatteloven(683)."
+    }
+  ],
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.: → 6)\tTab på hybride gældslignende instrumenter udstedt af selska: 6)\tTab på hybride gældslignende instrumenter udstedt af selska\nber og omfattet af statsskatteloven(683)....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:01:10.340290",
+    "prompt_hash": "2af77e30322249429f05670ca654f152",
+    "version": "1.0"
+  }
+}

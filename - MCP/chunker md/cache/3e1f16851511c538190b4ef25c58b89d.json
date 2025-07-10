@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 3",
+  "main_rule": "(101)Hvis ægtefæller, der er samlevende ved indkomstårets ud..",
+  "conditions": [],
+  "exceptions": [
+    "stå i åbenbart misforhold til den medarbejdende ægtefælles arbejdsindsats i erhvervsvirksomheden"
+  ],
+  "related_sections": [
+    "§ 20",
+    "stk. 3",
+    "stk. 4",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "indkomstskat",
+    "skattepligt",
+    "erhvervsindkomst"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 3. (101)Hvis ægtefæller, der er samlevende ved indkomstårets ud...",
+    "chunk_id": "d0158eb1-43dd-41d4-ab2c-695bc77816b2",
+    "structure_id": "4.8.1",
+    "summary": "Fallback chunk for Stk. 3. (101)Hvis ægtefæller, der er samlevende ved indkomstårets ud...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (101)Hvis ægtefæller, der er samlevende ved indkomstårets ud...\nStk. 3. (101)Hvis ægtefæller, der er samlevende ved indkomstårets udgang, begge har deltaget i væsentligt omfang i driften af den ene ægtefælles eller begges erhvervsvirksomhed, kan ægtefællerne anmode om, at indtil 50 pct., dog højst et grundbeløb på 215.500\nkr. (2010-niveau), af virksomhedens overskud opgjort efter stk. 4 overføres til den ægtefælle, der ikke i overvejende grad driver virksomheden, som skattepligtig indkomst, personlig indkomst og arbejdsmarkedsbidragspligtig indkomst hos denne, jf. dog stk. 7 og 8. Det overførte beløb må dog ikke stå i åbenbart misforhold til den medarbejdende ægtefælles arbejdsindsats i erhvervsvirksomheden. Grundbeløbet reguleres efter personskattelovens § 20.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:08.068401",
+    "prompt_hash": "3e1f16851511c538190b4ef25c58b89d",
+    "version": "1.0"
+  }
+}

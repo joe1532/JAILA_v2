@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "dd01b5a4-f262-480e-bbd2-2f2f20e4ba21",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst:",
+      "Stk. 3. (476)Personer, der er enlige forsørgere og omfattet af stk. 1, kan ud over fradraget opgjort efter stk. 2 og eventuelt stk. 6(477) ved opgørelsen af den skattepligtige indkomst fradrage procenten anført i stk. 4 i samme grundlag og under samme betingelser som nævnt i stk. 1, 1.- 4., 6. og 7. pkt. Ved enlige forsørgere forstås i denne bestemmelse personer, der er berettiget til og modtager ekstra børnetilskud efter lov om børnetilskud og forskudsvis udbetaling af børnebidrag. Den angivne procent kan fradrages med en fjerdedel for hvert kvartal, for hvilket de enlige forsørgere får det ekstra børnetilskud. Fradraget kan højst udgøre grundbeløbet i stk. 4."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      777,
+      778
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:01:21.777479"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst: → Stk. 3. (476)Personer, der er enlige forsørgere og omfattet af stk. 1, kan ud over fradraget opgjort efter stk. 2 og eventuelt stk. 6(477) ved opgørelsen af den skattepligtige indkomst fradrage p",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "476",
+      "char_offset": 8,
+      "context": "Stk. 3. (476)Personer, der er enl"
+    },
+    {
+      "note_number": "477",
+      "char_offset": 133,
+      "context": " og eventuelt stk. 6(477) ved opgørelsen af d"
+    }
+  ],
+  "text_for_embedding": "§\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst: → Stk. 3. (476)Personer, der er enlige forsørgere og omfattet af stk. 1, kan ud over fradraget opgjort efter stk. 2 og eventuelt stk. 6(477) ved opgørelsen af den skattepligtige indkomst fradrage procenten anført i stk. 4 i samme grundlag og under samme betingelser som nævnt i stk. 1, 1.- 4., 6. og 7. pkt. Ved enlige forsørgere forstås i denne bestemmelse personer, der er berettiget til og modtager ekstra børnetilskud efter lov om børnetilskud og forskudsvis udbetaling af børnebidrag. Den angivne procent kan fradrages med en fjerdedel for hvert kvartal, for hvilket de enlige forsørgere får det ekstra børnetilskud. Fradraget kan højst udgøre grundbeløbet i stk. 4.: Stk. 3. (476)Personer, der er enlige forsørgere og omfattet af stk. 1, kan ud over fradraget opgjort efter stk. 2 og eventuelt stk. 6(477) ved opgørelsen af den skattepligtige indkomst fradrage procenten anført i stk. 4 i samme grundlag og under samme betingelser som nævnt i stk. 1, 1.- 4., 6. og 7. pkt. Ved enlige forsørgere forstås i denne bestemmelse personer, der er berettiget til og modtager ekstra børnetilskud efter lov om børnetilskud og forskudsvis udbetaling af børnebidrag. Den angivne ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:01:21.778236",
+    "prompt_hash": "d3e717633d1be17f597137b8f7e05b30",
+    "version": "1.0"
+  }
+}

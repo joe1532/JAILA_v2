@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 28",
+  "subsection": "stk. 2",
+  "main_rule": "(150) I det omfang nedbringelse eller indfrielse afen fordring eller sikkerhedss..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 28",
+    "§ 4",
+    "stk. 2",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 28. (150) I det omfang nedbringelse eller indfrielse afen fordring eller sikkerhedss...",
+    "chunk_id": "97a38b74-5828-4460-b240-786e14e73ea9",
+    "structure_id": "41",
+    "summary": "Fallback chunk for § 28. (150) I det omfang nedbringelse eller indfrielse afen fordring eller sikkerhedss...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 28. (150) I det omfang nedbringelse eller indfrielse afen fordring eller sikkerhedss...\n1)\tAf fordringens kreditor eller dennes ægtefælle.\n2)\tAf et selskab, hvori kreditor eller kreditors ægtefælle direkte eller indirekte ejer mere end 50 pct. af aktie eller anpartskapitalen eller direkte eller indirekte råder over mere end 50 pct. af stemmerne.\n3)\tAf en person, som alene eller sammen med sin ægtefælle direkte eller indirekte ejer mere end 50 pct. af aktie eller anpartskapitalen i kreditorselskabet eller råder over mere end 50 pct. af stemmerne.\n4)\tAfet selskab, der er koncernforbundet med kreditorselskabet,\njf. kursgevinstlovens § 4, stk. 2.\n5)\tAf en kautionist for fordringen samt af personer og selskaber\nm.v., der har en tilknytning til kautionisten, som nævnt i nr. 1-4.\n6)\tAf en tidligere kreditor eller kautionist for fordringen samt af personer og selskaber m.v., der har den i nr. 1-4 nævnte tilknytning til den tidligere kreditor eller kautionist. Det er dog en betingelse, at fordringens eller kautionsforpligtelsens overdragelse må anses for at være sket i forbindelse med kapitalindskuddet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.069626",
+    "prompt_hash": "528941e3cb54d2bd965299b1ed2ec1e3",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2f7217c1-38be-40f3-b867-dd80723a7f0e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold:",
+      "6)\tObligatoriske udenlandske sociale bidrag, når den pågældende er omfattet af social sikringslovgivning i fremmed stat i medfør af De Europæiske Fællesskabers forordninger om social sikring for arbejdstagere, selvstændigt erhvervsdrivende og deres familiemedlemmer, der flytter inden for Fællesskabet, eller er omfattet af udenlandsk social sikringslovgivning i medfør af en mellemfolkelig aftale, som Danmark har tiltrådt."
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      182,
+      183
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:29:22.187984"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold: → 6)\tObligatoriske udenlandske sociale bidrag, når den pågæ",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold: → 6)\tObligatoriske udenlandske sociale bidrag, når den pågældende er omfattet af social sikringslovgivning i fremmed stat i medfør af De Europæiske Fællesskabers forordninger om social sikring for arbejdstagere, selvstændigt erhvervsdrivende og deres familiemedlemmer, der flytter inden for Fællesskabet, eller er omfattet af udenlandsk social sikringslovgivning i medfør af en mellemfolkelig aftale, som Danmark har tiltrådt.: 6)\tObligatoriske udenlandske sociale bidrag, når den pågældende er omfattet af social sikringslovgivning i fremmed stat i medfør af De Europæiske Fællesskabers forordninger om social sikring for arbejdstagere, selvstændigt erhvervsdrivende og deres familiemedlemmer, der flytter inden for Fællesskabet, eller er omfattet af udenlandsk social sikringslovgivning i medfør af en mellemfolkelig aftale, som Danmark har tiltrådt....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:22.188125",
+    "prompt_hash": "0c75e6f07a8c316066bf1f82ed67aec7",
+    "version": "1.0"
+  }
+}

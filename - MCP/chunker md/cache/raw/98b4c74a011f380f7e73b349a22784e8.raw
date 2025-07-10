@@ -1,0 +1,43 @@
+{
+  "law": "Straffeloven",
+  "section": "Kapitel 5",
+  "subsection": "stk. 3",
+  "main_rule": "Der kan pålægges selskaber m.v. (juridiske personer) strafansvar.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [
+    "Straffeloven kapitel 5"
+  ],
+  "legal_concepts": [
+    "strafansvar",
+    "juridiske personer"
+  ],
+  "metadata": {
+    "law_id": "straffeloven",
+    "year": 2023,
+    "title": "Stk. 3. (326)Der kan pålægges selskaber m.v. (juridiske personer) strafansvar",
+    "chunk_id": "d3b07384-d9a0-4f1e-9b8e-8f8f8f8f8f8f",
+    "structure_id": "4.39.2",
+    "summary": "Selskaber og andre juridiske personer kan pålægges strafansvar i henhold til straffelovens kapitel 5."
+  },
+  "embedding_text": "Stk. 3. (326)Der kan pålægges selskaber m.v. (juridiske personer) strafansvar efter reglerne i straffelovens 5. kapitel.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:28.977911",
+    "prompt_hash": "98b4c74a011f380f7e73b349a22784e8",
+    "version": "1.0"
+  }
+}

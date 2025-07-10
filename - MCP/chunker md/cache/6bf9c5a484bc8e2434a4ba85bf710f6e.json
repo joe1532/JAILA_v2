@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 2",
+  "main_rule": "pkt., har virkning for regreskrav, som erhverves på grundlag af kautionsforpligtelser påtaget den 27",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1992,
+    "title": "Stk. 2. (148) § 16, 3. og 6. pkt., har virkning for regreskrav, som ...",
+    "chunk_id": "e003a74c-adf4-418e-8e0e-dc0bba3f57eb",
+    "structure_id": "48.1",
+    "summary": "Fallback chunk for Stk. 2. (148) § 16, 3. og 6. pkt., har virkning for regreskrav, som ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (148) § 16, 3. og 6. pkt., har virkning for regreskrav, som ...\nStk. 2. (148) § 16, 3. og 6. pkt., har virkning for regreskrav, som erhverves på grundlag af kautionsforpligtelser påtaget den 27. juni 1992 eller senere.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.338595",
+    "prompt_hash": "6bf9c5a484bc8e2434a4ba85bf710f6e",
+    "version": "1.0"
+  }
+}

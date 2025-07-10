@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 5. Henstandsbeløbet forfalder til betaling ved den skattepligti...",
+    "chunk_id": "ec7c9ff6-0844-4fed-ade0-d3d3469d746e",
+    "structure_id": "11.28.8",
+    "summary": "Fallback chunk for Stk. 5. Henstandsbeløbet forfalder til betaling ved den skattepligti...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Henstandsbeløbet forfalder til betaling ved den skattepligti...\nStk. 5. Henstandsbeløbet forfalder til betaling ved den skattepligtiges død, jf. dog stk. 6, samt ved afhændelse af ejendommen. Det samme gælder, hvis ejendommen ikke længere benyttes som bolig for den skattepligtige eller dennes husstand. Såfremt den skattepligtige afhænder sin ejerbolig og erhverver en ny, jf. stk. 3, kan henstandsordningen vedrørende en tidligere ejerbolig dog forlænges, indtil den nyerhvervede bolig afhændes eller ikke længere benyttes som bolig for den skattepligtige eller dennes husstand.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.430571",
+    "prompt_hash": "c03caf41645c23e9e38ce00952f6214a",
+    "version": "1.0"
+  }
+}

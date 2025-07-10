@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1d981a94-bc83-4328-bf3f-9326f70007f6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige størrelse, når ydelsen løber ud over aftaleåret.(523) Er beskatningen af den løbende ydelse reguleret i anden lovgivning, er det dog de deri fastsatte bestemmelser, der finder anvendelse.",
+      "Stk. 10. (529)Reglerne i stk. 2-9 kan kun anvendes for en løbende ydelse, hvis mindst den ene af de parter, der indgår aftalen om denne ydelse, på tidspunktet for aftalens indgåelse er omfattet af kildeskattelovens § 1, eller § 2, stk. 1, nr. 4, eller selskabsskattelovens § 1 eller § 2, stk. 1, litra a. Hvis den anden part efterfølgende bliver omfattet af kildeskattelovens § 1 eller selskabsskattelovens § 1, anvendes reglerne i stk. 2-9. Den kapitaliserede værdi ved aftalens indgåelse nedsættes med de løbende ydelser, der er betalt i"
+    ],
+    "section_info": {
+      "stykke": "10"
+    },
+    "line_range": [
+      862,
+      864
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:16:33.454925"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "529",
+      "char_offset": 9,
+      "context": "Stk. 10. (529)Reglerne i stk. 2-9 "
+    }
+  ],
+  "text_for_embedding": "§ 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige størrelse, når ydelsen løber ud over aftaleåret.(523) Er beskatningen af den løbende ydelse reguleret i anden lovgivning, er det dog de deri fastsatte bestemmelser, der finder anvendelse. → Stk. 10. (529)Reglerne i stk. 2-9 kan kun anvendes for en løbende ydelse, hvis mindst den ene af de parter, der indgår aftalen om denne ydelse, på tidspunktet for aftalens indgåelse er omfattet af kildeskattelovens § 1, eller § 2, stk. 1, nr. 4, eller selskabsskattelovens § 1 eller § 2, stk. 1, litra a. Hvis den anden part efterfølgende bliver omfattet af kildeskattelovens § 1 eller selskabsskattelovens § 1, anvendes reglerne i stk. 2-9. Den kapitaliserede værdi ved aftalens indgåelse nedsættes med de løbende ydelser, der er betalt i: Stk. 10. (529)Reglerne i stk. 2-9 kan kun anvendes for en løbende ydelse, hvis mindst den ene af de parter, der indgår aftalen om denne ydelse, på tidspunktet for aftalens indgåelse er omfattet af kildeskattelovens § 1, eller § 2, stk. 1, nr. 4, eller selskabsskattelovens § 1 eller § 2, stk. 1, litra a. Hvis den anden part efterfølgende bliver omfattet af kildeskattelovens § 1 eller selskabsskattelovens § 1, anvendes reglerne i stk. 2-9. Den kapitaliserede værdi ved aftalens indgåelse nedsættes ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:16:33.455170",
+    "prompt_hash": "24cb49db7101968bf3ac803546717853",
+    "version": "1.0"
+  }
+}

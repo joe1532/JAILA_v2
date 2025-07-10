@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 2",
+  "main_rule": "For skattepligtige, der beskattes som deltagere i et interes..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 19",
+    "§ 33",
+    "stk. 2",
+    "stk. 1",
+    "stk. 7",
+    "nr. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. For skattepligtige, der beskattes som deltagere i et interes...",
+    "chunk_id": "f9c70944-2bd9-472e-a068-1827631dbc40",
+    "structure_id": "39.1",
+    "summary": "Fallback chunk for Stk. 2. For skattepligtige, der beskattes som deltagere i et interes...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For skattepligtige, der beskattes som deltagere i et interes...\nStk. 2. For skattepligtige, der beskattes som deltagere i et interessentskab og overgår til beskatning som medlemmer af en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, eller et investeringsselskab, jf. aktieavancebeskatningslovens § 19, finder reglerne i aktieavancebeskatningslovens § 33, stk. 7, tilsvarende anvendelse på interessentskabets fordringer, gæld og finansielle kontrakter.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.658683",
+    "prompt_hash": "e589e5628accec2a8ec67c8d7937dbdd",
+    "version": "1.0"
+  }
+}

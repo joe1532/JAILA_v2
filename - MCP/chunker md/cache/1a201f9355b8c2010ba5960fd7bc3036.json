@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 38",
+  "subsection": "stk. 5",
+  "main_rule": "Der beregnes skat af den samlede nettogevinst opgjort efter ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 38",
+    "stk. 5",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter ...",
+    "chunk_id": "e7d3f303-f73f-4a8e-a636-60a48e5c1c0e",
+    "structure_id": "42.4",
+    "summary": "Fallback chunk for Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter ...\nStk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter stk. 4, der anses for realiseret efter stk. 1. Der gives henstand med betaling af den beregnede skat efter reglerne i § 38 og § 38 A, i det omfang gevinst og tab ved skattepligtsophøret skal opgøres efter realisationsprincippet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.911371",
+    "prompt_hash": "1a201f9355b8c2010ba5960fd7bc3036",
+    "version": "1.0"
+  }
+}

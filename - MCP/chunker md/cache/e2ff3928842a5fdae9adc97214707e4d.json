@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 23",
+  "subsection": "stk. 5",
+  "main_rule": "1, hvor den skattepligtige anvender realisationsprincippet, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 23",
+    "§ 10",
+    "stk. 5",
+    "stk. 1",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Tab på aktier omfattet af stk. 1, hvor den skattepligtige an...",
+    "chunk_id": "29a236b8-7baf-4487-b4f7-e0ca037f59f1",
+    "structure_id": "13.4",
+    "summary": "Fallback chunk for Stk. 5. Tab på aktier omfattet af stk. 1, hvor den skattepligtige an...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Tab på aktier omfattet af stk. 1, hvor den skattepligtige an...\nStk. 5. Tab på aktier omfattet af stk. 1, hvor den skattepligtige anvender realisationsprincippet, jf. § 23, stk. 7, kan fradrages i indkomstårets gevinster efter stk. 1, jf. dog stk. 7 og § 10.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.123626",
+    "prompt_hash": "e2ff3928842a5fdae9adc97214707e4d",
+    "version": "1.0"
+  }
+}

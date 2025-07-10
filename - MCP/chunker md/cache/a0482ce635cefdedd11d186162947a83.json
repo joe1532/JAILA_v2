@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "0a29f8f2-20e8-444c-8cb3-694583fe68da",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "Stk. 9. Skattepligten i medfør af stk. 1, nr. 1, 2, 5, 7 og 9-27, og stk. 2 omfatter alene de dér nævnte indtægter.(43) Udgifter kan kun fratrækkes, i det omfang de vedrører disse indtægter, jf. dog stk. 2, 4. og 5. pkt., afsnit I A og pensionsbeskatningslovens § 49."
+    ],
+    "section_info": {
+      "stykke": "9"
+    },
+    "line_range": [
+      109,
+      110
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:16:24.101260"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 9. Skattepligten i medfør af stk. 1, nr. 1, 2, 5, 7 og 9-27, og s",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "43",
+      "char_offset": 115,
+      "context": "ér nævnte indtægter.(43) Udgifter kan kun fr"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 9. Skattepligten i medfør af stk. 1, nr. 1, 2, 5, 7 og 9-27, og stk. 2 omfatter alene de dér nævnte indtægter.(43) Udgifter kan kun fratrækkes, i det omfang de vedrører disse indtægter, jf. dog stk. 2, 4. og 5. pkt., afsnit I A og pensionsbeskatningslovens § 49.: Stk. 9. Skattepligten i medfør af stk. 1, nr. 1, 2, 5, 7 og 9-27, og stk. 2 omfatter alene de dér nævnte indtægter.(43) Udgifter kan kun fratrækkes, i det omfang de vedrører disse indtægter, jf. dog stk. 2, 4. og 5. pkt., afsnit I A og pensionsbeskatningslovens § 49....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:24.104491",
+    "prompt_hash": "a0482ce635cefdedd11d186162947a83",
+    "version": "1.0"
+  }
+}

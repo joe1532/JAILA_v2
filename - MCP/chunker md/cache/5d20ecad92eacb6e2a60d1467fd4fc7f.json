@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Bestemmelsen kommer ikke til anvendelse på forsikringer, for..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Bestemmelsen kommer ikke til anvendelse på forsikringer, for...",
+    "chunk_id": "63e6cdac-2bfd-4d42-a7c4-40b5f02b2e8d",
+    "structure_id": "138.1",
+    "summary": "Fallback chunk for Stk. 2. Bestemmelsen kommer ikke til anvendelse på forsikringer, for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Bestemmelsen kommer ikke til anvendelse på forsikringer, for...\nStk. 2. Bestemmelsen kommer ikke til anvendelse på forsikringer, for hvis vedkommende præmiebetalingen strækker sig over mindst\n10 år, og hvis tilbagekøbsværdi ikke er vilkårligt forøget ved ekstraordinære præmieindskud.(719)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.918929",
+    "prompt_hash": "5d20ecad92eacb6e2a60d1467fd4fc7f",
+    "version": "1.0"
+  }
+}

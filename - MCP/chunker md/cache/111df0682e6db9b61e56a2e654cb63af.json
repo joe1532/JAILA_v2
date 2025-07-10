@@ -1,0 +1,51 @@
+{
+  "law": "udstykning og anden registrering i matriklen",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "Fortjeneste eller tab ved afståelse af ejerbolig inkl",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "udstykning_og_anden_registrering_i_matriklen",
+    "year": 2025,
+    "title": "Stk. 8. Fortjeneste eller tab ved afståelse af ejerbolig inkl. et gr...",
+    "chunk_id": "75c3cd97-4596-4c5f-b2e9-4222c9915038",
+    "structure_id": "16.7",
+    "summary": "Fallback chunk for Stk. 8. Fortjeneste eller tab ved afståelse af ejerbolig inkl. et gr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Fortjeneste eller tab ved afståelse af ejerbolig inkl. et gr...\nStk. 8. Fortjeneste eller tab ved afståelse af ejerbolig inkl. et grundareal på under 1.400 m2 medregnes ikke til den skattepligtige indkomst, hvis(84)\n1)\tejeren har anmodet om, at der vedrørende ejendommen fore\ntages en matrikulær udstykning af et grundareal efter lov om udstykning og anden registrering i matriklen,\n2)\tejeren, inden sagsbehandlingen af anmodningen om udstykning er færdigbehandlet, ifølge erklæring fra de sociale myndigheder er flyttet fra ejendommen til en beskyttet bolig eller til et plejehjem og\n3)\tder er tale om et en- eller tofamilieshus som nævnt i stk. 1, der har tjent til bolig for ejeren umiddelbart forud for fraflytningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.273016",
+    "prompt_hash": "111df0682e6db9b61e56a2e654cb63af",
+    "version": "1.0"
+  }
+}

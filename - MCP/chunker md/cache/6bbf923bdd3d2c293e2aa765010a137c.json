@@ -1,0 +1,60 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 4",
+  "main_rule": "1 kan for udgifter afholdt i indkomstårene 2018 og 2019 foretages med et beløb svarende til 101,5 pct",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "§ 20",
+    "stk. 4",
+    "stk. 1",
+    "nr. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "afskrivninger",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "afskrivninger"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2018,
+    "title": "Stk. 4. (281)Fradrag eller afskrivninger efter stk. 1 kan for udgift...",
+    "chunk_id": "307e1228-59df-4f8c-9690-2d6d9a575df0",
+    "structure_id": "53.3",
+    "summary": "Fallback chunk for Stk. 4. (281)Fradrag eller afskrivninger efter stk. 1 kan for udgift...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (281)Fradrag eller afskrivninger efter stk. 1 kan for udgift...\nStk. 4. (281)Fradrag eller afskrivninger efter stk. 1 kan for udgifter afholdt i indkomstårene 2018 og 2019 foretages med et beløb svarende til 101,5 pct. af den afholdte udgift, for indkomståret 2020 med 103 pct., for indkomstårene 2021 og 2022 med 105 pct. og for indkomstårene 2023-2025 med 108 pct. For indkomstårene 2020-2022 kan der ud over fradrag eller afskrivninger efter 1. pkt. foretages fradrag eller afskrivninger på 27 pct. for indkomståret 2020 og 25 pct. for indkomstårene 2021 og 2022 af udgiften. Fradrag eller afskrivninger som nævnt i 1. pkt. kan for indkomståret 2026 foretages med et beløb svarende til 114 pct. af den afholdte udgift, for indkomståret 2027 med et beløb svarende til 116 pct. af den afholdte udgift og fra og med indkomståret 2028 med et beløb svarende til 120 pct. af den afholdte udgift. Fradrag eller afskrivninger efter 2. pkt. og fradrag efter afskrivningslovens § 6, stk. 1, nr. 3, 3. pkt., kan højst foretages for samlede udgifter på 845 mio. kr. i indkomståret 2020 og 910 mio. kr. i indkomstårene 2021 og 2022. Fradrag eller afskrivning efter 3. pkt. og fradrag efter afskrivningslovens § 6, stk. 1, nr. 3, 4. pkt., kan højst foretages for samlede udgifter på 793 mio. kr. (2010-niveau). Udgifter over loftet i 5. pkt. kan fra og med indkomståret 2026 fradrages med 110 pct. Begrænsningerne efter 4. og 5. pkt. gælder samlet for sambeskattede selskaber i samme koncern, idet den samlede begrænsning fordeles forholdsmæssigt mellem de sambeskattede selskabers udgifter omfattet af4. og 5. pkt.(282) Grundbeløbet i 5. pkt. reguleres efter personskattelovens § 20, dog således at det regulerede beløb afrundes opad til nærmeste kronebeløb, der kan deles med 100.000.(283)",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "at det regulerede beløb afrundes opad til nærmeste kronebeløb, der kan deles med 100"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.584021",
+    "prompt_hash": "6bbf923bdd3d2c293e2aa765010a137c",
+    "version": "1.0"
+  }
+}

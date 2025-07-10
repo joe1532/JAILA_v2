@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Udbytteskat indeholdes ikke i udbytte af selskabets egne akt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Udbytteskat indeholdes ikke i udbytte af selskabets egne akt...",
+    "chunk_id": "e1a4b348-dc08-4a05-82f7-c48a039c3529",
+    "structure_id": "7.1.1",
+    "summary": "Fallback chunk for Stk. 2. Udbytteskat indeholdes ikke i udbytte af selskabets egne akt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Udbytteskat indeholdes ikke i udbytte af selskabets egne akt...\nStk. 2. Udbytteskat indeholdes ikke i udbytte af selskabets egne aktier eller andele. Told- og skatteforvaltningen kan forlange, at selskabet foreviser dokumentation for størrelsen af dets beholdning af egne aktier eller andele.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:10.498059",
+    "prompt_hash": "57cbb21977c9095334eaa88a218eabdc",
+    "version": "1.0"
+  }
+}

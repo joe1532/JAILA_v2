@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d91f6f21-ecda-4325-9345-3708b5684cf0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7.",
+      "Stk. 3. Fradragsretten efter stk. 2 er betinget af, at foreningen eller det religiøse samfund m.v. er godkendt her i landet eller i et andet EU/EØS-land, hvor det er hjemmehørende. Det skal af vedtægter, fundats el.lign. fremgå, at formålet er almenvelgørende eller almennyttigt, eller at der er tale om et religiøst samfund(509), jf. § 8 A, stk. 2. Det skal tilsvarende fremgå, at et likvidationsprovenu eller overskud ved opløsning skal tilfalde en anden velgørende forening m.v. Endvidere må midlerne kun anvendes til humanitære formål, til forskning, til beskyttelse af naturmiljøet eller til et religiøst samfund(510). For trossamfund, som søger om godkendelse, jf. stk. 4, på baggrund af det religiøse virke, er det endvidere en betingelse, at de er registreret som anerkendt trossamfund efter lov om trossamfund uden for folkekirken eller tilsvarende regler i et andet EU- eller EØS-land. For menigheder, forsamlinger og kredse m.v., som søger om godkendelse, jf. stk. 4, på baggrund af det religiøse virke, er det en betingelse, at de er anerkendt som en del af et trossamfunds anerkendelse efter lov om trossamfund uden for folkekirken eller tilsvarende regler i et andet EU- eller EØS-land. 6. pkt. gælder dog ikke for valgmenigheder, som er anerkendt efter lov om valgmenigheder.(511)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      828,
+      829
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:10:18.742477"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7. → Stk. 3. Fradragsretten efter stk. 2 er betinget af, at foreningen eller det religiøse samfund m.v. er godkendt her i landet eller i et an",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "509",
+      "char_offset": 324,
+      "context": "et religiøst samfund(509), jf. § 8 A, stk. 2."
+    },
+    {
+      "note_number": "510",
+      "char_offset": 617,
+      "context": "et religiøst samfund(510). For trossamfund, s"
+    },
+    {
+      "note_number": "511",
+      "char_offset": 1290,
+      "context": "v om valgmenigheder.(511)"
+    }
+  ],
+  "text_for_embedding": "§ 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7. → Stk. 3. Fradragsretten efter stk. 2 er betinget af, at foreningen eller det religiøse samfund m.v. er godkendt her i landet eller i et andet EU/EØS-land, hvor det er hjemmehørende. Det skal af vedtægter, fundats el.lign. fremgå, at formålet er almenvelgørende eller almennyttigt, eller at der er tale om et religiøst samfund(509), jf. § 8 A, stk. 2. Det skal tilsvarende fremgå, at et likvidationsprovenu eller overskud ved opløsning skal tilfalde en anden velgørende forening m.v. Endvidere må midlerne kun anvendes til humanitære formål, til forskning, til beskyttelse af naturmiljøet eller til et religiøst samfund(510). For trossamfund, som søger om godkendelse, jf. stk. 4, på baggrund af det religiøse virke, er det endvidere en betingelse, at de er registreret som anerkendt trossamfund efter lov om trossamfund uden for folkekirken eller tilsvarende regler i et andet EU- eller EØS-land. For menigheder, forsamlinger og kredse m.v., som søger om godkendelse, jf. stk. 4, på baggrund af det religiøse virke, er det en betingelse, at de er anerkendt som en del af et trossamfunds anerkendelse efter lov om trossamfund uden for folkekirken eller tilsvarende regler i et andet EU- eller EØS-land. 6. pkt. gælder dog ikke for valgmenigheder, som er anerkendt efter lov om valgmenigheder.(511): Stk. 3. Fradragsretten efter stk. 2 er betinget af, at foreningen eller det religiøse samfund m.v. er godkendt her i landet eller i et andet EU/EØS-land, hvor det er hjemmehørende. Det skal af vedtægter, fundats el.lign. fremgå, at formålet er almenvelgørende eller almennyttigt, eller at der er tale om et religiøst samfund(509), jf. § 8 A, stk. 2. Det skal tilsvarende fremgå, at et likvidationsprovenu eller overskud ved opløsning skal tilfalde en anden velgørende forening m.v. Endvidere må midle...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:10:18.742774",
+    "prompt_hash": "3ea6e09ffb2a88fd5320a6a53ad71ccf",
+    "version": "1.0"
+  }
+}

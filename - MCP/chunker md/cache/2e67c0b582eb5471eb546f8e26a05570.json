@@ -1,0 +1,70 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 3",
+  "main_rule": "Uudnyttede fradragsberettigede tab som nævnt i aktieavancebe..",
+  "conditions": [
+    "aktierne er anskaffet i perioden fra den 23"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "§ 43",
+    "§ 9",
+    "§ 4",
+    "§ 33",
+    "stk. 3",
+    "stk. 1",
+    "stk. 4",
+    "stk. 2",
+    "nr. 171",
+    "nr. 1",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "markedsværdi",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "værdiansættelse": [
+      "markedsværdi"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2009,
+    "title": "Stk. 3. Uudnyttede fradragsberettigede tab som nævnt i aktieavancebe...",
+    "chunk_id": "de8dbc5a-0516-4062-9f6c-b65639d3c7ce",
+    "structure_id": "66.2",
+    "summary": "Fallback chunk for Stk. 3. Uudnyttede fradragsberettigede tab som nævnt i aktieavancebe...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Uudnyttede fradragsberettigede tab som nævnt i aktieavancebe...\nStk. 3. Uudnyttede fradragsberettigede tab som nævnt i aktieavancebeskatningslovens § 8, stk. 3, jf. § 43, stk. 1, og § 9 A, stk. 3, i\nlovbekendtgørelse nr. 171 af 6. marts 2009, fra indkomstårene 2002-2009 fradrages i nettogevinster efter § 9, stk. 1, i indkomståret 2010 eller senere, jf. dog 2.-6. pkt. Tab kan kun overføres til fradrag i senere indkomstår, hvis det ikke kan rummes i nettogevinster i et tidligere indkomstår. Hvis den skattepligtige anvender realisationsprincippet på porteføljeaktier, der ikke er optaget til handel på et reguleret marked eller en multilateral handelsfacilitet, kan tab på sådanne aktier, der realiseres den 22. april 2009 eller senere, alene fradrages i nettogevinster på realisationsbeskattede aktier.1. pkt. omfatter ikke fradragsberettigede tab på egne aktier, datterselskabsaktier, jf. § 4 A, og koncernselskabsaktier, jf. § 4 B, der realiseres den 22. april 2009 eller senere. 1. pkt. omfatter heller ikke fradragsberettigede tab på koncerninterne konvertible obligationer og tegningsretter hertil, hvis tabet er realiseret den 22. april 2009 eller senere. Ved fradrag af tab, der er realiseret i indkomståret 2009, anses de først realiserede tab for anvendt først.(292) Stk. 4. (293) Tab ved skift af skattemæssig status efter § 33 A, stk. 2, nr. 1, til at være omfattet af § 9 kan fradrages i indkomstårets nettogevinster på de samme aktier, når aktierne er anskaffet i perioden fra den 23. april 2006 til den 22. april 2009. Skift af skattemæssig status skal ske senest i det fjerde indkomstår efter indkomståret, hvor aktierne er anskaffet.(294) Det opgjorte tab efter 1. pkt. fradrages i de efterfølgende indkomstår efter de principper, der gælder for tab omfattet af § 9, stk. 4, idet tabet alene kan fradrages i nettogevinster på de samme aktier. Det fremførselsberettigede tab skal selvangives i indkomståret og udgør en del af skatteansættelsen for det pågældende indkomstår...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:19.454320",
+    "prompt_hash": "2e67c0b582eb5471eb546f8e26a05570",
+    "version": "1.0"
+  }
+}

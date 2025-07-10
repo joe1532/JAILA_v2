@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 2",
+  "main_rule": "For en person, der er skattepligtig efter kildeskattelovens ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "underskud",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. For en person, der er skattepligtig efter kildeskattelovens ...",
+    "chunk_id": "d444ffd5-04b8-4fb9-94b6-8f81a051d421",
+    "structure_id": "178.1",
+    "summary": "Fallback chunk for Stk. 2. For en person, der er skattepligtig efter kildeskattelovens ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For en person, der er skattepligtig efter kildeskattelovens ...\nStk. 2. For en person, der er skattepligtig efter kildeskattelovens §\n1,\tfinder reglerne i stk. 1 tilsvarende anvendelse på underskud, der indgår i virksomhedsordningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.661155",
+    "prompt_hash": "d7278d861af8aabf1e00dfda2ba686b2",
+    "version": "1.0"
+  }
+}

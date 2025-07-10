@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "stk. 3",
+  "main_rule": "(36)For fordringer erhvervet forud for indtræden af skattepl..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10",
+    "§ 13",
+    "§ 38",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (36)For fordringer erhvervet forud for indtræden af skattepl...",
+    "chunk_id": "a9f5394a-8ef9-44ef-a3f1-8240eb8bee92",
+    "structure_id": "15.2",
+    "summary": "Fallback chunk for Stk. 3. (36)For fordringer erhvervet forud for indtræden af skattepl...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (36)For fordringer erhvervet forud for indtræden af skattepl...\nStk. 3. (36)For fordringer erhvervet forud for indtræden af skattepligt her til landet anses betingelserne i stk. 1 for opfyldt, hvis den skattepligtige har indsendt oplysninger til told- og skatteforvaltningen om beholdningen af fordringer ved indtræden af skattepligt her til landet. Oplysningerne efter 1. pkt. skal være indsendt til told- og skatteforvaltningen inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, for det indkomstår, hvor skattepligt her til landet indtræder. For fordringer, der indgår i en beholdningsoversigt, jf. § 38 A, anses betingelserne i stk. 1 ligeledes for opfyldt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.447508",
+    "prompt_hash": "8e25fd833e466883d17f6d3745651bab",
+    "version": "1.0"
+  }
+}

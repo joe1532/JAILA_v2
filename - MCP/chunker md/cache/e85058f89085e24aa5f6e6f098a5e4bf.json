@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "2-4 anvendelse, såfremt\n1)\ten lov eller en offentlig myndigheds bestemmelse hindrer, at genopførelse sker på den ejendom, hvor de skaderamte goder fandtes, eller\n2)\tskaden har ramt en eller flere erhvervsejendomme, som tilhører samme ejer, og som udgør en driftsenhed, og ejeren ønsker at foretage genopførelse på en anden af disse ejendomme end den skaderamte",
+  "conditions": [
+    "1)\ten lov eller en offentlig myndigheds bestemmelse hindrer, at genopførelse sker på den ejendom, hvor de skaderamte goder fandtes, eller\n2)\tskaden har ramt en eller flere erhvervsejendomme, som tilhører samme ejer, og som udgør en driftsenhed, og ejeren ønsker at foretage genopførelse på en anden af disse ejendomme end den skaderamte"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1",
+    "stk. 2",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Uanset bestemmelsen i stk. 1, nr. 1, ikke er opfyldt, finder...",
+    "chunk_id": "e99be13d-4b22-4fc8-ae58-5969caf311f7",
+    "structure_id": "18.4",
+    "summary": "Fallback chunk for Stk. 5. Uanset bestemmelsen i stk. 1, nr. 1, ikke er opfyldt, finder...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Uanset bestemmelsen i stk. 1, nr. 1, ikke er opfyldt, finder...\nStk. 5. Uanset bestemmelsen i stk. 1, nr. 1, ikke er opfyldt, finder reglerne i stk. 2-4 anvendelse, såfremt\n1)\ten lov eller en offentlig myndigheds bestemmelse hindrer, at genopførelse sker på den ejendom, hvor de skaderamte goder fandtes, eller\n2)\tskaden har ramt en eller flere erhvervsejendomme, som tilhører samme ejer, og som udgør en driftsenhed, og ejeren ønsker at foretage genopførelse på en anden af disse ejendomme end den skaderamte.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.388228",
+    "prompt_hash": "e85058f89085e24aa5f6e6f098a5e4bf",
+    "version": "1.0"
+  }
+}

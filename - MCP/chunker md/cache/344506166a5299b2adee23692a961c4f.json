@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "507cd584-2775-485d-a7b0-12a7a15094cd",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 44.\t(255) Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om retsmøde. Stk. 2. Told- og skatteforvaltningen kan i den enkelte sag anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren tilsiges til dette retsmøde.",
+      "Stk. 5. (258) I sager omfattet af § 7, stk. 1, kan Landsskatteretten indkalde et køretøj til besigtigelse, hvis det findes nødvendigt."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      726,
+      727
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:27:08.997537"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 44.\t(255) Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om retsmøde. Stk. 2. Told- og skatteforvaltningen kan i den enkelte sag anmode om at få lejlighed til at udtale sig mundtligt for retten under et re",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "258",
+      "char_offset": 8,
+      "context": "Stk. 5. (258) I sager omfattet af"
+    }
+  ],
+  "text_for_embedding": "§ 44.\t(255) Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om retsmøde. Stk. 2. Told- og skatteforvaltningen kan i den enkelte sag anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren tilsiges til dette retsmøde. → Stk. 5. (258) I sager omfattet af § 7, stk. 1, kan Landsskatteretten indkalde et køretøj til besigtigelse, hvis det findes nødvendigt.: Stk. 5. (258) I sager omfattet af § 7, stk. 1, kan Landsskatteretten indkalde et køretøj til besigtigelse, hvis det findes nødvendigt....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:27:08.998353",
+    "prompt_hash": "344506166a5299b2adee23692a961c4f",
+    "version": "1.0"
+  }
+}

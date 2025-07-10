@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "6c75fb3c-d70f-420a-a54f-d91f2dcb5e6d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 15\tB. (Ophævet).",
+      "Stk. 4. (596)Det er en betingelse for anvendelse af fradragene i stk. 1, at der sker indberetning af indkomstårets samlede lejeindtægter fra aktiver som nævnt stk. 2 og indkomstårets samlede lejeindtægter fra aktiver som nævnt i stk. 3. Indberetningen af lejeindtægterne skal være foretaget efter regler udstedt i medfør af skatteindberetningslovens § 43 eller modtaget af told- og skatteforvaltningen ved udveksling af oplysninger efter artikel 8ac, stk. 2, i direktiv 2011/16/EU af 15. februar 2011 om administrativt samarbejde på beskatningsområdet og om ophævelse af direktiv 77/799/EØF med senere ændringer eller tilsvarende aftale om udveksling af oplysninger. Har told- og skatteforvaltningen ikke modtaget indberetning eller oplysning om lejeindtægten, kan fradragene i stk. 1 anvendes for indkomstårene 2023-2025, hvis udlejningen er sket gennem en platform(564), der er indberetningspligtig efter regler udstedt i medfør af skatteindberetningslovens § 43 eller efter regler, der implementerer artikel 8ac, stk. 1, i direktiv 2011/16/EU af 15. februar 2011 om administrativt samarbejde på beskatningsområdet og om ophævelse af direktiv 77/799/EØF med senere ændringer eller tilsvarende aftale om udveksling af oplysninger(597)."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      971,
+      972
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:35:02.910442"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 15\tB. (Ophævet). → Stk. 4. (596)Det er en betingelse for anvendelse af fradragene i stk. 1, at der sker indberetning af indkomstårets samlede lejeindtægter fra aktiver som nævnt stk. 2 og indkomstårets samlede lejeindtægter fra aktiver som nævnt i stk. 3. Indberetningen af lejeindtægterne skal være foretaget efter regler udstedt i med",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "596",
+      "char_offset": 8,
+      "context": "Stk. 4. (596)Det er en betingelse"
+    },
+    {
+      "note_number": "564",
+      "char_offset": 866,
+      "context": "t gennem en platform(564), der er indberetnin"
+    },
+    {
+      "note_number": "597",
+      "char_offset": 1230,
+      "context": "sling af oplysninger(597)."
+    }
+  ],
+  "text_for_embedding": "§ 15\tB. (Ophævet). → Stk. 4. (596)Det er en betingelse for anvendelse af fradragene i stk. 1, at der sker indberetning af indkomstårets samlede lejeindtægter fra aktiver som nævnt stk. 2 og indkomstårets samlede lejeindtægter fra aktiver som nævnt i stk. 3. Indberetningen af lejeindtægterne skal være foretaget efter regler udstedt i medfør af skatteindberetningslovens § 43 eller modtaget af told- og skatteforvaltningen ved udveksling af oplysninger efter artikel 8ac, stk. 2, i direktiv 2011/16/EU af 15. februar 2011 om administrativt samarbejde på beskatningsområdet og om ophævelse af direktiv 77/799/EØF med senere ændringer eller tilsvarende aftale om udveksling af oplysninger. Har told- og skatteforvaltningen ikke modtaget indberetning eller oplysning om lejeindtægten, kan fradragene i stk. 1 anvendes for indkomstårene 2023-2025, hvis udlejningen er sket gennem en platform(564), der er indberetningspligtig efter regler udstedt i medfør af skatteindberetningslovens § 43 eller efter regler, der implementerer artikel 8ac, stk. 1, i direktiv 2011/16/EU af 15. februar 2011 om administrativt samarbejde på beskatningsområdet og om ophævelse af direktiv 77/799/EØF med senere ændringer eller tilsvarende aftale om udveksling af oplysninger(597).: Stk. 4. (596)Det er en betingelse for anvendelse af fradragene i stk. 1, at der sker indberetning af indkomstårets samlede lejeindtægter fra aktiver som nævnt stk. 2 og indkomstårets samlede lejeindtægter fra aktiver som nævnt i stk. 3. Indberetningen af lejeindtægterne skal være foretaget efter regler udstedt i medfør af skatteindberetningslovens § 43 eller modtaget af told- og skatteforvaltningen ved udveksling af oplysninger efter artikel 8ac, stk. 2, i direktiv 2011/16/EU af 15. februar 2011...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:35:02.911046",
+    "prompt_hash": "7495dad2f71fdadd29c72e4841aa6e1b",
+    "version": "1.0"
+  }
+}

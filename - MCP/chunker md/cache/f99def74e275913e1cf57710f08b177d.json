@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 11",
+  "subsection": "",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 11"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 11. (27) Erhverver et obligationsudstedende selskab mv. egne obligationer, betragtes...",
+    "chunk_id": "18fe842f-d10e-43c3-9b95-0440b469516d",
+    "structure_id": "11",
+    "summary": "Fallback chunk for § 11. (27) Erhverver et obligationsudstedende selskab mv. egne obligationer, betragtes...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 11. (27) Erhverver et obligationsudstedende selskab mv. egne obligationer, betragtes...\nKap. 3. Personer",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.316231",
+    "prompt_hash": "f99def74e275913e1cf57710f08b177d",
+    "version": "1.0"
+  }
+}

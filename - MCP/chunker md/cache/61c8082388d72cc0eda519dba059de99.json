@@ -1,0 +1,50 @@
+{
+  "law": "lån til beta",
+  "section": "§ 33",
+  "subsection": "stk. 2",
+  "main_rule": "Renter af lån, der er ydet i henhold til lov om lån til beta..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "§ 61",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "renter",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "lån_til_beta",
+    "year": 2025,
+    "title": "Stk. 2. Renter af lån, der er ydet i henhold til lov om lån til beta...",
+    "chunk_id": "3bfe7481-c1db-45c7-a623-26e5277de34d",
+    "structure_id": "133.1",
+    "summary": "Fallback chunk for Stk. 2. Renter af lån, der er ydet i henhold til lov om lån til beta...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Renter af lån, der er ydet i henhold til lov om lån til beta...\nStk. 2. Renter af lån, der er ydet i henhold til lov om lån til betaling af kommunale ejendomsbidrag m.v., kan ikke fradrages ved opgørelsen af den skattepligtige indkomst. Det samme gælder renter af lån ydet efter § 33 i lov om forurenet jord. Endvidere kan renter af lån, jf. ejendomsskattelovens § 61, ikke fradrages ved opgørelsen af den skattepligtige indkomst(714).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.896920",
+    "prompt_hash": "61c8082388d72cc0eda519dba059de99",
+    "version": "1.0"
+  }
+}

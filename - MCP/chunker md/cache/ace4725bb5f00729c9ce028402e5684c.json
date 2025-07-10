@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 21",
+  "subsection": "stk. 10",
+  "main_rule": "(684)Ved valg af status som investeringsinstitut med minimum..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 21",
+    "§ 22",
+    "stk. 10",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. (684)Ved valg af status som investeringsinstitut med minimum...",
+    "chunk_id": "c52a672b-0ef2-4dfa-8549-3bf6c8121426",
+    "structure_id": "123.9",
+    "summary": "Fallback chunk for Stk. 10. (684)Ved valg af status som investeringsinstitut med minimum...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. (684)Ved valg af status som investeringsinstitut med minimum...\nStk. 10. (684)Ved valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, skal der indsendes en meddelelse herom til told- og skatteforvaltningen. Meddelelsen skal indsendes senest den 31. december i kalenderåret før det kalenderår, som meddelelsen skal have virkning fra. For et nyoprettet investeringsinstitut kan valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, have virkning fra det kalenderår, hvori investeringsinstituttet er oprettet, hvis valget træffes samtidig med oprettelsen og der indsendes en meddelelse herom til told- og skatteforvaltningen senest 2 måneder efter oprettelsen, dog senest den 31. december i oprettelsesåret. Meddelelsen som nævnt i 1. og 3. pkt. skal indeholde oplysning om, hvorvidt investeringsinstituttet er aktiebaseret, jf. aktieavancebeskatningslovens § 21, eller obligationsbaseret, jf. aktieavancebeskatningslovens § 22. Skifter investeringsinstituttet efter indsendelse af meddelelsen med de i 4. pkt. nævnte oplysninger fra aktiebaseret, jf. aktieavancebeskatningslovens § 21, til obligationsbaseret, jf. aktieavancebeskatningslovens § 22, eller omvendt, skal der indsendes en meddelelse herom til told- og skatteforvaltningen(685).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.347259",
+    "prompt_hash": "ace4725bb5f00729c9ce028402e5684c",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "(382) Skatteministeren kan fastsætte nærmere regler om andre..",
+  "conditions": [
+    "til dokumentation"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (382) Skatteministeren kan fastsætte nærmere regler om andre...",
+    "chunk_id": "ea924951-2546-4531-af58-b500399e971f",
+    "structure_id": "75.4",
+    "summary": "Fallback chunk for Stk. 5. (382) Skatteministeren kan fastsætte nærmere regler om andre...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (382) Skatteministeren kan fastsætte nærmere regler om andre...\nStk. 5. (382) Skatteministeren kan fastsætte nærmere regler om andre betalingsmåder, som sidestilles med betaling via pengeinstitut, og om krav til dokumentation.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.159786",
+    "prompt_hash": "97769a7e87d043077d213efec894eefe",
+    "version": "1.0"
+  }
+}

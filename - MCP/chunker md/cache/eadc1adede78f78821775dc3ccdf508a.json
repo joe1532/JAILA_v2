@@ -1,0 +1,124 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 1",
+  "main_rule": "3, ansås ikke for opfyldt i SKM 2004 135 V, hvor en udstykning if...",
+  "conditions": [
+    "visse betingelser er opfyldt",
+    "den ejendom, hvor fortjenesten er genanbragt, afstås",
+    "visse betingelser er opfyldt",
+    "visse betingelser er opfyldt",
+    "den ejendom, hvori fortjenesten er genanbragt, eksproprieres, eller der indgås en ekspropriationslignende aftale",
+    "ejendommen retteligt burde være vurderet som beboelsesejendom",
+    "betingelserne heri i øvrigt er opfyldt",
+    "en frivillig aftale ikke blev indgået",
+    "der ikke var sket frivilligt salg",
+    "skattefrihed, at sommerhuset på salgstidspunktet benyttes som fritidsformål",
+    "anvendelse af reglen, at hele erstatningssummen anvendes til genopførelse",
+    "fritagelse for beskatning, at erhververen efter formålet med erhvervelsen aktuelt opfylder betingelserne for at kunne ekspropriere, og at ekspropriation fremstår som det sandsynlige alternativ til en frivillig overdragelse",
+    "vedrørende tilladelse til grusgravning, der først forelå i 1983, fandt Landsskatteretten, at ejendomsoverdragelsen først var sket på dette tidspunkt, hvorfor det var ejendomsavancebeskatningslovens regler, der skulle anvendes",
+    "for skattefrihed efter § 9, at det nye stuehus reelt havde tjent som beboelse, og at det således ikke var tilstrækkeligt, at skatteyderen havde beboet det gamle stuehus eller anden bolig på ejendommen",
+    "for skattefrihed efter EBL § 9, at det nye stuehus reelt har tjent til bolig, og at det således ikke er tilstrækkeligt for skattefrihed, at grundejeren har beboet et tidligere stuehus eller en anden bolig på ejendommen",
+    "om, at der fortsat foreligger ekspropriationsvilje på aftaletidspunktet, og at det er påregnligt, at der vil ske ekspropriation i mangel af en frivillig aftale, jf"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "§ 26",
+    "§ 9",
+    "§ 36",
+    "§ 2",
+    "§ 4",
+    "§ 10",
+    "§ 24",
+    "§ 6",
+    "§ 11",
+    "§ 21",
+    "§ 47",
+    "stk. 1",
+    "stk. 4",
+    "stk. 2",
+    "stk. 3",
+    "stk. 5",
+    "nr. 3",
+    "nr. 2",
+    "nr. 5"
+  ],
+  "cross_references": [
+    "EBL § 9",
+    "EBL § 8",
+    "hvor den ordinære ansættelsesfrist i skatteforvaltningsloven § 26, stk. 2",
+    "hvor den ordinære ansættelsesfrist i skatteforvaltningsloven § 26"
+  ],
+  "legal_concepts": [
+    "beskatning",
+    "indkomstår",
+    "indkomst",
+    "dobbeltbeskatning",
+    "genoptagelse"
+  ],
+  "tags": [
+    "ejendomsskat",
+    "fradrag",
+    "tab",
+    "dobbeltbeskatning",
+    "ansættelse",
+    "genoptagelse",
+    "værdiansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "ejendomsskat"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "internationale": [
+      "dobbeltbeskatning"
+    ],
+    "procedurer": [
+      "ansættelse",
+      "genoptagelse",
+      "værdiansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2004,
+    "title": "§ 8. , stk. 1, nr. 3, ansås ikke for opfyldt i SKM 2004 135 V, hvor en udstykning if....",
+    "chunk_id": "05b2b14f-43b1-4d43-a3a3-d482af4e2ded",
+    "structure_id": "26",
+    "summary": "Fallback chunk for § 8. , stk. 1, nr. 3, ansås ikke for opfyldt i SKM 2004 135 V, hvor en udstykning if....",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 8. , stk. 1, nr. 3, ansås ikke for opfyldt i SKM 2004 135 V, hvor en udstykning if....\nparcelhusreglen pga. manglende udstykningsmulighed, idet det ifølge kommunen ikke kunne udelukkes, at der kunne gives tilladelse til udstykning af ejendommen.\nSe endvidere SKM 2005 101 V samt SKM 2005 201 Ø, hvor der heller ikke opnåedes fritagelse for beskatning. I SKM 2006 905 H blev en beboelsesejendom med en grund på 1756 kvm solgt i 2000 for 1.200.000 kr. Der kunne ikke udstedes værdiforringelseserklæring, idet en frastykning af 700 kvm ikke ville medføre en værdiforringelse af restejendommen eller den bestående bebyggelse. En syns- og skønsrapport fastslog, at restejendommen efter udstykning ville have en værdi på 930.000 kr. og den udstykkede grund en værdi på 245.000 kr. Der kunne på den baggrund ikke siges at være tale om en væsentlig værdiforringelse. Afgørelser efter § 8, stk. 1, nr. 3, påklages til Vurderingsankenævnene jf. Skatteforvaltningslovens § 8.\n(79)\tDet er ikke en betingelse for skattefrihed, at sommerhuset på salgstidspunktet benyttes som fritidsformål. Det er endvidere udelukket at afstå et helårshus skattefrit efter sommerhusreglen. Afgørende herfor er om huset er købt og anvendt som en sommerbolig. Ejerens subjektive hensigter er herefter afgørende for beskatningen. Se hertil landsrettens præmisser i TfS 2007 287 H. Det er tillige en betingelse, at ejendommen udelukkende har været anvendt til fritidsformål. Se hertil SKM 2010 166 H, hvor en ejerlejlighed der var anskaffet med fritidsformål for øje ikke kunne afstås skattefrit, idet ejeren i en del af ejerperioden havde udlånt ejendommen til en slægtnings boligformål. Se tilsvarende SKM 2012 601 ØLR, hvor skatteyderen og hans søskende overtog en landbrugsejendom. På tidspunktet for overtagelsen var ejendommen registreret som en landbrugsejendom med bopælspligt. Skatteyderen erklærede at imødekomme bopælspligten inden for 2 år, hvilket indebar, at ejendommen ikke var blevet købt med henblik på anvendelse s...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "et sommerhus, hvor ejendommen over en årrække mindskes som følge af, at havet æder sig ind på ejendommen for til sidst at sluge sommerhuset",
+    "ved at have sat ild til ejendommen eller have handlet groft uagtsomt ved at have eksperimenteret med krudt eller lignende, ikke vil være omfattet af reglen, da der er tale om en beskadigelse af huset, der ikke skyldes udefra kommende omstændigheder",
+    "være muligt at få dispensation, hvis udskydelsen af afståelsen skyldes forhold som ejeren ikke kan påvirke som uenighed med forsikringsselskab om erstatning",
+    "et sommerhus, hvor ejendommen over en årrække mindskes som følge af, at havet æder sig ind på ejendommen for til sidst at sluge sommerhuset",
+    "ved at have sat ild til ejendommen eller have handlet groft uagtsomt ved at have eksperimenteret med krudt eller lignende, ikke vil være omfattet af reglen, da der er tale om en beskadigelse af huset, der ikke skyldes udefra kommende omstændigheder",
+    "være muligt at få dispensation, hvis udskydelsen af afståelsen skyldes forhold som ejeren ikke kan påvirke som uenighed med forsikringsselskab om erstatning",
+    "at der gives mulighed for genoptagelse for indkomstår, hvor den ordinære ansættelsesfrist i skatteforvaltningsloven § 26, stk",
+    "ikke var tilstrækkeligt, at skatteyderen havde beboet det gamle stuehus eller anden bolig på ejendommen",
+    "ikke er tilstrækkeligt for skattefrihed, at grundejeren har beboet et tidligere stuehus eller en anden bolig på ejendommen",
+    "at der enten skal ske beskatning efter begge regelsæt eller udskydelse af beskatningen efter begge regelsæt",
+    "skattepligtige, hvis de anvendes til genopførelse af den pågældende bolig",
+    "at kommunen havde haft hjemmel til at ekspropriere arealet",
+    "alene fortjenesten, der er omfattet af § 11",
+    "betydningen af vurderingsmæssig status ctr",
+    "stuehuset/ejerboligen, har tilvejebragt et administrativt grundlag for fastlæggelsen af beskatningens størrelse",
+    "en betingelse, at stuehuset/ejerboligen skal være anvendt som bolig for ejeren eller dennes husstand, mens ejendommen har været vurderet som landbrug, gartneri, planteskole, frugtplantage, som skovbrugsejendom eller blandet benyttet ejendom, eller at ejendommen burde være vurderet som sådan"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:06.351953",
+    "prompt_hash": "eadc1adede78f78821775dc3ccdf508a",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "law": "Forældelsesloven",
+  "section": "§ 3",
+  "subsection": "stk. 1",
+  "main_rule": "Fristen er 5 år for krav afledt af en ansættelse vedrørende kontrollerede transaktioner og overdragelse af aktier, aktiver og passiver.",
+  "conditions": [
+    "kontrollerede transaktioner",
+    "overdragelse af aktier",
+    "aktieombytning",
+    "spaltning",
+    "tilførsel af aktiver"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 26, stk. 5",
+    "§ 26, stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "forældelsesfrist",
+    "kontrollerede transaktioner",
+    "aktieombytning",
+    "spaltning",
+    "tilførsel af aktiver"
+  ],
+  "metadata": {
+    "law_id": "forældelsesloven",
+    "year": 2025,
+    "title": "Frist for krav vedrørende kontrollerede transaktioner og aktieoverdragelser",
+    "chunk_id": "d3f5c6a1-9b2e-4f3b-8e5d-2a4f5c9e7b1a",
+    "structure_id": "3.24.2",
+    "summary": "Fristen for krav afledt af kontrollerede transaktioner og aktieoverdragelser er 5 år ifølge forældelseslovens § 3, stk. 1."
+  },
+  "embedding_text": "Stk. 3. Fristen efter forældelseslovens § 3, stk. 1, er 5 år for krav afledt af en ansættelse vedrørende kontrollerede transaktioner, jf. § 26, stk. 5, og for krav afledt af en ansættelse vedrørende overdragelse af aktier, aktiver og passiver som led i en aktieombytning, spaltning eller tilførsel af aktiver, jf. § 26, stk. 8.",
+  "quality_score": 0.9,
+  "tags": [
+    "forældelse",
+    "kontrollerede transaktioner",
+    "aktieombytning"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "forældelse",
+      "kontrollerede transaktioner"
+    ],
+    "øvrige": [
+      "aktieombytning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:01:59.963290",
+    "prompt_hash": "f84a994b97531787c98f74ff190e9655",
+    "version": "1.0"
+  }
+}

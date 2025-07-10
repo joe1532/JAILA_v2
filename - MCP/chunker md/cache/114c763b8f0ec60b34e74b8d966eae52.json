@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3ed5dbcf-2e5f-4a12-a4cb-506d1c40faec",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 37.\t(111) For skattepligtige omfattet af § 12 betragtes gevinst og tab på fordringer og kontrakter omfattet af denne lov som realiseret, hvis gevinsten eller tabet vedrører en fordring eller kontrakt, der omfattes af skattepligt her i landet, og denne skattepligt ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3. Når en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst mellem Danmark og en fremmed stat, Færøerne eller Grønland bliver hjemmehørende uden for Danmark, sidestilles dette ved anvendelse af reglen i 1. pkt., stk. 2-7 og §§ 38-38 B med ophør af skattepligt.",
+      "Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter stk. 4, der anses for realiseret efter stk. 1. Der gives henstand med betaling af den beregnede skat efter reglerne i § 38 og § 38 A, i det omfang gevinst og tab ved skattepligtsophøret skal opgøres efter realisationsprincippet."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      340,
+      341
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:09:10.154626"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 37.\t(111) For skattepligtige omfattet af § 12 betragtes gevinst og tab på fordringer og kontrakter omfattet af denne lov som realiseret, hvis gevinsten eller tabet vedrører en fordring eller kontrakt, der omfattes af skattepligt her i landet, og denne skattepligt ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 37.\t(111) For skattepligtige omfattet af § 12 betragtes gevinst og tab på fordringer og kontrakter omfattet af denne lov som realiseret, hvis gevinsten eller tabet vedrører en fordring eller kontrakt, der omfattes af skattepligt her i landet, og denne skattepligt ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3. Når en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst mellem Danmark og en fremmed stat, Færøerne eller Grønland bliver hjemmehørende uden for Danmark, sidestilles dette ved anvendelse af reglen i 1. pkt., stk. 2-7 og §§ 38-38 B med ophør af skattepligt. → Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter stk. 4, der anses for realiseret efter stk. 1. Der gives henstand med betaling af den beregnede skat efter reglerne i § 38 og § 38 A, i det omfang gevinst og tab ved skattepligtsophøret skal opgøres efter realisationsprincippet.: Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter stk. 4, der anses for realiseret efter stk. 1. Der gives henstand med betaling af den beregnede skat efter reglerne i § 38 og § 38 A, i det omfang gevinst og tab ved skattepligtsophøret skal opgøres efter realisationsprincippet....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:09:10.154788",
+    "prompt_hash": "114c763b8f0ec60b34e74b8d966eae52",
+    "version": "1.0"
+  }
+}

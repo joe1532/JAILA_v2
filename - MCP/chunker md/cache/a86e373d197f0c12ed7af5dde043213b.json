@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1d89e7c8-56fc-4191-b52b-39951625b701",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, efter reglerne i stk. 2-6. Fradragsretten er betinget af, at",
+      "Stk. 6. Ved opgørelsen af den skattepligtige indkomst for en ægtefælle, der ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, medregnes ikke ydelser fra den anden ægtefælle eller udbetalinger fra forsikringer som nævnt i stk. 1, 2, 4 og 5. § 30, stk. 2, finder tilsvarende anvendelse."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      1379,
+      1380
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T16:01:32.355836"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, efter reglerne i stk. 2-6. Fradragsretten er betinget af, at → Stk. 6. Ved opgørelsen af den skattepligtige indkomst for en ægtefælle, der ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, medregnes ikke ydelser fra den anden ægtefælle eller udbetalinger fra forsikringer som nævnt i stk. 1, 2, 4 og 5. § 30, stk. 2, finder tilsvarende anvendelse.: Stk. 6. Ved opgørelsen af den skattepligtige indkomst for en ægtefælle, der ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, medregnes ikke ydelser fra den anden ægtefælle eller udbetalinger fra forsikringer som nævnt i stk. 1, 2, 4 og 5. § 30, stk. 2, finder tilsvarende anvendelse....",
+  "_cache_metadata": {
+    "created": "2025-07-10T16:01:32.355927",
+    "prompt_hash": "a86e373d197f0c12ed7af5dde043213b",
+    "version": "1.0"
+  }
+}

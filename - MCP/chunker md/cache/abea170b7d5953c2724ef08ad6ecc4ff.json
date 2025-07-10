@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 14",
+  "main_rule": "(688)Told- og skatteforvaltningen kan fastsætte nærmere regl..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 14",
+    "stk. 10",
+    "stk. 11"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 14. (688)Told- og skatteforvaltningen kan fastsætte nærmere regl...",
+    "chunk_id": "e5cabb1d-d3c1-4712-bec7-7ce91373e216",
+    "structure_id": "123.12",
+    "summary": "Fallback chunk for Stk. 14. (688)Told- og skatteforvaltningen kan fastsætte nærmere regl...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 14. (688)Told- og skatteforvaltningen kan fastsætte nærmere regl...\nStk. 14. (688)Told- og skatteforvaltningen kan fastsætte nærmere regler om de meddelelser, der skal indsendes efter stk. 10 og 13, og de oplysninger, der skal indsendes efter stk. 11.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.378620",
+    "prompt_hash": "abea170b7d5953c2724ef08ad6ecc4ff",
+    "version": "1.0"
+  }
+}

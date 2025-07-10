@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "2. undlader rettidigt at afgive de i § 66, stk. 2, eller § 66 A, stk.",
+    "chunk_id": "91ff5ef3-5b0f-41ed-914d-34d9e775ffca",
+    "structure_id": "10.2.2",
+    "summary": "Fallback chunk for 2. undlader rettidigt at afgive de i § 66, stk. 2, eller § 66 A, stk.",
+    "status": "fallback"
+  },
+  "embedding_text": "2. undlader rettidigt at afgive de i § 66, stk. 2, eller § 66 A, stk.\n\n2)\tundlader rettidigt at afgive de i § 66, stk. 2, eller § 66 A, stk.\n1,\tomhandlede oplysninger,",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.423876",
+    "prompt_hash": "8075d059e95665f39cbf1d8095b6591c",
+    "version": "1.0"
+  }
+}

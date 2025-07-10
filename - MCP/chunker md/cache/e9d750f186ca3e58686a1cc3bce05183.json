@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 31",
+  "subsection": "stk. 7",
+  "main_rule": "2, 3 og 5 kan tab ved afståelse af koncerninterne konvertible obligationer og tegningsretter til sådanne konvertible obligationer ikke fradrages ved opgørelsen af den skattepligtige indkomst",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 31",
+    "stk. 7",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Uanset stk. 2, 3 og 5 kan tab ved afståelse af koncernintern...",
+    "chunk_id": "e4c4d7d5-bc94-43ef-946c-e0f91e61345f",
+    "structure_id": "13.6",
+    "summary": "Fallback chunk for Stk. 7. Uanset stk. 2, 3 og 5 kan tab ved afståelse af koncernintern...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Uanset stk. 2, 3 og 5 kan tab ved afståelse af koncernintern...\nStk. 7. Uanset stk. 2, 3 og 5 kan tab ved afståelse af koncerninterne konvertible obligationer og tegningsretter til sådanne konvertible obligationer ikke fradrages ved opgørelsen af den skattepligtige indkomst. Ved koncerninterne konvertible obligationer forstås obligationer i koncernforbundne selskaber, jf. selskabsskattelovens § 31 C.(48)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.162208",
+    "prompt_hash": "e9d750f186ca3e58686a1cc3bce05183",
+    "version": "1.0"
+  }
+}

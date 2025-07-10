@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Schema validation failed: 'uuid-her' does not match '^[a-f0-9-]+$'",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8e8a7332-1ae4-49e9-91ad-bd71d1052ff8",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl"
+  },
+  "embedding_text": "\nChunk følgende juridiske markdown sektion til MCP-optimeret format med følgende krav:\n\n1. VIGTIG: BEVAR ALLE juridiske henvisninger præcist:\n   - § henvisninger (f.eks. \"§ 2, stk. 1, nr. 3\")  \n   - Lovforkortelser (f.eks. \"LL § 16, stk. 2\", \"KGL § 17\")\n   - Fodnoter og numre (f.eks. \"(1)\", \"(2)\", \"nr. 1-5\")\n   - Kombinerede henvisninger (f.eks. \"jf. § 6b\")\n\n2. MCP-OPTIMEREDE FELTER (NYT - MEGET VIGTIGT):\n   - law: Lovens navn (f.eks. \"Ligningsloven\", \"Kildeskatteloven\")\n   - section: § nummer (",
+  "quality_score": 0.1,
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 2",
+  "main_rule": "Koncernselskabsaktier anses for ejet direkte af de af det ej..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 2",
+    "§ 31",
+    "§ 16",
+    "§ 4",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3",
+    "stk. 4",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "koncernselskabsaktier",
+    "selskabsskatteloven",
+    "skattefri porteføljeaktier"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskatteloven"
+    ],
+    "øvrige": [
+      "koncernselskabsaktier",
+      "skattefri porteføljeaktier"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:27:30.492975",
+    "prompt_hash": "204fd9e0b3e7607f00fb7eba58f8c998",
+    "version": "1.0"
+  }
+}

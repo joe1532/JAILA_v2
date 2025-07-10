@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5e67cf75-7329-4315-8ce1-0d3229d5d37d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende."
+    ],
+    "section_info": {
+      "paragraf": "62"
+    },
+    "line_range": [
+      909,
+      910
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:00:10.736540"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 62.\\tLoven træder i kraft dagen efter offentliggøre",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende.: § 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:00:10.736729",
+    "prompt_hash": "882101bae5954fd69d45d4fb413c8dc2",
+    "version": "1.0"
+  }
+}

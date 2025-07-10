@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 forhøjes eller nedsættes beløbene med samme procent som den, hvormed årets reguleringstal afviger fra 100",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ved regulering efter stk. 1 forhøjes eller nedsættes beløben...",
+    "chunk_id": "68daafba-4ebe-4d13-a1c6-b3dfc3c20330",
+    "structure_id": "28.1",
+    "summary": "Fallback chunk for Stk. 2. Ved regulering efter stk. 1 forhøjes eller nedsættes beløben...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved regulering efter stk. 1 forhøjes eller nedsættes beløben...\nStk. 2. Ved regulering efter stk. 1 forhøjes eller nedsættes beløbene med samme procent som den, hvormed årets reguleringstal afviger fra 100. De således regulerede beløb afrundes opad til nærmeste kronebeløb, der kan deles med 100.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "regulerede beløb afrundes opad til nærmeste kronebeløb, der kan deles med 100"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.994706",
+    "prompt_hash": "6c1e051599b6c9fdafb25eb1dda2741a",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "da3ed3b8-b987-433f-bc3b-d8c41b09fdf4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 3.\tKlage til Skatteministeriets departement, jf. § 1, stk. 2, og § 2, stk. 1, skal være modtaget i Skatteministeriets departement senest 3 måneder fra modtagelsen af den afgørelse, der klages over."
+    ],
+    "section_info": {
+      "paragraf": "3"
+    },
+    "line_range": [
+      1519,
+      1520
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:34:02.434733"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 3.\tKlage til Skatteministeriets departement, jf. § 1, stk. 2, og § 2, stk. 1, skal være modtaget i Skatteministeriets departement senest 3 måneder fra modtagelsen af den afgørelse, der klages over.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik U",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 3.\tKlage til Skatteministeriets departement, jf. § 1, stk. 2, og § 2, stk. 1, skal være modtaget i Skatteministeriets departement senest 3 måneder fra modtagelsen af den afgørelse, der klages over.: § 3.\tKlage til Skatteministeriets departement, jf. § 1, stk. 2, og § 2, stk. 1, skal være modtaget i Skatteministeriets departement senest 3 måneder fra modtagelsen af den afgørelse, der klages over....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:34:02.434835",
+    "prompt_hash": "b7d38abf414f9c48026580b7aed0cbf3",
+    "version": "1.0"
+  }
+}

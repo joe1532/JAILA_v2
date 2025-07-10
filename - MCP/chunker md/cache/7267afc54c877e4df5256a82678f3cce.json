@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "november 2005 med de undtagelser, der følger af stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2005,
+    "title": "Stk. 2. Loven har virkning fra den 1. november 2005 med de undtagels...",
+    "chunk_id": "13fecdb2-6d98-448d-ace9-20d700b88113",
+    "structure_id": "5.1.1",
+    "summary": "Fallback chunk for Stk. 2. Loven har virkning fra den 1. november 2005 med de undtagels...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Loven har virkning fra den 1. november 2005 med de undtagels...\nStk. 2. Loven har virkning fra den 1. november 2005 med de undtagelser, der følger af stk. 6-9, 11 og 12.(327)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.905637",
+    "prompt_hash": "7267afc54c877e4df5256a82678f3cce",
+    "version": "1.0"
+  }
+}

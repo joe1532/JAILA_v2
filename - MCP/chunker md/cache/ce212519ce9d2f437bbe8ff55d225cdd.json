@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 3",
+  "main_rule": "Der kan til selskaber m.v., der på anmodningstidspunktet, jf..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 3",
+    "stk. 4",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Der kan til selskaber m.v., der på anmodningstidspunktet, jf...",
+    "chunk_id": "ef93bbb0-5787-4299-af26-b7bde50e12a6",
+    "structure_id": "74.2",
+    "summary": "Fallback chunk for Stk. 3. Der kan til selskaber m.v., der på anmodningstidspunktet, jf...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Der kan til selskaber m.v., der på anmodningstidspunktet, jf...\nStk. 3. Der kan til selskaber m.v., der på anmodningstidspunktet, jf. stk. 4, kontrolleres af samme aktionær, jf. § 16 H, stk. 6, og til en eller flere personligt drevne virksomheder, som den anførte personkreds driver i virksomhedsordningen, for hvert indkomstår højst udbetales et samlet beløb svarende til skatteværdien af 35 mio. kr(372). Der foretages en særskilt opgørelse for henholdsvis hvert ikke sambeskattet selskab, hver sambeskattet koncern og virksomheder i virksomhedsordningen. Er der anmodet om udbetaling på grundlag af et større beløb end 35 mio. kr(372)., fordeles beløbet mellem selskaber, sambeskattede koncerner og virksomheder i virksomhedsordningen m.v. i forhold til den del af underskuddet for det enkelte selskab m.v., der stammer fra udgifter til forskning og udvikling, der er anmodet om kontant udbetaling på grundlag af.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.087523",
+    "prompt_hash": "ce212519ce9d2f437bbe8ff55d225cdd",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 7",
+  "main_rule": "Beslutning om, at erhververen indtræder i overdragerens skat..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Beslutning om, at erhververen indtræder i overdragerens skat...",
+    "chunk_id": "7ce55b05-b97c-49ff-82a0-25d217076cc8",
+    "structure_id": "4.21.4",
+    "summary": "Fallback chunk for Stk. 7. Beslutning om, at erhververen indtræder i overdragerens skat...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Beslutning om, at erhververen indtræder i overdragerens skat...\nStk. 7. Beslutning om, at erhververen indtræder i overdragerens skattemæssige stilling, skal senest meddeles i forbindelse med afgivelse af overdragerens oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2.(136)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.047032",
+    "prompt_hash": "f822a563a2d6e739b553550a8dcb637a",
+    "version": "1.0"
+  }
+}

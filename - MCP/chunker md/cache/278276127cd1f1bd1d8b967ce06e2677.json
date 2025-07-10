@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 3",
+  "main_rule": "(80) Dette kapitel og kapitel 7 gælder også gevinst og tab p..",
+  "conditions": [
+    "blot udviklingen er af en karakter, som kan lægges til grund i en finansiel kontrakt, jf"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "§ 10",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (80) Dette kapitel og kapitel 7 gælder også gevinst og tab p...",
+    "chunk_id": "2d9b2dc5-2e3f-406c-853a-2135b39acf00",
+    "structure_id": "32.2",
+    "summary": "Fallback chunk for Stk. 3. (80) Dette kapitel og kapitel 7 gælder også gevinst og tab p...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (80) Dette kapitel og kapitel 7 gælder også gevinst og tab p...\nStk. 3. (80) Dette kapitel og kapitel 7 gælder også gevinst og tab på fordringer, der ikke er omfattet af §§ 4 og 5, hvis fordringen reguleres helt eller delvis i forhold til udviklingen i priser og andet på værdipapirer, varer og andre aktiver m.v., når blot udviklingen er af en karakter, som kan lægges til grund i en finansiel kontrakt, jf. dog § 10. Dette kapitel og kapitel 7 gælder dog ikke, hvis fordringen alene reguleres i forhold til udviklingen i de af Danmarks Statistik beregnede forbrugerprisindeks eller nettoprisindeks. Dette kapitel og kapitel 7 gælder heller ikke, hvis fordringen alene reguleres i forhold til udviklingen i tilsvarende officielle forbrugerprisindeks eller nettoprisindeks inden for Den Europæiske Union eller dens medlemsstater. Dette kapitel og kapitel 7 gælder altid for fordringer, der ganske vist opfylder betingelserne i 2. og 3. pkt. for ikke at være omfattet, men som herudover reguleres helt eller delvis i forhold til udviklingen i et andet grundlag, jf. 1. pkt. og for fordringer, som reguleres på grundlag af valuta og prisindeks som nævnt i 2. og 3. pkt., der ikke vedrører samme område. Prisindeks i et land, der deltager i euroen, og euroen antages at vedrøre samme område.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.363501",
+    "prompt_hash": "278276127cd1f1bd1d8b967ce06e2677",
+    "version": "1.0"
+  }
+}

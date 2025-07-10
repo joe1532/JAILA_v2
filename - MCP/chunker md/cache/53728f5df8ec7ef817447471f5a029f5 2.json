@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 5. Med henblik på kontrol af indeholdelsespligten efter denne o...",
+    "chunk_id": "aaf27eb9-47fe-4e17-8022-0bffdd625bb1",
+    "structure_id": "11.14.8",
+    "summary": "Fallback chunk for Stk. 5. Med henblik på kontrol af indeholdelsespligten efter denne o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Med henblik på kontrol af indeholdelsespligten efter denne o...\nStk. 5. Med henblik på kontrol af indeholdelsespligten efter denne og andre skattelove (arbejdsgiverkontrollen) har told- og skatteforvaltningen, hvis det skønnes nødvendigt, til enhver tid mod behørig legitimation uden retskendelse adgang til arbejdssteder, hvor det skønnes at der udføres lønnet arbejde for en arbejdsgiver. Personer, der ved kontrol som nævnt i 1. pkt. skønnes at udføre beskæftigelse hos den pågældende arbejdsgiver, har pligt til at oplyse navn, adresse, fødselsdato, om der består et ansættelsesforhold, og, hvor dette er tilfældet, ansættelsesperiode og løn- og ansættelsesvilkår. Kontrol som nævnt i 1. pkt., kan dog ikke gennemføres på en ejendom, der alene tjener til privatbolig eller fritidsbolig.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.427801",
+    "prompt_hash": "53728f5df8ec7ef817447471f5a029f5",
+    "version": "1.0"
+  }
+}

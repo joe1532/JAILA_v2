@@ -1,0 +1,116 @@
+{
+  "law": "beskatning af søfolk",
+  "section": "§ 33",
+  "subsection": "stk. 4",
+  "main_rule": "A eren intern lempelsesregel, der kan bruges, hvis der ikke er en indgået en dob..",
+  "conditions": [
+    "en person afrapporterer over for bestyrelsen, modtager instrukser eller deltager i kurser, der har direkte tilknytning til det arbejde, som bliver udført i udlandet",
+    "lønindkomsten i opsigelsesperioden har direkte tilknytning til arbejdet i udlandet, jf",
+    "lønindkomsten er optjent i internationalt farvand eller et fremmed lands farvand, uanset om Danmark har en dobbeltbeskatningsoverenskomst med det fremmede land eller ej",
+    "de sejler for rederier, der er hjemmehørende i disse lande",
+    "arbejdslandet ved en dobbeltbeskatningsaftale har fraskrevet sig retten til at beskatte lønindtægten",
+    "opholdet i det pågældende land har varet 183 dage eller mindre inden for vedkommende indkomstår, og lønnen udbetales fra Danmark, jf",
+    "der er tale om fuld lempelse - ved, at skatteforvaltningen udsteder en attest, der berettiger arbejdsgiveren til at udbetale løn uden indeholdelse af A-skat og arbejdsmarkedsbidrag, jf",
+    "der ses bort fra ophold i Danmark i den angivne periode, indebærer det, at denne periode ikke skal tælle med ved opgørelsen af, om 42-dagesreglen og 6-månedersreglen er opfyldt",
+    "lønmodtageren på en given dato har opholdt sig her i riget i mere end 42 dage inden for de seneste 6 måneder, jf",
+    "lønmodtageren fortsætter med at arbejde i udlandet efter denne dato",
+    "lønindkomsten er optjent ved sejlads i et fremmed lands farvand, og Danmark er tillagt beskatningsretten efter en dobbeltbeskatningsoverenskomst med det fremmede land, kan søfolk kun opnå halv skattelempelse, jf",
+    "lempelsesreglens anvendelse, at lønmodtageren opholder sig i udlandet på 6-månedersdagen",
+    "for, at der ved forskudsregistreringen kan tages hensyn til lempelse efter § 33 A, at lønmodtageren dokumenterer, at han eller hun betaler skat i arbejdsstaten af lønnen, jf"
+  ],
+  "exceptions": [
+    "i sig selv et udlandsophold, at lønmodtageren opholder sig her i riget på 6-månederda- gen, såfremt lønmodtageren fortsætter med at arbejde i udlandet efter denne dato"
+  ],
+  "related_sections": [
+    "§ 33",
+    "§ 1",
+    "§ 5",
+    "§ 7",
+    "§ 13",
+    "§ 9",
+    "§ 62",
+    "§ 3",
+    "§ 8",
+    "stk. 4",
+    "stk. 1",
+    "stk. 6",
+    "stk. 2",
+    "stk. 3",
+    "stk. 5",
+    "nr. 24",
+    "nr. 15"
+  ],
+  "cross_references": [
+    "LL § 33"
+  ],
+  "legal_concepts": [
+    "skattepligtig",
+    "skattepligt",
+    "beskatning",
+    "indkomst",
+    "indkomstår",
+    "ansættelse"
+  ],
+  "tags": [
+    "fradrag",
+    "underskud",
+    "tab",
+    "hjemsted",
+    "skattepligt",
+    "dobbeltbeskatning",
+    "ansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "underskud",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "hjemsted",
+      "skattepligt"
+    ],
+    "internationale": [
+      "dobbeltbeskatning"
+    ],
+    "procedurer": [
+      "ansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "beskatning_af_søfolk",
+    "year": 1996,
+    "title": "§ 33. A eren intern lempelsesregel, der kan bruges, hvis der ikke er en indgået en dob...",
+    "chunk_id": "a4b82882-b1e8-4d44-8fb1-bd4b3b57a2b8",
+    "structure_id": "187",
+    "summary": "Fallback chunk for § 33. A eren intern lempelsesregel, der kan bruges, hvis der ikke er en indgået en dob...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 33. A eren intern lempelsesregel, der kan bruges, hvis der ikke er en indgået en dob...\nSe endvidere cirk 1996 72 pkt. 5.2, Den juridiske vejledning C.F.4.2, Vejledningen: Skatten - ved arbejde i udlandet (P nr. 24) samt Steen Askholt i SR- Skat 2007 141 og SR-Skat 2007 373. Om lempelse ved forskudsansættelsen, se noten til stk. 4.\n(795)\tBestemmelsen finder anvendelse for personer, der er fuldt skattepligtige til Danmark, og medfører alene en skattelempelse for den udenlandske lønindkomst. Skattepligtsforholdet ændres ikke, og lønmodtageren vil således fortsat være fuldt skattepligtig til Danmark af øvrige indtægter under udlandsopholdet.\nOphører den fulde skattepligt efter kildeskattelovens § 1 inden udløbet af 6- månedersperioden, kan den skattepligtige anvende reglerne i § 33 A, stk. 1, på lønindkomst, der er optjent inden skattepligten ophørte, hvis betingelserne i øvrigt er opfyldt, jf. stk. 1, 4. pkt.\nI SKM 2001 194 TSS fandt Told- og Skattestyrelsen, at grænsegængere i henhold til kildeskattelovens §§ 5 A-5 D kan få skattelempelse efter § 33 A uden at være fuldt skattepligtige efter kildeskattelovens § 1, hvis betingelserne i § 33 A ellers er opfyldt.\n(796)\t»Riget« omfatter i denne forbindelse Danmark, Færøerne og Grønland, herunder dansk, færøsk og grønlandsk luftrum, territorialfarvand og kontinentalsokkel.\nI LSRM 1986 65 LSR fandt Landsskatteretten, at reglen om »ophold uden for riget«, ikke var begrænset til arbejdsophold. Ophold i flere lande gælder som en samlet opholdsperiode.\nHvis der under udlandsopholdet erhverves lønindkomst for arbejde udført i Danmark, er udlandsopholdet afbrudt. Det gælder, selv om arbejdet i Danmark har været af kortvarig karakter.\nOppebærer lønmodtageren lønindkomst i forbindelse med sygdom eller barsel, herunder sygedagpenge eller barselsdagpenge, under et ophold i Danmark, anses udlandsopholdet ikke for afbrudt. Hvis der udføres arbejde i Danmark under en barselsorlov, afbrydes udlandsopholdet dog, medmindre der er tale om...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "fortsat være fuldt skattepligtig til Danmark af øvrige indtægter under udlandsopholdet",
+    "at et udlandsophold, der strækker sig over 183 dage (fx fra den 23",
+    "at fx ankomst til Danmark fredag kl",
+    "skattelempelse efter § 33 A i arbejdsmarkedsbidraget på samme måde som i indkomstskatten",
+    "at også personer, der er skattepligtige til Danmark i mindre end 6 måneder efter afrejse fra Danmark, kan anvende lempelsesreglen",
+    "at offentligt ansatte kun får reduceret fritagelsen, hvis de er udsendt til udførelse af systemeksport (da det kan være en virksomhed i konkurrence med private virksomheder)",
+    "beskattes af deres lønindkomst, mens de opholder sig i Danmark - ligesom andre fuldt skattepligtige personer",
+    "skematisk, uafhængigt af om personen har arbejdet under opholdet i Danmark",
+    "ikke, hvor der ikke er begæret lempelse, eller lempelse er sket efter creditmetoden i § 33 eller en dobbeltbeskatningsoverenskomst, jf",
+    "ikke til dobbeltbeskatningslempelse efter § 33 eller en overenskomst",
+    "dansk, færøsk og grønlandsk luftrum, territorialfarvand og kontinentalsokkel",
+    "sygedagpenge eller barselsdagpenge, under et ophold i Danmark, anses udlandsopholdet ikke for afbrudt",
+    "også som afslutning på udlandsopholdet - kan medregnes til udlandsopholdet, jf",
+    "Sundhedsstyrelsen, jf"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:37.992839",
+    "prompt_hash": "0be805acb19f1cb0666636a785a33105",
+    "version": "1.0"
+  }
+}

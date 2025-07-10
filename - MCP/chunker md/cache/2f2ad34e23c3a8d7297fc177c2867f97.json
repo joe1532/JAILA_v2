@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "aafb23d5-373f-489b-b97c-8b5771fc001e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "26)\tErhverver stipendium til dækning af leveomkostninger efter lov om stipendier til visse udenlandske studerende ved korte og mellemlange videregående uddannelser."
+    ],
+    "section_info": {
+      "nummer": "26"
+    },
+    "line_range": [
+      83,
+      84
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:11:11.296767"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 26)\tErhverver stipendium til dækning af leveomkostninger efter lov om ",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 26)\tErhverver stipendium til dækning af leveomkostninger efter lov om stipendier til visse udenlandske studerende ved korte og mellemlange videregående uddannelser.: 26)\tErhverver stipendium til dækning af leveomkostninger efter lov om stipendier til visse udenlandske studerende ved korte og mellemlange videregående uddannelser....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:11:11.297042",
+    "prompt_hash": "2f2ad34e23c3a8d7297fc177c2867f97",
+    "version": "1.0"
+  }
+}

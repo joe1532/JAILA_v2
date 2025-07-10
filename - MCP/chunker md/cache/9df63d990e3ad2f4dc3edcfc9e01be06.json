@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 7",
+  "main_rule": "(736)Ved udnyttelse eller afståelse af købe- eller tegningsr..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 7",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. (736)Ved udnyttelse eller afståelse af købe- eller tegningsr...",
+    "chunk_id": "0be57db2-4767-4866-87ed-69781ddf0d41",
+    "structure_id": "155.8",
+    "summary": "Fallback chunk for Stk. 7. (736)Ved udnyttelse eller afståelse af købe- eller tegningsr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (736)Ved udnyttelse eller afståelse af købe- eller tegningsr...\nStk. 7. (736)Ved udnyttelse eller afståelse af købe- eller tegningsretter, efter at der er indtrådt skattepligt efter stk. 4 eller 5, kan den skattepligtige vælge for disse købe- eller tegningsretter at opgøre det skattepligtige vederlag på grundlag af købe- eller tegningsrettens værdi på dette tidspunkt. Adgang til omberegning efter 1. pkt. er betinget af, at der ved fraflytningen m.v. er afgivet oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2, og at der ved den senere udnyttelse eller afståelse afgives oplysninger herom til told- og skatteforvaltningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.079147",
+    "prompt_hash": "9df63d990e3ad2f4dc3edcfc9e01be06",
+    "version": "1.0"
+  }
+}

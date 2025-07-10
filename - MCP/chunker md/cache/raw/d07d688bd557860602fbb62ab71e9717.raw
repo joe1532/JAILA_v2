@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c009f829-cc36-47b2-b4a2-2dfcf469a386",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37.",
+      "Stk. 2. Skattepligtige omfattet af § 12 kan vælge at anvende lagerprincippet, jf. § 33, stk. 1, ved opgørelsen af gevinst og tab på obligationer optaget til handel på et reguleret marked og på gevinst og tab som følge af valutakursændringer på fordringer og gæld i fremmed valuta. Valget træffes samlet for henholdsvis obligationer optaget til handel på et reguleret marked og valutakursændringer på fordringer og gæld i fremmed valuta.(62) Ved anvendelse af lagerprincippet, jf. 1. pkt., opgøres gevinst og tab på obligationer optaget til handel på et reguleret marked på grundlag af valutakurserne på tidspunktet for obligationens erhvervelse uden hensyn til ændringer i valutakurserne. Når lagerprincippet er valgt, kan valget heraf kun ændres efter tilladelse fra told- og skatteforvaltningen.(63) Stk. 3. (64)Skattepligtige omfattet af § 2 skal anvende lagerprincippet ved opgørelsen af gevinst og tab på fordringer. 1. pkt. omfatter ikke fordringer omfattet af § 4 og fordringer, der er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser. 1. og 2. pkt. finder ikke anvendelse for fordringer omfattet af stk. 5. Endvidere omfatter 1. og 2. pkt. ikke fordringer omfattet af stk. 7 og fordringer, hvor den skattepligtige efter stk. 8-10 har valgt at anvende reglerne i stk. 7. Endelig finder 2. pkt. ikke anvendelse for livsforsikringsselskaber."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      162,
+      163
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:38:10.994628"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 2. Skattepligtige omfattet af § 12 kan vælge at anvende lagerprin",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "62",
+      "char_offset": 436,
+      "context": "ld i fremmed valuta.(62) Ved anvendelse af l"
+    },
+    {
+      "note_number": "63",
+      "char_offset": 797,
+      "context": "skatteforvaltningen.(63) Stk. 3. (64)Skattep"
+    },
+    {
+      "note_number": "64",
+      "char_offset": 810,
+      "context": "ningen.(63) Stk. 3. (64)Skattepligtige omfat"
+    }
+  ],
+  "text_for_embedding": "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 2. Skattepligtige omfattet af § 12 kan vælge at anvende lagerprincippet, jf. § 33, stk. 1, ved opgørelsen af gevinst og tab på obligationer optaget til handel på et reguleret marked og på gevinst og tab som følge af valutakursændringer på fordringer og gæld i fremmed valuta. Valget træffes samlet for henholdsvis obligationer optaget til handel på et reguleret marked og valutakursændringer på fordringer og gæld i fremmed valuta.(62) Ved anvendelse af lagerprincippet, jf. 1. pkt., opgøres gevinst og tab på obligationer optaget til handel på et reguleret marked på grundlag af valutakurserne på tidspunktet for obligationens erhvervelse uden hensyn til ændringer i valutakurserne. Når lagerprincippet er valgt, kan valget heraf kun ændres efter tilladelse fra told- og skatteforvaltningen.(63) Stk. 3. (64)Skattepligtige omfattet af § 2 skal anvende lagerprincippet ved opgørelsen af gevinst og tab på fordringer. 1. pkt. omfatter ikke fordringer omfattet af § 4 og fordringer, der er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser. 1. og 2. pkt. finder ikke anvendelse for fordringer omfattet af stk. 5. Endvidere omfatter 1. og 2. pkt. ikke fordringer omfattet af stk. 7 og fordringer, hvor den skattepligtige efter stk. 8-10 har valgt at anvende reglerne i stk. 7. Endelig finder 2. pkt. ikke anvendelse for livsforsikringsselskaber.: Stk. 2. Skattepligtige omfattet af § 12 kan vælge at anvende lagerprincippet, jf. § 33, stk. 1, ved opgørelsen af gevinst og tab på obligationer optaget til handel på et reguleret marked og på gevinst og tab som følge af valutakursændringer på fordringer og gæld i fremmed valuta. Valget træffes samlet for henholdsvis obligationer optaget til handel på et reguleret marked og valutakursændringer på fordringer og gæld i fremmed valuta.(62) Ved anvendelse af lagerprincippet, jf. 1. pkt., opgøres gev...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:38:10.994910",
+    "prompt_hash": "d07d688bd557860602fbb62ab71e9717",
+    "version": "1.0"
+  }
+}

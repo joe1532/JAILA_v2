@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "stk. 15",
+  "main_rule": "Tab, der realiseres som følge af, at et selskab m.v",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "§ 14",
+    "§ 13",
+    "§ 23",
+    "stk. 15",
+    "stk. 7",
+    "nr. 171"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2009,
+    "title": "Stk. 15. Tab, der realiseres som følge af, at et selskab m.v. i indko...",
+    "chunk_id": "dcd6cd01-5255-4d35-9a3b-bd2c0f7668f0",
+    "structure_id": "70.13",
+    "summary": "Fallback chunk for Stk. 15. Tab, der realiseres som følge af, at et selskab m.v. i indko...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 15. Tab, der realiseres som følge af, at et selskab m.v. i indko...\nStk. 15. Tab, der realiseres som følge af, at et selskab m.v. i indkomståret 2009 skifter status, således at det omfattes af § 19, kan ikke fradrages efter § 14 i lovbekendtgørelse nr. 171 af 6. marts\n2009 eller § 13 A, selv om tabene ellers er omfattet af en af disse bestemmelser. Tabene indgår i stedet i opgørelsen efter § 19 som et tillæg til værdien af aktien eller beviset ved opgørelsen efter § 23, stk. 7.(319)",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "at det omfattes af § 19, kan ikke fradrages efter § 14 i lovbekendtgørelse nr"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:20.374815",
+    "prompt_hash": "851be4589b7cc372f1ff751a0b3eeb28",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "6a816b1f-6d59-4cb6-bb05-c68013e0fb94",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige størrelse, når ydelsen løber ud over aftaleåret.(523) Er beskatningen af den løbende ydelse reguleret i anden lovgivning, er det dog de deri fastsatte bestemmelser, der finder anvendelse.",
+      "Stk. 8. Sker den i stk. 6 nævnte afståelse af den løbende ydelse til tredjemand, skal denne samt senere erhververe medregne ydelserne i den skattepligtige indkomst i de indkomstår, hvori ydelserne betales."
+    ],
+    "section_info": {
+      "stykke": "8"
+    },
+    "line_range": [
+      858,
+      859
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:16:10.502865"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige størrelse, når ydelsen løber ud over aftaleåret.(523) Er beskatningen af den løbende ydelse reguleret i anden lovgivning, er det dog de deri fastsatte bestemmelser, der finder anvendelse. → Stk. 8. Sker den i stk. 6 nævnte afståelse af den løbende ydelse til tredjemand, skal denne samt senere erhververe medregne ydelserne i den skattepligtige indkomst i de indkomstår, hvori ydelserne betales.: Stk. 8. Sker den i stk. 6 nævnte afståelse af den løbende ydelse til tredjemand, skal denne samt senere erhververe medregne ydelserne i den skattepligtige indkomst i de indkomstår, hvori ydelserne betales....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:16:10.502987",
+    "prompt_hash": "258c184d6306dbe11a23674caa51862f",
+    "version": "1.0"
+  }
+}

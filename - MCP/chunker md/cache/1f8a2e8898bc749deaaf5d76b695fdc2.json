@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 31",
+  "subsection": "stk. 6",
+  "main_rule": "1, kan ikke fradrages ved indkomstopgørelsen, medmindre dette følger af skattelovgivningens almindelige regler.(772) § 31 A",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 31",
+    "stk. 6",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Udgifter omfattet af stk. 3, der ikke dækkes af en arbejdsgi...",
+    "chunk_id": "adbe41b2-cc0c-4d98-8ad0-3bd7793bad67",
+    "structure_id": "162.5",
+    "summary": "Fallback chunk for Stk. 6. Udgifter omfattet af stk. 3, der ikke dækkes af en arbejdsgi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Udgifter omfattet af stk. 3, der ikke dækkes af en arbejdsgi...\nStk. 6. Udgifter omfattet af stk. 3, der ikke dækkes af en arbejdsgiver m.v., jf. stk. 1, kan ikke fradrages ved indkomstopgørelsen, medmindre dette følger af skattelovgivningens almindelige regler.(772) § 31 A. (Ophævet).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.366996",
+    "prompt_hash": "1f8a2e8898bc749deaaf5d76b695fdc2",
+    "version": "1.0"
+  }
+}

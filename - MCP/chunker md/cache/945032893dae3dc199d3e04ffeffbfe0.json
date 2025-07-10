@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "§ 12",
+  "subsection": "",
+  "main_rule": "Skatteværdien af de i § 10 nævnte personfradrag opgøres som en procentdel af fra..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 12",
+    "§ 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "underskud"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 12. Skatteværdien af de i § 10 nævnte personfradrag opgøres som en procentdel af fra...",
+    "chunk_id": "e10abd15-f9ef-49ca-9aa3-bdaefd052914",
+    "structure_id": "18",
+    "summary": "Fallback chunk for § 12. Skatteværdien af de i § 10 nævnte personfradrag opgøres som en procentdel af fra...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 12. Skatteværdien af de i § 10 nævnte personfradrag opgøres som en procentdel af fra...\nUnderskud",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:21.191527",
+    "prompt_hash": "945032893dae3dc199d3e04ffeffbfe0",
+    "version": "1.0"
+  }
+}

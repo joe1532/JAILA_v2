@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(245)Motorankenævnets afgørelse skal indeholde oplysninger o..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (245)Motorankenævnets afgørelse skal indeholde oplysninger o...",
+    "chunk_id": "1877ca17-34e7-40d5-b45a-2aadfd480f1b",
+    "structure_id": "4.13.2",
+    "summary": "Fallback chunk for Stk. 3. (245)Motorankenævnets afgørelse skal indeholde oplysninger o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (245)Motorankenævnets afgørelse skal indeholde oplysninger o...\nStk. 3. (245)Motorankenævnets afgørelse skal indeholde oplysninger om forskellige opfattelser under afstemningen både vedrørende resultatet og vedrørende begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse. Afgørelsen skal angive navn på de personer, der har truffet afgørelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.885592",
+    "prompt_hash": "bd010a052c9fd62c41aa05aaae1171c1",
+    "version": "1.0"
+  }
+}

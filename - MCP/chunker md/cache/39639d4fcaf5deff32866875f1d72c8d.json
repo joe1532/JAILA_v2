@@ -1,0 +1,51 @@
+{
+  "law": "Skattestyrelsesloven",
+  "section": "§ 6-10",
+  "subsection": "stk. 7",
+  "main_rule": "Den ordinære funktionsperiode for medlemmer af skatteankenævn pr. 31. oktober 2005 forlænges til den 1. juli 2006.",
+  "conditions": [
+    "forlængelse af funktionsperiode"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "funktionsperiode",
+    "skatteankenævn"
+  ],
+  "metadata": {
+    "law_id": "skattestyrelsesloven",
+    "year": 2005,
+    "title": "Forlængelse af funktionsperiode for skatteankenævn",
+    "chunk_id": "d3b07384-d9a0-4f2a-9c8d-3f6f7e5a8e9b",
+    "structure_id": "5.1.6",
+    "summary": "Forlængelse af funktionsperioden for skatteankenævnets medlemmer til 1. juli 2006 med anvendelse af §§ 6-10 i skattestyrelsesloven."
+  },
+  "embedding_text": "Stk. 7. (332) Den ordinære funktionsperiode for medlemmer af skatteankenævn pr. 31. oktober 2005 forlænges til den 1. juli 2006. I perioden fra den 1. november 2005 til den 1. juli 2006 finder §§ 6-10 i skattestyrelsesloven tilsvarende anvendelse.",
+  "quality_score": 0.95,
+  "tags": [
+    "skatteankenævn",
+    "skattestyrelsesloven",
+    "funktionsperiode"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteankenævn",
+      "skattestyrelsesloven",
+      "funktionsperiode"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:35.379745",
+    "prompt_hash": "39639d4fcaf5deff32866875f1d72c8d",
+    "version": "1.0"
+  }
+}

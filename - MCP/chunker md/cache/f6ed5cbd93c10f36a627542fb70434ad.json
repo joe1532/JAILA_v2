@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 22",
+  "subsection": "stk. 6",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 22",
+    "stk. 6",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1985,
+    "title": "Stk. 6. (152) § 22, stk. 1, omfatter ikke gæld, der er stiftet før d...",
+    "chunk_id": "290209ce-016f-4f84-8196-ad1beb342ce1",
+    "structure_id": "48.5",
+    "summary": "Fallback chunk for Stk. 6. (152) § 22, stk. 1, omfatter ikke gæld, der er stiftet før d...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (152) § 22, stk. 1, omfatter ikke gæld, der er stiftet før d...\nStk. 6. (152) § 22, stk. 1, omfatter ikke gæld, der er stiftet før den 11. december 1985.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.360481",
+    "prompt_hash": "f6ed5cbd93c10f36a627542fb70434ad",
+    "version": "1.0"
+  }
+}

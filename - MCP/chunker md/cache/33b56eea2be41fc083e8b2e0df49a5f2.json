@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "132b2ec8-ea95-4e37-97c3-412c84ca9d05",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 9. For skattepligtige omfattet af stk. 6 medregnes udbytte ikke til den skattepligtige indkomst, i det omfang udbyttet er udloddet fra et selskab omfattet af stk. 6 eller fra et selskab m.v., hvorigennem den skattepligtige direkte eller indirekte kontrollerer et selskab omfattet af stk. 6, og udbyttet ikke overstiger den skat, som den skattepligtige skal betale af indkomsten i selskabet omfattet af stk. 6. Den skattepligtige skal inden for oplysningsfristen efter skattekontrollovens §§ 10-12 afgive oplysninger om udbytter, der ikke medregnes til den skattepligtige indkomst efter 1. pkt."
+    ],
+    "section_info": {
+      "stykke": "9"
+    },
+    "line_range": [
+      1210,
+      1211
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:16:29.762026"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 9. For skattepligtige omfattet af stk. 6 medregnes udbytte ikke til den skattepligtige indkomst, i det omfang udbyttet er udloddet fra et selskab omfattet af stk. 6 eller fra et selskab m.v., hvorigennem den skattepligtige direkte eller indirekte kontrollerer et selskab omfattet af stk. 6, og udbyttet ikke overstiger den skat, som den skattepligtige skal betale af indkomsten i selskabet omfattet af stk. 6. Den skattepligtige skal inden for oplysningsfristen efter skattekontrollovens §§ 10-12 afgive oplysninger om udbytter, der ikke medregnes til den skattepligtige indkomst efter 1. pkt.: Stk. 9. For skattepligtige omfattet af stk. 6 medregnes udbytte ikke til den skattepligtige indkomst, i det omfang udbyttet er udloddet fra et selskab omfattet af stk. 6 eller fra et selskab m.v., hvorigennem den skattepligtige direkte eller indirekte kontrollerer et selskab omfattet af stk. 6, og udbyttet ikke overstiger den skat, som den skattepligtige skal betale af indkomsten i selskabet omfattet af stk. 6. Den skattepligtige skal inden for oplysningsfristen efter skattekontrollovens §§ 10-1...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:29.762469",
+    "prompt_hash": "33b56eea2be41fc083e8b2e0df49a5f2",
+    "version": "1.0"
+  }
+}

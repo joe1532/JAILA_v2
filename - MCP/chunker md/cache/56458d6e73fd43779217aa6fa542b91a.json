@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5bad13b0-effd-4306-ad5d-659f33c7c39b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 30.\t(81) § 29 anvendes ikke på",
+      "5)\taftaler om køb og salg af aktier,(86)"
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      259,
+      260
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:55:09.564111"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 30.\t(81) § 29 anvendes ikke på → 5)\taftaler om køb og salg af aktier,(86)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 30.\\t(81) § 29 anvendes ikke på', '5)\\taftaler om køb og sa",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "86",
+      "char_offset": 36,
+      "context": "b og salg af aktier,(86)"
+    }
+  ],
+  "text_for_embedding": "§ 30.\t(81) § 29 anvendes ikke på → 5)\taftaler om køb og salg af aktier,(86): 5)\taftaler om køb og salg af aktier,(86)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.564270",
+    "prompt_hash": "56458d6e73fd43779217aa6fa542b91a",
+    "version": "1.0"
+  }
+}

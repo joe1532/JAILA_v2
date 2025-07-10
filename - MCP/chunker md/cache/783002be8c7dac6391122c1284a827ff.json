@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "januar 1997 eller senere skifter fra realisationsprincippet til lagerprincippet, skal anvende kontraktens anskaffelsessum som værdien primo for det første indkomstår, hvor ændringen skal have virkning fra",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1997,
+    "title": "Stk. 5. (165) Skattepligtige, som fra den 1. januar 1997 eller sener...",
+    "chunk_id": "96999e9b-5581-464c-9ebb-19a14474295c",
+    "structure_id": "49.2",
+    "summary": "Fallback chunk for Stk. 5. (165) Skattepligtige, som fra den 1. januar 1997 eller sener...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (165) Skattepligtige, som fra den 1. januar 1997 eller sener...\nStk. 5. (165) Skattepligtige, som fra den 1. januar 1997 eller senere skifter fra realisationsprincippet til lagerprincippet, skal anvende kontraktens anskaffelsessum som værdien primo for det første indkomstår, hvor ændringen skal have virkning fra.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.506827",
+    "prompt_hash": "783002be8c7dac6391122c1284a827ff",
+    "version": "1.0"
+  }
+}

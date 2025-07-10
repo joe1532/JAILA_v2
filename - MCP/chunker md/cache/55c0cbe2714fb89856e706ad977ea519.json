@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "stk. 3",
+  "main_rule": "Ved en aktionærs afståelse af aktier, der er optaget til han..",
+  "conditions": [
+    "afståelsen ikke er omfattet af stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10",
+    "§ 28",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1",
+    "stk. 4",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Ved en aktionærs afståelse af aktier, der er optaget til han...",
+    "chunk_id": "b23fbf6c-63b6-496d-b4e2-4bfbb6905025",
+    "structure_id": "122.5",
+    "summary": "Fallback chunk for Stk. 3. Ved en aktionærs afståelse af aktier, der er optaget til han...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Ved en aktionærs afståelse af aktier, der er optaget til han...\nStk. 3. Ved en aktionærs afståelse af aktier, der er optaget til handel på et reguleret marked eller en multilateral handelsfacilitet(672), til det selskab, der har udstedt dem, kan sælger, når afståelsen ikke er omfattet af stk. 2, nr. 2-4, overfor told- og skatteforvaltningen tilkendegive, at salget er omfattet af stk. 1. Det er en betingelse, at tilkendegivelsen fremkommer inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10-13 for det år, hvor afståelsen sker. Stk. 4. Stk. 1 omfatter ikke tegningsretter, der er omfattet af § 28.(673)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.960660",
+    "prompt_hash": "55c0cbe2714fb89856e706ad977ea519",
+    "version": "1.0"
+  }
+}

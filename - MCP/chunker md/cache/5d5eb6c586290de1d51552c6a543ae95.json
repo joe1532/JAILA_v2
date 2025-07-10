@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 16",
+  "main_rule": "(644)Værdien af fribilletter, som giver adgang til at deltag..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 16"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 16. (644)Værdien af fribilletter, som giver adgang til at deltag...",
+    "chunk_id": "18b0e487-d5e1-459e-a87f-f94f4f8e20a9",
+    "structure_id": "121.15",
+    "summary": "Fallback chunk for Stk. 16. (644)Værdien af fribilletter, som giver adgang til at deltag...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 16. (644)Værdien af fribilletter, som giver adgang til at deltag...\nStk. 16. (644)Værdien af fribilletter, som giver adgang til at deltage i et sportsligt eller kulturelt arrangement, beskattes ikke, hvis fribilletterne modtages af en person som led i et ansættelsesforhold. Det er en forudsætning for skattefritagelsen efter 1. pkt., at den ansatte modtager fribilletterne af sin arbejdsgiver, der sponsorerer det sportslige eller kulturelle arrangement, og at fribilletterne indgår som en tillægsydelse til arbejdsgiverens sponsorkontrakt med den sportslige eller kulturelle institution eller virksomhed.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.781861",
+    "prompt_hash": "5d5eb6c586290de1d51552c6a543ae95",
+    "version": "1.0"
+  }
+}

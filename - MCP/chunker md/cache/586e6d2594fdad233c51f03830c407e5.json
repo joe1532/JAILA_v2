@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "(300)Til royalty henregnes betalinger af enhver art, der mod..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (300)Til royalty henregnes betalinger af enhver art, der mod...",
+    "chunk_id": "49743389-1db2-4d08-a161-952638a7cc03",
+    "structure_id": "7.3.3",
+    "summary": "Fallback chunk for Stk. 4. (300)Til royalty henregnes betalinger af enhver art, der mod...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (300)Til royalty henregnes betalinger af enhver art, der mod...\nStk. 4. (300)Til royalty henregnes betalinger af enhver art, der modtages som vederlag for anvendelsen af eller retten til at anvende ethvert patent, varemærke, mønster eller model, tegning, hemmelig formel eller fremstillingsmetode eller som vederlag for oplysninger om industrielle, kommercielle eller videnskabelige erfaringer.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.452230",
+    "prompt_hash": "586e6d2594fdad233c51f03830c407e5",
+    "version": "1.0"
+  }
+}

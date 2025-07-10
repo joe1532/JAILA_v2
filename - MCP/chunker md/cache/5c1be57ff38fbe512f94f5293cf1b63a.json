@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(429) Har den skattepligtige et kørselsmønster, der indebære..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bopæl"
+  ],
+  "tags": [
+    "bopæl",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (429) Har den skattepligtige et kørselsmønster, der indebære...",
+    "chunk_id": "d93be52e-c62a-466a-a8e3-ee13e00d0745",
+    "structure_id": "78.2",
+    "summary": "Fallback chunk for Stk. 3. (429) Har den skattepligtige et kørselsmønster, der indebære...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (429) Har den skattepligtige et kørselsmønster, der indebære...\nStk. 3. (429) Har den skattepligtige et kørselsmønster, der indebærer befordring til så mange forskellige arbejdspladser, at det ikke er sandsynligt, at der køres mellem sædvanlig bopæl og arbejdsplads i mere end 60 arbejdsdage inden for de forudgående 12 måneder, anses befordringen for erhvervsmæssig, jf. stk. 1. Told- og skatteforvaltningen kan dog give den skattepligtige skriftligt pålæg om med fremadrettet virkning i indtil 12 måneder ved kørselsregnskab at dokumentere, at der er tale om erhvervsmæssig befordring som nævnt i stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.343963",
+    "prompt_hash": "5c1be57ff38fbe512f94f5293cf1b63a",
+    "version": "1.0"
+  }
+}

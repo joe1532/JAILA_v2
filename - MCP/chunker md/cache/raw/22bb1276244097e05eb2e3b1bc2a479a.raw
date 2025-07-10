@@ -1,0 +1,43 @@
+{
+  "law": "Told- og Skatteforvaltningsloven",
+  "section": "§ 1",
+  "subsection": "stk. 1",
+  "main_rule": "Told- og skatteforvaltningen udøver forvaltningen af lovgivning om skatter.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "forvaltning",
+    "skatter"
+  ],
+  "metadata": {
+    "law_id": "told_og_skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Told- og skatteforvaltningens opgaver",
+    "chunk_id": "d3b07384-d9a1-4f3b-8b4c-2f9e5b9f1c3e",
+    "structure_id": "2.1",
+    "summary": "Told- og skatteforvaltningen er ansvarlig for forvaltningen af skatterelateret lovgivning."
+  },
+  "embedding_text": "§ 1. (1) Told- og skatteforvaltningen udøver forvaltningen af lovgivning om skatter.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatteforvaltning",
+    "skatterådet"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteforvaltning",
+      "skatterådet"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:26.313934",
+    "prompt_hash": "22bb1276244097e05eb2e3b1bc2a479a",
+    "version": "1.0"
+  }
+}

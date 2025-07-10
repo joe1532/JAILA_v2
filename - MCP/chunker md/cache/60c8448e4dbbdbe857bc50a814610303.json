@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "3 ejes direkte af flere selskabsaktionærer omfattet af stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Hvis de samme aktier som følge af stk. 3 ejes direkte af fle...",
+    "chunk_id": "2d745caf-3fe7-41bf-a520-56a863ce02fe",
+    "structure_id": "5.3",
+    "summary": "Fallback chunk for Stk. 4. Hvis de samme aktier som følge af stk. 3 ejes direkte af fle...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Hvis de samme aktier som følge af stk. 3 ejes direkte af fle...\nStk. 4. Hvis de samme aktier som følge af stk. 3 ejes direkte af flere selskabsaktionærer omfattet af stk. 3, 1. pkt., anses aktierne for ejet direkte af den øverste aktionær.(23)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:41.825274",
+    "prompt_hash": "60c8448e4dbbdbe857bc50a814610303",
+    "version": "1.0"
+  }
+}

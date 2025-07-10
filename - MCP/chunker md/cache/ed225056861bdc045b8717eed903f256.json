@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ae425e59-0cc8-40c6-ae28-cdad2273fd71",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 10.\tOphører en person med at være skattepligtig efter § 1, uden at der er tale om dødsfald, eller bliver en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, på Færøerne eller i Grønland, anses aktiver, som ikke fortsat er omfattet af dansk beskatning, for afhændet på fraflytningstidspunktet. Aktiverne anses for afhændet til handelsværdien på fraflytningstidspunktet.(88)"
+    ],
+    "section_info": {
+      "paragraf": "10"
+    },
+    "line_range": [
+      218,
+      219
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:35:02.400180"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 10.\tOphører en person med at være skattepligtig efter § 1, uden at der er tale om dødsfald, eller bliver en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, på Færøerne eller i Grønland, anses aktiver, som ikke fortsat er om",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "88",
+      "char_offset": 418,
+      "context": "lytningstidspunktet.(88)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 10.\tOphører en person med at være skattepligtig efter § 1, uden at der er tale om dødsfald, eller bliver en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, på Færøerne eller i Grønland, anses aktiver, som ikke fortsat er omfattet af dansk beskatning, for afhændet på fraflytningstidspunktet. Aktiverne anses for afhændet til handelsværdien på fraflytningstidspunktet.(88): § 10.\tOphører en person med at være skattepligtig efter § 1, uden at der er tale om dødsfald, eller bliver en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, på Færøerne eller i Grønland, anses aktiver, som ikke fortsat er omfattet af dansk beskatning, for afhændet på fraflytningstidspunktet. Aktiverne anses for afhændet til handelsværdien på fraflytningstidspunktet.(88)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:35:02.400300",
+    "prompt_hash": "ed225056861bdc045b8717eed903f256",
+    "version": "1.0"
+  }
+}

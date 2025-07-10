@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "7f84bb2b-0745-4bdc-b53a-6cd7b32b2420",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 10.\tRealkreditinstitutter, der har tilladelse i henhold til lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ikke medregne gevinst og tab på følgende fordringer og gæld ved opgørelsen af den skattepligtige indkomst: 1) Lån i danske kroner, der udbetales på grundlag af realkreditobligationer eller andre værdipapirer, og de herved udstedte værdipapirer, når instituttets kursgevinst på udlånet inden for hvert indkomstår vil svare til instituttets kurstab på de udstedte værdipapirer, idet der dog ses bort fra forskelle mellem indkomstårets kursgevinst og kurstab som følge af mindre tidsmæssige afvigelser mellem forfaldsterminer og mellem indfrielser og de dertil hørende udtrækninger,",
+      "4)\tlån ydet til yngre jordbrugere af Dansk Landbrugs Realkreditfond, jf. lovbekendtgørelse nr. 110 af 25. februar 1991, kontantlån ydet til jordbrugere af Dansk Landbrugs Realkreditfond, jf. lov om statsgaranti for gældssaneringslån til jordbrugere, og kontantlån, som er eller bliver optaget til refinansiering af K-lån optaget i Dansk Landbrugs Realkreditfond, når det er en betingelse for K-lånet, at refinansiering skal finde sted som kontantlån,"
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      72,
+      73
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:22:08.280209"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 10.\tRealkreditinstitutter, der har tilladelse i henhold til lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ikke medregne gevinst og tab på følgende fordringer og gæld ved opgørelsen af den skattepligtige indkomst: 1) ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 10.\tRealkreditinstitutter, der har tilladelse i henhold til lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ikke medregne gevinst og tab på følgende fordringer og gæld ved opgørelsen af den skattepligtige indkomst: 1) Lån i danske kroner, der udbetales på grundlag af realkreditobligationer eller andre værdipapirer, og de herved udstedte værdipapirer, når instituttets kursgevinst på udlånet inden for hvert indkomstår vil svare til instituttets kurstab på de udstedte værdipapirer, idet der dog ses bort fra forskelle mellem indkomstårets kursgevinst og kurstab som følge af mindre tidsmæssige afvigelser mellem forfaldsterminer og mellem indfrielser og de dertil hørende udtrækninger, → 4)\tlån ydet til yngre jordbrugere af Dansk Landbrugs Realkreditfond, jf. lovbekendtgørelse nr. 110 af 25. februar 1991, kontantlån ydet til jordbrugere af Dansk Landbrugs Realkreditfond, jf. lov om statsgaranti for gældssaneringslån til jordbrugere, og kontantlån, som er eller bliver optaget til refinansiering af K-lån optaget i Dansk Landbrugs Realkreditfond, når det er en betingelse for K-lånet, at refinansiering skal finde sted som kontantlån,: 4)\tlån ydet til yngre jordbrugere af Dansk Landbrugs Realkreditfond, jf. lovbekendtgørelse nr. 110 af 25. februar 1991, kontantlån ydet til jordbrugere af Dansk Landbrugs Realkreditfond, jf. lov om statsgaranti for gældssaneringslån til jordbrugere, og kontantlån, som er eller bliver optaget til refinansiering af K-lån optaget i Dansk Landbrugs Realkreditfond, når det er en betingelse for K-lånet, at refinansiering skal finde sted som kontantlån,...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:22:08.284018",
+    "prompt_hash": "f402a6cc632ca421f679ddeb5c6a329d",
+    "version": "1.0"
+  }
+}

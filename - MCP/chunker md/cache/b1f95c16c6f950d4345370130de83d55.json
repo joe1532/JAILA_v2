@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3a95f822-a861-41d7-bcc2-4340528c7c13",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "25)\tErhverver stipendium til dækning af leveomkostninger efter lov om universiteter (universitetsloven).(30)"
+    ],
+    "section_info": {
+      "nummer": "25"
+    },
+    "line_range": [
+      81,
+      82
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:10:29.392135"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 25)\tErhverver stipendium til dækning af leveomkostninger efter lov om ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "30",
+      "char_offset": 104,
+      "context": "(universitetsloven).(30)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 25)\tErhverver stipendium til dækning af leveomkostninger efter lov om universiteter (universitetsloven).(30): 25)\tErhverver stipendium til dækning af leveomkostninger efter lov om universiteter (universitetsloven).(30)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:10:29.393544",
+    "prompt_hash": "b1f95c16c6f950d4345370130de83d55",
+    "version": "1.0"
+  }
+}

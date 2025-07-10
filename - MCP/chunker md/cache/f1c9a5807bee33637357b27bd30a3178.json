@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "bb1e65bc-6e8c-4905-99a2-f57ee52c78e4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt:",
+      "Stk. 2. Har fonden hjemsted i et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010 om gensidig bistand ved inddrivelse af fordringer i forbindelse med skatter, afgifter og andre foranstaltninger, er anvendelse af §§ 35 C-35 E endvidere betinget af, at der stilles betryggende sikkerhed for betalingen af stifterskatten. Sikkerheden skal stå i passende forhold til stifterskatten og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed(233). Flytter fonden efterfølgende hjemsted til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      542,
+      543
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:23:04.236321"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → Stk. 2. Har fonden hjemsted i et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bis",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "233",
+      "char_offset": 635,
+      "context": "etryggende sikkerhed(233). Flytter fonden eft"
+    }
+  ],
+  "text_for_embedding": "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → Stk. 2. Har fonden hjemsted i et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010 om gensidig bistand ved inddrivelse af fordringer i forbindelse med skatter, afgifter og andre foranstaltninger, er anvendelse af §§ 35 C-35 E endvidere betinget af, at der stilles betryggende sikkerhed for betalingen af stifterskatten. Sikkerheden skal stå i passende forhold til stifterskatten og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed(233). Flytter fonden efterfølgende hjemsted til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning.: Stk. 2. Har fonden hjemsted i et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010 om gensidig bistand ved inddrivelse af fordringer i forbindelse med skatter, afgifter og andre foranstaltninger, er anvendelse af §§ 35 C-35 E endvidere betinget af, at der stilles betryggende sikkerhed for betalingen af stifterskatten. Sikkerheden skal stå i passende forhold til stifterskatten og kan ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:23:04.239643",
+    "prompt_hash": "f1c9a5807bee33637357b27bd30a3178",
+    "version": "1.0"
+  }
+}

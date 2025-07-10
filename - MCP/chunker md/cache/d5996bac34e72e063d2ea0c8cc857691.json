@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(299)(298)Told- og skatteforvaltningen kan fastsætte regler ..",
+  "conditions": [
+    "udbetalingen eller godskrivningen ikke foretages direkte til royaltymodtageren, men til en person, et dødsbo, et selskab, en fond, en forening eller en institution m"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (299)(298)Told- og skatteforvaltningen kan fastsætte regler ...",
+    "chunk_id": "56d30312-49d1-476c-897c-35c9b02825f6",
+    "structure_id": "7.3.2",
+    "summary": "Fallback chunk for Stk. 3. (299)(298)Told- og skatteforvaltningen kan fastsætte regler ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (299)(298)Told- og skatteforvaltningen kan fastsætte regler ...\nStk. 3. (299)(298)Told- og skatteforvaltningen kan fastsætte regler om, at indeholdelsespligten ikke påhviler den, for hvis regning udbetaling eller godskrivning af royalty foretages, såfremt udbetalingen eller godskrivningen ikke foretages direkte til royaltymodtageren, men til en person, et dødsbo, et selskab, en fond, en forening eller en institution m.v. med hjemting her i landet, der varetager royaltymodtagerens interesser. I så fald pålægges indeholdelsespligten og de hertil knyttede pligter til indbetaling og indsendelse af oplysninger i stedet for den nævnte person, dødsbo, selskab, fond, forening eller institution m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.341813",
+    "prompt_hash": "d5996bac34e72e063d2ea0c8cc857691",
+    "version": "1.0"
+  }
+}

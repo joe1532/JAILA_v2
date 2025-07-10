@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Skatteministeren eller den, som ministeren bemyndiger dertil..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Skatteministeren eller den, som ministeren bemyndiger dertil...",
+    "chunk_id": "9f7771ec-5008-4ff2-ac45-c3fb59ac078b",
+    "structure_id": "2.12.1",
+    "summary": "Fallback chunk for Stk. 2. Skatteministeren eller den, som ministeren bemyndiger dertil...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Skatteministeren eller den, som ministeren bemyndiger dertil...\nStk. 2. Skatteministeren eller den, som ministeren bemyndiger dertil, kan efter anmodning tillade et medlem at udtræde af nævnet, hvis medlemmet på grund af sin helbredstilstand, varetagelse af andet offentligt hverv, forretninger el.lign. har rimelig grund til at ønske sig fritaget for hvervet. Skatteministeren eller den, som ministeren bemyndiger dertil, kan endvidere efter anmodning meddele et medlem orlov i en periode på op til 12 måneder regnet fra meddelelse af orlov. Yderligere orlov kan ikke meddeles.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:29.622567",
+    "prompt_hash": "561c56782bc2125715cf1c74d649b568",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8f818a4b-7424-478f-9374-0c6d13867b53",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 4.\t(11)Tab på fordringer på koncernforbundne selskaber kan ikke fradrages. Dette gælder tillige tab på fordringer på sambeskattede selskaber og selskaber, der vil kunne sambeskattes, jf. selskabsskattelovens §§ 31 og 31 A. Det ikke-fradragsberettigede tab opgøres på grundlag af valutakurserne på tidspunktet for fordringens erhvervelse uden hensyn til ændringer i valutakurserne.",
+      "Stk. 3. (13)Stk. 1 finder ikke anvendelse, såfremt fordringen er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser og kreditor ikke har været sambeskattet med debitor eller fordringen er stiftet efter ophør af sambeskatning. Dette gælder dog kun, hvis det godtgøres, at den tilsvarende gevinst på gælden er skattepligtig for debitor eller er omfattet af regler om nedsættelse af uudnyttede, fradragsberettigede underskud og tab. Afhænger skattepligten henholdsvis nedsættelsen af uudnyttede, fradragsberettigede underskud og tab for debitor af adgangen til fradrag for kreditor, anses gevinsten i medfør af denne bestemmelse for skattepligtig henholdsvis omfattet af regler om nedsættelse af uudnyttede, fradragsberettigede underskud og tab.(14) Endvidere finder stk. 1 ikke anvendelse på tab på obligationer eller andre fordringer optaget til handel på et reguleret marked.(15)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      47,
+      48
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:16:07.053850"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 4.\t(11)Tab på fordringer på koncernforbundne selskaber kan ikke fradrages. Dette gælder tillige tab på fordringer på sambeskattede selskaber og selskaber, der vil kunne sambeskattes, jf. selskabsskattelovens §§ 31 og 31 A. Det ikke-fradragsberettigede tab opgøres på grundlag af valutakurserne på tidspunktet for fordringens erhver",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "13",
+      "char_offset": 8,
+      "context": "Stk. 3. (13)Stk. 1 finder ikke a"
+    },
+    {
+      "note_number": "14",
+      "char_offset": 786,
+      "context": "de underskud og tab.(14) Endvidere finder st"
+    },
+    {
+      "note_number": "15",
+      "char_offset": 919,
+      "context": "et reguleret marked.(15)"
+    }
+  ],
+  "text_for_embedding": "§ 4.\t(11)Tab på fordringer på koncernforbundne selskaber kan ikke fradrages. Dette gælder tillige tab på fordringer på sambeskattede selskaber og selskaber, der vil kunne sambeskattes, jf. selskabsskattelovens §§ 31 og 31 A. Det ikke-fradragsberettigede tab opgøres på grundlag af valutakurserne på tidspunktet for fordringens erhvervelse uden hensyn til ændringer i valutakurserne. → Stk. 3. (13)Stk. 1 finder ikke anvendelse, såfremt fordringen er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser og kreditor ikke har været sambeskattet med debitor eller fordringen er stiftet efter ophør af sambeskatning. Dette gælder dog kun, hvis det godtgøres, at den tilsvarende gevinst på gælden er skattepligtig for debitor eller er omfattet af regler om nedsættelse af uudnyttede, fradragsberettigede underskud og tab. Afhænger skattepligten henholdsvis nedsættelsen af uudnyttede, fradragsberettigede underskud og tab for debitor af adgangen til fradrag for kreditor, anses gevinsten i medfør af denne bestemmelse for skattepligtig henholdsvis omfattet af regler om nedsættelse af uudnyttede, fradragsberettigede underskud og tab.(14) Endvidere finder stk. 1 ikke anvendelse på tab på obligationer eller andre fordringer optaget til handel på et reguleret marked.(15): Stk. 3. (13)Stk. 1 finder ikke anvendelse, såfremt fordringen er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser og kreditor ikke har været sambeskattet med debitor eller fordringen er stiftet efter ophør af sambeskatning. Dette gælder dog kun, hvis det godtgøres, at den tilsvarende gevinst på gælden er skattepligtig for debitor eller er omfattet af regler om nedsættelse af uudnyttede, fradragsberettigede underskud og tab. Afhænger skattepligten hen...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:16:07.053931",
+    "prompt_hash": "747383e58594c46cca00bc0482aa41ec",
+    "version": "1.0"
+  }
+}

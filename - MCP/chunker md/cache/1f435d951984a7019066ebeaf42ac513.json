@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "(92) Told- og skatteforvaltningen skal forelægge en anmodnin..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (92) Told- og skatteforvaltningen skal forelægge en anmodnin...",
+    "chunk_id": "2dae45c2-a668-4670-a07c-b1e544f9cfbb",
+    "structure_id": "3.8.3",
+    "summary": "Fallback chunk for Stk. 4. (92) Told- og skatteforvaltningen skal forelægge en anmodnin...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (92) Told- og skatteforvaltningen skal forelægge en anmodnin...\nStk. 4. (92) Told- og skatteforvaltningen skal forelægge en anmodning om et bindende svar for Skatterådet til afgørelse, jf. § 2, stk. 2, hvis\n1)\tsvaret vil kunne få konsekvenser for et større antal skatteplig\ntige,\n2)\tsvaret vedrører større økonomiske værdier,\n3)\tsvaret angår fortolkning af væsentlig betydning for lovgivningen,\n4)\tder ved besvarelsen skal tages stilling til et EU-retligt spørgsmål af væsentlig rækkevidde eller\n5)\tsagen i øvrigt har påkaldt sig eller skønnes at ville påkalde sig større offentlig interesse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.376623",
+    "prompt_hash": "1f435d951984a7019066ebeaf42ac513",
+    "version": "1.0"
+  }
+}

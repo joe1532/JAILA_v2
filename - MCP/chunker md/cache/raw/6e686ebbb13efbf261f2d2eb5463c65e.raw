@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1398814b-e454-4913-a076-c964103db75d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation.",
+      "Stk. 4. (216) I sager omfattet af regler udstedt i medfør af § 35 b, stk. 3, kan skatteankeforvaltningen udarbejde en sagsfremstilling,"
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      641,
+      645
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:12:33.452806"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektr",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "216",
+      "char_offset": 8,
+      "context": "Stk. 4. (216) I sager omfattet af"
+    },
+    {
+      "note_number": "217",
+      "char_offset": 610,
+      "context": "anvendelse.\n§ 35 e. (217) Klageren har adgang"
+    }
+  ],
+  "text_for_embedding": "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation. → Stk. 4. (216) I sager omfattet af regler udstedt i medfør af § 35 b, stk. 3, kan skatteankeforvaltningen udarbejde en sagsfremstilling,: Stk. 4. (216) I sager omfattet af regler udstedt i medfør af § 35 b, stk. 3, kan skatteankeforvaltningen udarbejde en sagsfremstilling,\nog skatteankeforvaltningen skal udarbejde sagsfremstilling, hvis Landsskatteretten anmoder om dette og sagen skal afgøres af Landsskatteretten efter § 35 b, stk. 3, 2. pkt. Skatteankeforvaltnin- gen kan tilsvarende udarbejde en sagsfremstilling i sager, der efter § 4 a, stk. 1, jf. §§ 6 og 6 b, § 4 a, stk. 2, eller § 6 skal behandles af skatteankeforvaltningen e...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:12:33.454382",
+    "prompt_hash": "6e686ebbb13efbf261f2d2eb5463c65e",
+    "version": "1.0"
+  }
+}

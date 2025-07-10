@@ -1,0 +1,52 @@
+{
+  "law": "medarbejderinvesteringsselskaber",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "3 sker, når følgende betingelser er opfyldt:\n1) S\telskabet skal være gyldigt stiftet og registreret efter sit hjemlands regler",
+  "conditions": [
+    "følgende betingelser er o",
+    "følgende betingelser er opfyldt:\n1) S\telskabet skal være gyldigt stiftet og registreret efter sit hjemlands regler"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "hjemsted",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "hjemsted"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "medarbejderinvesteringsselskaber",
+    "year": 2025,
+    "title": "Stk. 4. Godkendelse efter stk. 3 sker, når følgende betingelser er o...",
+    "chunk_id": "58e95cdf-59ac-4503-acb4-bce61f6a38b7",
+    "structure_id": "37.3",
+    "summary": "Fallback chunk for Stk. 4. Godkendelse efter stk. 3 sker, når følgende betingelser er o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Godkendelse efter stk. 3 sker, når følgende betingelser er o...\nStk. 4. Godkendelse efter stk. 3 sker, når følgende betingelser er opfyldt:\n1) S\telskabet skal være gyldigt stiftet og registreret efter sit hjemlands regler.\n2) S\telskabet skal kunne sidestilles med et medarbejderinvesteringsselskab med hjemsted i Danmark, jf. lov om medarbejderinvesteringsselskaber.\n3)\tSelskabet skal indvillige i at påtage sig de forpligtelser m.v.,\nder stilles til medarbejderinvesteringsselskaber med hjemsted i Danmark.\n4) Det skal være muligt via direktivet om gensidig bistand mellem medlemsstaternes kompetente myndigheder inden for området direkte skatter, visse punktafgifter og afgiftsbelastning af forsikringspræmier, en dobbeltbeskatningsoverenskomst eller anden aftale om udveksling af oplysninger at verificere selskabets dokumentation vedrørende selskabet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.017064",
+    "prompt_hash": "96ca1c16cd911fafd9010a1ca9e1b5b4",
+    "version": "1.0"
+  }
+}

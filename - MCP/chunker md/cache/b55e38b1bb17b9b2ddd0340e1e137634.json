@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "stk. 4",
+  "main_rule": "Den skattepligtige skal inden udløbet af oplysningsfristen e..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10",
+    "§ 13",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Den skattepligtige skal inden udløbet af oplysningsfristen e...",
+    "chunk_id": "4f8b2bc2-78ca-4bb2-a73a-315f64459601",
+    "structure_id": "81.3",
+    "summary": "Fallback chunk for Stk. 4. Den skattepligtige skal inden udløbet af oplysningsfristen e...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Den skattepligtige skal inden udløbet af oplysningsfristen e...\nStk. 4. Den skattepligtige skal inden udløbet af oplysningsfristen efter skattekontrollovens § 10, jf. § 13, indsende en erklæring fra arbejdsgiveren om karakteren af udlandsarbejdet, opholdenes varighed og om lønindkomsten under udlandsopholdene.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.531168",
+    "prompt_hash": "b55e38b1bb17b9b2ddd0340e1e137634",
+    "version": "1.0"
+  }
+}

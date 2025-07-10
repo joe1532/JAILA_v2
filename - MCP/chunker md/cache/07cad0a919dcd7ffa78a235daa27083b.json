@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 26",
+  "subsection": "stk. 15",
+  "main_rule": "(161) Ved opgørelsen af gevinst og tab på fordringer og gæld..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 26",
+    "stk. 15",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1986,
+    "title": "Stk. 15. (161) Ved opgørelsen af gevinst og tab på fordringer og gæld...",
+    "chunk_id": "153ae563-3d83-4176-b41e-8de3624e6ce7",
+    "structure_id": "48.14",
+    "summary": "Fallback chunk for Stk. 15. (161) Ved opgørelsen af gevinst og tab på fordringer og gæld...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 15. (161) Ved opgørelsen af gevinst og tab på fordringer og gæld...\nStk. 15. (161) Ved opgørelsen af gevinst og tab på fordringer og gæld i fremmed valuta, der er erhvervet henholdsvis påtaget før indkomståret 1986 og havde tilknytning til erhvervsmæssig virksomhed, kan personer og dødsboer ved anvendelsen af reglerne i § 26, stk. 2 og 3, i stedet for anskaffelsessummen henholdsvis værdien ved forpligtelsens påtagelse benytte værdien ved begyndelsen af indkomståret 1986 eller værdien pr. 31. december 1985.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.461625",
+    "prompt_hash": "07cad0a919dcd7ffa78a235daa27083b",
+    "version": "1.0"
+  }
+}

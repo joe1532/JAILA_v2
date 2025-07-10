@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e581fa0c-37eb-4b6f-b6b3-e06acfd81062",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 12. Hvis oplysninger efter stk. 11 ikke indsendes rettidigt, beskattes deltagerne af gevinst og tab på beviser i investeringsinstituttet, der hidrører fra det kalenderår, der ligger forud for det kalenderår, hvor der ikke er sket rettidig indsendelse af oplysninger, efter reglerne i aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. 1. pkt. gælder tilsvarende, hvis der ikke gives rettidige og korrekte oplysninger om minimumsindkomst m.v. og sammensætningen heraf til deltagernes værdipapircentral eller pengeinstitut m.v. her i landet efter regler udstedt i medfør af skatteindberetningslovens § 18, stk. 5, og depositarer eller kontoførere i udlandet, således at disse kan indsende rettidig indberetning. Hvis der fra investeringsinstituttet mangler rettidige og korrekte oplysninger for flere på"
+    ],
+    "section_info": {
+      "stykke": "12"
+    },
+    "line_range": [
+      1150,
+      1152
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:05:53.973906"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 12. Hvis oplysninger efter stk. 11 ikke indsendes rettidigt, beskattes deltagerne af gevinst og tab på beviser i investeringsinstituttet, der hidrører fra det kalenderår, der ligger ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "686",
+      "char_offset": 1070,
+      "context": "ekte oplysninger for(686). Stk. 13. Hvis et i"
+    },
+    {
+      "note_number": "687",
+      "char_offset": 1322,
+      "context": " skatteforvaltningen(687). Valget har virknin"
+    }
+  ],
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 12. Hvis oplysninger efter stk. 11 ikke indsendes rettidigt, beskattes deltagerne af gevinst og tab på beviser i investeringsinstituttet, der hidrører fra det kalenderår, der ligger forud for det kalenderår, hvor der ikke er sket rettidig indsendelse af oplysninger, efter reglerne i aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. 1. pkt. gælder tilsvarende, hvis der ikke gives rettidige og korrekte oplysninger om minimumsindkomst m.v. og sammensætningen heraf til deltagernes værdipapircentral eller pengeinstitut m.v. her i landet efter regler udstedt i medfør af skatteindberetningslovens § 18, stk. 5, og depositarer eller kontoførere i udlandet, således at disse kan indsende rettidig indberetning. Hvis der fra investeringsinstituttet mangler rettidige og korrekte oplysninger for flere på: Stk. 12. Hvis oplysninger efter stk. 11 ikke indsendes rettidigt, beskattes deltagerne af gevinst og tab på beviser i investeringsinstituttet, der hidrører fra det kalenderår, der ligger forud for det kalenderår, hvor der ikke er sket rettidig indsendelse af oplysninger, efter reglerne i aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. 1. pkt. gælder tilsvarende, hvis der ikke gives rettidige og korrekte oplysninger om minimumsindkomst m.v. og sammensætningen heraf til deltagernes værdipap...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:05:53.976091",
+    "prompt_hash": "2bc074c1e8f1bf935d58a4e113e1f262",
+    "version": "1.0"
+  }
+}

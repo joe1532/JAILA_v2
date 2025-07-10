@@ -1,0 +1,142 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 74",
+  "subsection": "stk. 1",
+  "main_rule": "Skatteministeren kan fastsætte regler for gennemførelsen af flytning af opgaver fra SKAT til nye styrelser.",
+  "conditions": [
+    "oprettelse af nye styrelser",
+    "driftsansvar inden for givne områder"
+  ],
+  "exceptions": [
+    "ikke afgørelser kan ikke påklages til Skatteministeriets departement"
+  ],
+  "related_sections": [
+    "§ 1"
+  ],
+  "cross_references": [
+    "bkg 2005 976",
+    "bkg 2009 1438",
+    "bkg 2018 804"
+  ],
+  "legal_concepts": [
+    "enhedsforvaltning",
+    "told- og skatteforvaltning",
+    "styrelsesdirektør"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2018,
+    "title": "Skatteministerens bemyndigelse til at fastsætte regler",
+    "chunk_id": "d3b07384-d9a1-4f3b-9f1e-8e5b0c7e7b8f",
+    "structure_id": "5.13",
+    "summary": "Skatteministeren har bemyndigelse til at fastsætte regler for flytning af opgaver fra SKAT til nye styrelser, som er oprettet under enhedsforvaltningen."
+  },
+  "embedding_text": "§ 74. Skatteministeren kan fastsætte regler for gennemførelsen af flytning af opgaver fra SKAT til nye styrelser. Ifølge bkg 2005 976, som ophævet ved bkg 2009 1438, oprettedes SKAT til varetagelse af opgaver tillagt told- og skatteforvaltningen. Dette ændredes ved bkg 2018 804, hvor SKAT opløses og erstattes af 7 nye styrelser. Disse styrelser indgår i enhedsforvaltningen, jf. lovens § 1.",
+  "quality_score": 0.95,
+  "practical_examples": [
+    "statsskatteloven og personskatteloven",
+    "om sager om inddrivelse af gæld til det offentlige",
+    "hører retsafgiftsloven under justitsministeren",
+    "om forvaltningen skal ske centralt eller decentralt beliggende styrelser, er et regeringsanliggende",
+    "i tilfælde, hvor transport til skattecentret udgør et problem for borgeren",
+    "i relation til kontrolopgaver",
+    "også om sager om inddrivelse af gæld til det offentlige",
+    "ligningslovens § 9 B om fastsættelse af satser for befordringsgodtgørelse samt bemyndigelser efter bestemmelser i skattekontrolloven om anvendelse af kontrolmidler",
+    "i et nævnssekretariat, gør Skatterådet opmærksom på, at nævnet har truffet en åbenbart ulovlig afgørelse",
+    "at tilknytte lægmandsbehandling eller administrative klagemuligheder",
+    "klager, der skyldes, at ejendomsejer mener, at vurderingen burde være foretaget på grundlag af en mindre ejendomsstørrelse end den, der er registreret i BBR, kunne henvises til Skatteankestyrelsen til afgørelse",
+    "sige spørgsmålet om, hvorvidt en given lovbestemmelse skal finde anvendelse eller ej",
+    "fastlæggelsen af relevante momenter knyttet til selve vurderingsnormen",
+    "en offentliggjort retningsgivende afgørelse eller et fast mønster af afgørelser fra Landsskatteretten, der tager stilling til det pågældende lovfortolkningsspørgsmål, er betingelsen opfyldt, og Skatteankestyrelsen må henvise klagen til afgørelse i Landsskatteretten",
+    "international ret eller EU-ret, der ikke tidligere er taget stilling til",
+    "genoptagelse vil der i sagens natur ikke nødvendigvis være taget stilling til fortolkningen af denne lovgivning i udgangssituationen",
+    "tilfældet, når der er tale om punkter, hvor der ikke er tilsigtet en forskel mellem den nye og den hidtidige lovgivning",
+    "samfundsudviklingen kan give anledning til samme berettigede tvivl eller ved kombinationer heraf",
+    "være i situationer, hvor der skal tages stilling til relevante formelle problemstillinger i forhold til en afgørelses gyldighed, der ikke tidligere er prøvet ved Landsskatteretten eller domstolene",
+    "nægtelse af momsfradrag m",
+    "være interessentskaber eller andre subjekter, der anses for skattemæssigt transparente i forhold til indkomstskat",
+    "to eller flere interessenter (fysiske eller juridiske personer) som skattesubjekter, mens der kun foretages én skønsmæssig momsansættelse rettet mod selve interessentskabet som momssubjekt",
+    "ligningslovens §§ 33 og 33 A og fortolkningen af indgåede dobbeltbeskatningsaftaler",
+    "sige spørgsmålet om, hvorvidt en given lovbestemmelse skal finde anvendelse eller ej",
+    "fastlæggelsen af relevante momenter knyttet til selve vurderingsnormen (saglige krav og afvejning)",
+    "en offentliggjort retningsgivende afgørelse eller et fast mønster af afgørelser, der tager stilling til det pågældende lovfortolkningsspørgsmål, er betingelsen opfyldt, og vurderingsankenævnet må henvise klagen til afgørelse i Landsskatteretten",
+    "samfundsudviklingen kan give anledning til samme berettigede tvivl eller ved kombinationer heraf",
+    "være i situationer, hvor der skal tages stilling til formelle problemstillinger i forhold til en afgørelse i et vurderingsankenævn",
+    "i den situation, at vurderingsankenævnet ikke kan anses for habilt til at træffe afgørelse, kan der ske henvisning til afgørelse i Landsskatteretten",
+    "på et senere tidspunkt i sagsforløbet",
+    "være tale om sager, hvor der efter endt sagsbehandling i vurderingsmyndigheden er uenighed mellem klageren og vurderingsmyndigheden om rigtigheden af oplysninger, der er registreret i BBR, plandataregistret eller andre registre, og som er lagt til grund for ejendomsvurderingen",
+    "på et senere tidspunkt i sagsforløbet",
+    "være ved, at der i nogle tilfælde arrangeres møder i borgerservicecenteret med deltagelse af en medarbejder fra skattecenteret",
+    "ved at formidle en kontakt til skattecenteret",
+    "til illustration som fremgår af lovmotiverne er, at Skatteforvaltningen over for en fysisk person har truffet afgørelse om skønsmæssig ansættelse af indkomsten efter skattekontrollovens § 74, stk",
+    "i lovmotiverne nævnes udfyldende fortolkning af reglerne i kildeskattelovens §§ 1 og 2 om skattepligt og §§ 48 E-F om forskerordningen samt lempelsesbestemmelser i f",
+    "kan nævnes fortolkningsspørgsmål om kvalificering af forskellige typer objekter i forhold til kapitalgevinstbeskatning",
+    "at der i de kommende år gradvist anvendes færre ressourcer",
+    "at der opnås en fleksibel opgaveløsning, hvor der løbende foretages prioriteringer på tværs af de relevante indsatsområder",
+    "møde borgeren i det kommunale borgerservicecenter eller andre steder, hvor det er praktisk, herunder på plejehjem o",
+    "lettere ved at oprette enheder til at administrere specielle sagsområder og lettere ved at kanalisere ressourceanvendelsen til områder, hvor der er et aktuelt behov",
+    "told- og skatteforvaltningens mest grundlæggende opgaver",
+    "politiet, der inddrager nummerplader, fordi køretøjet ikke er synet behørigt eller mangler ansvarsforsikring",
+    "ikke kompetence på områder, hvor Skatteforvaltningen er tillagt kompetence uden for skatte- og ejendomsvurderingsområdet",
+    "under domstolskontrol",
+    "Skatterådets kompetence, som består i at bistå Skatteforvaltningen (Skattestyrelsen og Vurderingsstyrelsen) ved forvaltningen af lov om ejendomsvurdering af landets faste ejendomme og al lovgivning om skatter bortset fra lovgivning om told",
+    "seneste \"Skatterådsaftale\" som er SKM 2022 501 SKTST",
+    "selv afgørelse i klager vedrørende Skatteforvaltningens afslag på genoptagelse af ejendomsvurderinger, jf",
+    "ved L 2021 2614 tale om en præcisering, som ved en fejl ikke\nblev indsat allerede i forbindelse med præciseringen af, at de nævnte overgangsbestemmelser også omfatter klager over afgørelser med afslag på genoptagelse eller afskæring af genoptagelse efter skatteforvaltningslovens § 33 b",
+    "ikke en praksis fra Landsskatteretten i form af f",
+    "ikke på de punkter, hvor den nye lovgivning adskiller sig fra den hidtidige lovgivning, foreligge afgørelser vedrørende fortolkningen fra domstolenes eller Landsskatterettens side",
+    "at momssagen lige såvel som indkomstsagen, kan afgøres af skatteankenævnene",
+    "er udnævnt af ministeren eller den, som ministeren bemyndiger hertil",
+    "være ved, at der i nogle tilfælde arrangeres møder i borgerservicecenteret med deltagelse af en medarbejder fra skattecenteret",
+    "ved at formidle en kontakt til skattecenteret",
+    "en styrelsesdirektør",
+    "lovfortolkning på skatte-, moms-, og afgiftsområdet og processuelle regler\n•\tJuridisk sagsbehandling, herunder bindende svar på skatte-, moms- og afgiftsområdet samt straffesager\n•\tAngivelser og betalinger\n•\tRegnskab § 38\nToldstyrelsen\nToldstyrelsens hovedopgaver er:\n•\tDriftsrelaterede kundeopgaver\n•\tToldekspedition og vejledning\n•\tAdministration og sagsbehandling\n•\tPlanlægning, koordinering og gennemførsel af kontrol, herunder geogra\nfiafhængige kontrolopgaver ved grænser og havne\nUdviklings- og Forenklingsstyrelsen\nUdviklings- og Forenklingsstyrelsens hovedopgaver er:\n•\tNyudvikling af IT, processer og data\n•\tDrift, vedligeholdelse og videreudvikling af nuværende IT-systemer\n•\tDatakvalitet, dataanvendelse, datamodeller og procesmodel på tværs af koncernen\n•\tAvancerede dataanalyser og udvikling af værktøjer\nVurderingsstyrelsen\nVurderingsstyrelsens hovedopgaver er:\n•\tVurderinger af ejerboliger og ejendomme\n•\tGenerering af ejendomsværdier\n•\tLøbende evaluering og kvalitetssikring af data og afgørelser\n•\tSagsbehandling ifm",
+    "dødsboskat, og ejendomsværdiskat, men også gaveafgift, moms, punktafgifter, told, arbejdsmarkedsbidrag, kirkeskat, afgift efter pensionsafkastbeskatningsloven og lignende retlige ydelser til det offentlige",
+    "forberede forhandlinger og indgå overenskomster og aftaler på det statslige område samt varetage opgaver i forhold til løn, ledelse og personale\nSkal sikre samarbejde med og rådgivning af statens arbejdsgivere og understøtte et godt samarbejde med de faglige organisationer\nStyrelsen har ansvaret for bl",
+    "kompetenceudvikling og rekruttering mv",
+    "mellem Told- og skatteforvaltningen og andre statslige eller kommunale forvaltningsområder",
+    "antallet af bindende svar",
+    "orientering om kon\ntrolaktiviteter",
+    "orientering om kontrolaktiviteter",
+    "formanden og næstformanden",
+    "formanden eller næstformanden (quorum-krav)",
+    "af kontrolhensyn",
+    "af kontrolhensyn",
+    "sager der efterfølgende af nævnet skal henvises til Landsskatteretten eller Skatteankestyrelsen til afgørelse, eller sager, der skal henvises til Skatteankestyrelsen, jf",
+    "når det er nødvendigt i forhold til sekretariatsbetjeningen af ankenævnene",
+    "også for Landsskatteretten",
+    "klager over gaveafgift og kirkeskat",
+    "de saglige krav samt prøvelse af legitimiteten i en praksis igen ved fornyet prøvelse, da vil der skulle henvisning til Landsskatteretsbehandling"
+  ],
+  "tags": [
+    "skatteforvaltning",
+    "told- og skatteforvaltningen",
+    "skatteforvaltningslov",
+    "indkomstskat",
+    "moms",
+    "ejendomsskat",
+    "underskud"
+  ],
+  "tag_confidence": 0.9857142857142858,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat",
+      "moms",
+      "ejendomsskat"
+    ],
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "øvrige": [
+      "skatteforvaltning",
+      "told- og skatteforvaltningen",
+      "skatteforvaltningslov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:20:12.098647",
+    "prompt_hash": "a9506aaa6f23280f77843c9d94dd7791",
+    "version": "1.0"
+  }
+}

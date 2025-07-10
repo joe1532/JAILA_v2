@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2c778322-2411-4467-b657-df3b428787e3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722)",
+      "Stk. 7. (736)Ved udnyttelse eller afståelse af købe- eller tegningsretter, efter at der er indtrådt skattepligt efter stk. 4 eller 5, kan den skattepligtige vælge for disse købe- eller tegningsretter at opgøre det skattepligtige vederlag på grundlag af købe- eller tegningsrettens værdi på dette tidspunkt. Adgang til omberegning efter 1. pkt. er betinget af, at der ved fraflytningen m.v. er afgivet oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2, og at der ved den senere udnyttelse eller afståelse afgives oplysninger herom til told- og skatteforvaltningen."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      1329,
+      1330
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:36:32.908758"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "736",
+      "char_offset": 8,
+      "context": "Stk. 7. (736)Ved udnyttelse eller"
+    }
+  ],
+  "text_for_embedding": "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722) → Stk. 7. (736)Ved udnyttelse eller afståelse af købe- eller tegningsretter, efter at der er indtrådt skattepligt efter stk. 4 eller 5, kan den skattepligtige vælge for disse købe- eller tegningsretter at opgøre det skattepligtige vederlag på grundlag af købe- eller tegningsrettens værdi på dette tidspunkt. Adgang til omberegning efter 1. pkt. er betinget af, at der ved fraflytningen m.v. er afgivet oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2, og at der ved den senere udnyttelse eller afståelse afgives oplysninger herom til told- og skatteforvaltningen.: Stk. 7. (736)Ved udnyttelse eller afståelse af købe- eller tegningsretter, efter at der er indtrådt skattepligt efter stk. 4 eller 5, kan den skattepligtige vælge for disse købe- eller tegningsretter at opgøre det skattepligtige vederlag på grundlag af købe- eller tegningsrettens værdi på dette tidspunkt. Adgang til omberegning efter 1. pkt. er betinget af, at der ved fraflytningen m.v. er afgivet oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2, og at der ved den sener...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:36:32.908965",
+    "prompt_hash": "fdff1b13cb16796f964bec2cbb169090",
+    "version": "1.0"
+  }
+}

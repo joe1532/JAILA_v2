@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "91e1d593-f5d2-45f2-86e3-ff4fe1e39ef0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 7. For skattepligtige omfattet af stk. 6 opgøres merafkastet som det afkast, som selskabet har oppebåret af den kapital, som selskabet har investeret via kapital-, venture- eller infrastrukturfonden, med fradrag af standardafkastet, jf. stk. 2, 2. pkt. Ved opgørelsen af den skattepligtige indkomst medregnes den andel af selskabets positive merafkast, som den skattepligtige direkte eller indirekte har ret til. Kan der i et indkomstår opgøres et negativt merafkast, kan det negative merafkast fradrages ved opgørelsen af merafkastet i senere indkomstår."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      1206,
+      1207
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:16:02.124832"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 7. For skattepligtige omfattet af stk. 6 opgøres merafkastet som det afkast, som selskabet har oppebåret af den kapital, som selskabet har investeret via kapital-, venture- eller infrastrukturfonden, med fradrag af standardafkastet, jf. stk. 2, 2. pkt. Ved opgørelsen af den skattepligtige indkomst medregnes den andel af selskabets positive merafkast, som den skattepligtige direkte eller indirekte har ret til. Kan der i et indkomstår opgøres et negativt merafkast, kan det negative merafkast fradrages ved opgørelsen af merafkastet i senere indkomstår.: Stk. 7. For skattepligtige omfattet af stk. 6 opgøres merafkastet som det afkast, som selskabet har oppebåret af den kapital, som selskabet har investeret via kapital-, venture- eller infrastrukturfonden, med fradrag af standardafkastet, jf. stk. 2, 2. pkt. Ved opgørelsen af den skattepligtige indkomst medregnes den andel af selskabets positive merafkast, som den skattepligtige direkte eller indirekte har ret til. Kan der i et indkomstår opgøres et negativt merafkast, kan det negative merafkast ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:02.126713",
+    "prompt_hash": "7a464c47e8d2519478b67662316211cf",
+    "version": "1.0"
+  }
+}

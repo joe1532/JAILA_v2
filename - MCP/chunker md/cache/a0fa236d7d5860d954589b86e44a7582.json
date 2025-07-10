@@ -1,0 +1,57 @@
+{
+  "law": "mekanismer til bilæggelse af skattetvister i Den Europæiske Union",
+  "section": "§ 55",
+  "subsection": "stk. 3",
+  "main_rule": "Godtgørelse ydes i følgende tilfælde:(297)\n1)\tI en sag,(298) hvor et skatteankenævn eller Landsskatteretten kan træffe afgørelse ved påklage",
+  "conditions": [
+    "det er de danske myndigheders afgørelse, som har givet anledning til sagen, og godtgørelse kan ydes, hvis afgørelsen, som har givet anledning til sagen, er af en type, som kan påklages til en administrativ klageinstans som nævnt i nr"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 55",
+    "§ 35",
+    "§ 40",
+    "stk. 3",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "klage",
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage",
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "mekanismer_til_bilæggelse_af_skattetvister_i_den_europæiske_union",
+    "year": 2025,
+    "title": "§ 55. Godtgørelse ydes i følgende tilfælde:(297)",
+    "chunk_id": "6b4da0d9-a56b-4be8-ab73-1592ffbccf42",
+    "structure_id": "4.32",
+    "summary": "Fallback chunk for § 55. Godtgørelse ydes i følgende tilfælde:(297)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 55. Godtgørelse ydes i følgende tilfælde:(297)\n1)\tI en sag,(298) hvor et skatteankenævn eller Landsskatteretten kan træffe afgørelse ved påklage.\n2)\tI en sag, hvor skatteankeforvaltningen(299) kan træffe afgørelse efter regler udstedt i medfør af § 35 b, stk. 3.\n3)\tVed Landsskatterettens behandling afen sag, som Skatteministeriet har indbragt efter § 40, stk. 1.(300)\n4)\tVed en anmodning til skatteankeforvaltningen, skatteankenævnet eller Landsskatteretten om genoptagelse af vedkommende myndigheds egen tidligere afgørelse.(301)\n5)\tI en sag vedrørende skatter for EU-Domstolen, hvor den godtgørelsesberettigede er part.(302)\n6)\tI en sag omfattet af lov om mekanismer til bilæggelse af skattetvister i Den Europæiske Union, når det er de danske myndigheders afgørelse, som har givet anledning til sagen, og godtgørelse kan ydes, hvis afgørelsen, som har givet anledning til sagen, er af en type, som kan påklages til en administrativ klageinstans som nævnt i nr. 1-4.(303)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.808978",
+    "prompt_hash": "a0fa236d7d5860d954589b86e44a7582",
+    "version": "1.0"
+  }
+}

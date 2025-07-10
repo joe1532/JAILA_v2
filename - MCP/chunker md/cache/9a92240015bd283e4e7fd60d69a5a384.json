@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a43a750d-1099-4c3d-af8c-6b58ff499092",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288)",
+      "Stk. 4. Adgangen til at opnå omkostningsgodtgørelse efter stk. 3 er betinget af, at skattemyndighedens afgørelse påklages eller indbringes for domstolene. Der ydes(296) kun omkostningsgodtgørelse, i det omfang sagen ikke afvises fra realitetsbehandling som følge af oprindelige formelle mangler i forbindelse med klagen eller stævningen."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      839,
+      840
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:47:52.217577"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288) → Stk. 4. Adgangen til at opnå omkostningsgodtgørelse efter stk. 3 er betinget af, at skattemyndighedens afgørelse påklages eller indbringes for domstolene. Der ydes(296) kun omkostningsgodtgørelse, i det omfang sagen",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "296",
+      "char_offset": 163,
+      "context": "domstolene. Der ydes(296) kun omkostningsgodt"
+    }
+  ],
+  "text_for_embedding": "§\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288) → Stk. 4. Adgangen til at opnå omkostningsgodtgørelse efter stk. 3 er betinget af, at skattemyndighedens afgørelse påklages eller indbringes for domstolene. Der ydes(296) kun omkostningsgodtgørelse, i det omfang sagen ikke afvises fra realitetsbehandling som følge af oprindelige formelle mangler i forbindelse med klagen eller stævningen.: Stk. 4. Adgangen til at opnå omkostningsgodtgørelse efter stk. 3 er betinget af, at skattemyndighedens afgørelse påklages eller indbringes for domstolene. Der ydes(296) kun omkostningsgodtgørelse, i det omfang sagen ikke afvises fra realitetsbehandling som følge af oprindelige formelle mangler i forbindelse med klagen eller stævningen....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:47:52.218208",
+    "prompt_hash": "9a92240015bd283e4e7fd60d69a5a384",
+    "version": "1.0"
+  }
+}

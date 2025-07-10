@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Staten afregner 1/3 af A-skattebeløbene efter kildeskattelov...",
+    "chunk_id": "b17cd626-e1c6-4ae4-9fed-21decc056fd4",
+    "structure_id": "7.102.2",
+    "summary": "Fallback chunk for Stk. 2. Staten afregner 1/3 af A-skattebeløbene efter kildeskattelov...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Staten afregner 1/3 af A-skattebeløbene efter kildeskattelov...\nStk. 2. Staten afregner 1/3 af A-skattebeløbene efter kildeskattelovens § 48 F, stk. 1, over for kommunen.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.412194",
+    "prompt_hash": "17b730f323b47403ab36ca75af761855",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "3, udnævner skatteministeren 4 særligt motorsagkyndige retsmedlemmer",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Ud over de retsmedlemmer, der er nævnt i stk. 3, udnævner sk...",
+    "chunk_id": "c1e37b79-32a0-40fe-ab4d-ed59198dfbed",
+    "structure_id": "2.16.2",
+    "summary": "Fallback chunk for Stk. 4. Ud over de retsmedlemmer, der er nævnt i stk. 3, udnævner sk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Ud over de retsmedlemmer, der er nævnt i stk. 3, udnævner sk...\nStk. 4. Ud over de retsmedlemmer, der er nævnt i stk. 3, udnævner skatteministeren 4 særligt motorsagkyndige retsmedlemmer. Af disse medlemmer skal 2 repræsentere bilbranchen og 2 Trafiksty- relsen.(45) Skatteministeren udnævner på samme måde suppleanter for disse medlemmer.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.347852",
+    "prompt_hash": "cefcb8e16ba158752f2777a6818ffcd0",
+    "version": "1.0"
+  }
+}

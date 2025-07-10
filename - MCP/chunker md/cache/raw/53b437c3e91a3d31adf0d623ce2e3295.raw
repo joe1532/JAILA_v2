@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1b0a7b04-115b-4ca6-963b-ff1aba3db00e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 10. (684)Ved valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, skal der indsendes en meddelelse herom til told- og skatteforvaltningen. Meddelelsen skal indsendes senest den 31. december i kalenderåret før det kalenderår, som meddelelsen skal have virkning fra. For et nyoprettet investeringsinstitut kan valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, have virkning fra det kalenderår, hvori investeringsinstituttet er oprettet, hvis valget træffes samtidig med oprettelsen og der indsendes en meddelelse herom til told- og skatteforvaltningen senest 2 måneder efter oprettelsen, dog senest den 31. december i oprettelsesåret. Meddelelsen som nævnt i 1. og 3. pkt. skal indeholde oplysning om, hvorvidt investeringsinstituttet er aktiebaseret, jf. aktieavancebeskatningslovens § 21, eller obligationsbaseret, jf. aktieavancebeskatningslovens § 22. Skifter investeringsinstituttet efter indsendelse af meddelelsen med de i 4. pkt. nævnte oplysninger fra aktiebaseret, jf. aktieavancebeskatningslovens § 21, til obligationsbaseret, jf. aktieavancebeskatningslovens § 22, eller omvendt, skal der indsendes en meddelelse herom til told- og skatteforvaltningen(685)."
+    ],
+    "section_info": {
+      "stykke": "10"
+    },
+    "line_range": [
+      1146,
+      1147
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:04:16.406837"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 10. (684)Ved valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, skal der indsendes en meddelelse herom til told- og skatteforvaltningen. Meddelelsen skal ind",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "684",
+      "char_offset": 9,
+      "context": "Stk. 10. (684)Ved valg af status s"
+    },
+    {
+      "note_number": "685",
+      "char_offset": 1215,
+      "context": " skatteforvaltningen(685)."
+    }
+  ],
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 10. (684)Ved valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, skal der indsendes en meddelelse herom til told- og skatteforvaltningen. Meddelelsen skal indsendes senest den 31. december i kalenderåret før det kalenderår, som meddelelsen skal have virkning fra. For et nyoprettet investeringsinstitut kan valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, have virkning fra det kalenderår, hvori investeringsinstituttet er oprettet, hvis valget træffes samtidig med oprettelsen og der indsendes en meddelelse herom til told- og skatteforvaltningen senest 2 måneder efter oprettelsen, dog senest den 31. december i oprettelsesåret. Meddelelsen som nævnt i 1. og 3. pkt. skal indeholde oplysning om, hvorvidt investeringsinstituttet er aktiebaseret, jf. aktieavancebeskatningslovens § 21, eller obligationsbaseret, jf. aktieavancebeskatningslovens § 22. Skifter investeringsinstituttet efter indsendelse af meddelelsen med de i 4. pkt. nævnte oplysninger fra aktiebaseret, jf. aktieavancebeskatningslovens § 21, til obligationsbaseret, jf. aktieavancebeskatningslovens § 22, eller omvendt, skal der indsendes en meddelelse herom til told- og skatteforvaltningen(685).: Stk. 10. (684)Ved valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, skal der indsendes en meddelelse herom til told- og skatteforvaltningen. Meddelelsen skal indsendes senest den 31. december i kalenderåret før det kalenderår, som meddelelsen skal have virkning fra. For et nyoprettet investeringsinstitut kan valg af status som investeringsinstitut med minimumsbeskatning, jf. stk. 1, have virkning fra det kalenderår, hvori investeringsinstituttet er oprettet, hvis valget...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:04:16.407107",
+    "prompt_hash": "53b437c3e91a3d31adf0d623ce2e3295",
+    "version": "1.0"
+  }
+}

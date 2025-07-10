@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 37",
+  "subsection": "",
+  "main_rule": "(Ophævet).(231)\nKapitel 15\nKlage, hvor vurderingsankenævnet træffer afgørelse(232)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 37"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 37. (Ophævet).(231)",
+    "chunk_id": "163ad4ca-4f31-4970-832d-3c5bc498ea2e",
+    "structure_id": "4.10",
+    "summary": "Fallback chunk for § 37. (Ophævet).(231)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 37. (Ophævet).(231)\nKapitel 15\nKlage, hvor vurderingsankenævnet træffer afgørelse(232)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.567029",
+    "prompt_hash": "16b2bbf7d99d21ed972777dbb050f356",
+    "version": "1.0"
+  }
+}

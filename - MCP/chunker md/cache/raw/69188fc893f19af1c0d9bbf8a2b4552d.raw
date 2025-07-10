@@ -1,0 +1,422 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "aee46e38-36ac-44e4-9a43-28aec86cfb20",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "4)\tdet erhvervende eller det erhvervede selskab efterfølgende indgår i en skattefri fusion."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      1287,
+      1464
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:58:03.297014"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 4)\tdet erhvervende eller det erhvervede selskab efterfølgende indgår i en skattefri fusion.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - h",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "246",
+      "char_offset": 3140,
+      "context": "a gældende praksis.\n(246)\tEn skattefri aktieo"
+    },
+    {
+      "note_number": "247",
+      "char_offset": 3548,
+      "context": "skomst med Danmark.\n(247)\tAf bestemmelsen fre"
+    },
+    {
+      "note_number": "248",
+      "char_offset": 4753,
+      "context": "ltagende selskaber.\n(248)\tBestemmelsen indeho"
+    },
+    {
+      "note_number": "249",
+      "char_offset": 5640,
+      "context": "ytningstidspunktet.\n(249)\tOprindeligt indsat "
+    },
+    {
+      "note_number": "250",
+      "char_offset": 8563,
+      "context": "-retlige paradoks«.\n(250)\tFormålet med bestem"
+    },
+    {
+      "note_number": "251",
+      "char_offset": 11060,
+      "context": "ås, SKM 2014 810 H.\n(251)\tBagatelgrænsen vurd"
+    },
+    {
+      "note_number": "252",
+      "char_offset": 12413,
+      "context": "ige her til landet.\n(252)\tFraflytterreglen gæ"
+    },
+    {
+      "note_number": "253",
+      "char_offset": 12994,
+      "context": "mark i mindst 7 år.\n(253)\tFor at forhindre, a"
+    },
+    {
+      "note_number": "254",
+      "char_offset": 15819,
+      "context": " den reelle avance.\n(254)\tÆndret ved L 2020 9"
+    },
+    {
+      "note_number": "255",
+      "char_offset": 15884,
+      "context": "daktionærnedslaget.\n(255)\tGevinster, der omfa"
+    },
+    {
+      "note_number": "256",
+      "char_offset": 17796,
+      "context": "vedaktionærnedslag.\n(256)\tDen alternative opg"
+    },
+    {
+      "note_number": "257",
+      "char_offset": 19612,
+      "context": "tten repræsenterer.\n(257)\tBestemmelsen indebæ"
+    },
+    {
+      "note_number": "258",
+      "char_offset": 20640,
+      "context": "e selv kan udnytte.\n(258)\tI det omfang opgøre"
+    },
+    {
+      "note_number": "259",
+      "char_offset": 21133,
+      "context": "skatteyderen herom.\n(259)\tEF-Domstolen statue"
+    },
+    {
+      "note_number": "260",
+      "char_offset": 22739,
+      "context": "f henstandsbeløbet.\n(260)\tOm beholdningsovers"
+    },
+    {
+      "note_number": "261",
+      "char_offset": 22796,
+      "context": "mere lovens § 39 A.\n(261)\tSkatteankestyrelsen"
+    },
+    {
+      "note_number": "262",
+      "char_offset": 23087,
+      "context": "d ABL § 39, stk. 3.\n(262)\tHenstanden for en p"
+    },
+    {
+      "note_number": "263",
+      "char_offset": 23937,
+      "context": "et nævnte direktiv.\n(263)\tSikkerhed stillet f"
+    },
+    {
+      "note_number": "264",
+      "char_offset": 24589,
+      "context": "stillede sikkerhed.\n(264)\tI SKM 2016 53 B hav"
+    },
+    {
+      "note_number": "265",
+      "char_offset": 25512,
+      "context": "smæssige betydning.\n(265)\tMed L 2008 906 sket"
+    },
+    {
+      "note_number": "266",
+      "char_offset": 26180,
+      "context": "ensættelsessaldoen.\n(266)\tBeholdningsoversigt"
+    },
+    {
+      "note_number": "267",
+      "char_offset": 26633,
+      "context": " afstås skattefrit.\n(267)\tSkattestyrelsen før"
+    },
+    {
+      "note_number": "268",
+      "char_offset": 26966,
+      "context": "rbeskattede aktier.\n(268)\tOpgørelsen sker sål"
+    },
+    {
+      "note_number": "269",
+      "char_offset": 27027,
+      "context": "-for-aktie-metoden.\n(269)\tDer beregnes sålede"
+    },
+    {
+      "note_number": "270",
+      "char_offset": 27483,
+      "context": "er kapitalindkomst.\n(270)\tFradraget kan heref"
+    },
+    {
+      "note_number": "271",
+      "char_offset": 27727,
+      "context": "des til beskatning.\n(271)\tStk. 3 blev ændret "
+    },
+    {
+      "note_number": "272",
+      "char_offset": 28865,
+      "context": "af en nettogevinst.\n(272)\tDet vil sige med de"
+    },
+    {
+      "note_number": "273",
+      "char_offset": 28997,
+      "context": "§ 8 a, stk. 1 og 2.\n(273)\tIndsat ved L 2013 7"
+    },
+    {
+      "note_number": "274",
+      "char_offset": 31156,
+      "context": "er på 90 (290-380).\n(274)\tVed afståelse med t"
+    },
+    {
+      "note_number": "275",
+      "char_offset": 33161,
+      "context": "ige henstandssaldo.\n(275)\tBegrundelsen for re"
+    },
+    {
+      "note_number": "276",
+      "char_offset": 33471,
+      "context": "tk. 2-4 anvendelse.\n(276)\tHenstandssaldoen ne"
+    },
+    {
+      "note_number": "277",
+      "char_offset": 34121,
+      "context": "f henstandssaldoen.\n(277)\tUdlodningen eller d"
+    },
+    {
+      "note_number": "278",
+      "char_offset": 34449,
+      "context": "tergivelse af gæld.\n(278)\tDer skal herefter s"
+    },
+    {
+      "note_number": "279",
+      "char_offset": 34623,
+      "context": "alingen af skatten.\n(279)\tBegrundelsen herfor"
+    },
+    {
+      "note_number": "280",
+      "char_offset": 34775,
+      "context": " fraflytterskatten.\n(280)\tHar selskabet eksem"
+    },
+    {
+      "note_number": "281",
+      "char_offset": 34918,
+      "context": ". af låneprovenuet.\n(281)\tI denne situation v"
+    },
+    {
+      "note_number": "282",
+      "char_offset": 35044,
+      "context": "edadgående retning.\n(282)\tDet er herefter mul"
+    },
+    {
+      "note_number": "283",
+      "char_offset": 35220,
+      "context": " af aktiekapitalen.\n(283)\tFor aktier med late"
+    },
+    {
+      "note_number": "284",
+      "char_offset": 35637,
+      "context": "stk. 10 anvendelse.\n(284)\tDer skal således og"
+    },
+    {
+      "note_number": "285",
+      "char_offset": 36396,
+      "context": "n eller direktivet.\n(285)\tTold- og skatteforv"
+    },
+    {
+      "note_number": "286",
+      "char_offset": 37424,
+      "context": "personen har bopæl.\n(286)\tBestemmelsen er ind"
+    },
+    {
+      "note_number": "287",
+      "char_offset": 38131,
+      "context": " i JV C.B.2.14.2.9.\n(287)\tIndsat ved L 2012 4"
+    },
+    {
+      "note_number": "288",
+      "char_offset": 39516,
+      "context": "melsen er opfyldte.\n(288)\tFormålet med bestem"
+    },
+    {
+      "note_number": "289",
+      "char_offset": 40254,
+      "context": "il mindre end 0 kr.\n(289)\tBestemmelsen blev o"
+    },
+    {
+      "note_number": "290",
+      "char_offset": 40737,
+      "context": "hørende i udlandet.\n(290)\tÆndret ved L 2009 5"
+    },
+    {
+      "note_number": "291",
+      "char_offset": 41030,
+      "context": "gere § 46, stk. 15.\n(291)\tBestemmelsen videre"
+    },
+    {
+      "note_number": "292",
+      "char_offset": 42808,
+      "context": "d til successionen.\n(292)\tBestemmelsen udgør "
+    },
+    {
+      "note_number": "293",
+      "char_offset": 45469,
+      "context": "or modregnet først.\n(293)\tIndsat ved L 2011 2"
+    },
+    {
+      "note_number": "294",
+      "char_offset": 46384,
+      "context": "for en anskaffelse.\n(294)\tBaggrunden for best"
+    },
+    {
+      "note_number": "295",
+      "char_offset": 46673,
+      "context": "f tabet, jf. § 5 A.\n(295)\tDenne del af bestem"
+    },
+    {
+      "note_number": "296",
+      "char_offset": 47505,
+      "context": "epligtige indkomst.\n(296)\tTabet bortfalder så"
+    },
+    {
+      "note_number": "297",
+      "char_offset": 47817,
+      "context": "terselskabsperiode.\n(297)\tDer er tale om en o"
+    },
+    {
+      "note_number": "298",
+      "char_offset": 49232,
+      "context": "ørsnoterede aktier.\n(298)\tDet opgøres 2005-12"
+    },
+    {
+      "note_number": "299",
+      "char_offset": 50128,
+      "context": "iger beløbsgrænsen.\n(299)\tHar den skattepligt"
+    },
+    {
+      "note_number": "300",
+      "char_offset": 50787,
+      "context": ", kortere end 1 år.\n(300)\tSkattefriheden for "
+    },
+    {
+      "note_number": "301",
+      "char_offset": 51185,
+      "context": "øbsgrænse i stk. 1.\n(301)\tSKM 2009 10 SKAT: A"
+    },
+    {
+      "note_number": "302",
+      "char_offset": 51917,
+      "context": "l mandag 2009-0223.\n(302)\tSkattefriheden efte"
+    },
+    {
+      "note_number": "303",
+      "char_offset": 52166,
+      "context": "baserede, jf. § 22.\n(303)\tDen nu ophævede bes"
+    },
+    {
+      "note_number": "304",
+      "char_offset": 52392,
+      "context": "endelse 2009-01-01.\n(304)\tBestemmelsen vedrør"
+    },
+    {
+      "note_number": "305",
+      "char_offset": 53167,
+      "context": "ge overgangsregler.\n(305)\tBestemmelsen omhand"
+    },
+    {
+      "note_number": "306",
+      "char_offset": 54639,
+      "context": "gangsreglen i § 44.\n(306)\tTabsfradragsbegræns"
+    },
+    {
+      "note_number": "307",
+      "char_offset": 54795,
+      "context": "er tabsbegrænsning.\n(307)\tEt uudnyttet tab på"
+    },
+    {
+      "note_number": "308",
+      "char_offset": 55091,
+      "context": " reglerne i § 13 A.\n(308)\tI SKM 2010 474 Ø ha"
+    },
+    {
+      "note_number": "309",
+      "char_offset": 56386,
+      "context": "skatterettens skøn.\n(309)\tDer er tale om en v"
+    },
+    {
+      "note_number": "310",
+      "char_offset": 57386,
+      "context": "ancebeskatningslov.\n(310)\tDer er tale om en v"
+    },
+    {
+      "note_number": "311",
+      "char_offset": 58565,
+      "context": ", jf. 4. og 5. pkt.\n(311)\tDer er tale om en v"
+    },
+    {
+      "note_number": "312",
+      "char_offset": 59498,
+      "context": "estemmelsen i § 44.\n(312)\tDer er tale om en v"
+    },
+    {
+      "note_number": "313",
+      "char_offset": 62157,
+      "context": "elsessum er højere.\n(313)\tDer er tale om en v"
+    },
+    {
+      "note_number": "314",
+      "char_offset": 62836,
+      "context": "ke anskaffelsessum.\n(314)\tBestemmelsen foresk"
+    },
+    {
+      "note_number": "315",
+      "char_offset": 63797,
+      "context": "almindelige aktier.\n(315)\tIndsat ved L 2006 1"
+    },
+    {
+      "note_number": "316",
+      "char_offset": 64853,
+      "context": " og med 2006-01-01.\n(316)\tBestemmelsen sikrer"
+    },
+    {
+      "note_number": "317",
+      "char_offset": 64957,
+      "context": "og 6, i L 1994 299.\n(317)\tDer er tale om en v"
+    },
+    {
+      "note_number": "318",
+      "char_offset": 65052,
+      "context": "k. 17 i L 2004 221.\n(318)\tBestemmelsen gælder"
+    },
+    {
+      "note_number": "319",
+      "char_offset": 65283,
+      "context": "dt lagerprincippet.\n(319)\tBestemmelsen gælder"
+    },
+    {
+      "note_number": "320",
+      "char_offset": 65617,
+      "context": "ns øvrige indkomst.\n(320)\tFradragsbetingelsen"
+    },
+    {
+      "note_number": "321",
+      "char_offset": 66085,
+      "context": "ing fra 2010-01-01.\n(321)\tDerved sikres det, "
+    },
+    {
+      "note_number": "322",
+      "char_offset": 66394,
+      "context": ", jf. § 13, stk. 2.\n(322)\tOphævelsen af § 47 "
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 4)\tdet erhvervende eller det erhvervede selskab efterfølgende indgår i en skattefri fusion.: 4)\tdet erhvervende eller det erhvervede selskab efterfølgende indgår i en skattefri fusion.\nI tilfælde, hvor der efter en skattefri aktieombytning uden tilladelse gennemføres en skattefri omstrukturering som nævnt i § 36, stk. 6, 4. pkt., videreføres holdingkravet i § 36, stk. 6, 3. pkt., vedrørende aktieombytningen i sin restløbetid og finder anvendelse på selskabsdeltageren henholdsvis det eller de deltagende selskaber i den efterfølgende omstrukturering, jf. § 36, stk. 6, 5. pkt. Formålet her...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:58:03.297974",
+    "prompt_hash": "69188fc893f19af1c0d9bbf8a2b4552d",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "arbejdsdag til og med 120 km, beregnes fradraget med den kilometertakst, Skatterådet fastsætter, jf",
+  "conditions": [
+    "den skattepligtiges sædvanlige bopæl er beliggende i en af kommunerne(440) Bornholm, Brønderslev, Frederikshavn, Faaborg-Midtfyn, Guldborgsund, Hjørring, Jammerbugt, Langeland, Lolland, Læsø, Morsø, Norddjurs, Odsherred, Samsø, Skive, Slagelse, Struer, Svendborg, Sønderborg, Thisted, Tønder, Vesthimmerland, Vordingborg, Ærø og Aabenraa eller på en af de små øer(441) Bågø, Egholm, Endelave, Hjarnø, Mandø, Nekselø, Orø, Sejerø, Tunø og Årø",
+    "den skattepligtiges sædvanlige bopæl er beliggende i en af kommunerne eller på en af de små øer, der er nævnt i 3"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bopæl"
+  ],
+  "tags": [
+    "bopæl",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2024,
+    "title": "Stk. 3. (439)Udgør befordringen pr. arbejdsdag til og med 120 km, be...",
+    "chunk_id": "ade180bc-ab26-4ed3-99c7-fb509d5c8eec",
+    "structure_id": "79.2",
+    "summary": "Fallback chunk for Stk. 3. (439)Udgør befordringen pr. arbejdsdag til og med 120 km, be...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (439)Udgør befordringen pr. arbejdsdag til og med 120 km, be...\nStk. 3. (439)Udgør befordringen pr. arbejdsdag til og med 120 km, beregnes fradraget med den kilometertakst, Skatterådet fastsætter, jf. dog 4. pkt. For befordring herudover beregnes fradraget med 50 pct. af den fastsatte kilometertakst, jf. dog 3. og 4. pkt. Fradraget for befordring over 120 km beregnes med den kilometertakst, Skatterådet fastsætter, jf. 1. pkt., når den skattepligtiges sædvanlige bopæl er beliggende i en af kommunerne(440) Bornholm, Brønderslev, Frederikshavn, Faaborg-Midtfyn, Guldborgsund, Hjørring, Jammerbugt, Langeland, Lolland, Læsø, Morsø, Norddjurs, Odsherred, Samsø, Skive, Slagelse, Struer, Svendborg, Sønderborg, Thisted, Tønder, Vesthimmerland, Vordingborg, Ærø og Aabenraa eller på en af de små øer(441) Bågø, Egholm, Endelave, Hjarnø, Mandø, Nekselø, Orø, Sejerø, Tunø og Årø. For indkomstårene 2024-2027 beregnes fradraget for befordring over 24 km med den kilometertakst, Skatterådet fastsætter, med tillæg af et beløb, der udgør 10,75 pct. af denne takst, når den skattepligtiges sædvanlige bopæl er beliggende i en af kommunerne eller på en af de små øer, der er nævnt i 3. pkt.(442)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.431025",
+    "prompt_hash": "5e23ca2b3abbe0224aa2be393008aeec",
+    "version": "1.0"
+  }
+}

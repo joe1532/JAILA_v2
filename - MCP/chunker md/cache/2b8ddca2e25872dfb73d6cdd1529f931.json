@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "1-3 finder tilsvarende anvendelse ved manglende effekti..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2009,
+    "title": "Stk. 4. Stk. 1-3 finder tilsvarende anvendelse ved manglende effekti...",
+    "chunk_id": "798fb13c-7328-492f-8478-3c95cc883c13",
+    "structure_id": "40.3",
+    "summary": "Fallback chunk for Stk. 4. Stk. 1-3 finder tilsvarende anvendelse ved manglende effekti...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Stk. 1-3 finder tilsvarende anvendelse ved manglende effekti...\nStk. 4. Stk. 1-3 finder tilsvarende anvendelse ved manglende effektiv udbetaling til skattepligtige, der beskattes af værdistigninger på investeringsbeviser i investeringsinstitutter med minimumsbeskatning efter et lagerprincip, selv om instituttet ikke er et investeringsinstitut i henhold til Europa-Parlamentets og Rådets direktiv 2009/65/EF.\nNedsættelse af anskaffelsessummen\nSelskaber m.v. og personer",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.058939",
+    "prompt_hash": "2b8ddca2e25872dfb73d6cdd1529f931",
+    "version": "1.0"
+  }
+}

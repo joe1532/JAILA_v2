@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "2 og 4 finder anvendelse på aftaler vedrørende fas..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (102)Stk. 2 og 4 finder anvendelse på aftaler vedrørende fas...",
+    "chunk_id": "17bbf223-3b5f-48be-b27d-f973bdf9e1dd",
+    "structure_id": "36.4",
+    "summary": "Fallback chunk for Stk. 5. (102)Stk. 2 og 4 finder anvendelse på aftaler vedrørende fas...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (102)Stk. 2 og 4 finder anvendelse på aftaler vedrørende fas...\nStk. 5. (102)Stk. 2 og 4 finder anvendelse på aftaler vedrørende fast ejendom, men tabene kan alene fradrages i gevinster på aftaler vedrørende fast ejendom. Yderligere tab, der ikke er fradraget, fradrages i sælgerens afståelsessum henholdsvis tillægges køberens anskaffelsessum på den faste ejendom, som aftalen vedrører. Tab kan ikke fremføres, hvis det er fradraget henholdsvis tillagt efter\n2.\tpkt.\nOpgørelse af gevinst og tab på kontrakter",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.626033",
+    "prompt_hash": "898906d40b263fa527611c479847ce36",
+    "version": "1.0"
+  }
+}

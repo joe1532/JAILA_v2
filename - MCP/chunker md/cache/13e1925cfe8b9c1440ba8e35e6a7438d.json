@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 63",
+  "subsection": "stk. 7",
+  "main_rule": "september i kalenderåret efter henholdsvis overførselsåret og dødsåret eller ved forskudt indkomstår den 1",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 63",
+    "stk. 7",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Fristen for betaling af beløb omfattet af stk. 2 og 5 er den...",
+    "chunk_id": "b19a6119-b89e-456c-b4b5-4ee318ac22d9",
+    "structure_id": "8.12.6",
+    "summary": "Fallback chunk for Stk. 7. Fristen for betaling af beløb omfattet af stk. 2 og 5 er den...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Fristen for betaling af beløb omfattet af stk. 2 og 5 er den...\nStk. 7. Fristen for betaling af beløb omfattet af stk. 2 og 5 er den 1. september i kalenderåret efter henholdsvis overførselsåret og dødsåret eller ved forskudt indkomstår den 1. september i kalenderåret efter det kalenderår, som det forskudte indkomstår træder i stedet for. Betaling senest den 20. i den måned, hvori beløbet efter 1. pkt. forfalder til betaling, anses for rettidig. Betales beløbet ikke rettidigt, finder § 63, 1. pkt., anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.710360",
+    "prompt_hash": "13e1925cfe8b9c1440ba8e35e6a7438d",
+    "version": "1.0"
+  }
+}

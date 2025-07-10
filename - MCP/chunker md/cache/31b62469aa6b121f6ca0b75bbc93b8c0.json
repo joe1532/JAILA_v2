@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5cd58f17-ff9d-46f1-93e1-af5ac5cc8b91",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, efter reglerne i stk. 2-6. Fradragsretten er betinget af, at",
+      "Stk. 2. Fradragsretten efter stk. 1 omfatter ydelser, som afholdes til behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning. Hvis den selvstændigt erhvervsdrivende har valgt at tegne en forsikring til dækning af udgifter i forbindelse med sådan behandling eller rygeafvænning og der for eventuelle medarbejdere i virksomheden er tegnet en tilsvarende forsikring efter § 30, stk. 1, 3. pkt., er forsikringspræmien fradragsberettiget. Hvis der for medarbejderne i en virksomhed er tegnet en forsikring som nævnt i § 30, stk. 1, 3. pkt., og den selvstændigt erhvervsdrivende eller en eventuel ægtefælle omfattet af kildeskattelovens § 25 A, stk. 3, af forsikringsmæssige grunde ikke kan blive omfattet af forsikringen, kan der fradrages ydelser som nævnt i 1. og2. pkt., forudsat at disse ydelser svarer til de ydelser, der for medarbejdernes vedkommende er omfattet af forsikringen."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      1373,
+      1374
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T16:00:39.278668"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, efter reglerne i stk. 2-6. Fradragsretten er betinget af, at → Stk. 2. Fradragsretten efter stk. 1 omfatter ydelser, som afholdes til behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning. Hvis den selvstændigt erhvervsdrivende har valgt at tegne en forsikring til dækning af udgifter i forbindelse med sådan behandling eller rygeafvænning og der for eventuelle medarbejdere i virksomheden er tegnet en tilsvarende forsikring efter § 30, stk. 1, 3. pkt., er forsikringspræmien fradragsberettiget. Hvis der for medarbejderne i en virksomhed er tegnet en forsikring som nævnt i § 30, stk. 1, 3. pkt., og den selvstændigt erhvervsdrivende eller en eventuel ægtefælle omfattet af kildeskattelovens § 25 A, stk. 3, af forsikringsmæssige grunde ikke kan blive omfattet af forsikringen, kan der fradrages ydelser som nævnt i 1. og2. pkt., forudsat at disse ydelser svarer til de ydelser, der for medarbejdernes vedkommende er omfattet af forsikringen.: Stk. 2. Fradragsretten efter stk. 1 omfatter ydelser, som afholdes til behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning. Hvis den selvstændigt erhvervsdrivende har valgt at tegne en forsikring til dækning af udgifter i forbindelse med sådan behandling eller rygeafvænning og der for eventuelle medarbejdere i virksomheden er tegnet en tilsvarende forsikring efter § 30, stk. 1, 3. pkt., er forsikringspræmien fradragsberettiget. Hvis der for medarbejderne i en vir...",
+  "_cache_metadata": {
+    "created": "2025-07-10T16:00:39.278837",
+    "prompt_hash": "31b62469aa6b121f6ca0b75bbc93b8c0",
+    "version": "1.0"
+  }
+}

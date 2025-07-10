@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(221) Den myndighed, der har truffet afgørelse i en klagesag..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (221) Den myndighed, der har truffet afgørelse i en klagesag...",
+    "chunk_id": "75eb38cd-ea21-4e73-a8ff-dc8f9cdaf7c1",
+    "structure_id": "4.7.2",
+    "summary": "Fallback chunk for Stk. 3. (221) Den myndighed, der har truffet afgørelse i en klagesag...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (221) Den myndighed, der har truffet afgørelse i en klagesag...\nStk. 3. (221) Den myndighed, der har truffet afgørelse i en klagesag, kan imødekomme en anmodning om genoptagelse, selv om betingelserne i stk. 1 ikke er opfyldt, hvis myndigheden skønner, at ganske særlige omstændigheder taler derfor.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.765874",
+    "prompt_hash": "d8c68f78ab71377265851f95537a8420",
+    "version": "1.0"
+  }
+}

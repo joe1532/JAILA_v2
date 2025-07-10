@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 65",
+  "subsection": "stk. 3",
+  "main_rule": "(295)I forbindelse med enhver udbetaling eller godskrivning af royalty til en..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 65",
+    "§ 46",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 65. C. (295)I forbindelse med enhver udbetaling eller godskrivning af royalty til en...",
+    "chunk_id": "1e493d62-5a6c-4571-9710-f682020b9fc2",
+    "structure_id": "7.3",
+    "summary": "Fallback chunk for § 65. C. (295)I forbindelse med enhver udbetaling eller godskrivning af royalty til en...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 65. C. (295)I forbindelse med enhver udbetaling eller godskrivning af royalty til en...\nskal den, for hvis regning udbetalingen eller godskrivningen foretages, indeholde 22 pct. af den samlede royalty.(296) Pligten til at indeholde royaltyskat påhviler personer, dødsboer, selskaber, fonde, foreninger, institutioner m.v., der har hjemting her i landet. Hvis den, for hvis regning udbetaling eller godskrivning foretages, ikke har hjemting her i landet og udbetalingen eller godskrivningen foretages af en dertil befuldmægtiget, der har hjemting her i landet, påhviler det den befuldmægtigede at foretage indeholdelse. Bestemmelsen i § 46, stk. 3, finder tilsvarende anvendelse. Det indeholdte beløb benævnes »royaltyskat«.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.268178",
+    "prompt_hash": "5358155164ed287ae3f98fc981d6eeb1",
+    "version": "1.0"
+  }
+}

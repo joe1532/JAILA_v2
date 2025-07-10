@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "i hver af månederne august, september og oktober i året efter indkomståret med sidste rettidige betalingsdag den 20",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "renter",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (238)Et eventuelt resterende beløb efter stk. 3 med renter o...",
+    "chunk_id": "25bb56e9-af18-44cc-ba8a-e366da16ec4a",
+    "structure_id": "6.40.2",
+    "summary": "Fallback chunk for Stk. 4. (238)Et eventuelt resterende beløb efter stk. 3 med renter o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (238)Et eventuelt resterende beløb efter stk. 3 med renter o...\nStk. 4. (238)Et eventuelt resterende beløb efter stk. 3 med renter og tillæg efter stk. 2 forfalder til betaling i tre rater den 1. i hver af månederne august, september og oktober i året efter indkomståret med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Udskrives årsopgørelsen først den 1. august i året efter indkomståret eller senere, forfalder raterne dog først til betaling den 1. i hver af de nærmest følgende 3 måneder regnet fra det tidspunkt, hvor det systemmæssigt vil være muligt at understøtte opkrævningen, med sidste rettidige betalingsfrist den 20. i forfaldsmåneden.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.899898",
+    "prompt_hash": "23ad99c09feadb8265998d20c13fc1c2",
+    "version": "1.0"
+  }
+}

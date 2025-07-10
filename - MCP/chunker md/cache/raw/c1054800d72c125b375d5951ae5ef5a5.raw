@@ -1,0 +1,51 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 16 C",
+  "subsection": "stk. 3",
+  "main_rule": "Et investeringsselskab som nævnt i stk. 1 omfatter ikke et investeringsinstitut med minimumsbeskatning.",
+  "conditions": [
+    "investeringsselskab nævnt i stk. 1"
+  ],
+  "exceptions": [
+    "investeringsinstitut med minimumsbeskatning",
+    "kontoførende forening opfylder betingelser i § 2, 2. og 3. pkt."
+  ],
+  "related_sections": [
+    "§ 2"
+  ],
+  "cross_references": [
+    "lov om beskatning af medlemmer af kontoførende investeringsforeninger"
+  ],
+  "legal_concepts": [
+    "investeringsselskab",
+    "minimumsbeskatning",
+    "kontoførende forening"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Investeringsselskaber og undtagelser",
+    "chunk_id": "d3b07384-d9a1-4c3b-8f4e-8f8f8f8f8f8f",
+    "structure_id": "26.2",
+    "summary": "Stk. 3 beskriver undtagelser for investeringsselskaber, herunder investeringsinstitutter med minimumsbeskatning og kontoførende foreninger."
+  },
+  "embedding_text": "Stk. 3. Et investeringsselskab som nævnt i stk. 1 omfatter ikke et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C. Et investeringsselskab som nævnt i stk. 1 omfatter heller ikke en kontoførende forening, der opfylder betingelserne i § 2, 2. og 3. pkt., i lov om beskatning af medlemmer af kontoførende investeringsforeninger.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsselskab",
+    "minimumsbeskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "investeringsselskab",
+      "minimumsbeskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:31:39.360370",
+    "prompt_hash": "c1054800d72c125b375d5951ae5ef5a5",
+    "version": "1.0"
+  }
+}

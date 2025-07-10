@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 2",
+  "main_rule": "I det omfang den skattepligtige har modtaget udbytter, som i..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 2",
+    "stk. 13",
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. I det omfang den skattepligtige har modtaget udbytter, som i...",
+    "chunk_id": "bb19a183-bee3-47b1-afed-53f5130c43c1",
+    "structure_id": "130.1",
+    "summary": "Fallback chunk for Stk. 2. I det omfang den skattepligtige har modtaget udbytter, som i...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. I det omfang den skattepligtige har modtaget udbytter, som i...\nStk. 2. I det omfang den skattepligtige har modtaget udbytter, som ikke er medregnet til den skattepligtige indkomst som følge af §\n16\tH, stk. 13, eller § 16 I, stk. 9, medregnes den kontante udbetaling til den skattepligtige indkomst i det indkomstår, hvor skatten tilbagebetales.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.755267",
+    "prompt_hash": "a691857a734551ac5e35af53d1e5be44",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 31",
+  "subsection": "stk. 2",
+  "main_rule": "(697)Den skattepligtige kan efter anmodning fritages for bes..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 31",
+    "§ 32",
+    "§ 12",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning",
+    "indkomst"
+  ],
+  "tags": [
+    "CFC-regler",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "CFC-regler",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2011,
+    "title": "Stk. 2. (697)Den skattepligtige kan efter anmodning fritages for bes...",
+    "chunk_id": "e3dfcef3-0830-4c56-bc9b-316ed9c7dceb",
+    "structure_id": "128.1",
+    "summary": "Fallback chunk for Stk. 2. (697)Den skattepligtige kan efter anmodning fritages for bes...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (697)Den skattepligtige kan efter anmodning fritages for bes...\nStk. 2. (697)Den skattepligtige kan efter anmodning fritages for beskatning efter stk. 1, for så vidt angår selskaber, som er hjemmehørende i en fremmed stat inden for EU eller EØS, hvis den skattepligtige kan dokumentere, at selskabet reelt er etableret i den pågældende stat og dér udøver reel økonomisk virksomhed vedrørende CFC-indkomsten. Det er en forudsætning for fritagelse, at det er muligt via en dobbeltbeskatningsoverenskomst, Rådets direktiv 2011/16/EU af 15. februar 2011 om administrativt samarbejde på beskatningsområdet og om ophævelse af direktiv 77/799/EØF med senere ændringer,(698) eller anden aftale om udveksling af oplysninger at verificere den skattepligtiges dokumentation vedrørende CFC-indkomsten.(699) Den skattepligtige beskattes ikke af indkomsten i udenlandske selskaber som nævnt i stk. 1, i det omfang indkomsten skal medregnes til et selskabs eller en fonds skattepligtige indkomst efter selskabsskattelovens § 31 A eller § 32 eller fondsbeskatningslovens § 12.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.429250",
+    "prompt_hash": "3325eaac9394f156f0e16511f40861f5",
+    "version": "1.0"
+  }
+}

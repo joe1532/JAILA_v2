@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 13",
+  "subsection": "stk. 5",
+  "main_rule": "1 og 2 udløber først i det sjette år efter indkomstårets udløb for skattepligtige omfattet af skattekontrollovens kapitel 4 eller § 13 i tonnageskatteloven, for så vidt angår de kontrollerede transaktioner",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 13",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (110)Fristerne efter stk. 1 og 2 udløber først i det sjette ...",
+    "chunk_id": "0d122518-69e7-432a-a5f0-7f3a5ec2ceb0",
+    "structure_id": "3.13.4",
+    "summary": "Fallback chunk for Stk. 5. (110)Fristerne efter stk. 1 og 2 udløber først i det sjette ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (110)Fristerne efter stk. 1 og 2 udløber først i det sjette ...\nStk. 5. (110)Fristerne efter stk. 1 og 2 udløber først i det sjette år efter indkomstårets udløb for skattepligtige omfattet af skattekontrollovens kapitel 4 eller § 13 i tonnageskatteloven, for så vidt angår de kontrollerede transaktioner.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.826570",
+    "prompt_hash": "270292919786080210a45efa4207048b",
+    "version": "1.0"
+  }
+}

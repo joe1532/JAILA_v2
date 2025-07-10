@@ -1,0 +1,76 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 5",
+  "main_rule": "En hovedaktionær som nævnt i aktieavancebeskatningslovens § ..",
+  "conditions": [
+    "det ved erhvervelsen af aktierne er betinget, at aktierne ved afståelse eller ved medarbejderens død tilbagesælges til selskabet, der i så fald er forpligtet til at erhverve disse",
+    "det afstående selskab opfylder betingelserne for at modtage skattefrit udbytte efter selskabsskattelovens § 2, stk"
+  ],
+  "exceptions": [
+    "anvendelse for udbytte i form af en helårsbolig, der stilles til rådighed for en hovedaktionær som nævnt i § 16, stk"
+  ],
+  "related_sections": [
+    "§ 4",
+    "§ 16",
+    "§ 2",
+    "§ 28",
+    "§ 7P",
+    "§ 7",
+    "§ 17",
+    "§ 13",
+    "§ 19",
+    "§ 3",
+    "stk. 5",
+    "stk. 4",
+    "stk. 9",
+    "stk. 2",
+    "stk. 1",
+    "stk. 8",
+    "stk. 3",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2011,
+    "title": "Stk. 5. En hovedaktionær som nævnt i aktieavancebeskatningslovens § ...",
+    "chunk_id": "ec4eee4a-384e-4ed4-a9ad-d78ed25f4227",
+    "structure_id": "122.4",
+    "summary": "Fallback chunk for Stk. 5. En hovedaktionær som nævnt i aktieavancebeskatningslovens § ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. En hovedaktionær som nævnt i aktieavancebeskatningslovens § ...\nStk. 5. En hovedaktionær som nævnt i aktieavancebeskatningslovens § 4, der modtager udbytte fra selskabet i form af, at der stilles en bil, en ladestander(660), en sommerbolig, en lystbåd eller en helårsbolig til rådighed, skal ved opgørelsen af den skattepligtige indkomst medregne værdien af godet tillagt eventuelt sparet privatforbrug i relation til godet. Godernes værdi ansættes efter reglerne i henholdsvis § 16, stk. 4, 5, 6 og 9. 1. og 2. pkt. finder dog ikke anvendelse for udbytte i form af en helårsbolig, der stilles til rådighed for en hovedaktionær som nævnt i § 16, stk. 9, sidste pkt.(661) § 16 B. (662)Afstår en aktionær eller andelshaver aktier, andelsbeviser og lignende værdipapirer, herunder konvertible obligationer, samt tegningsret til sådanne værdipapirer til det selskab, der har udstedt de pågældende værdipapirer, medregnes afståelsessummen i den pågældendes skattepligtige indkomst(663). 1. pkt. finder tilsvarende anvendelse, hvis afståelsen sker til et selskab, hvorover det selskab, der har udstedt de pågældende værdipapirer, har be-\nstemmende indflydelse, jf. § 2, stk. 2, og hvori selskabet direkte eller indirekte ejer mere end 10 pct. af aktiekapitalen.(664) Stk. 2. Gevinst og tab ved afståelse efter stk. 1 behandles i følgende tilfælde efter reglerne om gevinst og tab ved afståelse af aktier m.v. til andre end det udstedende selskab(665):\n1)\tVed afståelse af aktier erhvervet ved udnyttelse af en købe- eller tegningsret omfattet af § 28, aktier omfattet af § 7P eller aktier erhvervet ved udnyttelse af en købe- eller tegningsret omfattet af § 7 P, og når det ved erhvervelsen af aktierne er betinget, at aktierne ved afståelse eller ved medarbejderens død tilbagesælges til selskabet, der i så fald er forpligtet til at erhverve disse.(666) Det er dog en betingelse, at medarbejderaktionæren ikke er hovedaktionær i selskabet efter aktieavancebeskatningslovens § 4.\n2)\tVed afståelse ...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "konvertible obligationer, samt tegningsret til sådanne værdipapirer til det selskab, der har udstedt de pågældende værdipapirer, medregnes afståelsessummen i den pågældendes skattepligtige indkomst(663)"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.950292",
+    "prompt_hash": "b373a90a7292cf6666937e0816781cb2",
+    "version": "1.0"
+  }
+}

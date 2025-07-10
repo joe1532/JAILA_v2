@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 33",
+  "subsection": "stk. 4",
+  "main_rule": "Hvis investeringsinstituttets anbringelser ikke overholder b..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "§ 5",
+    "§ 22",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Hvis investeringsinstituttets anbringelser ikke overholder b...",
+    "chunk_id": "1e4f214f-25c3-4b48-85e0-b42cfe4108ee",
+    "structure_id": "33.3",
+    "summary": "Fallback chunk for Stk. 4. Hvis investeringsinstituttets anbringelser ikke overholder b...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Hvis investeringsinstituttets anbringelser ikke overholder b...\nStk. 4. Hvis investeringsinstituttets anbringelser ikke overholder betingelsen i stk. 2, anses instituttet for at have skiftet skattemæssig status til et obligationsbaseret investeringsinstitut med minimums-\nbeskatning, jf. § 33 og selskabsskattelovens § 5 F, og reglerne i § 22 finder anvendelse.(107)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.779697",
+    "prompt_hash": "df9db4e2348e38919e1c90e4593ada6b",
+    "version": "1.0"
+  }
+}

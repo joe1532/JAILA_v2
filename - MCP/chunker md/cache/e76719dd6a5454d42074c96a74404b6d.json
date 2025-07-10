@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Betales bøden i rette tid, eller bliver den efter stedfunden..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Betales bøden i rette tid, eller bliver den efter stedfunden...",
+    "chunk_id": "83900a13-c922-49f3-93e2-289a3b4be5ae",
+    "structure_id": "9.8.2",
+    "summary": "Fallback chunk for Stk. 3. Betales bøden i rette tid, eller bliver den efter stedfunden...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Betales bøden i rette tid, eller bliver den efter stedfunden...\nStk. 3. Betales bøden i rette tid, eller bliver den efter stedfunden vedtagelse inddrevet eller afsonet, bortfalder videre forfølgning.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.849741",
+    "prompt_hash": "e76719dd6a5454d42074c96a74404b6d",
+    "version": "1.0"
+  }
+}

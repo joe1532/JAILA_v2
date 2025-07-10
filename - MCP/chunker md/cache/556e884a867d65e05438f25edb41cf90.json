@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Skatteministeren kan fastsætte regler om beregning af den fo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Skatteministeren kan fastsætte regler om beregning af den fo...",
+    "chunk_id": "91d351e4-74c1-4825-81a7-0df2c0d1de26",
+    "structure_id": "6.22.1",
+    "summary": "Fallback chunk for Stk. 2. Skatteministeren kan fastsætte regler om beregning af den fo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Skatteministeren kan fastsætte regler om beregning af den fo...\nStk. 2. Skatteministeren kan fastsætte regler om beregning af den foreløbige skat af B-indkomst og det foreløbige arbejdsmarkedsbidrag efter stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.671213",
+    "prompt_hash": "556e884a867d65e05438f25edb41cf90",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 17A",
+  "subsection": "",
+  "main_rule": "Paragraffen er ophævet.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 17A"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "andele",
+    "andelsforeninger",
+    "selskaber",
+    "personer"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "§ 17A. (Ophævet).(66)",
+    "chunk_id": "d3b07384-d9a1-4a9b-8a68-38678730eece",
+    "structure_id": "24",
+    "summary": "§ 17A i Ligningsloven er ophævet og omhandlede tidligere andele i andelsforeninger, selskaber og personer."
+  },
+  "embedding_text": "§ 17A. (Ophævet).(66) Andele i andelsforeninger Selskaber m.v. og personer",
+  "quality_score": 0.9,
+  "tags": [
+    "andelsforeninger",
+    "selskaber"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattesubjekter": [
+      "andelsforeninger",
+      "selskaber"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:30:53.036606",
+    "prompt_hash": "2ae4c25e2d63252174cc893785c816db",
+    "version": "1.0"
+  }
+}

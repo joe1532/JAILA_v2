@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "stk. 3",
+  "main_rule": "2, finder reglerne i §§ 9, 12-14, 17, 19 A-19 C, 31, 32 og 36 ikke anvendelse",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9",
+    "stk. 3",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. I tilfælde, der er omfattet af stk. 1 eller stk. 2, finder r...",
+    "chunk_id": "1855b97a-cb29-40be-a931-49417190ba49",
+    "structure_id": "25.1",
+    "summary": "Fallback chunk for Stk. 3. I tilfælde, der er omfattet af stk. 1 eller stk. 2, finder r...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. I tilfælde, der er omfattet af stk. 1 eller stk. 2, finder r...\nStk. 3. I tilfælde, der er omfattet af stk. 1 eller stk. 2, finder reglerne i §§ 9, 12-14, 17, 19 A-19 C, 31, 32 og 36 ikke anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.525184",
+    "prompt_hash": "4af17df6e5221fc81657a2ecca1ae5e4",
+    "version": "1.0"
+  }
+}

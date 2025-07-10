@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 24",
+  "subsection": "stk. 10",
+  "main_rule": "1-9 og en eller flere af ejendommens bygninger er afskrivningsberettigede, skal reglerne i afskrivningslovens § 24 samtidig anvendes",
+  "conditions": [
+    "en skattepligtig anvender reglerne i stk",
+    "en skattepligtig anvender reglerne i stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 24",
+    "stk. 10",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. Såfremt en skattepligtig anvender reglerne i stk. 1-9 og en ...",
+    "chunk_id": "26678dc4-a579-4548-aa94-603bed8fbf2f",
+    "structure_id": "18.9",
+    "summary": "Fallback chunk for Stk. 10. Såfremt en skattepligtig anvender reglerne i stk. 1-9 og en ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. Såfremt en skattepligtig anvender reglerne i stk. 1-9 og en ...\nStk. 10. Såfremt en skattepligtig anvender reglerne i stk. 1-9 og en eller flere af ejendommens bygninger er afskrivningsberettigede, skal reglerne i afskrivningslovens § 24 samtidig anvendes.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:56.652220",
+    "prompt_hash": "461c556eb002fc63d5a763de8391e31d",
+    "version": "1.0"
+  }
+}

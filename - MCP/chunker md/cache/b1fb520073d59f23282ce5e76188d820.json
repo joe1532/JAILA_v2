@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Told- og skatteforvaltningen kan tilbagekalde en godkendelse..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 3",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Told- og skatteforvaltningen kan tilbagekalde en godkendelse...",
+    "chunk_id": "5f0fc5f0-80ed-437d-9fc2-115f9245ffe5",
+    "structure_id": "37.6",
+    "summary": "Fallback chunk for Stk. 7. Told- og skatteforvaltningen kan tilbagekalde en godkendelse...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Told- og skatteforvaltningen kan tilbagekalde en godkendelse...\nStk. 7. Told- og skatteforvaltningen kan tilbagekalde en godkendelse efter stk. 3, hvis betingelserne for godkendelse ikke længere er opfyldt, eller hvis der uden told- og skatteforvaltningens godkendelse foretages vedtægtsændringer eller dispositioner som nævnt i stk. 6. Tilbagekaldes godkendelsen, medregnes værdien af medarbejderdeltagerens investeringsandel ved opgørelsen af den skattepligtige indkomst på tidspunktet for tilbagekaldelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.050280",
+    "prompt_hash": "b1fb520073d59f23282ce5e76188d820",
+    "version": "1.0"
+  }
+}

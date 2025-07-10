@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 5. Er der ikke tidligere foretaget en skatteansættelse eller fa...",
+    "chunk_id": "87446e54-0112-40a6-a1af-951b530a52af",
+    "structure_id": "7.50.8",
+    "summary": "Fallback chunk for Stk. 5. Er der ikke tidligere foretaget en skatteansættelse eller fa...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Er der ikke tidligere foretaget en skatteansættelse eller fa...\nStk. 5. Er der ikke tidligere foretaget en skatteansættelse eller fastsat et grundlag for forskudsskatten for den skattepligtige, skal denne over for told- og skatteforvaltningen redegøre for sine forventede indkomstforhold m.v. Det beror på et skøn fra told- og skatteforvaltningen, i hvilket omfang oplysningerne i redegørelsen skal lægges til grund for fastsættelsen af forskudsskatten. Skatteministeren kan give nærmere regler om redegørelsens form og fastsætte en frist for dens indgivelse.(216) Indgives redegørelsen ikke rettidigt, kan den søges fremtvunget ved pålæg af daglige bøder, der fastsættes af told- og skatteforvaltningen.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.401570",
+    "prompt_hash": "d66e59b3b4b9b8c8d3b80a000b8318ec",
+    "version": "1.0"
+  }
+}

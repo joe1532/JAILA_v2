@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "stk. 4",
+  "main_rule": "Befordringsgodtgørelse medregnes ikke ved indkomstopgørelsen..",
+  "conditions": [
+    "godtgørelsen ikke overstiger satser, som fastsættes af Skatterådet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Befordringsgodtgørelse medregnes ikke ved indkomstopgørelsen...",
+    "chunk_id": "a1162bf7-f44b-4bed-a0c1-0a40b83c7a9e",
+    "structure_id": "78.3",
+    "summary": "Fallback chunk for Stk. 4. Befordringsgodtgørelse medregnes ikke ved indkomstopgørelsen...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Befordringsgodtgørelse medregnes ikke ved indkomstopgørelsen...\nStk. 4. Befordringsgodtgørelse medregnes ikke ved indkomstopgørelsen, såfremt godtgørelsen ikke overstiger satser, som fastsættes af Skatterådet.(430) Udbetaler arbejdsgiveren ikke hel eller delvis skattefri godtgørelse, kan fradrag for befordring foretages efter § 9 C. Uanset 2. pkt. kan lønmodtagere fradrage befordringsudgifter som nævnt i stk. 1, hvis de i forbindelse med kundeopsøgende aktiviteter afholder udgifter til befordring, der vedrører flere arbejdsgivere på én gang.(431) Fradrag efter 3. pkt. er betinget af, at eventuelle befordringsgodtgørelser efter 1. pkt. medregnes ved indkomstopgørelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.352056",
+    "prompt_hash": "4124aed83f2e497f6ef8b27958910e76",
+    "version": "1.0"
+  }
+}

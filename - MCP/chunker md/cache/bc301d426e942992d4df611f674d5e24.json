@@ -1,0 +1,61 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "stk. 12",
+  "main_rule": "(416)Skattepligtige med sædvanlig bopæl på en ikkebrofast ø ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9",
+    "stk. 12",
+    "stk. 3",
+    "stk. 2",
+    "stk. 7",
+    "stk. 8",
+    "stk. 11",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår",
+    "bopæl"
+  ],
+  "tags": [
+    "fradrag",
+    "bopæl",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "bopæl_territorialitet": [
+      "bopæl"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 12. (416)Skattepligtige med sædvanlig bopæl på en ikkebrofast ø ...",
+    "chunk_id": "68427f9c-da6a-49ab-ba37-afc207938444",
+    "structure_id": "77.10",
+    "summary": "Fallback chunk for Stk. 12. (416)Skattepligtige med sædvanlig bopæl på en ikkebrofast ø ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 12. (416)Skattepligtige med sædvanlig bopæl på en ikkebrofast ø ...\nStk. 12. (416)Skattepligtige med sædvanlig bopæl på en ikkebrofast ø omfattet af § 9 C, stk. 3, 3. pkt., som på grund af afstanden mellem bopæl og et fast arbejdssted(417) ikke har mulighed for at overnatte på den sædvanlige bopæl(418), kan ved indkomstopgørelsen fradrage udgifter til logi med en standardsats efter stk. 2, nr. 4(419). Fradrag for logiudgifter efter 1. pkt. kan ikke overstige et grundbeløb på 25.000 kr. (2010-niveau)(420) i et indkomstår og medregnes i begrænsningen af fradrag efter stk. 7, 4. og 5. pkt., og stk. 8, 2. pkt.(421) Fradrag efter 1. pkt. kan ikke foretages af personer omfattet af stk. 11(422).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.349550",
+    "prompt_hash": "bc301d426e942992d4df611f674d5e24",
+    "version": "1.0"
+  }
+}

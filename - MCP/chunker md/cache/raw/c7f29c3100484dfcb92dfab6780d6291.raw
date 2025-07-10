@@ -1,0 +1,54 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 12",
+  "subsection": "",
+  "main_rule": "Gevinst ved afståelse af aktier medregnes ved opgørelsen af den skattepligtige indkomst.",
+  "conditions": [
+    "aktier ikke optaget til handel på reguleret marked",
+    "aktier ikke på multilateral handelsfacilitet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 12"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "gevinst",
+    "afståelse",
+    "aktier",
+    "skattepligtig indkomst"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Gevinst ved afståelse af aktier",
+    "chunk_id": "e3b0c442-98fc-1c14-9af7-4f4c6f8e6e8f",
+    "structure_id": "17",
+    "summary": "§ 12 fastslår, at gevinst ved afståelse af aktier skal medregnes i den skattepligtige indkomst, hvis aktierne ikke er optaget til handel på et reguleret marked eller en multilateral handelsfacilitet."
+  },
+  "embedding_text": "§ 12. Gevinst ved afståelse af aktier medregnes ved opgørelsen af den skattepligtige indkomst. Dette gælder for aktier, der hverken er optaget til handel på et reguleret marked eller en multilateral handelsfacilitet.",
+  "quality_score": 0.95,
+  "tags": [
+    "skattepligt",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:29.647351",
+    "prompt_hash": "c7f29c3100484dfcb92dfab6780d6291",
+    "version": "1.0"
+  }
+}

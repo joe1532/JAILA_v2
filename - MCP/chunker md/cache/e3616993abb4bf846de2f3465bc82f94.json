@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c49f0b39-d3b4-4bf4-8a16-f5b6324ac144",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "23)\tErhverver indkomst her fra landet i form af godtgørelse i henhold til lov om godtgørelse ved deltagelse i erhvervsrettet voksen- og efteruddannelse."
+    ],
+    "section_info": {
+      "nummer": "23"
+    },
+    "line_range": [
+      77,
+      78
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:10:02.226400"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 23)\tErhverver indkomst her fra landet i form af godtgørelse i henhold ",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 23)\tErhverver indkomst her fra landet i form af godtgørelse i henhold til lov om godtgørelse ved deltagelse i erhvervsrettet voksen- og efteruddannelse.: 23)\tErhverver indkomst her fra landet i form af godtgørelse i henhold til lov om godtgørelse ved deltagelse i erhvervsrettet voksen- og efteruddannelse....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:10:02.226621",
+    "prompt_hash": "e3616993abb4bf846de2f3465bc82f94",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 2",
+  "main_rule": "Landsskatteretten afgør sager, som et vurderingsankenævn ell..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "§ 4",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Landsskatteretten afgør sager, som et vurderingsankenævn ell...",
+    "chunk_id": "73b290c2-870b-49f7-b523-53d80ee3ba47",
+    "structure_id": "2.15.1",
+    "summary": "Fallback chunk for Stk. 2. Landsskatteretten afgør sager, som et vurderingsankenævn ell...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Landsskatteretten afgør sager, som et vurderingsankenævn ell...\nStk. 2. Landsskatteretten afgør sager, som et vurderingsankenævn eller skatteankeforvaltningen har henvist til afgørelse i Landsskatteretten, jf. § 6 a, stk. 1, og § 4 a, stk. 3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.314202",
+    "prompt_hash": "6830b28fd01b0b2fff15e3fc7a40feee",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 31",
+  "subsection": "stk. 2",
+  "main_rule": "1 er betinget af, at den faglige forening, hvis den er indberetningspligtig efter skatteindberetningslovens § 31,(535) har indberettet kontingentudgiften til told- og skatteforvaltningen",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 31",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Fradrag efter stk. 1 er betinget af, at den faglige forening...",
+    "chunk_id": "c778d405-be0c-41e3-bbaf-050aa3e5096c",
+    "structure_id": "92.1",
+    "summary": "Fallback chunk for Stk. 2. Fradrag efter stk. 1 er betinget af, at den faglige forening...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Fradrag efter stk. 1 er betinget af, at den faglige forening...\nStk. 2. Fradrag efter stk. 1 er betinget af, at den faglige forening, hvis den er indberetningspligtig efter skatteindberetningslovens § 31,(535) har indberettet kontingentudgiften til told- og skatteforvaltningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.977863",
+    "prompt_hash": "4bda8f653456f23bef8326a9c17dc163",
+    "version": "1.0"
+  }
+}

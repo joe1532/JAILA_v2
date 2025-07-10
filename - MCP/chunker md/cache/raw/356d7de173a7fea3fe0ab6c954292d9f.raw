@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e5ebc18c-43da-4b0b-b4c2-b401d69de614",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet. Ændret igen ved L 2023 1563, hvor henvisningen til § 13 udgik, da denne ikke er relevant i forhold til omsættelige beviser."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      942,
+      972
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:52:07.398159"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet. Ændret igen ved L 2023 1563, hvor henvisningen til § 13 udgik, da denne ikke er relevant i forhold til omsættelige beviser.\n**CHUNK TYPE:** punkt\n**HEADER NIV",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "101",
+      "char_offset": 237,
+      "context": "msættelige beviser.\n(101)\tGevinst eller tab s"
+    },
+    {
+      "note_number": "102",
+      "char_offset": 661,
+      "context": "stk. 5 smh. stk. 6.\n(102)\tKonsekvensen af at "
+    },
+    {
+      "note_number": "103",
+      "char_offset": 2543,
+      "context": "rmidlingsprovision.\n(103)\tMedlemmer af et akt"
+    },
+    {
+      "note_number": "104",
+      "char_offset": 3147,
+      "context": "ng om erhvervelsen.\n(104)\tVed L 2021 1179 ænd"
+    },
+    {
+      "note_number": "105",
+      "char_offset": 3640,
+      "context": " eller pr. kvartal.\n(105)\t2. pkt. er indsat v"
+    },
+    {
+      "note_number": "106",
+      "char_offset": 4054,
+      "context": " til ejerforholdet.\n(106)\tVed opgørelsen af, "
+    },
+    {
+      "note_number": "107",
+      "char_offset": 4234,
+      "context": "nderliggende aktiv.\n(107)\tHvis et aktiebasere"
+    },
+    {
+      "note_number": "108",
+      "char_offset": 4738,
+      "context": "ne til lovens § 33.\n(108)\tAlle investeringsin"
+    },
+    {
+      "note_number": "109",
+      "char_offset": 5287,
+      "context": "rtil bkg 2013 1003.\n(109)\tVedL 2011 254 blev "
+    },
+    {
+      "note_number": "110",
+      "char_offset": 5519,
+      "context": "nvesteringsbeviser.\n(110)\tSidste pkt. er affa"
+    },
+    {
+      "note_number": "111",
+      "char_offset": 5769,
+      "context": "ng om erhvervelsen.\n(111)\tÆndret ved L 2019 8"
+    },
+    {
+      "note_number": "112",
+      "char_offset": 6025,
+      "context": "terielle ændringer.\n(112)\tVed opgørelsen af, "
+    },
+    {
+      "note_number": "113",
+      "char_offset": 6211,
+      "context": "nderliggende aktiv.\n(113)\tEt statusskift sker"
+    },
+    {
+      "note_number": "114",
+      "char_offset": 6632,
+      "context": " 33, stk. 3, nr. 1.\n(114)\tAlle investeringsin"
+    },
+    {
+      "note_number": "115",
+      "char_offset": 7160,
+      "context": "sig bekendt hermed.\n(115)\tÆndret ved L 2019 1"
+    },
+    {
+      "note_number": "116",
+      "char_offset": 7407,
+      "context": "msættelige beviser.\n(116)\tGevinst og tab skal"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet. Ændret igen ved L 2023 1563, hvor henvisningen til § 13 udgik, da denne ikke er relevant i forhold til omsættelige beviser.: 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet. Ændret igen ved L 2023 1563, hvor henvisningen til § 13 udgik, da denne ikke er relevant i forhold til omsættelige beviser.\n(101)\tGevinst eller tab skal herefter opgøres efter samme regler som gælder for skattepligtige porteføljeaktier, hvilken betyder at reglerne om skattefri datterselskabsaktier, koncernselskabsaktier og skattefri porteføljeaktier ikke finder anvendelse for invester...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:07.404520",
+    "prompt_hash": "356d7de173a7fea3fe0ab6c954292d9f",
+    "version": "1.0"
+  }
+}

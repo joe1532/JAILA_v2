@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Følgende afgørelser truffet af Skatteforvaltningen og Spille..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Følgende afgørelser truffet af Skatteforvaltningen og Spille...",
+    "chunk_id": "cde13dae-da86-4d18-bdf0-5bdd64cd555b",
+    "structure_id": "5.14.2",
+    "summary": "Fallback chunk for Stk. 2. Følgende afgørelser truffet af Skatteforvaltningen og Spille...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Følgende afgørelser truffet af Skatteforvaltningen og Spille...\nStk. 2. Følgende afgørelser truffet af Skatteforvaltningen og Spillemyndigheden kan påklages til Skatteministeriets departement:\n1.\tAfgørelser i disciplinærsager.\n2.\tAfgørelser om uansøgt afsked.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:03.946084",
+    "prompt_hash": "5dd9f8b274f1c6fa1fa9c938d220c3f9",
+    "version": "1.0"
+  }
+}

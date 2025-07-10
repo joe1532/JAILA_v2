@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 73",
+  "subsection": "stk. 2",
+  "main_rule": "Henstandsbeløbet skal afdrages, i takt med at der af de akti..",
+  "conditions": [
+    "det er betalt, idet saldoen dog ikke kan afdrages til et mindre beløb end 0 kr"
+  ],
+  "exceptions": [
+    "kan afdrages til et mindre beløb end 0 kr"
+  ],
+  "related_sections": [
+    "§ 73",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Henstandsbeløbet skal afdrages, i takt med at der af de akti...",
+    "chunk_id": "4a01c505-1bec-4005-b3d2-2e1d92d0346f",
+    "structure_id": "8.12.1",
+    "summary": "Fallback chunk for Stk. 2. Henstandsbeløbet skal afdrages, i takt med at der af de akti...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Henstandsbeløbet skal afdrages, i takt med at der af de akti...\nStk. 2. Henstandsbeløbet skal afdrages, i takt med at der af de aktiver, som henstandssaldoen vedrører, oppebæres indtægt, herunder realiserede gevinster ved en afståelse m.v., som skulle have været medregnet ved opgørelsen af den skattepligtige indkomst, hvis aktivet fortsat havde været omfattet af dansk beskatning. Overførsler, der ville have været omfattet af § 73 B, stk. 1, hvis der var tale om en overførsel fra Danmark, medfører ikke, at aktiverne anses for afstået. Afdrag efter 1. pkt. opgøres som skatteværdien af den opgjorte indtægt beregnet efter reglerne for begrænset skattepligtige med fast driftssted i Danmark. Der skal dog pr. indkomstår mindst betales et afdrag opgjort som 1/7 af det henstandsbeløb, der udgjorde saldoen ved henstandssaldoens etablering. Henstandssaldoen nedskrives med afdragsbeløbet, når det er betalt, idet saldoen dog ikke kan afdrages til et mindre beløb end 0 kr. Ved afståelse af et eller flere identiske aktiver, hvoraf ikke alle er omfattet af henstandsordningen, anses de aktiver, som er omfattet af henstandsordningen, for afstået først.(328)",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "realiserede gevinster ved en afståelse m"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.653105",
+    "prompt_hash": "5504c2b759f9c6a578a38bcd91c3fde8",
+    "version": "1.0"
+  }
+}

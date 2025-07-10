@@ -1,0 +1,59 @@
+{
+  "law": "",
+  "section": "§ 62",
+  "subsection": "stk. 2",
+  "main_rule": "Medfører en ændret årsopgørelse, at der sker nedsættelse ell..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 62",
+    "§ 7",
+    "§ 61",
+    "stk. 2",
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "renter",
+    "forskudsregistrering",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "forskudsregistrering",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Medfører en ændret årsopgørelse, at der sker nedsættelse ell...",
+    "chunk_id": "eae094ec-41b5-4a6b-95a3-70e921354479",
+    "structure_id": "6.43.1",
+    "summary": "Fallback chunk for Stk. 2. Medfører en ændret årsopgørelse, at der sker nedsættelse ell...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Medfører en ændret årsopgørelse, at der sker nedsættelse ell...\nStk. 2. Medfører en ændret årsopgørelse, at der sker nedsættelse eller bortfald af overskydende skat, der allerede er udbetalt til den skattepligtige, jf. § 62, skal beløbet tilbagebetales tillige med godtgørelse efter § 62, stk. 2. Det samlede beløb efter 1. pkt. forrentes med renten i henhold til opkrævningslovens § 7, stk. 2,(249) med tillæg af 0,4 procentpoint pr. påbegyndt måned fra den 1. september i året efter indkomståret og indtil udskrivningsdatoen. Tilbagebetaling sker efter § 61, stk. 4. Kravet på tilbagebetaling stiftes den første dag efter indkomståret og kan ved en overdragelse til restanceinddrivelsesmyndigheden betegnes som restskat(251). Stk. 3. Medfører en ændret årsopgørelse, at den tidligere beregnede restskat nedsættes eller bortfalder, udbetales det beløb, som restskatten er nedsat med, med tillæg efter § 61, stk. 2, til den skattepligtige inden udgangen af den måned, der følger nærmest efter udskrivningsdatoen. Der tilkommer den skattepligtige en rente svarende til renten i henhold til opkrævningslovens § 7, stk. 2,(252) med tillæg af 0,4 procentpoint pr. påbegyndt måned fra den 1. september i året efter indkomståret.(253) Told- og skatteforvaltningen kan vælge, atde yderligere renter, der skal beregnes, hvis udbetalingen forsinkes i forhold til den udbetalingsdag, der blev lagt til grund ved den automatiske renteberegning efter 2. pkt., beregnes af det samlede beløb, der inklusive renter forventedes udbetalt denne dag(254). Inden udbetaling finder sted, modregnes eventuel uforfalden restskat efter § 61, stk. 3-6, og eventuelle restancer af personlig skat med påløbne morarenter, uanset om renterne er forfaldne. Modregningen kræver ingen særskilt erklæring herom fra told- og skatteforvaltningen(255). Opkrævning af den resterende, ikke forfaldne del af restskatten sker efter reglerne i § 61, stk. 3-5. Udskrives den ændrede årsopgørelse efter den dag i september i året efter...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.033061",
+    "prompt_hash": "e8f4813828ba9117a9ee5553e59b39ae",
+    "version": "1.0"
+  }
+}

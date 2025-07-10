@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "16960cff-f403-43a9-9649-4e9294cc6691",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 58.\tSkatteministeren kan fastsætte nærmere bestemmelser om, hvilke oplysninger der skal følge en ansøgning om omkostnings- godtgørelse.(317)"
+    ],
+    "section_info": {
+      "paragraf": "58"
+    },
+    "line_range": [
+      879,
+      881
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:55:52.994155"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 58.\tSkatteministeren kan fastsætte nærmere bestemmelser om, hvilke oplysninger der skal følge en ansøgning om omkostnings- godtgørelse.(317)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   -",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "317",
+      "char_offset": 137,
+      "context": "tnings- godtgørelse.(317)\n§ 58\ta. Sagkyndige "
+    },
+    {
+      "note_number": "318",
+      "char_offset": 437,
+      "context": "ostningsgodtgørelse.(318)"
+    }
+  ],
+  "text_for_embedding": "§ 58.\tSkatteministeren kan fastsætte nærmere bestemmelser om, hvilke oplysninger der skal følge en ansøgning om omkostnings- godtgørelse.(317): § 58.\tSkatteministeren kan fastsætte nærmere bestemmelser om, hvilke oplysninger der skal følge en ansøgning om omkostnings- godtgørelse.(317)\n§ 58\ta. Sagkyndige skal efter anmodning fra told- og skatteforvaltningen indsende det regnskabsmateriale med bilag for såvel tidligere som for det løbende regnskabsår og andre dokumenter, som kan have betydning for told- og skatteforvaltningens kontrol med udbetaling af omkostningsgodtgørelse.(318)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:52.994226",
+    "prompt_hash": "61a8b0b3878a1ae0bf5405930c0a73a9",
+    "version": "1.0"
+  }
+}

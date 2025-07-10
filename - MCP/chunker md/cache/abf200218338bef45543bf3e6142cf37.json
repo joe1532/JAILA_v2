@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "32ee6d46-304d-41bd-87a9-8eb13c93c677",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147)",
+      "Stk. 10. (156) Personer og dødsboer, der efter tidligere gældende regler har fået tilladelse til at anvende en anden opgørelsesmåde end realisationsprincippet ved opgørelsen af gevinst og tab på fordringer og gæld, bevarer denne tilladelse."
+    ],
+    "section_info": {
+      "stykke": "10"
+    },
+    "line_range": [
+      447,
+      448
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:28:06.412378"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 10. (156) Personer og dødsboer, der efter tidligere gældende regler har fået tilladelse til at anvende en anden opgørelsesmåde end realisationsprin",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "156",
+      "char_offset": 9,
+      "context": "Stk. 10. (156) Personer og dødsboe"
+    }
+  ],
+  "text_for_embedding": "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 10. (156) Personer og dødsboer, der efter tidligere gældende regler har fået tilladelse til at anvende en anden opgørelsesmåde end realisationsprincippet ved opgørelsen af gevinst og tab på fordringer og gæld, bevarer denne tilladelse.: Stk. 10. (156) Personer og dødsboer, der efter tidligere gældende regler har fået tilladelse til at anvende en anden opgørelsesmåde end realisationsprincippet ved opgørelsen af gevinst og tab på fordringer og gæld, bevarer denne tilladelse....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:06.412493",
+    "prompt_hash": "abf200218338bef45543bf3e6142cf37",
+    "version": "1.0"
+  }
+}

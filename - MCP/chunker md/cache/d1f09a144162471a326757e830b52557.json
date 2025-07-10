@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "4, foreligger, når personen eller dødsboet udøver erhverv gennem et fast forretningssted her i lan- det.(32) Bygge-, anlægs- eller monteringsarbejde udgør et fast driftssted fra første dag.(33) Ved fast driftssted efter stk",
+  "conditions": [
+    "personen eller dødsboet udøver erhverv gennem et fast forretningssted her i lan- det",
+    "de pågældende aktiviteter vedrører etablering, drift og benyttelse af kunstige øer, installationer og anlæg"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Fast driftssted efter stk. 1, nr. 4, foreligger, når persone...",
+    "chunk_id": "06de948d-e3cc-4a3c-a43d-c5bb74510ea5",
+    "structure_id": "1.2.2",
+    "summary": "Fallback chunk for Stk. 3. Fast driftssted efter stk. 1, nr. 4, foreligger, når persone...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Fast driftssted efter stk. 1, nr. 4, foreligger, når persone...\nStk. 3. Fast driftssted efter stk. 1, nr. 4, foreligger, når personen eller dødsboet udøver erhverv gennem et fast forretningssted her i lan- det.(32) Bygge-, anlægs- eller monteringsarbejde udgør et fast driftssted fra første dag.(33) Ved fast driftssted efter stk. 1, nr. 4, forstås også aktiviteter, der udøves gennem et fast forretningssted i Danmarks eksklusive økonomiske zone, når de pågældende aktiviteter vedrører etablering, drift og benyttelse af kunstige øer, installationer og anlæg.(34) 3. pkt. finder dog kun anvendelse på aktiviteter vedrørende kabler og rørledninger, som fortsætter ind på Danmarks land- eller søterritorium eller har forbindelse med efterforskning eller udnyttelse af den danske kontinentalsokkels ressourcer eller driften af kunstige øer, installationer og anlæg på den danske kontinentalsokkel.(35)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.200236",
+    "prompt_hash": "d1f09a144162471a326757e830b52557",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "law": "Afgiftsloven",
+  "section": "§ 32 a",
+  "subsection": "stk. 3",
+  "main_rule": "Et forhold i opgørelsen af et afgiftstilsvar eller godtgørelsen af afgift kan ændres af told- og skatteforvaltningen, hvis den afgiftspligtige ikke udtaler sig imod ændringen.",
+  "conditions": [
+    "afgiftspligtige udtaler sig ikke imod ændringen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 32",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [
+    "færdselsloven",
+    "lov om godkendelse og syn af køretøjer"
+  ],
+  "legal_concepts": [
+    "afgiftstilsvar",
+    "godtgørelse af afgift",
+    "told- og skatteforvaltningen"
+  ],
+  "metadata": {
+    "law_id": "afgiftsloven",
+    "year": 2025,
+    "title": "Frister vedrørende afgørelser om registrering af køretøjer",
+    "chunk_id": "d3b5f9c4-8f2b-4e2f-9b3e-2f9c8e5d6a3b",
+    "structure_id": "3.19.2",
+    "summary": "Told- og skatteforvaltningen kan ændre afgiftsopgørelser, hvis den afgiftspligtige ikke modsætter sig, selv efter tidligere afgørelser fra skatteankeforvaltningen, Skatterådet eller Landsskatteretten."
+  },
+  "embedding_text": "Stk. 3. Et forhold i opgørelsen af et afgiftstilsvar eller godtgørelsen af afgift kan ændres af told- og skatteforvaltningen, hvis den afgiftspligtige ikke udtaler sig imod ændringen, selv om skatteankeforvaltningen, Skatterådet eller Landsskatteretten tidligere har truffet afgørelse om forholdet.",
+  "quality_score": 0.9,
+  "tags": [
+    "afgiftstilsvar",
+    "told- og skatteforvaltningen",
+    "ændring af afgørelse",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "afgiftstilsvar",
+      "told- og skatteforvaltningen",
+      "ændring af afgørelse",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:58:07.259141",
+    "prompt_hash": "95a8c46b81ae0929c1d5de1c26135857",
+    "version": "1.0"
+  }
+}

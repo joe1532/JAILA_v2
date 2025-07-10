@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 4",
+  "main_rule": "(27) Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "§ 9",
+    "§ 4",
+    "§ 5",
+    "§ 10",
+    "stk. 4",
+    "stk. 6",
+    "stk. 7",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "genoptagelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 7. (27) Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser...",
+    "chunk_id": "e241922f-4ead-4c8b-b905-1843c35388dd",
+    "structure_id": "2.10",
+    "summary": "Fallback chunk for § 7. (27) Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 7. (27) Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser...\n1)\tFastsættelse af den afgiftspligtige værdi af nye køretøjer efter registreringsafgiftslovens § 9, stk. 4.\n2)\tFastsættelse af den afgiftspligtige værdi af brugte køretøjer efter registreringsafgiftslovens § 4, stk. 6, § 5, stk. 7, og § 10(28).\n3)\tFastsættelse af godtgørelse efter registreringsafgiftslovens § 7 b.\n4)\tAfslag på anmodning om genoptagelse af en afgørelse som nævnt i nr. 1-3.\n5)\tBindende svar efter kapitel 8, for så vidt angår spørgsmål, som er nævnt i nr. 1-3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.980410",
+    "prompt_hash": "b6a5ebed95c2dbca2de9486268bbd08f",
+    "version": "1.0"
+  }
+}

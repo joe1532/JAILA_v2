@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "394f098e-cba5-4e16-b40b-f3498447a5d2",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 37.\t(111) For skattepligtige omfattet af § 12 betragtes gevinst og tab på fordringer og kontrakter omfattet af denne lov som realiseret, hvis gevinsten eller tabet vedrører en fordring eller kontrakt, der omfattes af skattepligt her i landet, og denne skattepligt ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3. Når en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst mellem Danmark og en fremmed stat, Færøerne eller Grønland bliver hjemmehørende uden for Danmark, sidestilles dette ved anvendelse af reglen i 1. pkt., stk. 2-7 og §§ 38-38 B med ophør af skattepligt.",
+      "Stk. 4. (113) Gevinst og tab, der anses for realiseret efter stk. 1, opgøres efter reglerne i §§ 25-26 A og §§ 32-34 A, dog således at værdien ved realisationen træder i stedet for afståelses- eller indfrielsessummen. Hvis den skattepligtige anvender lagerprincippet og værdien ved udløbet af det indkomstår, hvor skattepligten ophører, er lavere end værdien på tidspunktet for skattepligtsophøret, træder værdien ved indkomstårets udløb i stedet for værdien ved realisationen (skattepligtsophøret) ved opgørelsen af gevinst og tab efter stk. 1. Hvis den skattepligtige anvender lagerprincippet og fordringen eller kontrakten afstås eller indfries efter skattepligtsophøret, men inden udløbet af det indkomstår, hvor skattepligten ophører, til et beløb, der er lavere end værdien på tidspunktet for skattepligtsophøret, træder afståelses- eller indfrielsessummen i stedet for værdien ved realisationen (skattepligtsophøret) ved opgørelsen af gevinst og tab efter stk. 1. For køberetter til aktier, der er omfattet af § 30, stk. 1, nr. 5, kan den skattepligtige vælge at opgøre den skattepligtige gevinst efter stk. 1, jf. stk. 6, som forskellen mellem udnyttelseskursen og kursen på den pågældende aktie på tidspunktet for skattepligtsophøret i stedet for efter reglen i 1. pkt."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      338,
+      339
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:08:54.121932"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 37.\t(111) For skattepligtige omfattet af § 12 betragtes gevinst og tab på fordringer og kontrakter omfattet af denne lov som realiseret, hvis gevinsten eller tabet vedrører en fordring eller kontrakt, der omfattes af skattepligt her i landet, og denne skattepligt ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "113",
+      "char_offset": 8,
+      "context": "Stk. 4. (113) Gevinst og tab, der"
+    }
+  ],
+  "text_for_embedding": "§ 37.\t(111) For skattepligtige omfattet af § 12 betragtes gevinst og tab på fordringer og kontrakter omfattet af denne lov som realiseret, hvis gevinsten eller tabet vedrører en fordring eller kontrakt, der omfattes af skattepligt her i landet, og denne skattepligt ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3. Når en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst mellem Danmark og en fremmed stat, Færøerne eller Grønland bliver hjemmehørende uden for Danmark, sidestilles dette ved anvendelse af reglen i 1. pkt., stk. 2-7 og §§ 38-38 B med ophør af skattepligt. → Stk. 4. (113) Gevinst og tab, der anses for realiseret efter stk. 1, opgøres efter reglerne i §§ 25-26 A og §§ 32-34 A, dog således at værdien ved realisationen træder i stedet for afståelses- eller indfrielsessummen. Hvis den skattepligtige anvender lagerprincippet og værdien ved udløbet af det indkomstår, hvor skattepligten ophører, er lavere end værdien på tidspunktet for skattepligtsophøret, træder værdien ved indkomstårets udløb i stedet for værdien ved realisationen (skattepligtsophøret) ved opgørelsen af gevinst og tab efter stk. 1. Hvis den skattepligtige anvender lagerprincippet og fordringen eller kontrakten afstås eller indfries efter skattepligtsophøret, men inden udløbet af det indkomstår, hvor skattepligten ophører, til et beløb, der er lavere end værdien på tidspunktet for skattepligtsophøret, træder afståelses- eller indfrielsessummen i stedet for værdien ved realisationen (skattepligtsophøret) ved opgørelsen af gevinst og tab efter stk. 1. For køberetter til aktier, der er omfattet af § 30, stk. 1, nr. 5, kan den skattepligtige vælge at opgøre den skattepligtige gevinst efter stk. 1, jf. stk. 6, som forskellen mellem udnyttelseskursen og kursen på den pågældende aktie på tidspunktet for skattepligtsophøret i stedet for efter reglen i 1. pkt.: Stk. 4. (113) Gevinst og tab, der anses for realiseret efter stk. 1, opgøres efter reglerne i §§ 25-26 A og §§ 32-34 A, dog således at værdien ved realisationen træder i stedet for afståelses- eller indfrielsessummen. Hvis den skattepligtige anvender lagerprincippet og værdien ved udløbet af det indkomstår, hvor skattepligten ophører, er lavere end værdien på tidspunktet for skattepligtsophøret, træder værdien ved indkomstårets udløb i stedet for værdien ved realisationen (skattepligtsophøret) v...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:08:54.125027",
+    "prompt_hash": "e7081cb0f40404b5a6bd80162f287cb7",
+    "version": "1.0"
+  }
+}

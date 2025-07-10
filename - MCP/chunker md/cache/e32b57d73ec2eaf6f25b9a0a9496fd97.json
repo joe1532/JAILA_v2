@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 89A",
+  "subsection": "stk. 6",
+  "main_rule": "1-5 nævnte regler kan videreføres af en længstlevende ægtefælle efter en skattepligtig som omhandlet i kildeskattelovens § 89A, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 89A",
+    "stk. 6",
+    "stk. 1",
+    "nr. 678"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2002,
+    "title": "Stk. 6. (374) Henstandsordningen efter de i stk. 1-5 nævnte regler k...",
+    "chunk_id": "3a2d6208-b6e9-4d23-9050-90ced3697449",
+    "structure_id": "10.14.5",
+    "summary": "Fallback chunk for Stk. 6. (374) Henstandsordningen efter de i stk. 1-5 nævnte regler k...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (374) Henstandsordningen efter de i stk. 1-5 nævnte regler k...\nStk. 6. (374) Henstandsordningen efter de i stk. 1-5 nævnte regler kan videreføres af en længstlevende ægtefælle efter en skattepligtig som omhandlet i kildeskattelovens § 89A, stk. 1, jf. lovbekendtgørelse nr. 678 af 12. august 2002.(375)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:11.204422",
+    "prompt_hash": "e32b57d73ec2eaf6f25b9a0a9496fd97",
+    "version": "1.0"
+  }
+}

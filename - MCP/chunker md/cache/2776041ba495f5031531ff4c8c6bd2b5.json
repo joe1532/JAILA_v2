@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(71) Gevinst eller tab på fordringer opgøres som forskellen ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (71) Gevinst eller tab på fordringer opgøres som forskellen ...",
+    "chunk_id": "25c27900-6ea2-494b-b4f4-93e88667af63",
+    "structure_id": "28.1",
+    "summary": "Fallback chunk for Stk. 2. (71) Gevinst eller tab på fordringer opgøres som forskellen ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (71) Gevinst eller tab på fordringer opgøres som forskellen ...\nStk. 2. (71) Gevinst eller tab på fordringer opgøres som forskellen mellem anskaffelsessummen og afståelsessummen. Som anskaffelsessum anvendes kursværdien på erhvervelsestidspunktet, medmindre den skattepligtige godtgør at have erhvervet fordringen for et højere beløb.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.629936",
+    "prompt_hash": "2776041ba495f5031531ff4c8c6bd2b5",
+    "version": "1.0"
+  }
+}

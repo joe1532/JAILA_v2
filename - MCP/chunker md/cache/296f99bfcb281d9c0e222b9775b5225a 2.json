@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. (276)Der indeholdes ikke udbytteskat i udbytte, som et selsk...",
+    "chunk_id": "14765a7b-2668-43b6-afb7-918b5069c67e",
+    "structure_id": "8.2.6",
+    "summary": "Fallback chunk for Stk. 4. (276)Der indeholdes ikke udbytteskat i udbytte, som et selsk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (276)Der indeholdes ikke udbytteskat i udbytte, som et selsk...\nStk. 4. (276)Der indeholdes ikke udbytteskat i udbytte, som et selskab, der er hjemmehørende i udlandet, modtager fra et selskab, der er hjemmehørende her i landet, jf. stk. 1, når det pågældende udbytte ikke er omfattet af skattepligten, jf. selskabsskattelovens § 2, stk. 1, litra c. 1. pkt. finder dog ikke anvendelse, når det pågældende udbytte ikke er omfattet af skattepligten som følge af selskabsskattelovens § 2, stk. 1, litra c, 5.-7. pkt.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.413318",
+    "prompt_hash": "296f99bfcb281d9c0e222b9775b5225a",
+    "version": "1.0"
+  }
+}

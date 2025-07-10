@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Loven omfatter endvidere ikke gevinst og tab på konvertible ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Loven omfatter endvidere ikke gevinst og tab på konvertible ...",
+    "chunk_id": "626e821b-78c0-4a15-8660-e8278ab74990",
+    "structure_id": "1.3",
+    "summary": "Fallback chunk for Stk. 4. Loven omfatter endvidere ikke gevinst og tab på konvertible ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Loven omfatter endvidere ikke gevinst og tab på konvertible ...\nStk. 4. Loven omfatter endvidere ikke gevinst og tab på konvertible obligationer og præmieobligationer.\nKap. 2. Selskaber m.v.(7)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:27.950930",
+    "prompt_hash": "d6c8e58cdb9ef2775f03bf8b2f692142",
+    "version": "1.0"
+  }
+}

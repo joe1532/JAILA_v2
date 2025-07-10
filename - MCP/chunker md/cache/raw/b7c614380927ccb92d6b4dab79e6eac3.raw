@@ -1,0 +1,56 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 17",
+  "subsection": "stk. 2",
+  "main_rule": "Skattepligtige kan vælge at medregne urealiseret gevinst og tab på aktier til den skattepligtige indkomst efter lagerprincippet.",
+  "conditions": [
+    "valg af lagerprincippet",
+    "opgørelse af gevinst/tab ved indkomstårets slutning"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7"
+  ],
+  "cross_references": [
+    "ligningslovens § 16 B, stk. 1"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "lagerprincippet",
+    "urealiseret gevinst",
+    "aktier"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2025,
+    "title": "Stk. 2. Skattepligtige omfattet af § 7 kan for gevinst og tab...",
+    "chunk_id": "d3b07384-d9a1-4c3b-9f8b-8f8b8f8b8f8b",
+    "structure_id": "35.1",
+    "summary": "Skattepligtige kan vælge lagerprincippet for urealiseret gevinst og tab på aktier, opgjort ved forskellen i værdi ved indkomstårets start og slut."
+  },
+  "embedding_text": "Stk. 2. Skattepligtige omfattet af § 7 kan for gevinst og tab omfattet af § 17 vælge at medregne urealiseret gevinst og tab på aktier til den skattepligtige indkomst (lagerprincippet). Indkomstårets gevinst eller tab opgøres som forskellen mellem aktiernes værdi ved indkomstårets slutning og begyndelse. Afståelsessummer skattepligtige efter ligningslovens § 16 B, stk. 1, indgår ikke.",
+  "quality_score": 0.9,
+  "tags": [
+    "lagerprincippet",
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "lagerprincippet",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:34:58.799524",
+    "prompt_hash": "b7c614380927ccb92d6b4dab79e6eac3",
+    "version": "1.0"
+  }
+}

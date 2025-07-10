@@ -1,0 +1,56 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 20",
+  "subsection": "stk. 3",
+  "main_rule": "Skatteankeforvaltningen henviser klager til afgørelse i Landsskatteretten, hvis klagen i overvejende grad angår retlige spørgsmål.",
+  "conditions": [
+    "klagen angår retlige spørgsmål",
+    "ingen tidligere afgørelse i domstolspraksis eller Landsskatteretspraksis",
+    "grundlag for fornyet prøvelse"
+  ],
+  "exceptions": [
+    "ganske særlige omstændigheder"
+  ],
+  "related_sections": [
+    "§ 6",
+    "§ 6b"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage",
+    "Landsskatteretten",
+    "retlige spørgsmål",
+    "lovfortolkningsspørgsmål"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Stk. 3. (14)Skatteankeforvaltningen henviser klager",
+    "chunk_id": "d3f9c5a1-4b6f-4e3b-9b2f-8c3e4f5a6b7c",
+    "structure_id": "2.5.2",
+    "summary": "Skatteankeforvaltningen kan henvise klager til Landsskatteretten, hvis klagen primært angår retlige spørgsmål uden tidligere afgørelse."
+  },
+  "embedding_text": "Stk. 3. Skatteankeforvaltningen henviser klager omfattet af stk. 2 til afgørelse i Landsskatteretten, hvis klagen i overvejende grad angår retlige spørgsmål, og hvis der ikke tidligere hverken i domstolspraksis eller i Landsskatteretspraksis er taget stilling til det pågældende lovfortolkningsspørgsmål eller der er grundlag for at foretage en fornyet prøvelse af det pågældende lovfortolkningsspørgsmål. Skatteankeforvaltningen kan tillige henvise klager, der skal afgøres af skatteankeforvaltningen efter stk. 1, jf. §§ 6 og 6 b, eller efter stk. 2, til afgørelse i Landsskatteretten, hvis der foreligger ganske særlige omstændigheder.",
+  "quality_score": 0.95,
+  "tags": [
+    "landsskatteretten",
+    "lovfortolkningsspørgsmål",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "landsskatteretten",
+      "lovfortolkningsspørgsmål",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:42:29.013088",
+    "prompt_hash": "8a0b8b80f20957ff0b2ae11d836f8edb",
+    "version": "1.0"
+  }
+}

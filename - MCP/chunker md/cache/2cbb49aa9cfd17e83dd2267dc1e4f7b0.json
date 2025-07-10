@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 35",
+  "subsection": "stk. 4",
+  "main_rule": "Landsskatteretten afgør i øvrigt klager, der efter anden lov..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35",
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Landsskatteretten afgør i øvrigt klager, der efter anden lov...",
+    "chunk_id": "d785d86d-0beb-49cc-ab07-f341bc778196",
+    "structure_id": "2.15.3",
+    "summary": "Fallback chunk for Stk. 4. Landsskatteretten afgør i øvrigt klager, der efter anden lov...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Landsskatteretten afgør i øvrigt klager, der efter anden lov...\nStk. 4. Landsskatteretten afgør i øvrigt klager, der efter anden lovgivning er henlagt til Landsskatteretten til afgørelse, og som ikke efter regler udstedt i medfør af § 35 b, stk. 3, skal afgøres af skatte- ankeforvaltningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:29.884657",
+    "prompt_hash": "2cbb49aa9cfd17e83dd2267dc1e4f7b0",
+    "version": "1.0"
+  }
+}

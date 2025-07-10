@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d184fbc2-2e5c-4ff9-ba56-a6d971e660b0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 39.\t(Ophævet).(241)",
+      "Stk. 2. (244)Motorankenævnet kan indkalde et køretøj til besigtigelse, hvis det findes nødvendigt."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      700,
+      701
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:23:09.332733"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 39.\t(Ophævet).(241) → Stk. 2. (244)Motorankenævnet kan indkalde et køretøj til besigtigelse, hvis det findes nødvendigt.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"stykke\"\n   - header_level: 3\n   - hierarchy_path: ['§ 39.",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "244",
+      "char_offset": 8,
+      "context": "Stk. 2. (244)Motorankenævnet kan "
+    }
+  ],
+  "text_for_embedding": "§ 39.\t(Ophævet).(241) → Stk. 2. (244)Motorankenævnet kan indkalde et køretøj til besigtigelse, hvis det findes nødvendigt.: Stk. 2. (244)Motorankenævnet kan indkalde et køretøj til besigtigelse, hvis det findes nødvendigt....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:23:09.332870",
+    "prompt_hash": "d2570453565aaf22d32d0779dd6fdbe8",
+    "version": "1.0"
+  }
+}

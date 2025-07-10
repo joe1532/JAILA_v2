@@ -1,0 +1,80 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 14",
+  "subsection": "stk. 2",
+  "main_rule": "Bekendtgørelse nr. 1514 af 13. december 2013 om klage og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves.",
+  "conditions": [
+    "ophævelse af bekendtgørelse",
+    "bemyndigelse til skatteministeren"
+  ],
+  "exceptions": [
+    "ikke klageadgang til Skatteministeriets Departement"
+  ],
+  "related_sections": [
+    "§ 14, stk. 3",
+    "§ 64"
+  ],
+  "cross_references": [
+    "Forvaltningsloven § 27",
+    "Kildeskatteloven § 4"
+  ],
+  "legal_concepts": [
+    "klageadgang",
+    "tavshedspligt",
+    "habilitet"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2013,
+    "title": "Bekendtgørelse om klage og delegering i Skatteministeriet",
+    "chunk_id": "d3b07384-d9a0-4f5e-9f3b-8b9c7f8e8f8e",
+    "structure_id": "5.18.1",
+    "summary": "Bekendtgørelse nr. 1514 om klage og delegering i Skatteministeriet ophæves, og der fastsættes retningslinjer for behandling af indsigelser i Skatteforvaltningen."
+  },
+  "embedding_text": "Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, ophæves. Jf. Bkg 2018.936. Se også note til § 14, stk. 2. I tilknytning til § 14, stk. 2, er der indsat en bestemmelse i skatteforvaltningslovens § 14, stk. 3, hvorefter skatteministeren kan bestemme, at andre spørgsmål end told- og skatteforvaltningens afgørelser kan indbringes for Skatteministeriet.",
+  "quality_score": 0.9,
+  "practical_examples": [
+    "selvangivelser, regnskaber og årsopgørelser",
+    "på oplysninger, som det vil være strafbart at videregive for disse myndigheder, kan nævnes iagttagelser, der er gjort under en besigtigelse, og som er vurderingen uvedkommende",
+    "oplysning om det anvendte underskud fremført fra tidligere indkomstår alene fremgår af selvangivelsen, men ikke af årsopgørelsen",
+    "at ansættelse i told- og skatteforvaltningen heller ikke er forenelig med medlemskab af et motorankenævn, og at ingen samtidig kan være medlem af mere end ét ankenævn eller medlem af et ankenævn og Skatterådet",
+    "ansat i klagemyndigheden, og her er hensynet at sikre en kombination af en skatteretlig ekspertise, som godt kan være ansat i klagemyndigheden, og eksterne medlemmer",
+    "alle oplysninger af den nævnte art, som myndighederne bliver bekendt med i forbindelse med deres arbejde på indkomst- og ejendomsværdiskatteområdet, afgifts-, told-, motor-, ejendomsvurderings- og inddrivelsesområdet",
+    "alle oplysninger af den nævnte art, som myndighederne bliver bekendt med i forbindelse med deres arbejde på indkomst- og ejendomsværdiskatteområdet, afgifts-, told-, motor-, ejendomsvurderings- og inddrivelsesområdet\nDen særlige tavshedspligt gælder derfor også for myndighederne på ejendomsvurderingsområdet (Vurderingsstyrelsen)",
+    "er alle oplysninger, der hidrører fra indkomstskatteområdet, og som ikke efter deres indhold er følsomme oplysninger, klassificeret som fortrolige oplysninger i relation til forvaltningslovens tavshedspligtsbestemmelser",
+    "idag reguleret af databeskyttelsesforordningen, mens videregivelse af fortrolige oplysninger om juridiske personer er reguleret af forvaltningsloven (FVL)",
+    "opgør et andelsbeskattet selskab den skattepligtige indkomst som en procentdel af formuen og ikke som årets indkomst",
+    "fortsat den direkte regulering af grundlæggende forvaltningsretlige krav om speciel habilitet (inhabilitetsreglerne), partshøring, partsaktindsigt, begrundelse, klagevejledning osv",
+    "ikke igen høres, men kun have en afgørelse",
+    "at frengangs- måden i skatteforvaltningslovens § 19 skal følges",
+    "oplysning om det anvendte underskud fremført fra tidligere indkomstår alene fremgår af selvangivelsen, men ikke af årsopgørelsen",
+    "i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves",
+    "alle de syv styrelser under told- og skatteforvaltningen, og medlemmer af Skatte-, Vurderings- og Motorankenævn, Skatteankeforvaltningen, Landsskatteretten og Skatterådet",
+    "faste driftssteder af udenlandske selskaber, der er skattepligtige til Danmark, og som er undergivet en selvangivelsespligt"
+  ],
+  "tags": [
+    "klageadgang",
+    "administrativ rekurs",
+    "skatteforvaltningsloven",
+    "skatteministeriet",
+    "sagsbehandling"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klageadgang"
+    ],
+    "øvrige": [
+      "administrativ rekurs",
+      "skatteforvaltningsloven",
+      "skatteministeriet",
+      "sagsbehandling"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:21:36.044063",
+    "prompt_hash": "be007eda0d9faa3a46cc2acb6ad04ba6",
+    "version": "1.0"
+  }
+}

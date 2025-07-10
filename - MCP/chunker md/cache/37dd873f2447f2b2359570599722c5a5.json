@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "§ 39",
+  "subsection": "stk. 13",
+  "main_rule": "Told- og skatteforvaltningen kan anmode personen om inden fo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 39",
+    "§ 37",
+    "§ 8",
+    "§ 38",
+    "stk. 13",
+    "stk. 2",
+    "stk. 12",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "hjemsted",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "hjemsted"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 13. Told- og skatteforvaltningen kan anmode personen om inden fo...",
+    "chunk_id": "d187cd82-d8a5-4b10-a1e2-b675a567328e",
+    "structure_id": "62.11",
+    "summary": "Fallback chunk for Stk. 13. Told- og skatteforvaltningen kan anmode personen om inden fo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 13. Told- og skatteforvaltningen kan anmode personen om inden fo...\nStk. 13. Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-10. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden måned efter fremsendelse af betalingskravet med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Stk. 12, 2. og 3. pkt., finder tilsvarende anvendelse.(285) § 39 B. (286) Får personen på ny skattemæssigt hjemsted i Danmark, finder reglen i § 37 anvendelse for aktier, der indgik på beholdningsoversigten, og som personen fortsat ejer. Er der på dette tidspunkt fortsat en henstandssaldo, skal der dog ske en nedsættelse af handelsværdien for de aktier, der på tilflytningstidspunktet fortsat indgår på beholdningsoversigten. Handelsværdien nedsættes med det laveste af følgende beløb:\n1)\tDet resterende skattebeløb, der indgår på henstandssaldoen på tilflytningstidspunktet, omregnet til indkomstgrundlag baseret på reglerne i personskattelovens § 8 a.\n2)\tDen samlede nettogevinst på de aktier, som personen ejer på tilflytningstidspunktet, opgjort på grundlag af handelsværdien\npå tilflytningstidspunktet og den anskaffelsessum, der indgik ved beregningen efter § 38, stk. 4.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:19.274559",
+    "prompt_hash": "37dd873f2447f2b2359570599722c5a5",
+    "version": "1.0"
+  }
+}

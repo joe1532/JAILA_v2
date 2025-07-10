@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Told- og skatteforvaltningen fastsætter nærmere regler om go..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Told- og skatteforvaltningen fastsætter nærmere regler om go...",
+    "chunk_id": "8dd054b1-60f9-4a08-990f-b793f778ebf1",
+    "structure_id": "89.3",
+    "summary": "Fallback chunk for Stk. 4. Told- og skatteforvaltningen fastsætter nærmere regler om go...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Told- og skatteforvaltningen fastsætter nærmere regler om go...\nStk. 4. Told- og skatteforvaltningen fastsætter nærmere regler om godkendelse af foreninger m.v., organisatoriske forhold og indsendelse af oplysninger om formue, indtægter, bidragydere, midlernes anvendelse m.v. Told- og skatteforvaltningen offentliggør hvert år en liste over de organisationer, som opfylder betingelserne for at kunne modtage fradragsberettigede ydelser. For at være berettiget hertil og blive optaget på listen, skal en organisations ansøgning m.v. herom for det pågældende og følgende kalenderår være modtaget hos told- og skatteforvaltningen senest den 1. oktober.(512) Told- og skatteforvaltningen kan videregive oplysninger om afslag på en ansøgning om godkendelse efter stk. 3 eller tilbagekaldelse af en godkendelse efter stk. 3 til andre offentlige myndigheder, hvis oplysningerne er af betydning for myndighedens virksomhed eller for en afgørelse, som myndigheden skal træffe.(513)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.917258",
+    "prompt_hash": "a3ab9e7a8fbfdc2849b8308eaac30ab4",
+    "version": "1.0"
+  }
+}

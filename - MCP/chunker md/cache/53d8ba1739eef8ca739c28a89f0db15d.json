@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 gælder kun for personer, der på tidspunktet for skattepligtens ophør har en beholdning af fordringer og kontrakter med en samlet kursværdi på 100.000 kr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Reglerne i stk. 1 gælder kun for personer, der på tidspunkte...",
+    "chunk_id": "dfa95900-c956-4983-a55a-b2975ef2a002",
+    "structure_id": "42.1",
+    "summary": "Fallback chunk for Stk. 2. Reglerne i stk. 1 gælder kun for personer, der på tidspunkte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Reglerne i stk. 1 gælder kun for personer, der på tidspunkte...\nStk. 2. Reglerne i stk. 1 gælder kun for personer, der på tidspunktet for skattepligtens ophør har en beholdning af fordringer og kontrakter med en samlet kursværdi på 100.000 kr. eller mere.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.702519",
+    "prompt_hash": "53d8ba1739eef8ca739c28a89f0db15d",
+    "version": "1.0"
+  }
+}

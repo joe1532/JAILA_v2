@@ -1,0 +1,47 @@
+{
+  "law": "kommunernes styrelse",
+  "section": "§ 25",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteministeren eller den, som ministeren bemyndiger dertil..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 25",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "kommunernes_styrelse",
+    "year": 2025,
+    "title": "Stk. 4. Skatteministeren eller den, som ministeren bemyndiger dertil...",
+    "chunk_id": "4c7e58cb-9932-438c-836f-8c7dc56c5f1e",
+    "structure_id": "2.11.2",
+    "summary": "Fallback chunk for Stk. 4. Skatteministeren eller den, som ministeren bemyndiger dertil...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Skatteministeren eller den, som ministeren bemyndiger dertil...\nStk. 4. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af vurderingsankenævn. Den ene\nhalvdel af medlemmerne udnævnes efter indstilling fra kommunalbestyrelsen. Ved kommunalbestyrelsens indstilling anvendes den metode, der er beskrevet i § 25 i lov om kommunernes styrelse. Af den anden halvdel af medlemmerne udnævnes halvdelen på baggrund af vurderingsfaglige kompetencer og lokalkendskab efter indstilling fra Finans Danmark, og halvdelen på baggrund af vurderingsfaglige kompetencer og lokalkendskab efter indstilling fra Dansk Ejendomsmæglerforening. Kommunalbestyrelsen, Finans Danmark og Dansk Ejendomsmæglerforening kan kun indstille personer, der er valgbare til en kommunalbestyrelse her i landet. Ministeren kan dog under særlige omstændigheder undlade at udnævne en indstillet person og anmode kommunalbestyrelsen, Finans Danmark eller Dansk Ejendomsmæglerforening om at indstille en anden person. Ved indstillingen skal generelt tilstræbes, at medlemmerne udgør et repræsentativt udsnit af befolkningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:29.382240",
+    "prompt_hash": "406a5303f1dc0b5d0ffe0be0ff5ae450",
+    "version": "1.0"
+  }
+}

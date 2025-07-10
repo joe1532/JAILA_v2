@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 35",
+  "subsection": "stk. 3",
+  "main_rule": "(156)Told- og skatteforvaltningen kan efter anmodning fra en..",
+  "conditions": [
+    "genoptagelse af en foretaget vurdering, at genoptagelsen vil resultere i en ændring af ejendomsværdien eller grundværdien med mere end 20 pct"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "genoptagelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (156)Told- og skatteforvaltningen kan efter anmodning fra en...",
+    "chunk_id": "9886a51f-827c-43e6-b057-b1b9b25f09f0",
+    "structure_id": "3.20.2",
+    "summary": "Fallback chunk for Stk. 3. (156)Told- og skatteforvaltningen kan efter anmodning fra en...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (156)Told- og skatteforvaltningen kan efter anmodning fra en...\nStk. 3. (156)Told- og skatteforvaltningen kan efter anmodning fra en klageberettiget, jf. § 35 a, stk. 2, eller af egen drift ekstraordinært genoptage en vurdering efter udløbet af den frist, der er nævnt i stk. 1, hvis det konstateres, at vurderingen er foretaget på et fejlagtigt grundlag, jf. stk. 1, eller foretage en vurdering eller en del af en vurdering, hvis denne ved en fejl ikke er foretaget. Det er en betingelse for genoptagelse af en foretaget vurdering, at genoptagelsen vil resultere i en ændring af ejendomsværdien eller grundværdien med mere end 20 pct. Beløbsmæssige vurderingsskøn foretaget på et korrekt grundlag kan ikke genoptages.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.199376",
+    "prompt_hash": "6b59af3bac4c52f0079144b5bff04b57",
+    "version": "1.0"
+  }
+}

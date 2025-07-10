@@ -1,0 +1,48 @@
+{
+  "law": "Afgiftsloven",
+  "section": "§ 176",
+  "subsection": "stk. 3",
+  "main_rule": "Hvis en afgørelse om, at opkrævning af en afgift er sket med urette, indebærer, at en anden afgift skal betales eller forhøjes, er nettobeløbet afgørende for, om beløbsgrænserne i stk. 1 og 2 er opfyldt.",
+  "conditions": [
+    "afgørelse om uretmæssig opkrævning",
+    "anden afgift skal betales eller forhøjes"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgift",
+    "nettobeløb",
+    "beløbsgrænser"
+  ],
+  "metadata": {
+    "law_id": "afgiftsloven",
+    "year": 2025,
+    "title": "Afgørelse om uretmæssig opkrævning af afgift",
+    "chunk_id": "d3f8e2b7-5c3e-4f8b-9c2a-8f9e4b6f7a2d",
+    "structure_id": "3.26.2",
+    "summary": "Regel om, hvordan nettobeløbet afgør opfyldelse af beløbsgrænser ved uretmæssig opkrævning af afgift."
+  },
+  "embedding_text": "Stk. 3. (188) Hvis en afgørelse om, at opkrævning af en afgift er sket med urette, indebærer, at en anden afgift skal betales eller forhøjes, er nettobeløbet afgørende for, om beløbsgrænserne i stk. 1 og 2 er opfyldt.",
+  "quality_score": 0.9,
+  "tags": [
+    "beløbsgrænser",
+    "opkrævning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "beløbsgrænser",
+      "opkrævning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:03:26.720333",
+    "prompt_hash": "95d9d71cfa9268ff0ff3dc50ae3d2a58",
+    "version": "1.0"
+  }
+}

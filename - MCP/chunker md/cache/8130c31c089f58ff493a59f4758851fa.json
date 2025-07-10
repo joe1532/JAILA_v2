@@ -1,0 +1,50 @@
+{
+  "law": "Told- og Skattelovgivningen",
+  "section": "§ 306",
+  "subsection": "stk. 5",
+  "main_rule": "De pr. 1. november 2005 igangværende klagesager i ToldSkat overgår til behandling i Landsskatteretten.",
+  "conditions": [
+    "klagens afgørelse ligger inden for Landsskatterettens kompetence pr. 1. november 2005"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klagesager",
+    "Landsskatteretten",
+    "ToldSkat"
+  ],
+  "metadata": {
+    "law_id": "told_og_skat_lovgivning",
+    "year": 2005,
+    "title": "Overgang af klagesager til Landsskatteretten",
+    "chunk_id": "b7f3c8a1-2d4e-4f6b-9c1e-3f5a9d2e6b7f",
+    "structure_id": "5.1.4",
+    "summary": "Klagesager i ToldSkat pr. 1. november 2005 overgår til Landsskatteretten, hvis de er inden for dens kompetence."
+  },
+  "embedding_text": "De pr. 1. november 2005 igangværende klagesager i ToldSkat overgår til behandling i Landsskatteretten, hvis klagens afgørelse ligger inden for Landsskatterettens kompetence pr. 1. november 2005.",
+  "quality_score": 0.9,
+  "tags": [
+    "klagesager",
+    "landsskatteretten",
+    "kompetence"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klagesager"
+    ],
+    "øvrige": [
+      "landsskatteretten",
+      "kompetence"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:18.079960",
+    "prompt_hash": "8130c31c089f58ff493a59f4758851fa",
+    "version": "1.0"
+  }
+}

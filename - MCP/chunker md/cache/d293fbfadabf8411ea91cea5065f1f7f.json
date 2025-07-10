@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "(109)En ansættelse kan ikke foretages eller ændres efter stk..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 13",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår",
+    "ansættelse"
+  ],
+  "tags": [
+    "underskud",
+    "tab",
+    "ansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud",
+      "tab"
+    ],
+    "procedurer": [
+      "ansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (109)En ansættelse kan ikke foretages eller ændres efter stk...",
+    "chunk_id": "492f805f-10e6-40a3-84f2-c1b2597c764c",
+    "structure_id": "3.13.3",
+    "summary": "Fallback chunk for Stk. 4. (109)En ansættelse kan ikke foretages eller ændres efter stk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (109)En ansættelse kan ikke foretages eller ændres efter stk...\nStk. 4. (109)En ansættelse kan ikke foretages eller ændres efter stk. 1, i det omfang ansættelsen beror på en ændret bedømmelse af et fremførselsberettiget underskud eller tab, der er oplyst til told- og skatteforvaltningen efter skattekontrollovens § 2 i et indkomstår, der ligger uden for fristerne efter denne bestemmelse. Bestemmelsen i 1. pkt. finder tilsvarende anvendelse vedrørende opgørelserne efter selskabsskattelovens § 13, stk. 4-10.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.710742",
+    "prompt_hash": "d293fbfadabf8411ea91cea5065f1f7f",
+    "version": "1.0"
+  }
+}

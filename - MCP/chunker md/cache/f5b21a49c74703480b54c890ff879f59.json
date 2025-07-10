@@ -1,0 +1,51 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 6",
+  "subsection": "",
+  "main_rule": "Selskaber, fonde og foreninger m.v. er skattepligtige efter selskabsskatteloven.",
+  "conditions": [
+    "skattepligt for selskaber",
+    "skattepligt for fonde",
+    "skattepligt for foreninger"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "selskaber",
+    "fonde",
+    "foreninger"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2025,
+    "title": "Selskaber, fonde og foreninger m.v., der er skattepligtige",
+    "chunk_id": "d3f4e5b6-7c8d-4a9f-9b2e-1f2c3d4e5f6a",
+    "structure_id": "10",
+    "summary": "Selskaber, fonde og foreninger er skattepligtige efter selskabsskatteloven."
+  },
+  "embedding_text": "§ 6. Selskaber, fonde og foreninger m.v., der er skattepligtige efter selskabsskatteloven.",
+  "quality_score": 0.9,
+  "tags": [
+    "selskabsskat",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskat"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:19.641323",
+    "prompt_hash": "f5b21a49c74703480b54c890ff879f59",
+    "version": "1.0"
+  }
+}

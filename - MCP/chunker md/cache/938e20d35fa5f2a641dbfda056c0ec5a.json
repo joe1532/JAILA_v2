@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 52",
+  "subsection": "stk. 3",
+  "main_rule": "Udgifter til sagkyndig bistand i skatteansættelsessager og s..",
+  "conditions": [],
+  "exceptions": [
+    "fradrages ved indkomstopgørelsen"
+  ],
+  "related_sections": [
+    "§ 52",
+    "stk. 3",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Udgifter til sagkyndig bistand i skatteansættelsessager og s...",
+    "chunk_id": "ec276a63-5c87-48d4-99b3-6c7b434aaec9",
+    "structure_id": "40.2",
+    "summary": "Fallback chunk for Stk. 3. Udgifter til sagkyndig bistand i skatteansættelsessager og s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Udgifter til sagkyndig bistand i skatteansættelsessager og s...\nStk. 3. Udgifter til sagkyndig bistand i skatteansættelsessager og skattesager kan ikke fradrages ved indkomstopgørelsen. Selskaber m.v. og selvstændigt erhvervsdrivende kan dog fradrage udgifter som nævnt i 1. pkt. ved opgørelsen af den skattepligtige indkomst, i det omfang der ikke kan ydes godtgørelse efter skatteforvaltningslovens kapitel 19(217) for de samme udgifter. Udgifter til sagkyndig bistand i sager som nævnt i skatteforvaltningslovens § 52, stk. 7, kan dog ikke fradrages ved indkomstopgørelsen.(218)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.319416",
+    "prompt_hash": "938e20d35fa5f2a641dbfda056c0ec5a",
+    "version": "1.0"
+  }
+}

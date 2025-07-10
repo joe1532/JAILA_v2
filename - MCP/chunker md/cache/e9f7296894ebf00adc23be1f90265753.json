@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "pkt., omfatter ikke et selskab m.v., hvis formue gennem datterselskaber hovedsagelig investeres i andre værdier end værdipapirer m.v",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 2",
+    "stk. 1",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Et investeringsselskab som nævnt i stk. 1, nr. 2, 1. pkt., o...",
+    "chunk_id": "a5d41007-85bd-46ee-95d0-34e192ba227b",
+    "structure_id": "26.1",
+    "summary": "Fallback chunk for Stk. 2. Et investeringsselskab som nævnt i stk. 1, nr. 2, 1. pkt., o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Et investeringsselskab som nævnt i stk. 1, nr. 2, 1. pkt., o...\nStk. 2. Et investeringsselskab som nævnt i stk. 1, nr. 2, 1. pkt., omfatter ikke et selskab m.v., hvis formue gennem datterselskaber hovedsagelig investeres i andre værdier end værdipapirer m.v. Ved et datterselskab forstås et selskab, hvori moderselskabet har bestemmende indflydelse, jf. ligningslovens § 2, stk. 2. Et investeringsselskab som nævnt i stk. 1, nr. 2, 4. pkt., omfatter ikke et selskab m.v., hvis mere end 15 pct. af selskabets regnskabsmæssige aktiver i løbet af regnskabsåret gennemsnitligt er placeret i andet end værdipapirer m.v. Til værdipapirer m.v. medregnes ikke aktier i et andet selskab, hvori førstnævnte selskab ejer mindst 10 pct. af aktiekapitalen, medmindre det andet selskab selv er et investeringsselskab, jf. stk. 1.(71) Hvis et selskab har bestemmende indflydelse på et selskab, jf. ligningslovens § 2, stk. 2, ses der ved opgørelsen efter 3. pkt.\nbort fra disse aktier, og i stedet medregnes den andel af det andet selskabs aktiver, som svarer til førstnævnte selskabs direkte eller indirekte ejerforhold i det andet selskab.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.604722",
+    "prompt_hash": "e9f7296894ebf00adc23be1f90265753",
+    "version": "1.0"
+  }
+}

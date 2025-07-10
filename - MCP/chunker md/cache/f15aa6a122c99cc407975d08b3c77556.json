@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "6f1ecafc-e8f3-49ba-a00e-c460d29b7dd0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 4.\tSkatteforvaltningens direktører for Administrations- og Servicestyrelsen, Gældsstyrelsen, Motorstyrelsen, Skattestyrelsen, Toldstyrelsen, Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen bemyndiges til på eget område i Skatteforvaltningen at udnævne og afskedige tjenestemænd i lønramme 1-35, bortset fra uansøgte afskedigelser.",
+      "Stk. 3. Direktøren for Spillemyndigheden bemyndiges til at udnævne og afskedige tjenestemænd i lønramme 1-35 i Spillemyndigheden, bortset fra uansøgte afskedigelser."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      1525,
+      1526
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:35:02.145908"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 4.\tSkatteforvaltningens direktører for Administrations- og Servicestyrelsen, Gældsstyrelsen, Motorstyrelsen, Skattestyrelsen, Toldstyrelsen, Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen bemyndiges til på eget område i Skatteforvaltningen at udnævne og afskedige tjenestemænd i lønramme 1-35, bortset fra uans",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 4.\tSkatteforvaltningens direktører for Administrations- og Servicestyrelsen, Gældsstyrelsen, Motorstyrelsen, Skattestyrelsen, Toldstyrelsen, Udviklings- og Forenklingsstyrelsen samt Vurderingsstyrelsen bemyndiges til på eget område i Skatteforvaltningen at udnævne og afskedige tjenestemænd i lønramme 1-35, bortset fra uansøgte afskedigelser. → Stk. 3. Direktøren for Spillemyndigheden bemyndiges til at udnævne og afskedige tjenestemænd i lønramme 1-35 i Spillemyndigheden, bortset fra uansøgte afskedigelser.: Stk. 3. Direktøren for Spillemyndigheden bemyndiges til at udnævne og afskedige tjenestemænd i lønramme 1-35 i Spillemyndigheden, bortset fra uansøgte afskedigelser....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:35:02.146153",
+    "prompt_hash": "f15aa6a122c99cc407975d08b3c77556",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 33",
+  "subsection": "stk. 4",
+  "main_rule": "3, 4, 7, 8 og 13, finder tilsvarende anvendelse på aktier.(183)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Kildeskattelovens § 33 C, stk. 3, 4, 7, 8 og 13, finder tils...",
+    "chunk_id": "c0a70986-3e4f-4fff-8363-6bb6b2984031",
+    "structure_id": "49.3",
+    "summary": "Fallback chunk for Stk. 4. Kildeskattelovens § 33 C, stk. 3, 4, 7, 8 og 13, finder tils...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Kildeskattelovens § 33 C, stk. 3, 4, 7, 8 og 13, finder tils...\nStk. 4. Kildeskattelovens § 33 C, stk. 3, 4, 7, 8 og 13, finder tilsvarende anvendelse på aktier.(183)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.965005",
+    "prompt_hash": "1991bf2ce847411745de2642c26e5df9",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Et investeringsselskab omfatter ikke et selskab, hvis formue gennem datterselskaber hovedsagelig investeres i andre værdier end værdipapirer.",
+  "conditions": [
+    "formue investeres hovedsagelig i andre værdier end værdipapirer",
+    "mere end 15 pct. af selskabets aktiver er placeret i andet end værdipapirer"
+  ],
+  "exceptions": [
+    "aktier i et andet selskab, hvor mindst 10 pct. af aktiekapitalen ejes, medmindre det andet selskab er et investeringsselskab"
+  ],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [
+    "ligningslovens § 2, stk. 2"
+  ],
+  "legal_concepts": [
+    "investeringsselskab",
+    "datterselskab",
+    "bestemmende indflydelse",
+    "værdipapirer"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Investeringsselskaber og datterselskaber",
+    "chunk_id": "e3b0c442-98fc-1c14-9af7-4f4f8e8b8b8b",
+    "structure_id": "26.1",
+    "summary": "Regler for hvornår et investeringsselskab ikke omfatter et selskab baseret på investeringer i værdipapirer og aktiver."
+  },
+  "embedding_text": "Et investeringsselskab som nævnt i stk. 1, nr. 2, omfatter ikke et selskab, hvis formue gennem datterselskaber hovedsagelig investeres i andre værdier end værdipapirer. Ved et datterselskab forstås et selskab, hvori moderselskabet har bestemmende indflydelse, jf. ligningslovens § 2, stk. 2. Hvis mere end 15 pct. af selskabets aktiver er placeret i andet end værdipapirer, omfatter det ikke et investeringsselskab.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsselskab",
+    "datterselskab",
+    "bestemmende indflydelse",
+    "aktiekapital"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "investeringsselskab",
+      "datterselskab",
+      "bestemmende indflydelse",
+      "aktiekapital"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:31:31.308752",
+    "prompt_hash": "52eb257f5a40a11dfbd3975d2fc20470",
+    "version": "1.0"
+  }
+}

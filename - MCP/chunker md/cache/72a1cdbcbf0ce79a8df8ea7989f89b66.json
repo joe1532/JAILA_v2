@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 5",
+  "main_rule": "(41)En skattepligtig, der driver erhvervsmæssig virksomhed, ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (41)En skattepligtig, der driver erhvervsmæssig virksomhed, ...",
+    "chunk_id": "239acb75-b881-407c-aea8-edc2bdb828bf",
+    "structure_id": "11.4",
+    "summary": "Fallback chunk for Stk. 5. (41)En skattepligtig, der driver erhvervsmæssig virksomhed, ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (41)En skattepligtig, der driver erhvervsmæssig virksomhed, ...\nStk. 5. (41)En skattepligtig, der driver erhvervsmæssig virksomhed, kan vælge at fordele alle sine renteindtægter og renteudgifter over den periode, de vedrører. Valget skal træffes i forbindelse med afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det pågældende år. En skattepligtig, der fordeler renteindtægter og renteudgifter over den periode, de vedrører, skal følge samme princip i de efterfølgende år.(42) En skattepligtig, der ophører med at drive erhvervsmæssig virksomhed, kan med virkning for ophørsåret eller senere år vælge at overgå til at medtage forfaldne renteindtægter og renteudgifter. Valget skal træffes i forbindelse med afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det første år, der berøres af valget.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.032133",
+    "prompt_hash": "72a1cdbcbf0ce79a8df8ea7989f89b66",
+    "version": "1.0"
+  }
+}

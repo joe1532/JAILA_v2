@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "f. Beløb efter virksomhedsskattelovens § 10...",
+    "chunk_id": "45cab9c7-54db-4327-96bc-462111956316",
+    "structure_id": "7.78.6",
+    "summary": "Fallback chunk for f. Beløb efter virksomhedsskattelovens § 10...",
+    "status": "fallback"
+  },
+  "embedding_text": "f. Beløb efter virksomhedsskattelovens § 10...\n\nf)\tBeløb efter virksomhedsskattelovens § 10, stk. 3, 2. pkt., § 13, stk. 1, 3. pkt., og § 22 b, stk. 5.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.406764",
+    "prompt_hash": "7d906a80819051d2a83a66576dc26fa6",
+    "version": "1.0"
+  }
+}

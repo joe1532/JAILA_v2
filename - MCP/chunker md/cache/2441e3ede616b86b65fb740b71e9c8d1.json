@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Det er en forudsætning for skattefriheden efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Det er en forudsætning for skattefriheden efter stk. 5, at h...",
+    "chunk_id": "9711237e-f83f-4412-88b1-d82e644c8b4f",
+    "structure_id": "17.5",
+    "summary": "Fallback chunk for Stk. 7. Det er en forudsætning for skattefriheden efter stk. 5, at h...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Det er en forudsætning for skattefriheden efter stk. 5, at h...\nStk. 7. Det er en forudsætning for skattefriheden efter stk. 5, at hele ejendommen afstås senest 1 år efter, at skaden er indtruffet. Told- og skatteforvaltningen kan i ganske særlige tilfælde dispensere fra denne frist.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.338310",
+    "prompt_hash": "2441e3ede616b86b65fb740b71e9c8d1",
+    "version": "1.0"
+  }
+}

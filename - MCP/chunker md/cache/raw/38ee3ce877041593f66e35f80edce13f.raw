@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f31b102c-464d-4817-9c95-250c0ffd201e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 4.\t(11)Tab på fordringer på koncernforbundne selskaber kan ikke fradrages. Dette gælder tillige tab på fordringer på sambeskattede selskaber og selskaber, der vil kunne sambeskattes, jf. selskabsskattelovens §§ 31 og 31 A. Det ikke-fradragsberettigede tab opgøres på grundlag af valutakurserne på tidspunktet for fordringens erhvervelse uden hensyn til ændringer i valutakurserne."
+    ],
+    "section_info": {
+      "paragraf": "4"
+    },
+    "line_range": [
+      32,
+      33
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:13:29.686780"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 4.\t(11)Tab på fordringer på koncernforbundne selskaber kan ikke fradrages. Dette gælder tillige tab på fordringer på sambeskattede selskaber og selskaber, der vil kunne sambeskattes, jf. selskabsskattelovens §§ 31 og 31 A. Det ikke-fradragsberettigede tab opgøres på grundlag af valutakurserne på tidspunktet for fordringens erhver",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "11",
+      "char_offset": 5,
+      "context": "§ 4.\t(11)Tab på fordringer på"
+    }
+  ],
+  "text_for_embedding": "§ 4.\t(11)Tab på fordringer på koncernforbundne selskaber kan ikke fradrages. Dette gælder tillige tab på fordringer på sambeskattede selskaber og selskaber, der vil kunne sambeskattes, jf. selskabsskattelovens §§ 31 og 31 A. Det ikke-fradragsberettigede tab opgøres på grundlag af valutakurserne på tidspunktet for fordringens erhvervelse uden hensyn til ændringer i valutakurserne.: § 4.\t(11)Tab på fordringer på koncernforbundne selskaber kan ikke fradrages. Dette gælder tillige tab på fordringer på sambeskattede selskaber og selskaber, der vil kunne sambeskattes, jf. selskabsskattelovens §§ 31 og 31 A. Det ikke-fradragsberettigede tab opgøres på grundlag af valutakurserne på tidspunktet for fordringens erhvervelse uden hensyn til ændringer i valutakurserne....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:13:29.687019",
+    "prompt_hash": "38ee3ce877041593f66e35f80edce13f",
+    "version": "1.0"
+  }
+}

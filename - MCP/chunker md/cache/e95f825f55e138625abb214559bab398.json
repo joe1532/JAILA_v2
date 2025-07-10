@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 13",
+  "subsection": "stk. 14",
+  "main_rule": "(160) Ved opgørelsen af gevinst og tab på fordringer, der er..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 13",
+    "§ 26",
+    "stk. 14",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1986,
+    "title": "Stk. 14. (160) Ved opgørelsen af gevinst og tab på fordringer, der er...",
+    "chunk_id": "0463b202-4ad3-45e4-88c7-ad2235b4fc93",
+    "structure_id": "48.13",
+    "summary": "Fallback chunk for Stk. 14. (160) Ved opgørelsen af gevinst og tab på fordringer, der er...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 14. (160) Ved opgørelsen af gevinst og tab på fordringer, der er...\nStk. 14. (160) Ved opgørelsen af gevinst og tab på fordringer, der er erhvervet før indkomståret 1986, kan personer og dødsboer omfattet af § 13, dvs. pengenæringsdrivende, ved anvendelsen af\nreglerne i § 26, stk. 2, i stedet for anskaffelsessummen benytte værdien ved begyndelsen af indkomståret 1986 eller værdien pr. 31. december 1985.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.448297",
+    "prompt_hash": "e95f825f55e138625abb214559bab398",
+    "version": "1.0"
+  }
+}

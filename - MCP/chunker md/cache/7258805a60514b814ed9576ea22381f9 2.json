@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 1989,
+    "title": "Stk. 3. Såfremt personens fraflytning m.v. sker til et land, der ikk...",
+    "chunk_id": "b01802b2-8562-4457-950a-1dd485f69b56",
+    "structure_id": "9.26.4",
+    "summary": "Fallback chunk for Stk. 3. Såfremt personens fraflytning m.v. sker til et land, der ikk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Såfremt personens fraflytning m.v. sker til et land, der ikk...\nStk. 3. Såfremt personens fraflytning m.v. sker til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed. Er personens fraflytning sket til et land, der er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der ikke er omfattet af den nævnte overenskomst eller det nævnte direktiv, er fortsat henstand betinget af, at der stilles betryggende sikkerhed, jf. 2. pkt. Er personens fraflytning sket til et land, der ikke er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning. Stk. 4. Ved henstand med betaling af skatter beregnet efter ligningslovens § 28 forfalder henstandsbeløbet, når købe- eller tegningsretterne afstås eller udnyttes, eller den skattepligtige dør. Henstandsbeløbet fragår i den slutskat, der indgår ved opgørelsen af restskat og overskydende skat efter §§ 60-62, jf. § 62 A.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.422840",
+    "prompt_hash": "7258805a60514b814ed9576ea22381f9",
+    "version": "1.0"
+  }
+}

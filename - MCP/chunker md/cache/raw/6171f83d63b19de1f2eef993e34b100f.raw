@@ -1,0 +1,58 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "Told- og skatteforvaltningen skal forelægge en anmodning om et bindende svar for Skatterådet til afgørelse.",
+  "conditions": [
+    "svaret vil kunne få konsekvenser for et større antal skattepligtige",
+    "svaret vedrører større økonomiske værdier",
+    "svaret angår fortolkning af væsentlig betydning for lovgivningen",
+    "der ved besvarelsen skal tages stilling til et EU-retligt spørgsmål af væsentlig rækkevidde",
+    "sagen i øvrigt har påkaldt sig eller skønnes at ville påkalde sig større offentlig interesse"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [
+    "§ 2, stk. 2"
+  ],
+  "legal_concepts": [
+    "bindende svar",
+    "Skatterådet",
+    "EU-retligt spørgsmål"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Forelæggelse af bindende svar for Skatterådet",
+    "chunk_id": "d3f4e5f6-78a9-4bcd-9ef0-123456789abc",
+    "structure_id": "3.8.3",
+    "summary": "Told- og skatteforvaltningen skal forelægge anmodninger om bindende svar for Skatterådet, hvis de har betydelige konsekvenser eller vedrører væsentlige spørgsmål."
+  },
+  "embedding_text": "Stk. 4. (92) Told- og skatteforvaltningen skal forelægge en anmodning om et bindende svar for Skatterådet til afgørelse, jf. § 2, stk. 2, hvis svaret vil kunne få konsekvenser for et større antal skattepligtige, vedrører større økonomiske værdier, angår fortolkning af væsentlig betydning for lovgivningen, der ved besvarelsen skal tages stilling til et EU-retligt spørgsmål af væsentlig rækkevidde eller sagen i øvrigt har påkaldt sig eller skønnes at ville påkalde sig større offentlig interesse.",
+  "quality_score": 0.95,
+  "tags": [
+    "bindende svar",
+    "skatterådet",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "bindende svar",
+      "skatterådet",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:14.880141",
+    "prompt_hash": "6171f83d63b19de1f2eef993e34b100f",
+    "version": "1.0"
+  }
+}

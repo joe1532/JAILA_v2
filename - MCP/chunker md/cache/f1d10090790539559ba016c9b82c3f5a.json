@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 1",
+  "main_rule": "(73)For personer, der omfattes af kildeskattelovens § 2, stk",
+  "conditions": [
+    "de pågældende har valgt at blive beskattet, som om de var omfattet af kildeskattelovens § 2, stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "§ 2",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 8. c. (73)For personer, der omfattes af kildeskattelovens § 2, stk. 1, nr. 1, 2, 4,...",
+    "chunk_id": "3490cd2a-cb5e-4e91-bb58-789dc621f913",
+    "structure_id": "14",
+    "summary": "Fallback chunk for § 8. c. (73)For personer, der omfattes af kildeskattelovens § 2, stk. 1, nr. 1, 2, 4,...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 8. c. (73)For personer, der omfattes af kildeskattelovens § 2, stk. 1, nr. 1, 2, 4,...\nom beskatning af søfolk, når de pågældende har valgt at blive beskattet, som om de var omfattet af kildeskattelovens § 2, stk. 1, nr.\n1. S\tkatten svares med den gennemsnitlige samlede kommunale udskrivningsprocent for det pågældende kalenderår nedrundet til nærmeste hele procent.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:21.062578",
+    "prompt_hash": "f1d10090790539559ba016c9b82c3f5a",
+    "version": "1.0"
+  }
+}

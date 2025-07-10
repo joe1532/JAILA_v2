@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 17",
+  "subsection": "stk. 3",
+  "main_rule": "Selskaber, der er skattepligtige efter § 17 eller er omfatte..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 17",
+    "§ 43",
+    "§ 31",
+    "§ 7",
+    "stk. 3",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Selskaber, der er skattepligtige efter § 17 eller er omfatte...",
+    "chunk_id": "e63c3542-87ee-4e83-8431-47ba507940f7",
+    "structure_id": "9.2",
+    "summary": "Fallback chunk for Stk. 3. Selskaber, der er skattepligtige efter § 17 eller er omfatte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Selskaber, der er skattepligtige efter § 17 eller er omfatte...\nStk. 3. Selskaber, der er skattepligtige efter § 17 eller er omfattet af § 43, stk. 4, skal til summen af modtagne udbytter efter stk. 1 medregne ethvert tilskud og udbytte af udbyttepræferenceaktier ydet af det aktietabsgivende koncernselskab og koncernselskaber, som det aktietabsgivende koncernselskab direkte eller indirekte har bestemmende indflydelse over, til andre koncernselskaber, som det aktietabsgivende koncernselskab ikke har direkte eller indirekte bestemmende indflydelse over. Ved koncernselskaber forstås selskaber i samme koncern efter selskabsskattelovens § 31 C. 1. pkt. finder tilsvarende anvendelse for personer, der er skattepligtige efter § 7, hvis disse direkte eller indirekte har bestemmende indflydelse over såvel det tilskudsydende som det tilskudsmodtagende selskab.(40)\nKapitel 2\nKredsen af skattepligtige\nSelskaber m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:42.171698",
+    "prompt_hash": "35eefd0903dac895fc85f40bbc1d29e8",
+    "version": "1.0"
+  }
+}

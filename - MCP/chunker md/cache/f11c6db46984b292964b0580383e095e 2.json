@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 5. Påbuddet skal indeholde en henvisning til den relevante best...",
+    "chunk_id": "ae1388c9-5282-4012-a5e1-dac9df730a56",
+    "structure_id": "11.12.8",
+    "summary": "Fallback chunk for Stk. 5. Påbuddet skal indeholde en henvisning til den relevante best...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Påbuddet skal indeholde en henvisning til den relevante best...\nStk. 5. Påbuddet skal indeholde en henvisning til den relevante bestemmelse og en anvisning af, hvilke konkrete handlinger eller foranstaltninger virksomheden skal gennemføre for at overholde den pågældende bestemmelse. Påbuddet gives skriftligt, og det skal fremgå heraf, at hvis påbuddet ikke efterleves inden for den angivne frist, kan modtageren heraf pålægges daglige bøder, indtil påbuddet efterleves.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.427049",
+    "prompt_hash": "f11c6db46984b292964b0580383e095e",
+    "version": "1.0"
+  }
+}

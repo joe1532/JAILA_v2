@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Værdien af aktierne, som overdrages til fonden, medregnes ik..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Værdien af aktierne, som overdrages til fonden, medregnes ik...",
+    "chunk_id": "b3da5849-e6b8-4e36-976b-7d1fcd8c3968",
+    "structure_id": "53.1",
+    "summary": "Fallback chunk for Stk. 2. Værdien af aktierne, som overdrages til fonden, medregnes ik...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Værdien af aktierne, som overdrages til fonden, medregnes ik...\nStk. 2. Værdien af aktierne, som overdrages til fonden, medregnes ikke ved opgørelsen af fondens skattepligtige indkomst(218).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.191056",
+    "prompt_hash": "39edfaaeb232601e31dd8be16dab33eb",
+    "version": "1.0"
+  }
+}

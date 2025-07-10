@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 39",
+  "subsection": "",
+  "main_rule": "(Ophævet).(241)\nKapitel 15a\nKlage, hvor motorankenævnet træffer afgørelse(242)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 39"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 39. (Ophævet).(241)",
+    "chunk_id": "8de67492-4aae-4b25-b172-ff2589ee0f0a",
+    "structure_id": "4.12",
+    "summary": "Fallback chunk for § 39. (Ophævet).(241)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 39. (Ophævet).(241)\nKapitel 15a\nKlage, hvor motorankenævnet træffer afgørelse(242)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.623515",
+    "prompt_hash": "0d31648c9bbe3ae1751d5cde3a054d04",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Told- og skatteforvaltningen afholder udgiften til leverandø..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Told- og skatteforvaltningen afholder udgiften til leverandø...",
+    "chunk_id": "848cfd54-00bc-4e26-af2f-ff4cf52cefd8",
+    "structure_id": "10.9.2",
+    "summary": "Fallback chunk for Stk. 3. Told- og skatteforvaltningen afholder udgiften til leverandø...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen afholder udgiften til leverandø...\nStk. 3. Told- og skatteforvaltningen afholder udgiften til leverandøren af lønadministrationsydelsen efter stk. 1. Arbejdsgiveren har pligt til at refundere udgiften efter 1. pkt..",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:11.102067",
+    "prompt_hash": "b59bb3b40975f439b5c9c48d0658bbc1",
+    "version": "1.0"
+  }
+}

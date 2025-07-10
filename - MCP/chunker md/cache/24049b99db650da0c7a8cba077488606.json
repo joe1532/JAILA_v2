@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "stk. 3",
+  "main_rule": "af vedkommendes personlige indkomst, i det omfang den personlige indkomst overstiger bundfradraget anført i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "stk. 3",
+    "stk. 7",
+    "stk. 2",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. For personer, der ikke er omfattet af stk. 7, beregnes skat ...",
+    "chunk_id": "938ad0e6-15d3-4945-88cc-ca06d3b982d5",
+    "structure_id": "9.2",
+    "summary": "Fallback chunk for Stk. 3. For personer, der ikke er omfattet af stk. 7, beregnes skat ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. For personer, der ikke er omfattet af stk. 7, beregnes skat ...\nStk. 3. For personer, der ikke er omfattet af stk. 7, beregnes skat med 7,5 pct. af vedkommendes personlige indkomst, i det omfang den personlige indkomst overstiger bundfradraget anført i stk. 2(61). Stk. 4. Der beregnes tillige skat af personens positive nettokapita- lindkomst, der overstiger bundfradraget i stk. 1. Skatten beregnes med 7,5 pct. af beregningsgrundlaget efter stk. 3 med tillæg af den del af den positive nettokapitalindkomst, der overstiger grundbeløbet i stk. 1. Skatten beregnes dog kun, i det omfang det samlede beløb overstiger bundfradraget i stk. 2. Forskellen mellem skatten efter 2. og 3. pkt. og skatten efter stk. 3 udgør skatten af personens positive nettokapitalindkomst, jf. dog § 19, stk. 2.(62)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:20.765107",
+    "prompt_hash": "24049b99db650da0c7a8cba077488606",
+    "version": "1.0"
+  }
+}

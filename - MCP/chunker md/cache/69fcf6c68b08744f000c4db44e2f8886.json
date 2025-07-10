@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8415afe6-bccd-460d-b0ce-66769d7fe0c8",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser.",
+      "Stk. 9. Stk. 7 og 8 omfatter ikke boliger, der er stillet til rådighed som led i et ansættelsesforhold, hvis den ansatte er direktør eller en anden medarbejder med væsentlig indflydelse på egen afløn- ningsform.(631) For denne persongruppe sættes den skattepligtige værdi til 5 pct. af beregningsgrundlaget med tillæg efter 10. pkt.(632) Beregningsgrundlaget er det største beløb af enten ejendomsværdien pr. 1. januar året før indkomståret eller i tilfælde, hvor der ikke er ansat en ejendomsværdi, handelsværdien pr. 1. januar året før indkomståret eller anskaffelsessummen opgjort i henhold til ejendomsavancebeskatningslovens § 4, stk. 2 eller 3, med tillæg af forbedringer foretaget efter anskaffelsen, dog kun forbedringer foretaget inden den 1. januar i indkomståret. Såfremt anskaffelsessummen er opgjort efter ejendomsavancebeskatningslovens § 4, stk. 3, 1. eller 2. pkt., medregnes kun forbedringer foretaget efter den 19. maj 1993. Forbedringsudgifter på bygninger, der er undergivet fredning i henhold til bygningsfredningsloven eller forbedringsudgifter, som modsvares af tilskud mv., der er skattefrie, skal ikke tillægges. Når anskaffelsessummen opgøres efter ejendomsavancebeskatningslovens § 4, stk. 3, er selskabets valg af anskaffelsessum bindende i forhold til senere opgørelser efter denne bestemmelse.(633) Ved opgørelsen af beregningsgrundlaget for boliger, for hvilke ejendomsværdien fordeles efter ejendomsvurderingslovens § 30, stk. 1, eller § 35, stk. 3 skal kun den del, der tjener til bolig for den ansatte, medregnes. Ved opgørelsen af beregningsgrundlaget for andre boliger skal den del, der udelukkende anvendes erhvervsmæssigt, ikke medregnes. Hvis arbejdsgiveren mv., jf. stk. 1, sælger helårsboligen til en ny arbejdsgiver mv., jf. stk. 1, hvor den ansatte direktør mv., jf. 1. pkt., også har væsentlig indflydelse på egen aflønning, anvendes anskaffelsessummen fra ansættelsesforholdet hos den sælgende arbejdsgiver mv., såfremt den er højest.(634) Den skattepligtige værdi forhøjes med 5,1 promille af den del af beskatningsgrundlaget efter ejendomsskattelovens §§ 13 og 14, der ikke overstiger et grundbeløb på 9.200.000 kr. (2024-niveau), og 1,40 pct. af resten, svarende til det beskatningsgrundlag for ejendommen, der skulle have været anvendt, hvis ejendommen havde været omfattet af ejendomsskatteloven. Grundbeløbet reguleres efter ejendomsskattelovens § 22, stk. 3(635). Herudover medregnes udgifter til ejendomsskatter, som afholdes af arbejdsgiveren mv., jf. stk. 1, til den skattepligtige indkomst.(636) Den skattepligtige værdi efter 2.-12. pkt. nedsættes med den skattepligtiges betaling i indkomståret til arbejdsgiveren mv. for råderetten. 2.-12. pkt. finder ikke anvendelse, såfremt en ansat direktør eller en medarbejder med væsentlig indflydelse på egen aflønningsform ifølge anden lovgivning opfylder eller har opfyldt en bopælspligt i relation til helårsboligen og er lovgivningsmæssigt forhindret i at overtage helårsboligen til sin personlige ejendom."
+    ],
+    "section_info": {
+      "stykke": "9"
+    },
+    "line_range": [
+      1000,
+      1001
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:40:01.782435"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når til",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "631",
+      "char_offset": 211,
+      "context": "en afløn- ningsform.(631) For denne persongru"
+    },
+    {
+      "note_number": "632",
+      "char_offset": 332,
+      "context": "illæg efter 10. pkt.(632) Beregningsgrundlage"
+    },
+    {
+      "note_number": "633",
+      "char_offset": 1323,
+      "context": "r denne bestemmelse.(633) Ved opgørelsen af b"
+    },
+    {
+      "note_number": "634",
+      "char_offset": 1979,
+      "context": "fremt den er højest.(634) Den skattepligtige "
+    },
+    {
+      "note_number": "635",
+      "char_offset": 2409,
+      "context": "elovens § 22, stk. 3(635). Herudover medregne"
+    },
+    {
+      "note_number": "636",
+      "char_offset": 2546,
+      "context": "tepligtige indkomst.(636) Den skattepligtige "
+    }
+  ],
+  "text_for_embedding": "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser. → Stk. 9. Stk. 7 og 8 omfatter ikke boliger, der er stillet til rådighed som led i et ansættelsesforhold, hvis den ansatte er direktør eller en anden medarbejder med væsentlig indflydelse på egen afløn- ningsform.(631) For denne persongruppe sættes den skattepligtige værdi til 5 pct. af beregningsgrundlaget med tillæg efter 10. pkt.(632) Beregningsgrundlaget er det største beløb af enten ejendomsværdien pr. 1. januar året før indkomståret eller i tilfælde, hvor der ikke er ansat en ejendomsværdi, handelsværdien pr. 1. januar året før indkomståret eller anskaffelsessummen opgjort i henhold til ejendomsavancebeskatningslovens § 4, stk. 2 eller 3, med tillæg af forbedringer foretaget efter anskaffelsen, dog kun forbedringer foretaget inden den 1. januar i indkomståret. Såfremt anskaffelsessummen er opgjort efter ejendomsavancebeskatningslovens § 4, stk. 3, 1. eller 2. pkt., medregnes kun forbedringer foretaget efter den 19. maj 1993. Forbedringsudgifter på bygninger, der er undergivet fredning i henhold til bygningsfredningsloven eller forbedringsudgifter, som modsvares af tilskud mv., der er skattefrie, skal ikke tillægges. Når anskaffelsessummen opgøres efter ejendomsavancebeskatningslovens § 4, stk. 3, er selskabets valg af anskaffelsessum bindende i forhold til senere opgørelser efter denne bestemmelse.(633) Ved opgørelsen af beregningsgrundlaget for boliger, for hvilke ejendomsværdien fordeles efter ejendomsvurderingslovens § 30, stk. 1, eller § 35, stk. 3 skal kun den del, der tjener til bolig for den ansatte, medregnes. Ved opgørelsen af beregningsgrundlaget for andre boliger skal den del, der udelukkende anvendes erhvervsmæssigt, ikke medregnes. Hvis arbejdsgiveren mv., jf. stk. 1, sælger helårsboligen til en ny arbejdsgiver mv., jf. stk. 1, hvor den ansatte direktør mv., jf. 1. pkt., også har væsentlig indflydelse på egen aflønning, anvendes anskaffelsessummen fra ansættelsesforholdet hos den sælgende arbejdsgiver mv., såfremt den er højest.(634) Den skattepligtige værdi forhøjes med 5,1 promille af den del af beskatningsgrundlaget efter ejendomsskattelovens §§ 13 og 14, der ikke overstiger et grundbeløb på 9.200.000 kr. (2024-niveau), og 1,40 pct. af resten, svarende til det beskatningsgrundlag for ejendommen, der skulle have været anvendt, hvis ejendommen havde været omfattet af ejendomsskatteloven. Grundbeløbet reguleres efter ejendomsskattelovens § 22, stk. 3(635). Herudover medregnes udgifter til ejendomsskatter, som afholdes af arbejdsgiveren mv., jf. stk. 1, til den skattepligtige indkomst.(636) Den skattepligtige værdi efter 2.-12. pkt. nedsættes med den skattepligtiges betaling i indkomståret til arbejdsgiveren mv. for råderetten. 2.-12. pkt. finder ikke anvendelse, såfremt en ansat direktør eller en medarbejder med væsentlig indflydelse på egen aflønningsform ifølge anden lovgivning opfylder eller har opfyldt en bopælspligt i relation til helårsboligen og er lovgivningsmæssigt forhindret i at overtage helårsboligen til sin personlige ejendom.: Stk. 9. Stk. 7 og 8 omfatter ikke boliger, der er stillet til rådighed som led i et ansættelsesforhold, hvis den ansatte er direktør eller en anden medarbejder med væsentlig indflydelse på egen afløn- ningsform.(631) For denne persongruppe sættes den skattepligtige værdi til 5 pct. af beregningsgrundlaget med tillæg efter 10. pkt.(632) Beregningsgrundlaget er det største beløb af enten ejendomsværdien pr. 1. januar året før indkomståret eller i tilfælde, hvor der ikke er ansat en ejendomsværdi, ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:40:01.782898",
+    "prompt_hash": "69fcf6c68b08744f000c4db44e2f8886",
+    "version": "1.0"
+  }
+}

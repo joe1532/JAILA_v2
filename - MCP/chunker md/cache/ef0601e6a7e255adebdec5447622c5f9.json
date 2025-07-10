@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Ransagning i sager om overtrædelse af bestemmelserne i denne..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ransagning i sager om overtrædelse af bestemmelserne i denne...",
+    "chunk_id": "3a0e5be0-33f6-4816-b5e5-b567d46c1bb4",
+    "structure_id": "9.7.1",
+    "summary": "Fallback chunk for Stk. 2. Ransagning i sager om overtrædelse af bestemmelserne i denne...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ransagning i sager om overtrædelse af bestemmelserne i denne...\nStk. 2. Ransagning i sager om overtrædelse af bestemmelserne i denne lov kan ske i overensstemmelse med retsplejelovens regler om ransagning i sager, som efter loven kan medføre frihedsstraf.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.833479",
+    "prompt_hash": "ef0601e6a7e255adebdec5447622c5f9",
+    "version": "1.0"
+  }
+}

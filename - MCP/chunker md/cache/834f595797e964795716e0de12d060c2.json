@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1a5d578a-642e-4a4b-8eb6-72211b79ef4b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 34.\t(174) Har et vurderingsankenævn, skatteankeforvaltningen, Landsskatteretten eller en domstol påkendt en vurdering, kan told- og skatteforvaltningen genoptage nyere vurderinger af den pågældende ejendom, i det omfang vurderingsankenævnets, skatteanke- forvaltningens, Landsskatterettens eller domstolens afgørelse giver anledning til ændring heraf, jf. stk. 2-5.(175)",
+      "Stk. 2. (187)I sager om tilbagebetaling af uretmæssigt opkrævede skatter og afgifter, der vedrører beløb mellem 25.000 kr. og 500.000 kr., og hvor told- og skatteforvaltningen gør gældende, at tilbagebetalingskravet skal reduceres under henvisning til, at der er sket overvæltning, kan tilbagebetaling efter den skatte- eller afgiftspligtiges anmodning ske på grundlag af en tabsprocent, som told- og skatteforvaltningen kan fastsætte ud fra forholdene i den pågældende branche. For så vidt angår den del af beløbet, der ligger under 25.000 kr., finder stk. 1 anvendelse."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      572,
+      573
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:01:29.622483"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 34.\t(174) Har et vurderingsankenævn, skatteankeforvaltningen, Landsskatteretten eller en domstol påkendt en vurdering, kan told- og skatteforvaltningen genoptage nyere vurderinger af den pågældende ejendom, i det omfang vurderingsankenævnets, skatteanke- forvaltningens, Landsskatterettens eller domstolens afgørelse giver a",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "187",
+      "char_offset": 8,
+      "context": "Stk. 2. (187)I sager om tilbagebe"
+    }
+  ],
+  "text_for_embedding": "§ 34.\t(174) Har et vurderingsankenævn, skatteankeforvaltningen, Landsskatteretten eller en domstol påkendt en vurdering, kan told- og skatteforvaltningen genoptage nyere vurderinger af den pågældende ejendom, i det omfang vurderingsankenævnets, skatteanke- forvaltningens, Landsskatterettens eller domstolens afgørelse giver anledning til ændring heraf, jf. stk. 2-5.(175) → Stk. 2. (187)I sager om tilbagebetaling af uretmæssigt opkrævede skatter og afgifter, der vedrører beløb mellem 25.000 kr. og 500.000 kr., og hvor told- og skatteforvaltningen gør gældende, at tilbagebetalingskravet skal reduceres under henvisning til, at der er sket overvæltning, kan tilbagebetaling efter den skatte- eller afgiftspligtiges anmodning ske på grundlag af en tabsprocent, som told- og skatteforvaltningen kan fastsætte ud fra forholdene i den pågældende branche. For så vidt angår den del af beløbet, der ligger under 25.000 kr., finder stk. 1 anvendelse.: Stk. 2. (187)I sager om tilbagebetaling af uretmæssigt opkrævede skatter og afgifter, der vedrører beløb mellem 25.000 kr. og 500.000 kr., og hvor told- og skatteforvaltningen gør gældende, at tilbagebetalingskravet skal reduceres under henvisning til, at der er sket overvæltning, kan tilbagebetaling efter den skatte- eller afgiftspligtiges anmodning ske på grundlag af en tabsprocent, som told- og skatteforvaltningen kan fastsætte ud fra forholdene i den pågældende branche. For så vidt angår den...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:01:29.622782",
+    "prompt_hash": "834f595797e964795716e0de12d060c2",
+    "version": "1.0"
+  }
+}

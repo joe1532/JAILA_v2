@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 finder tilsvarende anvendelse ved erhvervelse af akti..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1 finder tilsvarende anvendelse ved erhvervelse af akti...",
+    "chunk_id": "29836114-23a0-4c57-923d-d82a52b28e7c",
+    "structure_id": "17.1",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1 finder tilsvarende anvendelse ved erhvervelse af akti...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1 finder tilsvarende anvendelse ved erhvervelse af akti...\nStk. 2. Stk. 1 finder tilsvarende anvendelse ved erhvervelse af aktier i selskaber, der direkte eller indirekte i væsentligt omfang ejer fordringer som nævnt i stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.487424",
+    "prompt_hash": "a25540d12eadc9a5010fc1635ed9ef8f",
+    "version": "1.0"
+  }
+}

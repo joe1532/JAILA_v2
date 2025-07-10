@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 6",
+  "main_rule": "Saldoen for stifterskat forrentes med en rentesats på 1 proc..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "stk. 6",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Saldoen for stifterskat forrentes med en rentesats på 1 proc...",
+    "chunk_id": "d90f1cb7-4785-493d-b9c3-882b554a6737",
+    "structure_id": "54.3",
+    "summary": "Fallback chunk for Stk. 6. Saldoen for stifterskat forrentes med en rentesats på 1 proc...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Saldoen for stifterskat forrentes med en rentesats på 1 proc...\nStk. 6. Saldoen for stifterskat forrentes med en rentesats på 1 procentpoint over Nationalbankens diskonto, dog mindst med 1 pct. pro anno. Fristen for betaling af afdrag på saldoen for stifterskat er den 1. november i kalenderåret efter indkomståret eller ved forskudt indkomstår den 1. november i kalenderåret efter det kalenderår, som det forskudte indkomstår træder i stedet for. Betaling senest den 20. i den måned, hvori beløbet efter 1. pkt. forfalder til betaling, anses for rettidig. Betales beløbet ikke rettidigt, forrentes det forfaldne beløb med renten efter opkrævningslovens § 7, stk. 1, jf. stk. 2, pr. påbegyndt måned fra forfaldsdagen at regne.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.230387",
+    "prompt_hash": "a77bc46b7d87d32bfbeb4ca4ef4fd349",
+    "version": "1.0"
+  }
+}

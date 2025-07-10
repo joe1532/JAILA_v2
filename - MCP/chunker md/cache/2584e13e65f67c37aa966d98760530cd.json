@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "stk. 5",
+  "main_rule": "7, finder § 29 dog anvendelse for skattepligtige, der udøver næring ved køb og salg af fordringer og finansielle kontrakter eller driver næringsvirksomhed ved finansiering",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29",
+    "stk. 5",
+    "stk. 1",
+    "nr. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Uanset reglerne i stk. 1, nr. 7, finder § 29 dog anvendelse ...",
+    "chunk_id": "8f4b81ae-25b5-4fc5-99fb-22de077bedf7",
+    "structure_id": "33.4",
+    "summary": "Fallback chunk for Stk. 5. Uanset reglerne i stk. 1, nr. 7, finder § 29 dog anvendelse ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Uanset reglerne i stk. 1, nr. 7, finder § 29 dog anvendelse ...\nStk. 5. Uanset reglerne i stk. 1, nr. 7, finder § 29 dog anvendelse for skattepligtige, der udøver næring ved køb og salg af fordringer og finansielle kontrakter eller driver næringsvirksomhed ved finansiering.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.471818",
+    "prompt_hash": "2584e13e65f67c37aa966d98760530cd",
+    "version": "1.0"
+  }
+}

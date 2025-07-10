@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Ved tilbagebetaling af lån m.v., der er beskattet efter stk...",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ved tilbagebetaling af lån m.v., der er beskattet efter stk....",
+    "chunk_id": "751f6f17-4d54-4f75-88f7-783a8408fa0d",
+    "structure_id": "125.1",
+    "summary": "Fallback chunk for Stk. 2. Ved tilbagebetaling af lån m.v., der er beskattet efter stk....",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved tilbagebetaling af lån m.v., der er beskattet efter stk....\nStk. 2. Ved tilbagebetaling af lån m.v., der er beskattet efter stk. 1, medregnes det tilbagebetalte ikke ved opgørelsen af selskabets skattepligtige indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.384439",
+    "prompt_hash": "b768312bf863ba2c0521182442930007",
+    "version": "1.0"
+  }
+}

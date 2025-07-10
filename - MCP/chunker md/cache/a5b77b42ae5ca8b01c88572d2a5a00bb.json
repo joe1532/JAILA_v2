@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 48",
+  "subsection": "stk. 1",
+  "main_rule": "(178)Personer, som bliver skattepligtige efter § 1 eller § 2, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 48",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 43",
+    "stk. 1",
+    "nr. 1",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 48. E. (178)Personer, som bliver skattepligtige efter § 1 eller § 2, stk. 1, nr. 1, ...",
+    "chunk_id": "09367dd9-cb66-4c3d-b231-a04928267166",
+    "structure_id": "6.13",
+    "summary": "Fallback chunk for § 48. E. (178)Personer, som bliver skattepligtige efter § 1 eller § 2, stk. 1, nr. 1, ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 48. E. (178)Personer, som bliver skattepligtige efter § 1 eller § 2, stk. 1, nr. 1, ...\n2,\tstk. 1, nr. 4, selskabsskattelovens § 1, § 2, stk. 1, litra a, eller §\n3,\tfondsbeskatningslovens § 1 eller dødsboskattelovens § 1, kan vælge at blive beskattet af vederlag i penge, jf. § 43, stk. 1, efter § 48 F.(182)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.441829",
+    "prompt_hash": "a5b77b42ae5ca8b01c88572d2a5a00bb",
+    "version": "1.0"
+  }
+}

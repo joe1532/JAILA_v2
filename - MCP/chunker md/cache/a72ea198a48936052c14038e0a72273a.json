@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5ae3c52d-83a4-44f0-b6bc-96a3dbac4496",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende.",
+      "Stk. 3. (328)Lov om skattemyndighedernes organisation og opgaver m.v. (skattestyrelsesloven), jf. lovbekendtgørelse nr. 868 af 12. august 2004, ophæves fra den 1. november 2005."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      913,
+      914
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:01:10.326553"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende. → Stk. 3. (328)Lov om skattemyndighedernes organisation og opgaver m.v. (skattestyrelsesloven), jf. lovbekendtgørelse nr. 868 af 12. august 2004, ophæves fra den 1. november 2005.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. *",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "328",
+      "char_offset": 8,
+      "context": "Stk. 3. (328)Lov om skattemyndigh"
+    }
+  ],
+  "text_for_embedding": "§ 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende. → Stk. 3. (328)Lov om skattemyndighedernes organisation og opgaver m.v. (skattestyrelsesloven), jf. lovbekendtgørelse nr. 868 af 12. august 2004, ophæves fra den 1. november 2005.: Stk. 3. (328)Lov om skattemyndighedernes organisation og opgaver m.v. (skattestyrelsesloven), jf. lovbekendtgørelse nr. 868 af 12. august 2004, ophæves fra den 1. november 2005....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:01:10.329389",
+    "prompt_hash": "a72ea198a48936052c14038e0a72273a",
+    "version": "1.0"
+  }
+}

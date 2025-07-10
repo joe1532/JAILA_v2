@@ -1,0 +1,52 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 19 C",
+  "subsection": "stk. 5",
+  "main_rule": "Investeringsselskabet anses for obligationsbaseret, hvis betingelsen i stk. 2, 1. pkt., ikke er opfyldt.",
+  "conditions": [
+    "betingelsen i stk. 2, 1. pkt.",
+    "anbringelser overholder ikke betingelsen i stk. 2, 2. pkt."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33"
+  ],
+  "cross_references": [
+    "selskabsskattelovens § 5 F"
+  ],
+  "legal_concepts": [
+    "obligationsbaseret investeringsselskab",
+    "skattemæssig status"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2025,
+    "title": "Investeringsselskabets obligationsbasering",
+    "chunk_id": "d3b07384-d9a0-4f3b-8f7e-5c6f7e7f8e9f",
+    "structure_id": "28.4",
+    "summary": "Investeringsselskabet anses for obligationsbaseret, hvis visse betingelser i stk. 2 ikke er opfyldt, med henvisning til § 19 C og selskabsskattelovens § 5 F."
+  },
+  "embedding_text": "Stk. 5. Investeringsselskabet anses for obligationsbaseret, jf. § 19 C, hvis betingelsen i stk. 2, 1. pkt., ikke er opfyldt. Hvis betingelsen i stk. 2, 1. pkt., er opfyldt, men investeringsselskabets anbringelser ikke overholder betingelsen i stk. 2, 2. pkt., anses selskabet for at have skiftet skattemæssig status til et obligationsbaseret investeringsselskab, jf. § 33 og selskabsskattelovens § 5 F, og reglerne i § 19 C finder anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsselskab",
+    "obligationsbaseret",
+    "selskabsskat"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskat"
+    ],
+    "øvrige": [
+      "investeringsselskab",
+      "obligationsbaseret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:32:33.270412",
+    "prompt_hash": "466e4008a7537d04d205133198f45365",
+    "version": "1.0"
+  }
+}

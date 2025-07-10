@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 22",
+  "subsection": "",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 22"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "ansættelse"
+  ],
+  "tags": [
+    "ansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 22. (Ophævet).",
+    "chunk_id": "e2e6a913-b8b5-4316-8395-65f874156f6c",
+    "structure_id": "22",
+    "summary": "Fallback chunk for § 22. (Ophævet).",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 22. (Ophævet).\nIII.\tDen foreløbige ansættelse af indkomst og formue",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:02.474339",
+    "prompt_hash": "df67844972dabc70ec54e3800fd043c5",
+    "version": "1.0"
+  }
+}

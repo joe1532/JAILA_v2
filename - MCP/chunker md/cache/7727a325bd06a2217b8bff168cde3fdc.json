@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3cb21104-82ee-4ec2-80c5-8f1378dae380",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST",
+      "§ 21.\tDen skattepligtige indkomst ansættes efter skattelovgivningens almindelige regler med de ændringer, der følger af nærværende lov."
+    ],
+    "section_info": {
+      "paragraf": "21"
+    },
+    "line_range": [
+      244,
+      245
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:57:39.660002"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 21.\tDen skattepligtige indkomst ansættes efter skattelovgivningens almindelige regler med de ændringer, der følger af nærværende lov.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 21.\tDen skattepligtige indkomst ansættes efter skattelovgivningens almindelige regler med de ændringer, der følger af nærværende lov.: § 21.\tDen skattepligtige indkomst ansættes efter skattelovgivningens almindelige regler med de ændringer, der følger af nærværende lov....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:57:39.660351",
+    "prompt_hash": "7727a325bd06a2217b8bff168cde3fdc",
+    "version": "1.0"
+  }
+}

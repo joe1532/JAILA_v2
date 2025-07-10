@@ -1,0 +1,58 @@
+{
+  "law": "Toldloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Bestemmelsen i stk. 1, nr. 2, gælder ikke for visse sager.",
+  "conditions": [],
+  "exceptions": [
+    "sager vedrørende told",
+    "sager vedrørende afgifter",
+    "sager vedrørende arbejdsgiverkontrol"
+  ],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "told",
+    "afgifter",
+    "arbejdsgiverkontrol",
+    "hæftelsessager",
+    "registrering af køretøjer"
+  ],
+  "metadata": {
+    "law_id": "toldloven",
+    "year": 2023,
+    "title": "Undtagelser til hovedregel",
+    "chunk_id": "b3f5c1e4-8d6b-4f2e-9e3b-5f2e8c4d9f3a",
+    "structure_id": "4.32.1",
+    "summary": "Stk. 2 undtager visse sager fra anvendelse af bestemmelsen i stk. 1, nr. 2, herunder sager om told, afgifter og arbejdsgiverkontrol."
+  },
+  "embedding_text": "Stk. 2. Bestemmelsen i stk. 1, nr. 2, gælder dog ikke sager vedrørende told, afgifter eller arbejdsgiverkontrol, bortset fra hæftelsessager, og sager om registrering af køretøjer.",
+  "quality_score": 0.9,
+  "tags": [
+    "afgifter",
+    "arbejdsgiverkontrol",
+    "registrering af køretøjer"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "afgifter"
+    ],
+    "procedurer": [
+      "arbejdsgiverkontrol"
+    ],
+    "øvrige": [
+      "registrering af køretøjer"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:13:29.535922",
+    "prompt_hash": "921aef1c220f75ce82f4cf7d9f5d090f",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 9",
+  "main_rule": "1 uudnyttet, bortfalder en eventuel beskatning efter aktieavancebeskatningsloven",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 9",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Udløber en tegningsret omfattet af stk. 1 uudnyttet, bortfal...",
+    "chunk_id": "7402848e-bef7-4335-8065-cf43e651de37",
+    "structure_id": "39.7",
+    "summary": "Fallback chunk for Stk. 9. Udløber en tegningsret omfattet af stk. 1 uudnyttet, bortfal...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Udløber en tegningsret omfattet af stk. 1 uudnyttet, bortfal...\nStk. 9. Udløber en tegningsret omfattet af stk. 1 uudnyttet, bortfalder en eventuel beskatning efter aktieavancebeskatningsloven.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.249044",
+    "prompt_hash": "8fe1e33ba6e52e99232e0d7a8d55e56b",
+    "version": "1.0"
+  }
+}

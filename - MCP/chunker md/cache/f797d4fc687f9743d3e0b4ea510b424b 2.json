@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Selskaber, der vedtager eller beslutter(304) udbetaling elle...",
+    "chunk_id": "04e57d5e-56e3-4b1e-ba22-f3a440aa9ab2",
+    "structure_id": "8.10.2",
+    "summary": "Fallback chunk for Stk. 2. Selskaber, der vedtager eller beslutter(304) udbetaling elle...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Selskaber, der vedtager eller beslutter(304) udbetaling elle...\nStk. 2. Selskaber, der vedtager eller beslutter(304) udbetaling eller godskrivning af udbytte, som ikke skal indberettes efter skatteindberetningslovens § 29, skal, uanset om der er pligt til at foretage indeholdelse af udbytteskat, i en af skatteministeren foreskreven form meddele oplysning om vedtagelsen. Meddelelsen skal indgives senest i den følgende måned efter nævnte vedtagelse eller beslut- ning(304) samtidig med udløbet af selskabets frist for indberetning til indkomstregisteret af indeholdt A-skat og arbejdsmarkedsbi- drag.(248) Selskaber, der vedtager eller beslutter(304) ikke at deklarere udbytte, er på told- og skatteforvaltningens begæring pligtige til inden en nærmere angiven frist at indsende oplysning om vedtagelsen. Indsendelse af de nævnte oplysninger kan fremtvinges ved pålæg af daglige bøder, der fastsættes af told- og skatteforvalt- ningen(305).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.418375",
+    "prompt_hash": "f797d4fc687f9743d3e0b4ea510b424b",
+    "version": "1.0"
+  }
+}

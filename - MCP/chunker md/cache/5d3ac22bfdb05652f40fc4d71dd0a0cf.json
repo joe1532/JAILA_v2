@@ -1,0 +1,57 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 30",
+  "subsection": "stk. 3",
+  "main_rule": "For aktier og investeringsbeviser m.v. erhvervet forud for indtræden af skattepligt her til landet anses betingelsen i stk. 1 for opfyldt.",
+  "conditions": [
+    "indsendt oplysninger til told- og skatteforvaltningen",
+    "oplysningsfrist efter skattekontrollovens § 11"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 11",
+    "§ 13"
+  ],
+  "cross_references": [
+    "skattekontrollovens § 11",
+    "skattekontrollovens § 13"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "aktier",
+    "investeringsbeviser"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2025,
+    "title": "Aktier og investeringsbeviser erhvervet før skattepligt",
+    "chunk_id": "d3f9c6a7-8f2b-4b9e-9c3e-5f8e2c9d7a1b",
+    "structure_id": "30.2",
+    "summary": "Betingelsen i stk. 1 anses for opfyldt for aktier og investeringsbeviser erhvervet før skattepligt, hvis oplysninger er indsendt til told- og skatteforvaltningen inden oplysningsfristen."
+  },
+  "embedding_text": "Stk. 3. For aktier og investeringsbeviser m.v. erhvervet forud for indtræden af skattepligt her til landet anses betingelsen i stk. 1 for opfyldt, hvis den skattepligtige har indsendt oplysninger til told- og skatteforvaltningen om beholdningen af aktier og investeringsbeviser m.v. ved indtræden af skattepligt her til landet. Oplysningerne efter 1. pkt. skal være afgivet til told- og skatteforvaltningen inden udløbet af oplysningsfristen efter skattekontrollovens § 11, jf. § 13, for det indkomstår, hvor skattepligt her til landet indtræder.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattepligt",
+    "oplysningsfrist",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "oplysningsfrist",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:33:22.429874",
+    "prompt_hash": "5d3ac22bfdb05652f40fc4d71dd0a0cf",
+    "version": "1.0"
+  }
+}

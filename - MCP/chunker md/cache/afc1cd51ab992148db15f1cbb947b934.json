@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 7K",
+  "subsection": "stk. 2",
+  "main_rule": "(152) Legater(153), som er betinget(154) af, atde anvendes til studierejser i ud..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7K",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 7K. (152) Legater(153), som er betinget(154) af, atde anvendes til studierejser i ud...",
+    "chunk_id": "44018839-b0cb-4bd6-a1c1-427ffdc03a5b",
+    "structure_id": "34",
+    "summary": "Fallback chunk for § 7K. (152) Legater(153), som er betinget(154) af, atde anvendes til studierejser i ud...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 7K. (152) Legater(153), som er betinget(154) af, atde anvendes til studierejser i ud...\nmedgår til dækning af sædvanlige omkostninger til logi, kost og småfornødenheder på studiestedet, jf. stk. 2(157).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.515193",
+    "prompt_hash": "afc1cd51ab992148db15f1cbb947b934",
+    "version": "1.0"
+  }
+}

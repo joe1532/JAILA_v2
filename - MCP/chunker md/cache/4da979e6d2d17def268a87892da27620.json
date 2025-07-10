@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "pkt., gælder tilsvarende for gevinst på gæld som ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1, 1. pkt., gælder tilsvarende for gevinst på gæld som ...",
+    "chunk_id": "8d5cb421-cc57-46ad-abee-b946e96e2877",
+    "structure_id": "25.1",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1, 1. pkt., gælder tilsvarende for gevinst på gæld som ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1, 1. pkt., gælder tilsvarende for gevinst på gæld som ...\nStk. 2. Stk. 1, 1. pkt., gælder tilsvarende for gevinst på gæld som følge af gældssanering.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.467015",
+    "prompt_hash": "4da979e6d2d17def268a87892da27620",
+    "version": "1.0"
+  }
+}

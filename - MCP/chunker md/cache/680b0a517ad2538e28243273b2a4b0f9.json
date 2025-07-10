@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 38",
+  "subsection": "stk. 4",
+  "main_rule": "(120) Får personen på ny skattemæssigt hjemsted i Danmark, finder reglen i § ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 38",
+    "§ 37",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "hjemsted",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "hjemsted"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 38. b. (120) Får personen på ny skattemæssigt hjemsted i Danmark, finder reglen i § ...",
+    "chunk_id": "6de4192f-0281-4b14-9507-c9689cbd09be",
+    "structure_id": "45",
+    "summary": "Fallback chunk for § 38. b. (120) Får personen på ny skattemæssigt hjemsted i Danmark, finder reglen i § ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 38. b. (120) Får personen på ny skattemæssigt hjemsted i Danmark, finder reglen i § ...\n2)\tDen samlede nettogevinst på de fordringer og kontrakter, som personen ejer på tilflytningstidspunktet, opgjort på grundlag af handelsværdien på tilflytningstidspunktet og den anskaffelsessum, der indgik ved beregningen efter § 37, stk. 4.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.018694",
+    "prompt_hash": "680b0a517ad2538e28243273b2a4b0f9",
+    "version": "1.0"
+  }
+}

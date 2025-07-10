@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Skattefriheden for ydelser til dækning af medicinudgifter, s..",
+  "conditions": [],
+  "exceptions": [
+    "udgifter afholdt under indlæggelse på hospital, klinik el"
+  ],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Skattefriheden for ydelser til dækning af medicinudgifter, s...",
+    "chunk_id": "20dc28f0-bcad-43d1-ad85-fe681113059a",
+    "structure_id": "160.1",
+    "summary": "Fallback chunk for Stk. 2. Skattefriheden for ydelser til dækning af medicinudgifter, s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Skattefriheden for ydelser til dækning af medicinudgifter, s...\nStk. 2. Skattefriheden for ydelser til dækning af medicinudgifter, som afholdes af arbejdsgiveren i forbindelse med medarbejderens behandling for misbrug af medicin, alkohol eller andre rusmidler, er begrænset til udgifter afholdt i en periode på højst 6 måneder fra første behandlingsdag bortset fra udgifter afholdt under indlæggelse på hospital, klinik el.lign. Tilsvarende gælder for skattefriheden for rentefordelen ved et lån, forsikringspræmier eller beløb til dækning heraf, jf. stk. 1, i det omfang medicinudgifter dækkes af lånet eller forsikringen ud over den nævnte periode.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.956492",
+    "prompt_hash": "6237de65c5c06a5776e3180ea7ac072c",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Det er en betingelse for fradragsretten for forsikringspræmi..",
+  "conditions": [
+    "fradragsretten for forsikringspræmi",
+    "fradragsretten for forsikringspræmier efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 2",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Det er en betingelse for fradragsretten for forsikringspræmi...",
+    "chunk_id": "6664c0c4-8434-4692-8569-42ca3a2b788d",
+    "structure_id": "161.3",
+    "summary": "Fallback chunk for Stk. 5. Det er en betingelse for fradragsretten for forsikringspræmi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Det er en betingelse for fradragsretten for forsikringspræmi...\nStk. 5. Det er en betingelse for fradragsretten for forsikringspræmier efter stk. 2, 2. pkt., at det af forsikringsbetingelserne fremgår, at forsikringen kun dækker behandling efter stk. 2, 1. pkt., der opfylder kravene i stk. 4.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.266161",
+    "prompt_hash": "6349194b996a4a5335fe73b0aaf7f6c2",
+    "version": "1.0"
+  }
+}

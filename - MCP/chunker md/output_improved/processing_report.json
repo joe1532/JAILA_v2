@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "total_documents": 1,
+    "total_chunks": 9,
+    "successful_chunks": 9,
+    "failed_chunks": 0,
+    "cached_chunks": 0,
+    "processing_time": 0.5044589042663574,
+    "api_calls": 0,
+    "api_errors": 0,
+    "success_rate": 100.0,
+    "cache_hit_rate": 0.0,
+    "error_rate": 0.0,
+    "chunks_per_second": 9.0,
+    "start_time": "2025-07-10T14:29:29.953642"
+  },
+  "cache_stats": {
+    "cache_hits": 0,
+    "cache_misses": 9,
+    "hit_rate": 0.0,
+    "total_requests": 9
+  },
+  "error_stats": {
+    "error_counts": {},
+    "last_errors": [],
+    "total_errors": 0
+  },
+  "processing_results": [
+    {
+      "success": true,
+      "output_file": "output_improved/Kildeskatteloven (2025-04-11 nr. 460)_with_markdown_chunks.jsonl",
+      "metadata_file": "output_improved/Kildeskatteloven (2025-04-11 nr. 460)_with_markdown_metadata.json",
+      "chunks": 9
+    }
+  ],
+  "completed_at": "2025-07-10T14:29:30.459887"
+}

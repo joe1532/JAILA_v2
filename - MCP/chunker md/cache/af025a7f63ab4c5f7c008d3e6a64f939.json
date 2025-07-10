@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b8e90f3b-bac7-4831-b2d2-cc3b72721e7d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "1)\tErhverver indkomst i form af vederlag for personligt arbejde i tjenesteforhold(9) udført her i landet.(10) Som personligt arbejde i tjenesteforhold udført her i landet betragtes også personligt arbejde udført i Danmarks eksklusive økonomiske zone, når det personlige arbejde vedrører etablering, drift og benyttelse af kunstige øer, installationer og anlæg.(11) 2. pkt. finder dog kun anvendelse på personligt arbejde udført i Danmarks eksklusive økonomiske zone vedrørende kabler og rørledninger, som fortsætter ind på Danmarks land- eller søterritorium eller har forbindelse med efterforskning eller udnyttelse af den danske kontinentalsokkels ressourcer eller driften af kunstige øer, installationer og anlæg på den danske kontinentalsokkel. Skattepligten omfatter endvidere vederlag for påtagelse af indskrænkninger i adgangen til fri erhvervsudøvelse (konkurrenceklausuler), når det modtagne vederlag har sammenhæng med et nuværende eller tidligere tjenesteforhold her i landet. Det er uden betydning for skattepligten, hvilken form vederlaget udbetales i, samt om retten til indkomsten eller vederlaget er erhvervet efter ophør af arbejdet"
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      26,
+      28
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:01:12.954811"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 1)\tErhverver indkomst i form af vederlag for personligt arbejde i tjen",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "9",
+      "char_offset": 81,
+      "context": "de i tjenesteforhold(9) udført her i landet"
+    },
+    {
+      "note_number": "10",
+      "char_offset": 105,
+      "context": "udført her i landet.(10) Som personligt arbe"
+    },
+    {
+      "note_number": "11",
+      "char_offset": 360,
+      "context": "allationer og anlæg.(11) 2. pkt. finder dog "
+    },
+    {
+      "note_number": "12",
+      "char_offset": 1452,
+      "context": " dansk beskat- ning.(12) Vedrører en indkoms"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 1)\tErhverver indkomst i form af vederlag for personligt arbejde i tjenesteforhold(9) udført her i landet.(10) Som personligt arbejde i tjenesteforhold udført her i landet betragtes også personligt arbejde udført i Danmarks eksklusive økonomiske zone, når det personlige arbejde vedrører etablering, drift og benyttelse af kunstige øer, installationer og anlæg.(11) 2. pkt. finder dog kun anvendelse på personligt arbejde udført i Danmarks eksklusive økonomiske zone vedrørende kabler og rørledninger, som fortsætter ind på Danmarks land- eller søterritorium eller har forbindelse med efterforskning eller udnyttelse af den danske kontinentalsokkels ressourcer eller driften af kunstige øer, installationer og anlæg på den danske kontinentalsokkel. Skattepligten omfatter endvidere vederlag for påtagelse af indskrænkninger i adgangen til fri erhvervsudøvelse (konkurrenceklausuler), når det modtagne vederlag har sammenhæng med et nuværende eller tidligere tjenesteforhold her i landet. Det er uden betydning for skattepligten, hvilken form vederlaget udbetales i, samt om retten til indkomsten eller vederlaget er erhvervet efter ophør af arbejdet: 1)\tErhverver indkomst i form af vederlag for personligt arbejde i tjenesteforhold(9) udført her i landet.(10) Som personligt arbejde i tjenesteforhold udført her i landet betragtes også personligt arbejde udført i Danmarks eksklusive økonomiske zone, når det personlige arbejde vedrører etablering, drift og benyttelse af kunstige øer, installationer og anlæg.(11) 2. pkt. finder dog kun anvendelse på personligt arbejde udført i Danmarks eksklusive økonomiske zone vedrørende kabler og rørledninger,...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:01:13.312579",
+    "prompt_hash": "af025a7f63ab4c5f7c008d3e6a64f939",
+    "version": "1.0"
+  }
+}

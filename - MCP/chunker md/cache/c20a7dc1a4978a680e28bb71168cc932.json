@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 2",
+  "main_rule": "(75) Told- og skatteforvaltningen underretter ved deklaratio..",
+  "conditions": [
+    "afgørelsesperioden indtræder, og om tidspunktet for afgørelsesperiodens indtræden, jf"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (75) Told- og skatteforvaltningen underretter ved deklaratio...",
+    "chunk_id": "adfcc20f-05c4-46f1-bd9c-10197870cbe6",
+    "structure_id": "3.3.1",
+    "summary": "Fallback chunk for Stk. 2. (75) Told- og skatteforvaltningen underretter ved deklaratio...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (75) Told- og skatteforvaltningen underretter ved deklaratio...\nStk. 2. (75) Told- og skatteforvaltningen underretter ved deklarationen ejeren af en ejendom om de faktiske oplysninger om den på- gældendes ejendom og andre faste ejendomme, der forventes tillagt væsentlig betydning for vurderingen af den pågældendes ejendom. Told- og skatteforvaltningen underretter samtidig ejeren af ejendommen om, at told- og skatteforvaltningen kan træffe afgørelse på grundlag af de oplysninger, der foreligger, når afgørelsesperioden indtræder, og om tidspunktet for afgørelsesperiodens indtræden, jf. § 20 b.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.186902",
+    "prompt_hash": "c20a7dc1a4978a680e28bb71168cc932",
+    "version": "1.0"
+  }
+}

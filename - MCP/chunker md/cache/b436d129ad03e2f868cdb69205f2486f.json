@@ -1,0 +1,46 @@
+{
+  "law": "Skatteloven",
+  "section": "§ 47",
+  "subsection": "stk. 3",
+  "main_rule": "Skatterådet kan tillade, at der afholdes syn og skøn.",
+  "conditions": [
+    "sag forelagt for rådet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 47",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "syn og skøn",
+    "Skatterådet"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Stk. 3. Skatterådet kan i en sag, der forelægges for rådet til afgørelse...",
+    "chunk_id": "d3f8c9a7-4b2e-4f3e-9c5b-8f3e5b7a9e2f",
+    "structure_id": "2.4.2",
+    "summary": "Skatterådet kan tillade syn og skøn i sager forelagt for rådet."
+  },
+  "embedding_text": "Stk. 3. Skatterådet kan i en sag, der forelægges for rådet til afgørelse, tillade, at der afholdes syn og skøn efter reglerne i § 47.",
+  "quality_score": 0.9,
+  "tags": [
+    "syn og skøn",
+    "skatterådet"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "syn og skøn",
+      "skatterådet"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:50:22.455281",
+    "prompt_hash": "b436d129ad03e2f868cdb69205f2486f",
+    "version": "1.0"
+  }
+}

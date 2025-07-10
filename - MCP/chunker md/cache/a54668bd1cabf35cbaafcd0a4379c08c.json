@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "",
+  "main_rule": "Denne lov omfatter\n1)\t(2) gevinst og tab ved afståelse eller indfrielse af pengefor-\ndringer(3) herunder obligationer, pantebreve og gældsbreve, 2) gevinst og tab ved frigørelse for gæld(4) og\n3) g\tevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter uden hensyn til de regler, der gælder for det underliggende aktiv",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 1. Denne lov omfatter",
+    "chunk_id": "5c0b1002-3b41-4c46-b49f-531705895403",
+    "structure_id": "1",
+    "summary": "Fallback chunk for § 1. Denne lov omfatter",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 1. Denne lov omfatter\n1)\t(2) gevinst og tab ved afståelse eller indfrielse af pengefor-\ndringer(3) herunder obligationer, pantebreve og gældsbreve, 2) gevinst og tab ved frigørelse for gæld(4) og\n3) g\tevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter uden hensyn til de regler, der gælder for det underliggende aktiv.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "obligationer, pantebreve og gældsbreve, 2) gevinst og tab ved frigørelse for gæld(4) og\n3) g\tevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter uden hensyn til de regler, der gælder for det underliggende aktiv"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:27.933449",
+    "prompt_hash": "a54668bd1cabf35cbaafcd0a4379c08c",
+    "version": "1.0"
+  }
+}

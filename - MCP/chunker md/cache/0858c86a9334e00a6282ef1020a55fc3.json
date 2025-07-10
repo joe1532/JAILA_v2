@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "475f08b4-5f70-4821-aff3-6baa19c931f7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "1.\tjuni 1996 til og med den 30. september 1997. Det fremgår endvidere af bestemmelsen, at skattefriheden alene omfatter den del af det udloddede beløb, der ikke overstiger den nominelle værdi afde annullerede anparter. Udloddes"
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      1079,
+      1140
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:55:05.236780"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tjuni 1996 til og med den 30. september 1997. Det fremgår endvidere af bestemmelsen, at skattefriheden alene omfatter den del af det udloddede beløb, der ikke overstiger den nominelle værdi afde annullerede anparter. Udloddes\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "155",
+      "char_offset": 460,
+      "context": "m for an- parterne.\n(155)\tIndsat ved L 2008 5"
+    },
+    {
+      "note_number": "156",
+      "char_offset": 600,
+      "context": "04-15 eller senere.\n(156)\tDet forhold, at akt"
+    },
+    {
+      "note_number": "157",
+      "char_offset": 13034,
+      "context": "r denne beskatning.\n(157)\tDer er tale en præc"
+    },
+    {
+      "note_number": "158",
+      "char_offset": 13610,
+      "context": "Jyske Bank-sagen«).\n(158)\tOm værdiansættelse "
+    },
+    {
+      "note_number": "1",
+      "char_offset": 15834,
+      "context": "lse til skattekursen(1) - en gennemgang af "
+    },
+    {
+      "note_number": "2",
+      "char_offset": 16011,
+      "context": "lse til skattekursen(2) - udfyldning af ska"
+    },
+    {
+      "note_number": "159",
+      "char_offset": 16117,
+      "context": "somstrukturering«).\n(159)\tIndsat ved L 2025 3"
+    },
+    {
+      "note_number": "160",
+      "char_offset": 18032,
+      "context": " og handelsværdien.\n(160)\tSe hertil SKM 2010 "
+    },
+    {
+      "note_number": "161",
+      "char_offset": 18331,
+      "context": "avancebeskatningen.\n(161)\tVedL 2018 1429 blev"
+    },
+    {
+      "note_number": "162",
+      "char_offset": 18856,
+      "context": "nsbeskatningsloven.\n(162)\tVed L 2012 922 blev"
+    },
+    {
+      "note_number": "163",
+      "char_offset": 19033,
+      "context": "ng udgør afståelse.\n(163)\tIndsat ved L 2018 1"
+    },
+    {
+      "note_number": "164",
+      "char_offset": 19083,
+      "context": "jf. note ad stk. 1.\n(164)\tAf pensionsbeskatni"
+    },
+    {
+      "note_number": "165",
+      "char_offset": 19842,
+      "context": "ørt til frit depot.\n(165)\tIndsat ved L 2010 1"
+    },
+    {
+      "note_number": "166",
+      "char_offset": 21287,
+      "context": " for det samme tab.\n(166)\tIfølge bestemmelsen"
+    },
+    {
+      "note_number": "167",
+      "char_offset": 22397,
+      "context": "ffelsestidspunkter.\n(167)\t2. og 3. pkt. er in"
+    },
+    {
+      "note_number": "168",
+      "char_offset": 23552,
+      "context": "åtte skifte status.\n(168)\tHvis et selskab, de"
+    },
+    {
+      "note_number": "169",
+      "char_offset": 23874,
+      "context": " anses for afstået.\n(169)\t§ 33, stk. 3, nr. 2"
+    },
+    {
+      "note_number": "170",
+      "char_offset": 24773,
+      "context": "fståelsesbeskatning\n(170)\tSe note ad nr. 2.\n("
+    },
+    {
+      "note_number": "171",
+      "char_offset": 24797,
+      "context": ")\tSe note ad nr. 2.\n(171)\tDet første indkomst"
+    },
+    {
+      "note_number": "172",
+      "char_offset": 25382,
+      "context": "esteringsselskaber.\n(172)\tBeskatningen af ska"
+    },
+    {
+      "note_number": "173",
+      "char_offset": 27319,
+      "context": "de SKM 2020.284 SR.\n(173)\tEt skift fra skatte"
+    },
+    {
+      "note_number": "174",
+      "char_offset": 28397,
+      "context": "modtagende selskab.\n(174)\tAktier anses hereft"
+    },
+    {
+      "note_number": "175",
+      "char_offset": 30005,
+      "context": "§ 33 A, jf. stk. 4.\n(175)\tBestemmelsen omhand"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tjuni 1996 til og med den 30. september 1997. Det fremgår endvidere af bestemmelsen, at skattefriheden alene omfatter den del af det udloddede beløb, der ikke overstiger den nominelle værdi afde annullerede anparter. Udloddes: 1.\tjuni 1996 til og med den 30. september 1997. Det fremgår endvidere af bestemmelsen, at skattefriheden alene omfatter den del af det udloddede beløb, der ikke overstiger den nominelle værdi afde annullerede anparter. Udloddes\net mindre beløb end den nominelle kapitalnedskrivning, eksempelvis fordi selskabets kreditorer kun vil acceptere en mindre udlodning, er det kun det udloddede beløb, der reducerer den skattemæssige anskaffelsessum for an- parterne.\n(155)\tIndsat ved L 2008 530 med virkning...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:05.254080",
+    "prompt_hash": "0858c86a9334e00a6282ef1020a55fc3",
+    "version": "1.0"
+  }
+}

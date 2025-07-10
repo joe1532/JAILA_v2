@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "88d1a635-9544-4e9e-a3d0-f51c85f9fcf6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 41.\t(Ophævet).(289)"
+    ],
+    "section_info": {
+      "paragraf": "41"
+    },
+    "line_range": [
+      629,
+      632
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:38:01.734047"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 41.\t(Ophævet).(289)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 41.\\t(Ophævet).(289)']\n   - section_info: {'paragraf': '41'}\n   - law_title: Kildeskatteloven\n   ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "289",
+      "char_offset": 16,
+      "context": "§ 41.\t(Ophævet).(289)\nKapitel 9\nIkrafttræ"
+    }
+  ],
+  "text_for_embedding": "§ 41.\t(Ophævet).(289): § 41.\t(Ophævet).(289)\nKapitel 9\nIkrafttræden...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:38:01.734390",
+    "prompt_hash": "bbf12faa655e50fda972585c8836db6e",
+    "version": "1.0"
+  }
+}

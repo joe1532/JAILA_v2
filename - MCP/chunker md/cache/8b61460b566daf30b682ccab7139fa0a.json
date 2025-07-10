@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "44bce47b-3d31-473c-9137-df9589ed82cd",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 11.\t(27) Erhverver et obligationsudstedende selskab mv. egne obligationer, betragtes dette ikke som bortfald af gæld som følge af sammenfald af debitor og kreditor (konfusion), medmindre obligationerne annulleres."
+    ],
+    "section_info": {
+      "paragraf": "11"
+    },
+    "line_range": [
+      85,
+      87
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:24:52.080451"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 11.\t(27) Erhverver et obligationsudstedende selskab mv. egne obligationer, betragtes dette ikke som bortfald af gæld som følge af sammenfald af debitor og kreditor (konfusion), medmindre obligationerne annulleres.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_i",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "27",
+      "char_offset": 6,
+      "context": "§ 11.\t(27) Erhverver et obliga"
+    }
+  ],
+  "text_for_embedding": "§ 11.\t(27) Erhverver et obligationsudstedende selskab mv. egne obligationer, betragtes dette ikke som bortfald af gæld som følge af sammenfald af debitor og kreditor (konfusion), medmindre obligationerne annulleres.: § 11.\t(27) Erhverver et obligationsudstedende selskab mv. egne obligationer, betragtes dette ikke som bortfald af gæld som følge af sammenfald af debitor og kreditor (konfusion), medmindre obligationerne annulleres.\nKap. 3. Personer...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:24:52.081329",
+    "prompt_hash": "8b61460b566daf30b682ccab7139fa0a",
+    "version": "1.0"
+  }
+}

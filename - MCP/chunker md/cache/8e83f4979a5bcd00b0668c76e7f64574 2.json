@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Ransagning i sager om overtrædelse af bestemmelserne i denne...",
+    "chunk_id": "209bbe8b-8766-4a60-96fe-60b687dcc53c",
+    "structure_id": "10.14.2",
+    "summary": "Fallback chunk for Stk. 2. Ransagning i sager om overtrædelse af bestemmelserne i denne...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ransagning i sager om overtrædelse af bestemmelserne i denne...\nStk. 2. Ransagning i sager om overtrædelse af bestemmelserne i denne lov kan ske i overensstemmelse med retsplejelovens regler om ransagning i sager, som efter loven kan medføre frihedsstraf.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.425221",
+    "prompt_hash": "8e83f4979a5bcd00b0668c76e7f64574",
+    "version": "1.0"
+  }
+}

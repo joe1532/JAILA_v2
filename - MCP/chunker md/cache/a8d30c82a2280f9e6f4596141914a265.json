@@ -1,0 +1,48 @@
+{
+  "law": "Told- og Skatteforvaltningsloven",
+  "section": "§ 35",
+  "subsection": "stk. 4",
+  "main_rule": "Told- og skatteforvaltningens adgang til at træffe en ny afgørelse bortfalder, hvis den afgørelse, der er truffet efter stk. 1, påklages.",
+  "conditions": [
+    "afgørelse truffet efter stk. 1",
+    "påklages"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35 a"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgørelse",
+    "påklage"
+  ],
+  "metadata": {
+    "law_id": "told_og_skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Told- og skatteforvaltningens adgang til at træffe en ny afgørelse",
+    "chunk_id": "d3b07384-d9a1-4f5b-9f3e-2f6d7b8c9e8f",
+    "structure_id": "3.7.3",
+    "summary": "Told- og skatteforvaltningens mulighed for at træffe en ny afgørelse bortfalder, hvis den oprindelige afgørelse påklages."
+  },
+  "embedding_text": "Stk. 4. (88)Told- og skatteforvaltningens adgang til at træffe en ny afgørelse, jf. stk. 3, bortfalder, hvis den afgørelse, der er truffet efter stk. 1, påklages, jf. § 35 a.",
+  "quality_score": 0.9,
+  "tags": [
+    "bindende svar",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "bindende svar",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:46.594393",
+    "prompt_hash": "a8d30c82a2280f9e6f4596141914a265",
+    "version": "1.0"
+  }
+}

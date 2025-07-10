@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 2",
+  "main_rule": "1 gælder ikke for aktieselskaber omfattet af selskabssk..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1 gælder ikke for aktieselskaber omfattet af selskabssk...",
+    "chunk_id": "ab121836-cf09-4240-8fb0-784e41b18a2d",
+    "structure_id": "69.1",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1 gælder ikke for aktieselskaber omfattet af selskabssk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1 gælder ikke for aktieselskaber omfattet af selskabssk...\nStk. 2. Stk. 1 gælder ikke for aktieselskaber omfattet af selskabsskattelovens § 3 A.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.873135",
+    "prompt_hash": "11d6fbec3497e88a70732ceca45cb4b5",
+    "version": "1.0"
+  }
+}

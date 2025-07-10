@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 62",
+  "subsection": "stk. 2",
+  "main_rule": "Tilbagebetalte renter, der er modtaget i henhold til § 62 E,..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 62",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "renter"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Tilbagebetalte renter, der er modtaget i henhold til § 62 E,...",
+    "chunk_id": "d85babde-a821-4481-bb8d-49b1670138e4",
+    "structure_id": "6.48.1",
+    "summary": "Fallback chunk for Stk. 2. Tilbagebetalte renter, der er modtaget i henhold til § 62 E,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Tilbagebetalte renter, der er modtaget i henhold til § 62 E,...\nStk. 2. Tilbagebetalte renter, der er modtaget i henhold til § 62 E, kan fradrages i den skattepligtige indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:10.440896",
+    "prompt_hash": "78c9cf42e8216b3d22b8cbffc5b8af43",
+    "version": "1.0"
+  }
+}

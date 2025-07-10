@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 1",
+  "main_rule": "(2) Skattepligtige,\n1)\thvorover fysiske eller juridiske personer udøver en bestemmende indflydelse,\n2)\tder udøver en bestemmende indflydelse over juridiske personer,\n3)\tder er koncernforbundet med en juridisk person,\n4)\tder har et fast driftssted beliggende i udlandet,\n5)\tder er en udenlandsk fysisk eller juridisk person med et fast driftssted i Danmark, eller\n6)\tder er en udenlandsk fysisk eller juridisk person med kulbrin\ntetilknyttet virksomhed omfattet af kulbrinteskattelovens § 21, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 21",
+    "stk. 1",
+    "stk. 3",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 2. (2) Skattepligtige,",
+    "chunk_id": "101db430-5340-43e2-aecc-65bfefed5fc0",
+    "structure_id": "2",
+    "summary": "Fallback chunk for § 2. (2) Skattepligtige,",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 2. (2) Skattepligtige,\n1)\thvorover fysiske eller juridiske personer udøver en bestemmende indflydelse,\n2)\tder udøver en bestemmende indflydelse over juridiske personer,\n3)\tder er koncernforbundet med en juridisk person,\n4)\tder har et fast driftssted beliggende i udlandet,\n5)\tder er en udenlandsk fysisk eller juridisk person med et fast driftssted i Danmark, eller\n6)\tder er en udenlandsk fysisk eller juridisk person med kulbrin\ntetilknyttet virksomhed omfattet af kulbrinteskattelovens § 21, stk. 1 eller 4(3),\nskal ved opgørelsen af den skatte- eller udlodningspligtige(4) indkomst anvende priser og vilkår for handelsmæssige eller økonomiske transaktioner med ovennævnte parter i nr. 1-6 (kontrollerede transaktioner) i overensstemmelse med, hvad der kunne være opnået, hvis transaktionerne var afsluttet mellem uafhængige parter(5). Med juridiske personer i nr. 1 og stk. 3 sidestilles selskaber og foreninger m.v., der efter danske skatteregler ikke udgør et selvstændigt skattesubjekt, men hvis forhold er reguleret af selskabsretlige regler, en selskabsaftale eller en foreningsvedtægt(6).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:22.877044",
+    "prompt_hash": "82cddb9bb6313ce6e69b2c8272d62142",
+    "version": "1.0"
+  }
+}

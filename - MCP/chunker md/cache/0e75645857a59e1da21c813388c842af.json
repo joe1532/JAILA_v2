@@ -1,0 +1,41 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 33A",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteministeren fastsætter de nærmere regler for nævnets virksomhed.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "nævnets virksomhed",
+    "regler"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Stk. 4. Skatteministeren fastsætter de nærmere regler for nævnets virksomhed.",
+    "chunk_id": "d3b07384-d9a0-4f5b-9f3b-2e0b8f8e8f8e",
+    "structure_id": "5.10.2",
+    "summary": "Skatteministeren har bemyndigelse til at fastsætte regler for nævnets virksomhed."
+  },
+  "embedding_text": "Stk. 4. Skatteministeren fastsætter de nærmere regler for nævnets virksomhed.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:18:40.947573",
+    "prompt_hash": "0e75645857a59e1da21c813388c842af",
+    "version": "1.0"
+  }
+}

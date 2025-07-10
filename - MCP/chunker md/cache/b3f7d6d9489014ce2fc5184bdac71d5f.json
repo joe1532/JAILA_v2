@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8a460bc9-1c5c-4360-ad4e-2e201ea9421e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)",
+      "2)\tDen enkelte overdragelse af aktier udgør mindst 1 pct. af aktie- eller anpartskapitalen.(178)"
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      465,
+      466
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:08:43.301389"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → 2)\tDen enkelte overdragelse af aktier udgør mindst 1 pct. af aktie- eller anpartskapitalen.(178)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TI",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "178",
+      "char_offset": 91,
+      "context": "er anpartskapitalen.(178)"
+    }
+  ],
+  "text_for_embedding": "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → 2)\tDen enkelte overdragelse af aktier udgør mindst 1 pct. af aktie- eller anpartskapitalen.(178): 2)\tDen enkelte overdragelse af aktier udgør mindst 1 pct. af aktie- eller anpartskapitalen.(178)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:08:43.302818",
+    "prompt_hash": "b3f7d6d9489014ce2fc5184bdac71d5f",
+    "version": "1.0"
+  }
+}

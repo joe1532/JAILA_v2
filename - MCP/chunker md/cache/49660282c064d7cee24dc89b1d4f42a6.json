@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 2",
+  "main_rule": "(475)For indkomståret 2024 udgør procenten 10,65 og grundbel..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2024,
+    "title": "Stk. 2. (475)For indkomståret 2024 udgør procenten 10,65 og grundbel...",
+    "chunk_id": "4abe756c-69bd-4ad8-9d98-bdd518671cc1",
+    "structure_id": "85.1",
+    "summary": "Fallback chunk for Stk. 2. (475)For indkomståret 2024 udgør procenten 10,65 og grundbel...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (475)For indkomståret 2024 udgør procenten 10,65 og grundbel...\nStk. 2. (475)For indkomståret 2024 udgør procenten 10,65 og grundbeløbet 35.700 kr. (2010-niveau). For indkomståret 2025 udgør procenten 12,3, og grundbeløbet 42.400 kr. (2010-niveau). For indkomståret 2026 og efterfølgende indkomstår udgør procenten 12,75, og grundbeløbet 46.100 kr. (2010-niveau). Grundbeløbene reguleres efter personskattelovens § 20.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.679505",
+    "prompt_hash": "49660282c064d7cee24dc89b1d4f42a6",
+    "version": "1.0"
+  }
+}

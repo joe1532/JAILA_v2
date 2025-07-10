@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 7",
+  "main_rule": "fra et selskab, hvor aktier i selskabet indgår på beholdningsoversigten, forfalder et beløb svarende til det udbetalte låneprovenu til betaling.(279) Tilsvarende gælder, hvis lånet modtages fra et selskab, hvori førnævnte selskab er deltager, idet der da forfalder et beløb svarende til førnævnte selskabs\nejerandel.(280) Henstandssaldoen nedskrives med beløbet, når det er betalt",
+  "conditions": [
+    "det er betalt"
+  ],
+  "exceptions": [
+    "ved lån til selskaber m"
+  ],
+  "related_sections": [
+    "§ 4",
+    "stk. 7",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Ved modtagelse af lån m.v. fra et selskab, hvor aktier i sel...",
+    "chunk_id": "f3126dcb-d663-4b6e-a3f9-13d71d278bcc",
+    "structure_id": "62.6",
+    "summary": "Fallback chunk for Stk. 7. Ved modtagelse af lån m.v. fra et selskab, hvor aktier i sel...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Ved modtagelse af lån m.v. fra et selskab, hvor aktier i sel...\nStk. 7. Ved modtagelse af lån m.v. fra et selskab, hvor aktier i selskabet indgår på beholdningsoversigten, forfalder et beløb svarende til det udbetalte låneprovenu til betaling.(279) Tilsvarende gælder, hvis lånet modtages fra et selskab, hvori førnævnte selskab er deltager, idet der da forfalder et beløb svarende til førnævnte selskabs\nejerandel.(280) Henstandssaldoen nedskrives med beløbet, når det er betalt. Bestemmelserne i 1.-3. pkt. gælder tilsvarende ved lån til den personkreds, der er nævnt i § 4, stk. 2, og til selskaber m.v., hvori personen selv eller den nævnte personkreds direkte eller indirekte ejer mindst 10 pct. af kapitalen. Bestemmelserne i 1.-4. pkt. gælder dog ikke ved lån til selskaber m.v., hvori det långivende selskab ejer hele kapitalen.(281) Endvidere gælder bestemmelserne i 1.-4. pkt. ikke, hvor det långivende selskab er et pengeinstitut og personen ejer mindre end 5 pct. af aktiekapitalen.(282)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.528612",
+    "prompt_hash": "82ac228439aa4c3d4ddbf0374780f121",
+    "version": "1.0"
+  }
+}

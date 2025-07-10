@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Minimumsindkomsten kan nedrundes til nærmeste beløb, som er ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Minimumsindkomsten kan nedrundes til nærmeste beløb, som er ...",
+    "chunk_id": "a730ab64-e733-4788-af24-7d9b75e0dcdb",
+    "structure_id": "123.6",
+    "summary": "Fallback chunk for Stk. 7. Minimumsindkomsten kan nedrundes til nærmeste beløb, som er ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Minimumsindkomsten kan nedrundes til nærmeste beløb, som er ...\nStk. 7. Minimumsindkomsten kan nedrundes til nærmeste beløb, som er deleligt med 0,10 pct. af bevisets pålydende. Beløb, der efter 1. pkt. ikke skal medtages i minimumsindkomsten, fremføres til minimumsindkomsten i det følgende kalenderår. En acontoudbeta- ling opgøres altid som det faktisk udbetalte beløb.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.084579",
+    "prompt_hash": "b7344b78acff30d073f3980bb3113810",
+    "version": "1.0"
+  }
+}

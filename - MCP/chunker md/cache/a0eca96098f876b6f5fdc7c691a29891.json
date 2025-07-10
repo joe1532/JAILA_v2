@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 46",
+  "subsection": "",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 46"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 46. (Ophævet).(262)",
+    "chunk_id": "a1f17b71-3636-44ae-9cb9-7dda32ec4c1b",
+    "structure_id": "4.23",
+    "summary": "Fallback chunk for § 46. (Ophævet).(262)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 46. (Ophævet).(262)\nKapitel 17\nDomstolsprøvelse m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.674208",
+    "prompt_hash": "a0eca96098f876b6f5fdc7c691a29891",
+    "version": "1.0"
+  }
+}

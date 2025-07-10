@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 9",
+  "main_rule": "Personens død sidestilles med en afståelse af alle de aktier..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 9",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Personens død sidestilles med en afståelse af alle de aktier...",
+    "chunk_id": "64ad5437-9c03-430a-b981-8b532053d49f",
+    "structure_id": "62.8",
+    "summary": "Fallback chunk for Stk. 9. Personens død sidestilles med en afståelse af alle de aktier...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Personens død sidestilles med en afståelse af alle de aktier...\nStk. 9. Personens død sidestilles med en afståelse af alle de aktier, der indgår på beholdningsoversigten. Reglerne i stk. 2-4 og 10-12 finder tilsvarende anvendelse.(283)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:19.073912",
+    "prompt_hash": "193689ae2fc995d4a693db85cbae9c65",
+    "version": "1.0"
+  }
+}

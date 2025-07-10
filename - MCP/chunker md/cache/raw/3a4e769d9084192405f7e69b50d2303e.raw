@@ -1,0 +1,43 @@
+{
+  "law": "Skattelovgivningen",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Skatterådet afgør sager, som told- og skatteforvaltningen forelægger for Skatterådet til afgørelse.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "Skatterådet",
+    "told- og skatteforvaltningen"
+  ],
+  "metadata": {
+    "law_id": "skattelovgivningen",
+    "year": 2023,
+    "title": "Stk. 2. Skatterådet afgør sager",
+    "chunk_id": "d3f9c5e2-8f4b-4d3b-9c3d-2f5e6a7b8c9d",
+    "structure_id": "2.2.1",
+    "summary": "Skatterådet har kompetence til at afgøre sager forelagt af told- og skatteforvaltningen."
+  },
+  "embedding_text": "Stk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen forelægger for Skatterådet til afgørelse, jf. stk. 1.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatterådet",
+    "told- og skatteforvaltningen"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatterådet",
+      "told- og skatteforvaltningen"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:40:59.488972",
+    "prompt_hash": "3a4e769d9084192405f7e69b50d2303e",
+    "version": "1.0"
+  }
+}

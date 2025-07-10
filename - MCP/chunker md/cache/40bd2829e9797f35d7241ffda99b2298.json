@@ -1,0 +1,45 @@
+{
+  "law": "skattemyndighedernes organisation og opgaver m",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(328)Lov om skattemyndighedernes organisation og opgaver m.v..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "nr. 868"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "skattemyndighedernes_organisation_og_opgaver_m",
+    "year": 2004,
+    "title": "Stk. 3. (328)Lov om skattemyndighedernes organisation og opgaver m.v...",
+    "chunk_id": "b04bf4d1-e7a0-4056-b86b-7845121c7cd3",
+    "structure_id": "5.1.2",
+    "summary": "Fallback chunk for Stk. 3. (328)Lov om skattemyndighedernes organisation og opgaver m.v...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (328)Lov om skattemyndighedernes organisation og opgaver m.v...\nStk. 3. (328)Lov om skattemyndighedernes organisation og opgaver m.v. (skattestyrelsesloven), jf. lovbekendtgørelse nr. 868 af 12. august 2004, ophæves fra den 1. november 2005.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.324081",
+    "prompt_hash": "40bd2829e9797f35d7241ffda99b2298",
+    "version": "1.0"
+  }
+}

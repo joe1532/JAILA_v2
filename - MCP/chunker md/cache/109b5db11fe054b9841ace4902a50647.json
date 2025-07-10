@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "16d75e32-c568-4bd5-b029-aa3629d83317",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 14.\t(30) Gevinst og tab på fordringer medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2 og §§ 15, 17 og 18. 1. pkt. finder dog alene anvendelse, hvis årets nettogevinst eller nettotab sammenlagt med nettogevinster og nettotab omfattet af § 23 og gevinst og tab på investeringsbeviser i obligationsbaserede investeringsinstitutter med minimumsbeskatning,(31) jf. aktieavancebeskatningslovens § 22, overstiger 2.000 kr(32).",
+      "Stk. 2. Tab på fordringer på selskaber, hvorover den skattepligtige har eller har haft en indflydelse som omhandlet i aktieavancebeskatningslovens § 4, eller tab på fordringer på den skattepligtiges ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer kan ikke fradrages. Stedbarns- og adoptivforhold sidestilles med naturligt slægtskabsforhold. For fordringer i fremmed valuta opgøres det ikkefradragsberettigede tab efter 1. og2. pkt. på grundlag af valutakurserne på tidspunktet for fordringens erhvervelse(33)."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      98,
+      99
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:26:58.234426"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 14.\t(30) Gevinst og tab på fordringer medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2 og §§ 15, 17 og 18. 1. pkt. finder dog alene anvendelse, hvis årets nettogevinst eller nettotab sammenlagt med nettogevinster og nettotab omfattet af § 23 og gevinst og tab på investeringsbeviser i obligationsbaserede inv",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "33",
+      "char_offset": 578,
+      "context": "dringens erhvervelse(33)."
+    }
+  ],
+  "text_for_embedding": "§ 14.\t(30) Gevinst og tab på fordringer medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 2 og §§ 15, 17 og 18. 1. pkt. finder dog alene anvendelse, hvis årets nettogevinst eller nettotab sammenlagt med nettogevinster og nettotab omfattet af § 23 og gevinst og tab på investeringsbeviser i obligationsbaserede investeringsinstitutter med minimumsbeskatning,(31) jf. aktieavancebeskatningslovens § 22, overstiger 2.000 kr(32). → Stk. 2. Tab på fordringer på selskaber, hvorover den skattepligtige har eller har haft en indflydelse som omhandlet i aktieavancebeskatningslovens § 4, eller tab på fordringer på den skattepligtiges ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer kan ikke fradrages. Stedbarns- og adoptivforhold sidestilles med naturligt slægtskabsforhold. For fordringer i fremmed valuta opgøres det ikkefradragsberettigede tab efter 1. og2. pkt. på grundlag af valutakurserne på tidspunktet for fordringens erhvervelse(33).: Stk. 2. Tab på fordringer på selskaber, hvorover den skattepligtige har eller har haft en indflydelse som omhandlet i aktieavancebeskatningslovens § 4, eller tab på fordringer på den skattepligtiges ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer kan ikke fradrages. Stedbarns- og adoptivforhold sidestilles med naturligt slægtskabsforhold. For fordringer i fremmed valuta opgøres det ikkefradragsberettigede tab efter 1. og2....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:26:58.237499",
+    "prompt_hash": "109b5db11fe054b9841ace4902a50647",
+    "version": "1.0"
+  }
+}

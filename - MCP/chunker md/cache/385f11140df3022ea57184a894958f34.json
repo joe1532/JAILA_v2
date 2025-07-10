@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "",
+  "main_rule": "1284).docx\nconverted_at: 2025-07-08T10:52:41.398905\nformat: legal_document\ntitle: Personskatteloven\n---\n\nLovbekendtgørelse 2025-01-01 nr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "nr. 1284"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "indkomstskat",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Ukendt sektion",
+    "chunk_id": "071824ff-2061-4920-8914-d611e5fe5216",
+    "structure_id": "",
+    "summary": "Fallback chunk for Ukendt sektion",
+    "status": "fallback"
+  },
+  "embedding_text": "---\nsource_file: Personskatteloven (2025-01-01 nr. 1284).docx\nconverted_at: 2025-07-08T10:52:41.398905\nformat: legal_document\ntitle: Personskatteloven\n---\n\nLovbekendtgørelse 2025-01-01 nr. 1284 om indkomstskat for personer m.v.\n(*) (personskatteloven)\nOpgørelse af skattepligtig indkomst",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:19.783942",
+    "prompt_hash": "385f11140df3022ea57184a894958f34",
+    "version": "1.0"
+  }
+}

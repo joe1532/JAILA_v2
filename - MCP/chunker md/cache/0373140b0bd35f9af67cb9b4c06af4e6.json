@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 33",
+  "subsection": "stk. 7",
+  "main_rule": "Ligningslovens § 33 A finder ikke anvendelse for indkomst, s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "§ 48",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Ligningslovens § 33 A finder ikke anvendelse for indkomst, s...",
+    "chunk_id": "9bbf37de-dbed-40c2-b77e-a3a3b0237c36",
+    "structure_id": "6.14.5",
+    "summary": "Fallback chunk for Stk. 7. Ligningslovens § 33 A finder ikke anvendelse for indkomst, s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Ligningslovens § 33 A finder ikke anvendelse for indkomst, s...\nStk. 7. Ligningslovens § 33 A finder ikke anvendelse for indkomst, som beskattes efter denne paragraf og § 48 E.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.449050",
+    "prompt_hash": "0373140b0bd35f9af67cb9b4c06af4e6",
+    "version": "1.0"
+  }
+}

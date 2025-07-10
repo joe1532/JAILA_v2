@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "7 kan fradrages ved opgørelsen af den skattepligtige indkomst",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. (754)Udgifter afholdt af arbejdsgivere m.fl. til test og per...",
+    "chunk_id": "00ba5186-f6e6-4db9-a5e5-69f293e207b9",
+    "structure_id": "160.7",
+    "summary": "Fallback chunk for Stk. 8. (754)Udgifter afholdt af arbejdsgivere m.fl. til test og per...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (754)Udgifter afholdt af arbejdsgivere m.fl. til test og per...\nStk. 8. (754)Udgifter afholdt af arbejdsgivere m.fl. til test og personlige værnemidler omfattet af stk. 7 kan fradrages ved opgørelsen af den skattepligtige indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.017144",
+    "prompt_hash": "0b7bc5b27216fa424898a683f2a01a7d",
+    "version": "1.0"
+  }
+}

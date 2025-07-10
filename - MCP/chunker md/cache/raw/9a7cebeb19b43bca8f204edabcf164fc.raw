@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c944a7af-51ae-441f-8148-f6269d843d4f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 14\tB. (Ophævet).",
+      "Stk. 3. Bidrag til fonde efter stk. 1 kan ikke fradrages efter reglerne i § 12, stk. 2."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      887,
+      889
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:22:03.913981"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 14\tB. (Ophævet). → Stk. 3. Bidrag til fonde efter stk. 1 kan ikke fradrages efter reglerne i § 12, stk. 2.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"stykke\"\n   - header_level: 3\n   - hierarchy_path: ['§ 14\\tB. (Ophævet).', 'Stk. 3. ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "546",
+      "char_offset": 96,
+      "context": "12, stk. 2.\n§ 14\tG. (546)Ejeren af en udlejni"
+    },
+    {
+      "note_number": "547",
+      "char_offset": 452,
+      "context": "§ 120 i lov om leje.(547)"
+    }
+  ],
+  "text_for_embedding": "§ 14\tB. (Ophævet). → Stk. 3. Bidrag til fonde efter stk. 1 kan ikke fradrages efter reglerne i § 12, stk. 2.: Stk. 3. Bidrag til fonde efter stk. 1 kan ikke fradrages efter reglerne i § 12, stk. 2.\n§ 14\tG. (546)Ejeren af en udlejningsejendom skal ikke medregne den del af lejeindtægten, der svarer til beløb, der skal afsættes efter § 120 i lov om leje, ved opgørelsen af den skattepligtige indkomst. Det samme gælder for godtgørelser, der efter § 54 i lov om boligforhold afsættes på ejendommens kontor i Grundejerens Investeringsfond efter § 120 i lov om leje.(547)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:22:03.914603",
+    "prompt_hash": "9a7cebeb19b43bca8f204edabcf164fc",
+    "version": "1.0"
+  }
+}

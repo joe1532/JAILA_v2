@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d1fa7718-f86f-44d6-ada1-6498bfcc6a02",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 17. (709)Renter af gæld kan ikke fradrages(710) ved opgørelsen af den skattepligtige indkomst i det omfang, skyldneren som ga- ve(711) eller som arveforskud har påtaget sig gælden over for livsarvinger(712) eller disses ægtefæller eller over for fonds, legater eller lignende, der helt eller delvis er oprettet til fordel for bestemte familier. Stedbørn(713) og plejebørn sidestilles med livsarvinger."
+    ],
+    "section_info": {
+      "paragraf": "17"
+    },
+    "line_range": [
+      1260,
+      1261
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:25:33.939003"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 17. (709)Renter af gæld kan ikke fradrages(710) ved opgørelsen af den skattepligtige indkomst i det omfang, skyldneren som ga- ve(711) eller som arveforskud har påtaget sig gælden over for livsarvinger(712) eller disses ægtefæller eller over for fonds, legater eller lignende, der helt eller delvis er oprettet til fordel for bestemte f",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "709",
+      "char_offset": 6,
+      "context": "§ 17. (709)Renter af gæld kan i"
+    },
+    {
+      "note_number": "710",
+      "char_offset": 44,
+      "context": "d kan ikke fradrages(710) ved opgørelsen af d"
+    },
+    {
+      "note_number": "711",
+      "char_offset": 131,
+      "context": "kyldneren som ga- ve(711) eller som arveforsk"
+    },
+    {
+      "note_number": "712",
+      "char_offset": 203,
+      "context": "ver for livsarvinger(712) eller disses ægtefæ"
+    },
+    {
+      "note_number": "713",
+      "char_offset": 355,
+      "context": "e familier. Stedbørn(713) og plejebørn sidest"
+    }
+  ],
+  "text_for_embedding": "§ 17. (709)Renter af gæld kan ikke fradrages(710) ved opgørelsen af den skattepligtige indkomst i det omfang, skyldneren som ga- ve(711) eller som arveforskud har påtaget sig gælden over for livsarvinger(712) eller disses ægtefæller eller over for fonds, legater eller lignende, der helt eller delvis er oprettet til fordel for bestemte familier. Stedbørn(713) og plejebørn sidestilles med livsarvinger.: § 17. (709)Renter af gæld kan ikke fradrages(710) ved opgørelsen af den skattepligtige indkomst i det omfang, skyldneren som ga- ve(711) eller som arveforskud har påtaget sig gælden over for livsarvinger(712) eller disses ægtefæller eller over for fonds, legater eller lignende, der helt eller delvis er oprettet til fordel for bestemte familier. Stedbørn(713) og plejebørn sidestilles med livsarvinger....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:25:33.940254",
+    "prompt_hash": "270d49bf91b57d9ea9920a857630be17",
+    "version": "1.0"
+  }
+}

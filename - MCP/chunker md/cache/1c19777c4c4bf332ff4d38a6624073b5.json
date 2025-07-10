@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "Modtages hel eller delvis skattefri befordringsgodtgørelse, ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Modtages hel eller delvis skattefri befordringsgodtgørelse, ...",
+    "chunk_id": "66319e48-405d-4057-b940-d955cd63a435",
+    "structure_id": "79.5",
+    "summary": "Fallback chunk for Stk. 6. Modtages hel eller delvis skattefri befordringsgodtgørelse, ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Modtages hel eller delvis skattefri befordringsgodtgørelse, ...\nStk. 6. Modtages hel eller delvis skattefri befordringsgodtgørelse, kan der ikke foretages fradrag for den befordring, der har dannet grundlag for godtgørelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.505224",
+    "prompt_hash": "1c19777c4c4bf332ff4d38a6624073b5",
+    "version": "1.0"
+  }
+}

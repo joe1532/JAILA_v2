@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9d16cefd-c24c-4238-a623-6e506f4837a4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "Stk. 2. Stk. 1, nr. 1, finder tilsvarende anvendelse for personer og dødsboer, som erhverver indkomst i form af vederlag for personligt arbejde i tjenesteforhold udført om bord på skib eller fly med hjemsted her i landet eller for arbejde udført i tilknytning hertil. Med skib eller fly med hjemsted her i landet sidestilles skib eller fly, der har hjemsted på Færøerne, i Grønland eller i udlandet, såfremt det uden besætning overtages til befragtning af dansk rederi eller luftfartsselskab.(31) Skib eller fly med hjemsted her i landet, som uden besætning overtages til befragtning af udenlandsk rederi eller luftfartsselskab, anses ikke for skib eller fly med hjemsted her i landet. Foretages der indeholdelse af skat efter § 9, stk. 1, i lov om beskatning af søfolk, indrømmes der ikke fradrag for udgifter ved indkomstopgørelsen. Indkomstskattepligten i medfør af dette stykke anses for endeligt opfyldt ved indeholdelse af skat i henhold til § 9, stk. 1, i lov om beskatning af søfolk og erlæggelse af arbejdsmarkedsbidrag."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      87,
+      88
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:12:05.822369"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 2. Stk. 1, nr. 1, finder tilsvarende anvendelse for personer og d",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "31",
+      "char_offset": 492,
+      "context": "er luftfartsselskab.(31) Skib eller fly med "
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 2. Stk. 1, nr. 1, finder tilsvarende anvendelse for personer og dødsboer, som erhverver indkomst i form af vederlag for personligt arbejde i tjenesteforhold udført om bord på skib eller fly med hjemsted her i landet eller for arbejde udført i tilknytning hertil. Med skib eller fly med hjemsted her i landet sidestilles skib eller fly, der har hjemsted på Færøerne, i Grønland eller i udlandet, såfremt det uden besætning overtages til befragtning af dansk rederi eller luftfartsselskab.(31) Skib eller fly med hjemsted her i landet, som uden besætning overtages til befragtning af udenlandsk rederi eller luftfartsselskab, anses ikke for skib eller fly med hjemsted her i landet. Foretages der indeholdelse af skat efter § 9, stk. 1, i lov om beskatning af søfolk, indrømmes der ikke fradrag for udgifter ved indkomstopgørelsen. Indkomstskattepligten i medfør af dette stykke anses for endeligt opfyldt ved indeholdelse af skat i henhold til § 9, stk. 1, i lov om beskatning af søfolk og erlæggelse af arbejdsmarkedsbidrag.: Stk. 2. Stk. 1, nr. 1, finder tilsvarende anvendelse for personer og dødsboer, som erhverver indkomst i form af vederlag for personligt arbejde i tjenesteforhold udført om bord på skib eller fly med hjemsted her i landet eller for arbejde udført i tilknytning hertil. Med skib eller fly med hjemsted her i landet sidestilles skib eller fly, der har hjemsted på Færøerne, i Grønland eller i udlandet, såfremt det uden besætning overtages til befragtning af dansk rederi eller luftfartsselskab.(31) Ski...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:12:05.822434",
+    "prompt_hash": "7eb632fe79c3e3d9ed7eb46ba8414f7b",
+    "version": "1.0"
+  }
+}

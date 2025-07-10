@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 4",
+  "main_rule": "1 og 2 finder ikke anvendelse i følgende tilfælde..",
+  "conditions": [
+    "trustens eksistens, at der er givet endeligt og uigenkaldeligt afkald på formuen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 19",
+    "stk. 4",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (708) Stk. 1 og 2 finder ikke anvendelse i følgende tilfælde...",
+    "chunk_id": "5a3da238-e6c6-4ac7-99b4-ed239cc73b3e",
+    "structure_id": "131.3",
+    "summary": "Fallback chunk for Stk. 4. (708) Stk. 1 og 2 finder ikke anvendelse i følgende tilfælde...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (708) Stk. 1 og 2 finder ikke anvendelse i følgende tilfælde...\nStk. 4. (708) Stk. 1 og 2 finder ikke anvendelse i følgende tilfælde:\n1)\tDen skattepligtige godtgør, at det er en ufravigelig gyldig- hedsbetingelse for trustens eksistens, at der er givet endeligt og uigenkaldeligt afkald på formuen.\n2)\tDen skattepligtige godtgør, at midlerne i trusten udelukkende anvendes i almenvelgørende eller på anden måde almennyttigt øjemed til fordel for en større kreds af personer.\n3)\tDen skattepligtige godtgør, at midlerne i trusten udelukkende anvendes til pensionsformål for en større kreds af personer, som ikke er omfattet af boafgiftslovens § 1, stk. 2.\n4)\tDen skattepligtige godtgør, at trusten er et investeringsselskab, jf. aktieavancebeskatningslovens § 19.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.837369",
+    "prompt_hash": "0d8da63b906a67303d5e4b9633dc12b2",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 8",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteministeren eller den, som ministeren bemyndiger, udnævner et nyt medlem til vurderingsankenævnet ved udtræden eller orlov.",
+  "conditions": [
+    "udtræden af nævnet",
+    "meddelt orlov"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8, stk. 2",
+    "§ 8, stk. 4",
+    "§ 8, stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "vurderingsankenævn",
+    "udnævnelse",
+    "orlov"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2023,
+    "title": "Udnævnelse ved udtræden eller orlov",
+    "chunk_id": "d3b07384-d9a1-4c3b-8f8b-3f6f0b8f9e2a",
+    "structure_id": "2.12.3",
+    "summary": "Ved udtræden eller orlov af et medlem af vurderingsankenævnet udnævner skatteministeren et nyt medlem for den resterende periode baseret på indstilling fra relevante organer."
+  },
+  "embedding_text": "Stk. 4. Udtræder et medlem af et vurderingsankenævn efter stk. 1 eller 2 af nævnet, eller meddeles et medlem orlov, udnævner skatteministeren eller den, som ministeren bemyndiger dertil, et nyt medlem til vurderingsankenævnet for den resterende del af den igangværende funktionsperiode henholdsvis orlovsperiode, jf. § 8, stk. 2. Udnævnelsen sker på baggrund af indstilling fra kommunalbestyrelsen, Finans Danmark eller Dansk Ejendomsmæglerforening, afhængigt af hvem af disse der har indstillet det medlem, der udtræder af nævnet eller meddeles orlov. Ved indstillingen og udnævnelsen finder § 8, stk. 4 og 6, tilsvarende anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "vurderingsankenævn",
+    "udnævnelse",
+    "kommunalbestyrelse"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "vurderingsankenævn",
+      "udnævnelse",
+      "kommunalbestyrelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:45:22.204171",
+    "prompt_hash": "6e4c75f0c6c0bab70a2122dc228fee6a",
+    "version": "1.0"
+  }
+}

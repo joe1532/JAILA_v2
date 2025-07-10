@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 65. C. (295)I forbindelse med enhver udbetaling eller godskrivning af royalty til en...",
+    "chunk_id": "45be9171-bda7-49b9-913d-3092ada5c654",
+    "structure_id": "8.6",
+    "summary": "Fallback chunk for § 65. C. (295)I forbindelse med enhver udbetaling eller godskrivning af royalty til en...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 65. C. (295)I forbindelse med enhver udbetaling eller godskrivning af royalty til en...\nskal den, for hvis regning udbetalingen eller godskrivningen foretages, indeholde 22 pct. af den samlede royalty.(296) Pligten til at indeholde royaltyskat påhviler personer, dødsboer, selskaber, fonde, foreninger, institutioner m.v., der har hjemting her i landet. Hvis den, for hvis regning udbetaling eller godskrivning foretages, ikke har hjemting her i landet og udbetalingen eller godskrivningen foretages af en dertil befuldmægtiget, der har hjemting her i landet, påhviler det den befuldmægtigede at foretage indeholdelse. Bestemmelsen i § 46, stk. 3, finder tilsvarende anvendelse. Det indeholdte beløb benævnes »royaltyskat«.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.415646",
+    "prompt_hash": "d12a58f9b099366b5dda6c484b7ac363",
+    "version": "1.0"
+  }
+}

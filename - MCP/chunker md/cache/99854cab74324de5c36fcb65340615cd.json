@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "7055dfc2-4633-4bda-bd1a-91d35c9be061",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 22.\t(45)Hvis en fordring stiftes på sådanne vilkår, at fordringens værdi på tidspunktet for debitors påtagelse af gælden overstiger det beløb, som debitor skal indfri, skal debitor medregne denne gevinst. § 25 og § 26, stk. 5, anvendes ikke. En debitors overtagelse af en gæld, der er stiftet på de vilkår, som er nævnt i 1. pkt., eller en refinansiering af et lån betragtes som stiftelse af en ny gæld. I disse tilfælde opgøres den skattepligtige gevinst efter 1. pkt. som forskellen mellem fordringens værdi på refinansierings- eller overtagelsestidspunktet og det beløb, som debitor skal indfri.(46) Reglen i 1. pkt. gælder ikke lån ydet af et selskab, en person eller et dødsbo, der driver næringsvirksomhed ved finansiering, med sikkerhed i fast ejendom eller skibe eller med direkte hæftelse eller garanti fra centralregeringer, centralbanker, offentlige enheder eller regionale eller lokale myndigheder i et land inden for EU eller EØS, hvis lånet enten er baseret på obligationer, der ikke oversteg pari på tidspunktet for lånets udbetaling, eller er ydet på grundlag af et lånetilbud afgivet mindre end6 måneder før lånets udbetaling og lånet er baseret på obligationer, der ikke oversteg pari på tilbudstidspunktet.",
+      "Stk. 4. Stk. 3, 1. pkt., finder ikke anvendelse, såfremt indfrielsen sker efter krav fra kreditor(49). Stk. 3, 1. pkt., finder endvidere ikke anvendelse ved indfrielse, som sker i forbindelse med en længstlevende ægtefælles overtagelse afen fast ejendom i forbindelse med skifte af et dødsbo eller ved udlevering til ægtefællen, herunder til hensidden i uskiftet bo(50). 2. pkt. finder kun anvendelse, såfremt den afdøde ægtefælle på tidspunktet for dødsfaldet var ejer af den faste ejendom. Stk. 3, 1. pkt., finder ikke anvendelse ved indfrielse, som sker, i forbindelse med at en efterladt samlever(51), jf. dødsboskattelovens § 96, stk. 5, overtager en fast ejendom i forbindelse med skifte af et dødsbo. 4. pkt. finder kun anvendelse, hvis den afdøde samlever på tidspunktet for dødsfaldet var ejer af den faste ejendom. Tidsfristerne i stk. 3, 2. pkt., for indfrielse eller opsigelse til indfrielse af gælden finder tilsvarende anvendelse, idet der ved afståelsestidspunktet eller anskaffelsestidspunktet i denne sammenhæng forstås henholdsvis udlodningstidspunktet eller tidspunktet for udlevering.",
+      "4)\tlånets rente ikke i obligationernes løbetid kan blive mindre end 0 pct."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      142,
+      143
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:35:01.622080"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 22.\t(45)Hvis en fordring stiftes på sådanne vilkår, at fordringens værdi på tidspunktet for debitors påtagelse af gælden overstiger det beløb, som debitor skal indfri, skal debitor medregne denne gevinst. § 25 og § 26, stk. 5, anvendes ikke. En debitors overtagelse af en gæld, der er stiftet på de vilkår, som er nævnt i 1. pkt., ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 22.\t(45)Hvis en fordring stiftes på sådanne vilkår, at fordringens værdi på tidspunktet for debitors påtagelse af gælden overstiger det beløb, som debitor skal indfri, skal debitor medregne denne gevinst. § 25 og § 26, stk. 5, anvendes ikke. En debitors overtagelse af en gæld, der er stiftet på de vilkår, som er nævnt i 1. pkt., eller en refinansiering af et lån betragtes som stiftelse af en ny gæld. I disse tilfælde opgøres den skattepligtige gevinst efter 1. pkt. som forskellen mellem fordringens værdi på refinansierings- eller overtagelsestidspunktet og det beløb, som debitor skal indfri.(46) Reglen i 1. pkt. gælder ikke lån ydet af et selskab, en person eller et dødsbo, der driver næringsvirksomhed ved finansiering, med sikkerhed i fast ejendom eller skibe eller med direkte hæftelse eller garanti fra centralregeringer, centralbanker, offentlige enheder eller regionale eller lokale myndigheder i et land inden for EU eller EØS, hvis lånet enten er baseret på obligationer, der ikke oversteg pari på tidspunktet for lånets udbetaling, eller er ydet på grundlag af et lånetilbud afgivet mindre end6 måneder før lånets udbetaling og lånet er baseret på obligationer, der ikke oversteg pari på tilbudstidspunktet. → Stk. 4. Stk. 3, 1. pkt., finder ikke anvendelse, såfremt indfrielsen sker efter krav fra kreditor(49). Stk. 3, 1. pkt., finder endvidere ikke anvendelse ved indfrielse, som sker i forbindelse med en længstlevende ægtefælles overtagelse afen fast ejendom i forbindelse med skifte af et dødsbo eller ved udlevering til ægtefællen, herunder til hensidden i uskiftet bo(50). 2. pkt. finder kun anvendelse, såfremt den afdøde ægtefælle på tidspunktet for dødsfaldet var ejer af den faste ejendom. Stk. 3, 1. pkt., finder ikke anvendelse ved indfrielse, som sker, i forbindelse med at en efterladt samlever(51), jf. dødsboskattelovens § 96, stk. 5, overtager en fast ejendom i forbindelse med skifte af et dødsbo. 4. pkt. finder kun anvendelse, hvis den afdøde samlever på tidspunktet for dødsfaldet var ejer af den faste ejendom. Tidsfristerne i stk. 3, 2. pkt., for indfrielse eller opsigelse til indfrielse af gælden finder tilsvarende anvendelse, idet der ved afståelsestidspunktet eller anskaffelsestidspunktet i denne sammenhæng forstås henholdsvis udlodningstidspunktet eller tidspunktet for udlevering. → 4)\tlånets rente ikke i obligationernes løbetid kan blive mindre end 0 pct.: 4)\tlånets rente ikke i obligationernes løbetid kan blive mindre end 0 pct....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:35:01.622799",
+    "prompt_hash": "99854cab74324de5c36fcb65340615cd",
+    "version": "1.0"
+  }
+}

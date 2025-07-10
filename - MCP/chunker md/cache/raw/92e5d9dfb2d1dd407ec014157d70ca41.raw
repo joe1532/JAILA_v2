@@ -1,0 +1,48 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Den ledende retsformand kan bestemme, at en kontorchef eller en anden ansat i skatteankeforvaltningen skal deltage i afgørelsen af en klage.",
+  "conditions": [
+    "indstilling fra skatteankeforvaltningen"
+  ],
+  "exceptions": [
+    "voteringen ikke enstemmig"
+  ],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "retsformand",
+    "skatteankeforvaltning",
+    "klage"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2025,
+    "title": "Deltagelse i afgørelse af klage",
+    "chunk_id": "b3a1c5e8-4f2b-4d3b-9c3e-8f6a7e2d9c4f",
+    "structure_id": "2.17.1",
+    "summary": "Den ledende retsformand kan efter indstilling fra skatteankeforvaltningen bestemme, at en kontorchef eller anden ansat deltager i klageafgørelse med samme beføjelser som en retsformand."
+  },
+  "embedding_text": "Stk. 2. Uanset stk. 1 kan den ledende retsformand efter indstilling fra skatteankeforvaltningen bestemme, at en kontorchef eller en anden ansat i skatteankeforvaltningen skal deltage i afgørelsen af en klage. I sådanne tilfælde har den pågældende samme beføjelser som en retsformand. Er voteringen ikke enstemmig, overgår klagen dog til behandling efter reglerne i stk. 1.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatteankeforvaltning",
+    "votering"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteankeforvaltning",
+      "votering"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:09.726525",
+    "prompt_hash": "92e5d9dfb2d1dd407ec014157d70ca41",
+    "version": "1.0"
+  }
+}

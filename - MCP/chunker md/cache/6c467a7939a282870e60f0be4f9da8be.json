@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "37266eaa-0287-48da-9934-a1ffa61a6f94",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288)",
+      "Stk. 2. De godtgørelsesberettigede udgifter reduceres med:",
+      "3)\tAfgiftstilsvar, der kan fradrages som indgående moms efter lov om merværdiafgift (momsloven).(295)"
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      835,
+      836
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:46:58.654706"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288) → Stk. 2. De godtgørelsesberettigede udgifter reduceres med: → 3)\tAfgiftstilsvar, der kan fradrages som indgående moms efter lov om merværdiafgift (momsloven).(295)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV T",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "295",
+      "char_offset": 96,
+      "context": "iafgift (momsloven).(295)"
+    }
+  ],
+  "text_for_embedding": "§\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288) → Stk. 2. De godtgørelsesberettigede udgifter reduceres med: → 3)\tAfgiftstilsvar, der kan fradrages som indgående moms efter lov om merværdiafgift (momsloven).(295): 3)\tAfgiftstilsvar, der kan fradrages som indgående moms efter lov om merværdiafgift (momsloven).(295)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:46:58.655712",
+    "prompt_hash": "6c467a7939a282870e60f0be4f9da8be",
+    "version": "1.0"
+  }
+}

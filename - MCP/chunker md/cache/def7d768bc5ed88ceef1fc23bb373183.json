@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 3",
+  "main_rule": "I forbindelse med enhver indfrielse af gæld til et selskab m..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. I forbindelse med enhver indfrielse af gæld til et selskab m...",
+    "chunk_id": "4c49c2d7-fdae-4ce5-9b79-8618ca575473",
+    "structure_id": "7.4.2",
+    "summary": "Fallback chunk for Stk. 3. I forbindelse med enhver indfrielse af gæld til et selskab m...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. I forbindelse med enhver indfrielse af gæld til et selskab m...\nStk. 3. I forbindelse med enhver indfrielse af gæld til et selskab m.v., der er skattepligtigt efter selskabsskattelovens § 2, stk. 1, litra h, skal den, for hvis regning indfrielsen foretages, indeholde 22 pct. af den skattepligtige gevinst.(302) Reglerne i stk. 1 og2 finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.429060",
+    "prompt_hash": "def7d768bc5ed88ceef1fc23bb373183",
+    "version": "1.0"
+  }
+}

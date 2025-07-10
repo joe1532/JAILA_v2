@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "bf97936c-5a03-4ee6-9b39-13d76f2b7f0b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 33. (103) Gevinst eller tab på en kontrakt opgøres som forskellen mellem værdien af kontrakten ved indkomstårets udløb og værdien ved indkomstårets begyndelse (lagerprincippet). Er kontrakten anskaffet i indkomståret, opgøres gevinst eller tab som forskellen mellem værdien ved indkomstårets udløb og kontraktens anskaffelsessum. Er kontrakten realiseret i indkomståret, opgøres gevinst eller tab som forskellen mellem kontraktens afståelsesværdi og kontraktens værdi ved indkomstårets begyndelse. Er kontrakten anskaffet og realiseret i samme indkomstår, opgøres gevinst eller tab som forskellen mellem afståelsesværdien og anskaffelsessummen. Afvikles kontrakten ved levering, anses det overdragne aktiv eller passiv for erhvervet henholdsvis afstået på afviklingsdagen og til markedsværdien på afviklingsdagen."
+    ],
+    "section_info": {
+      "paragraf": "33"
+    },
+    "line_range": [
+      313,
+      314
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:05:04.555393"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 33. (103) Gevinst eller tab på en kontrakt opgøres som forskellen mellem værdien af kontrakten ved indkomstårets udløb og værdien ved indkomstårets begyndelse (lagerprincippet). Er kontrakten anskaffet i indkomståret, opgøres gevinst eller tab som forskellen mellem værdien ved indkomstårets udløb og kontraktens anskaffelsessum. E",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "103",
+      "char_offset": 6,
+      "context": "§ 33. (103) Gevinst eller tab p"
+    }
+  ],
+  "text_for_embedding": "§ 33. (103) Gevinst eller tab på en kontrakt opgøres som forskellen mellem værdien af kontrakten ved indkomstårets udløb og værdien ved indkomstårets begyndelse (lagerprincippet). Er kontrakten anskaffet i indkomståret, opgøres gevinst eller tab som forskellen mellem værdien ved indkomstårets udløb og kontraktens anskaffelsessum. Er kontrakten realiseret i indkomståret, opgøres gevinst eller tab som forskellen mellem kontraktens afståelsesværdi og kontraktens værdi ved indkomstårets begyndelse. Er kontrakten anskaffet og realiseret i samme indkomstår, opgøres gevinst eller tab som forskellen mellem afståelsesværdien og anskaffelsessummen. Afvikles kontrakten ved levering, anses det overdragne aktiv eller passiv for erhvervet henholdsvis afstået på afviklingsdagen og til markedsværdien på afviklingsdagen.: § 33. (103) Gevinst eller tab på en kontrakt opgøres som forskellen mellem værdien af kontrakten ved indkomstårets udløb og værdien ved indkomstårets begyndelse (lagerprincippet). Er kontrakten anskaffet i indkomståret, opgøres gevinst eller tab som forskellen mellem værdien ved indkomstårets udløb og kontraktens anskaffelsessum. Er kontrakten realiseret i indkomståret, opgøres gevinst eller tab som forskellen mellem kontraktens afståelsesværdi og kontraktens værdi ved indkomstårets begyndelse. ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:05:04.555522",
+    "prompt_hash": "d55c9be81904537b7e5724d780dfa5ab",
+    "version": "1.0"
+  }
+}

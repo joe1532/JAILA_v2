@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "Udlejning af fast ejendom til et selskab, hvori ejeren af de..",
+  "conditions": [
+    "den bestemmende indflydelse i selskabet samtidig overdrages til erhververen af ejendommen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Udlejning af fast ejendom til et selskab, hvori ejeren af de...",
+    "chunk_id": "4b50b391-c85f-4357-b465-438b90109070",
+    "structure_id": "14.5",
+    "summary": "Fallback chunk for Stk. 6. Udlejning af fast ejendom til et selskab, hvori ejeren af de...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Udlejning af fast ejendom til et selskab, hvori ejeren af de...\nStk. 6. Udlejning af fast ejendom til et selskab, hvori ejeren af den faste ejendom eller dennes ægtefælle direkte eller indirekte har bestemmende indflydelse, anses for erhvervsmæssig virksomhed, når den bestemmende indflydelse i selskabet samtidig overdrages til erhververen af ejendommen. Det er en betingelse, at selskabet anvender ejendommen erhvervsmæssigt, jf. stk. 5. Ved bestemmende indflydelse forstås ejerskab eller rådighed over stemmerettigheder, således at der direkte eller indirekte ejes mere end 50 pct. af aktiekapitalen eller rådes over mere end 50 pct. af stemmerne.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "at der direkte eller indirekte ejes mere end 50 pct"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.972524",
+    "prompt_hash": "6d9c18d3a2898bc93815c706ac5ce36d",
+    "version": "1.0"
+  }
+}

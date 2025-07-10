@@ -1,0 +1,85 @@
+{
+  "law": "",
+  "section": "§ 33",
+  "subsection": "stk. 3",
+  "main_rule": "er en intern lempelsesregel, der kan bruges, hvis der ikke er en indgået en dobb..",
+  "conditions": [
+    "den bliver opgjort efter danske regler",
+    "et udenlandsk datterselskab, der efter en periode med underskud begyndte at give overskud, ville koncernen med de tidligere regler have et incitament til at lade datterselskabet udskyde anvendelsen af sine fradragsmuligheder (fx afskrivninger) ved den udenlandske indkomstopgørelse",
+    "der var sket afståelse på tidspunktet for flytningen af ledelsens sæde, jf",
+    "det faste driftssted eller den faste ejendom var afstået på samme tidspunkt",
+    "modregning, at den udenlandske skat er betalt i det indkomstår, den vedrører, men skatteyderen skal kunne dokumentere, at den er pålignet eller indeholdt"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "§ 10",
+    "§ 5",
+    "stk. 3",
+    "stk. 4",
+    "stk. 5",
+    "stk. 6",
+    "stk. 1",
+    "stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "skattepligt",
+    "beskatning",
+    "indkomst",
+    "indkomstår",
+    "dobbeltbeskatning",
+    "creditlempelse"
+  ],
+  "tags": [
+    "indkomstskat",
+    "underskud",
+    "hjemsted",
+    "skattepligt",
+    "dobbeltbeskatning",
+    "udlandslempelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "bopæl_territorialitet": [
+      "hjemsted",
+      "skattepligt"
+    ],
+    "internationale": [
+      "dobbeltbeskatning",
+      "udlandslempelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1994,
+    "title": "§ 33. er en intern lempelsesregel, der kan bruges, hvis der ikke er en indgået en dobb...",
+    "chunk_id": "d4cb7ba3-f495-46ff-b9b3-8da7e5f36df4",
+    "structure_id": "186",
+    "summary": "Fallback chunk for § 33. er en intern lempelsesregel, der kan bruges, hvis der ikke er en indgået en dobb...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 33. er en intern lempelsesregel, der kan bruges, hvis der ikke er en indgået en dobb...\nDer henvises til CIRK 1994 129 om personskatteloven afsnit J og CIRK 1996 72 pkt. 5.1.\n(778)\tLempelsesreglerne i § 33 omfatter faktisk betalte udenlandske indkomstskatter og særlige indkomstskatter, herunder udenlandske lokale indkomstskatter, men ikke formueskatter. Se CIRK 1996 72, pkt. 5.1.1.\nI SKM 2014 32 SR kunne Skatterådet ikke bekræfte, at der ved selskabets skatteberegning kunne ske lempelse efter § 33 for betalt svensk \"avkastnings- skat\" vedrørende svenske kapitalforsikringer, idet der er tale om en formueskat.\n(779)\tDet fremgår af Den Juridiske Vejledning ansnit C.F.4.1, at det kun er skat, der er betalt i kildelandet, som er omfattet af § 33. Kildelandet anses i relation til lønindkomst for at være det land, hvor arbejdet er udført. Hvis arbejdet er udført i et andet land end arbejdsgiverens hjemland, kan der efter Skattestyrelsens opfattelse ikke gives lempelse for skat, der betales i arbejdsgiverens hjemland. Det betyder også, at der ikke kan gives lempelse i tilfælde, hvor den skattepligtige udfører arbejde i Danmark for en udenlandsk arbejdsgiver.\nEn ambassade udgør en del af modtagerstatens territorium. Se evt. justitsministerens svar til retsudvalget 2010-11, alm. del, spørgsmål 345\nI SKM2020 108 SR bibeholdt skatteyder sit arbejde hos et dansk universitet ved flytning til Frankrig. Skatterådet kunne bekræfte, at skatteyder kunne anvende § 33 til at undgå dobbeltbeskatning af sin franske lønindkomst, dvs. den del af skatteyders lønindkomst, som kunne henføres til arbejde i Frankrig. Skatteyderens lønindkomst fra det danske universitet vedrørende undervisningsopgaver skulle i det hele anses for dansk indkomst i lighed med Landsskatterettens afgørelse i SKM2007 424 LSR. Det var herefter alene skatteyders lønindkomst fra det danske universitet vedrørende forskningsopgaver, der kunne anses for fransk lønindkomst, fordi dette arbejde i det hele udføres i Frankrig....",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "alene være fransk skat af denne lønindkomst, som ville kunne føre til lempelse af dobbeltbeskatning ifølge § 33 i forbindelse med dansk beskatning af den skattepligtiges lønindkomst",
+    "ikke hjemmel for modregning med eller i fx formueskat, ejendomsskatter, bo- og gaveafgifter",
+    "at indkomsten er positiv i nogle lande og negativ i andre, er det den samlede nettoindkomst, der indgår i lempelsesberegningen, jf",
+    "udenlandske lokale indkomstskatter, men ikke formueskatter"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:37.716502",
+    "prompt_hash": "aa8846c204a999fa93970e4eb0ba87c4",
+    "version": "1.0"
+  }
+}

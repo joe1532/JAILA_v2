@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 36",
+  "subsection": "",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 36"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 36. A. (Ophævet).",
+    "chunk_id": "7fc848d7-72f2-4cf8-a35d-33b24704a73c",
+    "structure_id": "58",
+    "summary": "Fallback chunk for § 36. A. (Ophævet).",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 36. A. (Ophævet).\nKapitel 8\nTilflytning\nSelskaber m.v. og personer",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.852367",
+    "prompt_hash": "5e0fe2b49afe5a430cd4d64cc5d25c23",
+    "version": "1.0"
+  }
+}

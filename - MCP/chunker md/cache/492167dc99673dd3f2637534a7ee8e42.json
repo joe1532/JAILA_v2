@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "",
+  "main_rule": "bygger ikke på en sondring mellem erhvervsmæssig aktivitet og lønmodtagerstatus...",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 6. bygger ikke på en sondring mellem erhvervsmæssig aktivitet og lønmodtagerstatus....",
+    "chunk_id": "0a9dadec-280d-4960-a541-68c8ef333b84",
+    "structure_id": "58",
+    "summary": "Fallback chunk for § 6. bygger ikke på en sondring mellem erhvervsmæssig aktivitet og lønmodtagerstatus....",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 6. bygger ikke på en sondring mellem erhvervsmæssig aktivitet og lønmodtagerstatus....\nSe DJV C.A.4.2.1.1.\n3.\tDriftstab.\nDriftstab er ikke umiddelbart omfattet af ordlyden af § 6, men hjemlen til at fradrage driftstab ved opgørelse af den skattepligtige indkomst anses for at være § 6 eller dog dennes analogi, se nærmere herom sidste note til § 6, litra a.\n4.\tUdvidende, begrænsende og præciserende regler.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:05.007458",
+    "prompt_hash": "492167dc99673dd3f2637534a7ee8e42",
+    "version": "1.0"
+  }
+}

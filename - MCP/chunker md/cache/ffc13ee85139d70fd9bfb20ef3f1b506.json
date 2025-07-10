@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "1 finder ikke anvendelse, såfremt fordringen er erh..",
+  "conditions": [
+    "fordringen er erh",
+    "fordringen er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser og kreditor ikke har været sambeskattet med debitor eller fordringen er stiftet efter ophør af sambeskatning"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "underskud",
+    "tab",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "underskud",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (13)Stk. 1 finder ikke anvendelse, såfremt fordringen er erh...",
+    "chunk_id": "87b75c1d-1aa5-4296-b463-0dd735a4ae39",
+    "structure_id": "4.2",
+    "summary": "Fallback chunk for Stk. 3. (13)Stk. 1 finder ikke anvendelse, såfremt fordringen er erh...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (13)Stk. 1 finder ikke anvendelse, såfremt fordringen er erh...\nStk. 3. (13)Stk. 1 finder ikke anvendelse, såfremt fordringen er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser og kreditor ikke har været sambeskattet med debitor eller fordringen er stiftet efter ophør af sambeskatning. Dette gælder dog kun, hvis det godtgøres, at den tilsvarende gevinst på gælden er skattepligtig for debitor eller er omfattet af regler om nedsættelse af uudnyttede, fradragsberettigede underskud og tab. Afhænger skattepligten henholdsvis nedsættelsen af uudnyttede, fradragsberettigede underskud og tab for debitor af adgangen til fradrag for kreditor, anses gevinsten i medfør af denne bestemmelse for skattepligtig henholdsvis omfattet af regler om nedsættelse af uudnyttede, fradragsberettigede underskud og tab.(14) Endvidere finder stk. 1 ikke anvendelse på tab på obligationer eller andre fordringer optaget til handel på et reguleret marked.(15)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.010097",
+    "prompt_hash": "ffc13ee85139d70fd9bfb20ef3f1b506",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "",
+  "main_rule": "(3) personer, der uden at have bopæl her i landet opholder\nsig her i et tidsrum af mindst 6 måneder, heri medregnet kortvarige ophold i udlandet på grund af ferie eller lignende,",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "bopæl"
+  ],
+  "tags": [
+    "bopæl"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "2. (3) personer, der uden at have bopæl her i landet opholder",
+    "chunk_id": "b3bdea61-77ea-4828-a486-58a340f45919",
+    "structure_id": "1.1.2",
+    "summary": "Fallback chunk for 2. (3) personer, der uden at have bopæl her i landet opholder",
+    "status": "fallback"
+  },
+  "embedding_text": "2. (3) personer, der uden at have bopæl her i landet opholder\nsig her i et tidsrum af mindst 6 måneder, heri medregnet kortvarige ophold i udlandet på grund af ferie eller lignende,",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:29:29.975331",
+    "prompt_hash": "2bbd4bacbfae1c6fd3035873f3d0e9a1",
+    "version": "1.0"
+  }
+}

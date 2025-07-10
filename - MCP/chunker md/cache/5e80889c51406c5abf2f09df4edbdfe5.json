@@ -1,0 +1,63 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 6",
+  "main_rule": "Afstås en del af en fast ejendom, der på afståelsestidspunkt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "§ 24",
+    "§ 5",
+    "stk. 6",
+    "stk. 3",
+    "stk. 5",
+    "stk. 4",
+    "stk. 7",
+    "stk. 8",
+    "nr. 1152",
+    "nr. 2",
+    "nr. 1",
+    "nr. 5",
+    "nr. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1152,
+    "title": "Stk. 6. Afstås en del af en fast ejendom, der på afståelsestidspunkt...",
+    "chunk_id": "93568fbd-0568-4c59-8643-fc8c6100e8ce",
+    "structure_id": "8.5",
+    "summary": "Fallback chunk for Stk. 6. Afstås en del af en fast ejendom, der på afståelsestidspunkt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Afstås en del af en fast ejendom, der på afståelsestidspunkt...\nStk. 6. Afstås en del af en fast ejendom, der på afståelsestidspunktet helt eller delvis efter ejendomsvurderingsloven anses for landbrugsejendom, og anvendes reglerne i § 4, stk. 3, 1. eller 2. pkt., ved opgørelsen af anskaffelsessummen, overføres en forholdsmæssig andel af tillægsparcelværdien eller den tekniske værdi, hvis denne er højere, til anskaffelsessummen for jorden. Det overførselsberettigede beløb opgøres som tillægsparcelværdien/den tekniske værdi nedsat med\n1)\tforetagne afskrivninger, herunder forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk. 5, 1. og 2. pkt., og forlodsafskrivninger efter etable-\nringskontoloven eller dagældende investeringsfondslov, jf. lovbekendtgørelse nr. 1152 af7. oktober 2014, på bygninger og installationer beliggende på ejendommen,\n2)\tforetagne afskrivninger m.v. som nævnt i stk. 4, nr. 2, og\n3)\tden nedskrevne værdi på ejendommens bygninger og installationer.\nNedsættelse efter nr. 1-3 foretages alene med afskrivninger m.v. og den nedskrevne værdi på bygninger og installationer, der er indgået i ejendomsværdien pr. 1. januar 1993 eller en vurdering efter den dagældende bestemmelse i vurderingslovens § 4 B. Anskaffelsessummen for den del af ejendommen, hvorfra der overføres en del af anskaffelsessummen, nedsættes med det overførte beløb. Stk. 4 og 5 finder tilsvarende anvendelse, idet nedsættelsen efter stk. 5, nr. 5, foretages efter overførslen efter 1. og 2. pkt.(39) Stk. 7. Er ejendommen omfattet af § 5 A, foretages nedsættelsen med beløb efter stk. 4-6, jf. stk. 8, i den regulerede anskaffelsessum efter § 5 A i det år, hvori beløbet er fradraget ved opgørelsen af den skattepligtige indkomst. Nedsættelsespligtige beløb efter stk. 4, nr. 1, henføres til de år, hvor der er afskrevet på ejendommens bygninger eller installationer efter forholdet mellem de samlede foretagne afskrivninger m.v. i de pågældende år. Ne...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.584106",
+    "prompt_hash": "5e80889c51406c5abf2f09df4edbdfe5",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f583e0bc-db6e-40aa-8e52-f55b8b4b2f5f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 44.\t(255) Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om retsmøde. Stk. 2. Told- og skatteforvaltningen kan i den enkelte sag anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren tilsiges til dette retsmøde.",
+      "Stk. 4. (257) I sager om vurdering af fast ejendom kan Landsskatteretten bestemme, at der skal foretages besigtigelse af den pågældende ejendom. Hvis en besigtigelse besluttes, anses besigtigelsen for at udgøre et retsmøde i sagen med de modifikationer, der følger af omstændighederne ved en besigtigelse. Landsskatteretten kan bemyndige skatteankeforvaltningen til som sekretariat for Landsskatteretten at foretage besigtigelsen på Landsskatterettens vegne. 2. pkt. finder ikke anvendelse i disse tilfælde. Landsskatteretten kan tillige tilkalde sagkyndige til at yde bistand i sager om vurdering af fast ejendom."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      724,
+      725
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:27:02.813342"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 44.\t(255) Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om retsmøde. Stk. 2. Told- og skatteforvaltningen kan i den enkelte sag anmode om at få lejlighed til at udtale sig mundtligt for retten under et re",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "257",
+      "char_offset": 8,
+      "context": "Stk. 4. (257) I sager om vurderin"
+    }
+  ],
+  "text_for_embedding": "§ 44.\t(255) Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om retsmøde. Stk. 2. Told- og skatteforvaltningen kan i den enkelte sag anmode om at få lejlighed til at udtale sig mundtligt for retten under et retsmøde. Klageren tilsiges til dette retsmøde. → Stk. 4. (257) I sager om vurdering af fast ejendom kan Landsskatteretten bestemme, at der skal foretages besigtigelse af den pågældende ejendom. Hvis en besigtigelse besluttes, anses besigtigelsen for at udgøre et retsmøde i sagen med de modifikationer, der følger af omstændighederne ved en besigtigelse. Landsskatteretten kan bemyndige skatteankeforvaltningen til som sekretariat for Landsskatteretten at foretage besigtigelsen på Landsskatterettens vegne. 2. pkt. finder ikke anvendelse i disse tilfælde. Landsskatteretten kan tillige tilkalde sagkyndige til at yde bistand i sager om vurdering af fast ejendom.: Stk. 4. (257) I sager om vurdering af fast ejendom kan Landsskatteretten bestemme, at der skal foretages besigtigelse af den pågældende ejendom. Hvis en besigtigelse besluttes, anses besigtigelsen for at udgøre et retsmøde i sagen med de modifikationer, der følger af omstændighederne ved en besigtigelse. Landsskatteretten kan bemyndige skatteankeforvaltningen til som sekretariat for Landsskatteretten at foretage besigtigelsen på Landsskatterettens vegne. 2. pkt. finder ikke anvendelse i disse ti...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:27:02.813596",
+    "prompt_hash": "8f4490ff09c9df53669891f0043e6ade",
+    "version": "1.0"
+  }
+}

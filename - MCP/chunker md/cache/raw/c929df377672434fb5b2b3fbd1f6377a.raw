@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2e96abee-1ae4-4b56-baa0-bdcc1a5e75f6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 3. (704)Told- og skatteforvaltningen kan udfærdige skemaer, der skal anvendes ved anmodning om tilbagebetaling af skatter efter stk. 1."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      1232,
+      1234
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:20:25.088750"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "704",
+      "char_offset": 8,
+      "context": "Stk. 3. (704)Told- og skatteforva"
+    },
+    {
+      "note_number": "705",
+      "char_offset": 149,
+      "context": "ter stk. 1.\n§ 16 K. (705)Skattepligtige omfat"
+    },
+    {
+      "note_number": "706",
+      "char_offset": 1030,
+      "context": " fuld skat- tepligt.(706)"
+    }
+  ],
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 3. (704)Told- og skatteforvaltningen kan udfærdige skemaer, der skal anvendes ved anmodning om tilbagebetaling af skatter efter stk. 1.: Stk. 3. (704)Told- og skatteforvaltningen kan udfærdige skemaer, der skal anvendes ved anmodning om tilbagebetaling af skatter efter stk. 1.\n§ 16 K. (705)Skattepligtige omfattet af kildeskattelovens § 1 eller dødsboskattelovens § 1, stk. 2, som har stiftet og har indskudt aktiver i en trust på et tidspunkt, hvor den skattepligtige var fuldt skattepligtig efter en af de nævnte bestemmelser, medregner trustens indkomst, jf. stk. 6, ved opgørelsen af den skattepligtige indkomst, når indkomsten i tr...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:20:25.089392",
+    "prompt_hash": "c929df377672434fb5b2b3fbd1f6377a",
+    "version": "1.0"
+  }
+}

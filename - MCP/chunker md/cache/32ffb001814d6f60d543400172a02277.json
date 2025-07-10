@@ -1,0 +1,64 @@
+{
+  "law": "vurdering af landets faste ejendomme",
+  "section": "§ 1",
+  "subsection": "stk. 7",
+  "main_rule": "(160)Genoptagelse eller foretagelse af en vurdering eller en..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 87",
+    "§ 26",
+    "stk. 7",
+    "stk. 3",
+    "stk. 1",
+    "nr. 1067",
+    "nr. 1635",
+    "nr. 1535",
+    "nr. 61"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse",
+    "genoptagelse"
+  ],
+  "tags": [
+    "ansættelse",
+    "genoptagelse",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse",
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "vurdering_af_landets_faste_ejendomme",
+    "year": 1067,
+    "title": "Stk. 7. (160)Genoptagelse eller foretagelse af en vurdering eller en...",
+    "chunk_id": "c04fc3ed-4044-4c2d-a176-729d3669742f",
+    "structure_id": "3.20.6",
+    "summary": "Fallback chunk for Stk. 7. (160)Genoptagelse eller foretagelse af en vurdering eller en...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (160)Genoptagelse eller foretagelse af en vurdering eller en...\nStk. 7. (160)Genoptagelse eller foretagelse af en vurdering eller en del af en vurdering efter den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 30. august 2013 som ændret ved § 1 i lov nr. 1635 af 26. december 2013, lov nr. 1535 af 27. december 2014 og § 1 i lov nr. 61 af 16. januar 2017, eller efter ejendomsvurderingslovens §§ 87 og 88, jf. stk. 3, tillægges skattemæssig virkning for vurderinger eller dele af vurderinger foretaget efter det tidspunkt, hvor genoptagelsen eller foretagelsen finder sted, medmindre genoptagelsen eller foretagelsen er til ugunst for ejeren og ejeren vidste eller burde have vidst, at vurderingen eller delen af vurderingen er foretaget på et fejlagtigt grundlag, eller at vurderingen eller en del af vurderingen manglede. I så fald tillægges vurderingen eller delen af vurderingen skattemæssig virkning fra tidspunktet for den vurdering eller del af en vurdering, der er blevet genoptaget eller foretaget. En ansættelse eller ændring af en ansættelse af ejendomsværdiskat, der er afledt af en ændret eller foretaget vurdering eller af en del af en vurdering, jf. 2. pkt., kan alene ske inden for frister svarende til fristerne i § 26, stk. 1, 1.-4. pkt., medmindre ansættelsen eller ændringen af ansættelsen er til gunst for ejeren. I de tilfælde, hvor en ejer kan dokumentere eller i tilstrækkelig grad sandsynliggøre, at denne senest den 31. december 2018 har rettet henvendelse til told- og skatteforvaltningen og gjort opmærksom på den fejlagtige eller manglende vurdering eller del af en vurdering eller har gjort opmærksom på, at der ikke er foretaget ansættelse af ejendomsværdiskat, eller at ejendomsværdiskatten er ansat for lavt, kan der ikke ske afledt ansættelse eller ændring af en ansættelse af ejendomsværdiskat for indkomståret 2018 og tidligere år, medmindre ansættelsen eller ændringen af ansættelsen er til gunst for eje...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:35.679321",
+    "prompt_hash": "32ffb001814d6f60d543400172a02277",
+    "version": "1.0"
+  }
+}

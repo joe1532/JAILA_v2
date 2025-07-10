@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Begrebet afståelse dækker i denne lov den situation, hvor ge..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Begrebet afståelse dækker i denne lov den situation, hvor ge...",
+    "chunk_id": "c7c2ac37-b2de-431f-9493-65272db43f11",
+    "structure_id": "44.1",
+    "summary": "Fallback chunk for Stk. 2. Begrebet afståelse dækker i denne lov den situation, hvor ge...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Begrebet afståelse dækker i denne lov den situation, hvor ge...\nStk. 2. Begrebet afståelse dækker i denne lov den situation, hvor gevinst og tab opgøres efter lagerprincippet.(157)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.735324",
+    "prompt_hash": "d373338e1fb1a669975d6128e008377b",
+    "version": "1.0"
+  }
+}

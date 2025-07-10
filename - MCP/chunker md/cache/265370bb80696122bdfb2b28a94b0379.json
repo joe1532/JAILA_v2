@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "7eab483a-ce44-48b5-ad55-9178edd71e79",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10.",
+      "Stk. 2. Ved afståelse af aktier, der indgår på beholdningsoversigten, foretages der en opgørelse af gevinst eller tab. Der skal ikke foretages en opgørelse ved afståelse af aktier, der på fraflytningstidspunktet var omfattet af § 44. Opgørelsen sker pr. afstået aktie og foretages på grundlag af aktiens anskaffelsessum og afståelsessummen.(268) Ved aktiens anskaffelsessum forstås den anskaffelsessum, der indgik ved beregningen efter § 38, stk. 4. Ved afståelse anses de først erhvervede aktier for de først afståede. Ved afståelse med gevinst finder reglen i stk. 3 anvendelse, og ved afståelse med tab finder reglen i stk. 4 anvendelse."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      590,
+      591
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:31:04.051457"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "268",
+      "char_offset": 340,
+      "context": "og afståelsessummen.(268) Ved aktiens anskaff"
+    }
+  ],
+  "text_for_embedding": "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10. → Stk. 2. Ved afståelse af aktier, der indgår på beholdningsoversigten, foretages der en opgørelse af gevinst eller tab. Der skal ikke foretages en opgørelse ved afståelse af aktier, der på fraflytningstidspunktet var omfattet af § 44. Opgørelsen sker pr. afstået aktie og foretages på grundlag af aktiens anskaffelsessum og afståelsessummen.(268) Ved aktiens anskaffelsessum forstås den anskaffelsessum, der indgik ved beregningen efter § 38, stk. 4. Ved afståelse anses de først erhvervede aktier for de først afståede. Ved afståelse med gevinst finder reglen i stk. 3 anvendelse, og ved afståelse med tab finder reglen i stk. 4 anvendelse.: Stk. 2. Ved afståelse af aktier, der indgår på beholdningsoversigten, foretages der en opgørelse af gevinst eller tab. Der skal ikke foretages en opgørelse ved afståelse af aktier, der på fraflytningstidspunktet var omfattet af § 44. Opgørelsen sker pr. afstået aktie og foretages på grundlag af aktiens anskaffelsessum og afståelsessummen.(268) Ved aktiens anskaffelsessum forstås den anskaffelsessum, der indgik ved beregningen efter § 38, stk. 4. Ved afståelse anses de først erhvervede aktier for...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:31:04.051668",
+    "prompt_hash": "265370bb80696122bdfb2b28a94b0379",
+    "version": "1.0"
+  }
+}

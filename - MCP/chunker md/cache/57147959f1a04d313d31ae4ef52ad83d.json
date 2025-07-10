@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "269c7482-4421-4a60-91f7-0bcd4573eece",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler:",
+      "1.\t(2) personer, der har bopæl her i landet,"
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      13,
+      14
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T14:59:05.765608"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → 1.\t(2) personer, der har bopæl her i landet,\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "2",
+      "char_offset": 3,
+      "context": "1.\t(2) personer, der har b"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → 1.\t(2) personer, der har bopæl her i landet,: 1.\t(2) personer, der har bopæl her i landet,...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:59:05.765670",
+    "prompt_hash": "57147959f1a04d313d31ae4ef52ad83d",
+    "version": "1.0"
+  }
+}

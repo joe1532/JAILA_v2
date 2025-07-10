@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 70",
+  "subsection": "stk. 3",
+  "main_rule": "2 gælder ikke, hvis udsættelse vil medføre overskr..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 70",
+    "stk. 3",
+    "stk. 2",
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (357)Stk. 2 gælder ikke, hvis udsættelse vil medføre overskr...",
+    "chunk_id": "74c5070d-627c-43e3-89ea-c1a0204425ae",
+    "structure_id": "5.12.2",
+    "summary": "Fallback chunk for Stk. 3. (357)Stk. 2 gælder ikke, hvis udsættelse vil medføre overskr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (357)Stk. 2 gælder ikke, hvis udsættelse vil medføre overskr...\nStk. 3. (357)Stk. 2 gælder ikke, hvis udsættelse vil medføre overskridelse af fristen for indgåelse eller opnåelse af enighed om indgåelse af aftale efter § 70, eller hvis den ansatte ikke har ret til aktindsigt efter reglerne i stk. 9 med hensyn til de pågældende oplysninger.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.495596",
+    "prompt_hash": "195d4f722b510c3420066aa9a351cf56",
+    "version": "1.0"
+  }
+}

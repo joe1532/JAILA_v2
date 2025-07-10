@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 73",
+  "subsection": "stk. 3",
+  "main_rule": "Bliver et aktiv, der er omfattet af en henstand efter § 73 B..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 73",
+    "stk. 3",
+    "stk. 2",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Bliver et aktiv, der er omfattet af en henstand efter § 73 B...",
+    "chunk_id": "39c3c3fa-7c65-4d10-89d8-acf7847a09e0",
+    "structure_id": "8.12.2",
+    "summary": "Fallback chunk for Stk. 3. Bliver et aktiv, der er omfattet af en henstand efter § 73 B...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Bliver et aktiv, der er omfattet af en henstand efter § 73 B...\nStk. 3. Bliver et aktiv, der er omfattet af en henstand efter § 73 B, på ny omfattet af dansk beskatning, og er der på dette tidspunkt fortsat en henstandssaldo, eller er alle de aktiver, som en henstandssaldo vedrører, afstået, og henstår der herefter fortsat en saldo, skal det resterende henstandsbeløb afdrages efter reglerne i stk. 2, idet stk. 4-8 finder tilsvarende anvendelse.(329)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.681484",
+    "prompt_hash": "cdba56fe09cc1b741e00335ed6a55646",
+    "version": "1.0"
+  }
+}

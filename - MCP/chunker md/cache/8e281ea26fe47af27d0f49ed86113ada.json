@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "",
+  "main_rule": "(77)Ved vurdering af fast ejendom, der foretages efter forudgående deklaratio..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 20. b. (77)Ved vurdering af fast ejendom, der foretages efter forudgående deklaratio...",
+    "chunk_id": "873cf981-f0e0-45c0-a0d5-25053409a26c",
+    "structure_id": "3.4",
+    "summary": "Fallback chunk for § 20. b. (77)Ved vurdering af fast ejendom, der foretages efter forudgående deklaratio...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 20. b. (77)Ved vurdering af fast ejendom, der foretages efter forudgående deklaratio...\ndens indtræden, medmindre skatteministeren fastsætter et senere tidspunkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.192670",
+    "prompt_hash": "8e281ea26fe47af27d0f49ed86113ada",
+    "version": "1.0"
+  }
+}

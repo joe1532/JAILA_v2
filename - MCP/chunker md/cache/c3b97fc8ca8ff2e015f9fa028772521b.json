@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 41",
+  "subsection": "stk. 2",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 41",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Fristen i stk. 1, 2. pkt., er ikke omfattet af § 41, stk. 3.",
+    "chunk_id": "01cb8d15-784d-45b4-b7a1-17bd10d1b2c3",
+    "structure_id": "6.38.1",
+    "summary": "Fallback chunk for Stk. 2. Fristen i stk. 1, 2. pkt., er ikke omfattet af § 41, stk. 3.",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Fristen i stk. 1, 2. pkt., er ikke omfattet af § 41, stk. 3.\nStk. 2. Fristen i stk. 1, 2. pkt., er ikke omfattet af § 41, stk. 3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.830473",
+    "prompt_hash": "c3b97fc8ca8ff2e015f9fa028772521b",
+    "version": "1.0"
+  }
+}

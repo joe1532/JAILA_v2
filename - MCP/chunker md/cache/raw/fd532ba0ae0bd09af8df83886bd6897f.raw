@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "4574d6c2-53ce-4291-a331-bb85b8c160d6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 11. Told- og skatteforvaltningen kan udfærdige skemaer, hvorpå oplysningerne efter stk. 9, 2. pkt., og stk. 10 skal afgives."
+    ],
+    "section_info": {
+      "stykke": "11"
+    },
+    "line_range": [
+      1226,
+      1228
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:19:27.897484"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "703",
+      "char_offset": 138,
+      "context": "al afgives.\n§\t16 J. (703)Hvis en skattepligti"
+    }
+  ],
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 11. Told- og skatteforvaltningen kan udfærdige skemaer, hvorpå oplysningerne efter stk. 9, 2. pkt., og stk. 10 skal afgives.: Stk. 11. Told- og skatteforvaltningen kan udfærdige skemaer, hvorpå oplysningerne efter stk. 9, 2. pkt., og stk. 10 skal afgives.\n§\t16 J. (703)Hvis en skattepligtig for et indkomstår har betalt skat af merafkast i en kapital- eller venturefond, kan skatten udbetales kontant til den skattepligtige i et senere indkomstår, i det omfang merafkastet tilbagebetales til de øvrige investorer ved en efterregulering af afkastfordelingen i kapital- og venturefonden....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:19:27.897739",
+    "prompt_hash": "fd532ba0ae0bd09af8df83886bd6897f",
+    "version": "1.0"
+  }
+}

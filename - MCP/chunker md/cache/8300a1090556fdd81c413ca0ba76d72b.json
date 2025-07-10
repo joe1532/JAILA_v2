@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "I stedet for at medregne tab på udlån og garantier m.v",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 1",
+    "stk. 10",
+    "stk. 7",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. I stedet for at medregne tab på udlån og garantier m.v. ved ...",
+    "chunk_id": "359d4c11-e20a-4ff7-ba02-8c99f501119a",
+    "structure_id": "27.6",
+    "summary": "Fallback chunk for Stk. 8. I stedet for at medregne tab på udlån og garantier m.v. ved ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. I stedet for at medregne tab på udlån og garantier m.v. ved ...\nStk. 8. I stedet for at medregne tab på udlån og garantier m.v. ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 1, 3 og 4 kan finansieringsselskaber, som opfylder betingelserne i stk. 10, vælge én gang for alle at anvende reglerne i stk. 7 for samtlige de udlån og garantier m.v., der vedrører aktiviteterne, som er nævnt i litra a-m i stk. 10, nr. 2. Meddelelse om anvendelse af reglerne i stk. 7 skal indsendes til told- og skatteforvaltningen senest den 1. december i det indkomstår, hvor reglerne ønskes anvendt første gang, idet meddelelsen skal være vedlagt en erklæring afgivet af en statsautoriseret revisor, hvorved det attesteres, at betingelsen i stk. 10, nr. 2, er opfyldt. Overskrides fristen i 3. pkt., kan reglerne i stk. 7 først anvendes ved opgørelsen af den skattepligtige indkomst fra og med det efterfølgende indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.978457",
+    "prompt_hash": "8300a1090556fdd81c413ca0ba76d72b",
+    "version": "1.0"
+  }
+}

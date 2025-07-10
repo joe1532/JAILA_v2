@@ -1,0 +1,46 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Landsskatteretten kan kun ændre ejendomsværdien eller grundværdien, hvis ændringen er større end 20 pct.",
+  "conditions": [
+    "ændring større end 20 pct."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ejendomsværdi",
+    "grundværdi",
+    "Landsskatteretten"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 2023,
+    "title": "Landsskatterettens ændringskompetence",
+    "chunk_id": "b3f5c9a2-8d4e-4f6b-9e3f-1c2a5b9e6f3d",
+    "structure_id": "4.22.1",
+    "summary": "Landsskatteretten kan kun ændre ejendomsværdien eller grundværdien ved klage, hvis ændringen overstiger 20 pct."
+  },
+  "embedding_text": "Stk. 2. (260) Landsskatteretten kan ved klage over en afgørelse efter ejendomsvurderingsloven kun ændre ejendomsværdien eller grundværdien, hvis det resulterer i en ændring af ejendomsværdien eller grundværdien, der er større end 20 pct.",
+  "quality_score": 0.9,
+  "tags": [
+    "ejendomsvurdering",
+    "landsskatteretten"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "ejendomsvurdering",
+      "landsskatteretten"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:09:50.600649",
+    "prompt_hash": "c0f70a1c17d1557fc8aa66a255057c6e",
+    "version": "1.0"
+  }
+}

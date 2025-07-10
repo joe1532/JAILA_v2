@@ -1,0 +1,50 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§ 3",
+  "subsection": "stk. 3",
+  "main_rule": "Vurderingsankenævnet kan kun ændre ejendomsværdien eller grundværdien, hvis ændringen er større end 20 pct.",
+  "conditions": [
+    "ændring større end 20 pct."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ejendomsværdi",
+    "grundværdi",
+    "vurderingsankenævn"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 2023,
+    "title": "Vurderingsankenævnets ændringskompetence",
+    "chunk_id": "d3f9e2b4-8c3f-4b9a-9f5e-2b6e9f4c8e3a",
+    "structure_id": "4.11.2",
+    "summary": "Vurderingsankenævnet kan kun ændre ejendomsværdien eller grundværdien, hvis ændringen overstiger 20 pct."
+  },
+  "embedding_text": "Stk. 3. Vurderingsankenævnet kan ved klage over en afgørelse efter ejendomsvurderingsloven kun ændre ejendomsværdien eller grundværdien, hvis det resulterer i en ændring af ejendomsværdien eller grundværdien, der er større end 20 pct.",
+  "quality_score": 0.9,
+  "tags": [
+    "ejendomsvurdering",
+    "klage",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "ejendomsvurdering",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:08:00.805578",
+    "prompt_hash": "a3928921092cb5eb4853b43a850f34fe",
+    "version": "1.0"
+  }
+}

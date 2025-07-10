@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Opkrævningslovens almindelige regler om opkrævning af skatte..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Opkrævningslovens almindelige regler om opkrævning af skatte...",
+    "chunk_id": "0eaff771-0a01-4949-8b09-889f0e07a89d",
+    "structure_id": "10.9.4",
+    "summary": "Fallback chunk for Stk. 5. Opkrævningslovens almindelige regler om opkrævning af skatte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Opkrævningslovens almindelige regler om opkrævning af skatte...\nStk. 5. Opkrævningslovens almindelige regler om opkrævning af skatter og afgifter gælder også ved opkrævning af told- og skatteforvaltningens udlæg til leverandøren af lønadministrationsydelsen hos arbejdsgiveren.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.438365",
+    "prompt_hash": "140cd7393af223d98ce8a51f9aa09d4b",
+    "version": "1.0"
+  }
+}

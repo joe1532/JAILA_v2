@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "23dc2cae-d37a-410a-97e5-f5fd5b6e74bf",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt:",
+      "Stk. 6. Saldoen for stifterskat forrentes med en rentesats på 1 procentpoint over Nationalbankens diskonto, dog mindst med 1 pct. pro anno. Fristen for betaling af afdrag på saldoen for stifterskat er den 1. november i kalenderåret efter indkomståret eller ved forskudt indkomstår den 1. november i kalenderåret efter det kalenderår, som det forskudte indkomstår træder i stedet for. Betaling senest den 20. i den måned, hvori beløbet efter 1. pkt. forfalder til betaling, anses for rettidig. Betales beløbet ikke rettidigt, forrentes det forfaldne beløb med renten efter opkrævningslovens § 7, stk. 1, jf. stk. 2, pr. påbegyndt måned fra forfaldsdagen at regne."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      535,
+      536
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:22:05.054753"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → Stk. 6. Saldoen for stifterskat forrentes med en rentesats på 1 procentpoint over Nationalbankens diskonto, dog mindst med 1 pc",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → Stk. 6. Saldoen for stifterskat forrentes med en rentesats på 1 procentpoint over Nationalbankens diskonto, dog mindst med 1 pct. pro anno. Fristen for betaling af afdrag på saldoen for stifterskat er den 1. november i kalenderåret efter indkomståret eller ved forskudt indkomstår den 1. november i kalenderåret efter det kalenderår, som det forskudte indkomstår træder i stedet for. Betaling senest den 20. i den måned, hvori beløbet efter 1. pkt. forfalder til betaling, anses for rettidig. Betales beløbet ikke rettidigt, forrentes det forfaldne beløb med renten efter opkrævningslovens § 7, stk. 1, jf. stk. 2, pr. påbegyndt måned fra forfaldsdagen at regne.: Stk. 6. Saldoen for stifterskat forrentes med en rentesats på 1 procentpoint over Nationalbankens diskonto, dog mindst med 1 pct. pro anno. Fristen for betaling af afdrag på saldoen for stifterskat er den 1. november i kalenderåret efter indkomståret eller ved forskudt indkomstår den 1. november i kalenderåret efter det kalenderår, som det forskudte indkomstår træder i stedet for. Betaling senest den 20. i den måned, hvori beløbet efter 1. pkt. forfalder til betaling, anses for rettidig. Betales...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:22:05.055132",
+    "prompt_hash": "073d876c9429279544d5fb0164589831",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "120784b3-1853-4213-95f2-cc66eb21535b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST",
+      "§ 25\tA. (98)Indkomst, der vedrører en erhvervsvirksomhed, medregnes ved opgørelsen af skattepligtig indkomst, personlig indkomst og kapitalindkomst, jf. personskattelovens §§ 2-4, samt ved opgørelsen af den arbejdsmarkedsbidragspligtige indkomst hos den ægtefælle, der driver virksomheden. Deltager begge ægtefæller i driften, medregnes indkomst som nævnt i 1. pkt. hos den ægtefælle, der i overvejende grad driver virksomheden, jf. dog stk. 8. Anvender den ægtefælle, der driver virksomheden, ved udgangen af indkomståret forud for overgangen af driften af virksomheden til den anden ægtefælle virksomhedsordningen, jf. virksomhedsskattelovens afsnit I, kan den ægtefælle, som overtager driften af virksomheden, indtræde i den førstnævnte ægtefælles virksomhedsordning, herunder overtage indestående på konto for opsparet overskud, indskudskontoen og mellemregningskontoen, ved udløbet af indkomståret forud for overgangen af driften af virksomheden(99). Såfremt overgangen af driften vedrører en af flere virksomheder, jf. virksomhedsskattelovens § 2, stk. 3, kan den ægtefælle, som nu driver den pågældende virksomhed, overtage den del af indestående på konto for opsparet overskud og indskudskontoen, der svarer til den pågældende virksomhed. § 26 A, stk. 5, 2.-5. pkt., finder tilsvarende anvendelse. Stk. 2. Kapitalafkast efter virksomhedsskattelovens § 7, der overføres til den skattepligtige, medregnes dog ved opgørelsen af skattepligtig indkomst og kapitalindkomst hos den af ægtefællerne, der har rådighed over virksomheden som nævnt i § 24 A, jf. dog stk. 8.(100)",
+      "Stk. 4. (102)Ved beregningen af den del af overskuddet, der efter stk. 3 overføres til den anden ægtefælle, opgøres virksomhedens overskud efter reglerne for opgørelsen af skattepligtig almindelig indkomst med tillæg af renteudgifter og kurstab på fordringer og gæld og med fradrag af rente- og udbytteindtægter, samt kursgevinster på fordringer og gæld, som indgår i opgørelsen af dette overskud."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      273,
+      274
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T16:01:47.597881"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 25\tA. (98)Indkomst, der vedrører en erhvervsvirksomhed, medregnes ved opgørelsen af skattepligtig indkomst, personlig indkomst og kapitalindkomst, jf. personskattelovens §§ 2-4, samt ved opgørelsen af den arbejdsmarkedsbidragspligtige indkomst hos den ægtefælle, der driver virksomheden. De",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "102",
+      "char_offset": 8,
+      "context": "Stk. 4. (102)Ved beregningen af d"
+    }
+  ],
+  "text_for_embedding": "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 25\tA. (98)Indkomst, der vedrører en erhvervsvirksomhed, medregnes ved opgørelsen af skattepligtig indkomst, personlig indkomst og kapitalindkomst, jf. personskattelovens §§ 2-4, samt ved opgørelsen af den arbejdsmarkedsbidragspligtige indkomst hos den ægtefælle, der driver virksomheden. Deltager begge ægtefæller i driften, medregnes indkomst som nævnt i 1. pkt. hos den ægtefælle, der i overvejende grad driver virksomheden, jf. dog stk. 8. Anvender den ægtefælle, der driver virksomheden, ved udgangen af indkomståret forud for overgangen af driften af virksomheden til den anden ægtefælle virksomhedsordningen, jf. virksomhedsskattelovens afsnit I, kan den ægtefælle, som overtager driften af virksomheden, indtræde i den førstnævnte ægtefælles virksomhedsordning, herunder overtage indestående på konto for opsparet overskud, indskudskontoen og mellemregningskontoen, ved udløbet af indkomståret forud for overgangen af driften af virksomheden(99). Såfremt overgangen af driften vedrører en af flere virksomheder, jf. virksomhedsskattelovens § 2, stk. 3, kan den ægtefælle, som nu driver den pågældende virksomhed, overtage den del af indestående på konto for opsparet overskud og indskudskontoen, der svarer til den pågældende virksomhed. § 26 A, stk. 5, 2.-5. pkt., finder tilsvarende anvendelse. Stk. 2. Kapitalafkast efter virksomhedsskattelovens § 7, der overføres til den skattepligtige, medregnes dog ved opgørelsen af skattepligtig indkomst og kapitalindkomst hos den af ægtefællerne, der har rådighed over virksomheden som nævnt i § 24 A, jf. dog stk. 8.(100) → Stk. 4. (102)Ved beregningen af den del af overskuddet, der efter stk. 3 overføres til den anden ægtefælle, opgøres virksomhedens overskud efter reglerne for opgørelsen af skattepligtig almindelig indkomst med tillæg af renteudgifter og kurstab på fordringer og gæld og med fradrag af rente- og udbytteindtægter, samt kursgevinster på fordringer og gæld, som indgår i opgørelsen af dette overskud.: Stk. 4. (102)Ved beregningen af den del af overskuddet, der efter stk. 3 overføres til den anden ægtefælle, opgøres virksomhedens overskud efter reglerne for opgørelsen af skattepligtig almindelig indkomst med tillæg af renteudgifter og kurstab på fordringer og gæld og med fradrag af rente- og udbytteindtægter, samt kursgevinster på fordringer og gæld, som indgår i opgørelsen af dette overskud....",
+  "_cache_metadata": {
+    "created": "2025-07-10T16:01:47.598239",
+    "prompt_hash": "19d6ade01e828956790dfb21364511aa",
+    "version": "1.0"
+  }
+}

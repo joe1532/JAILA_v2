@@ -1,0 +1,53 @@
+{
+  "law": "social pension til at kunne få folke",
+  "section": "§ 8",
+  "subsection": "stk. 3",
+  "main_rule": "(252) Ved opgørelsen af den skattepligtige indkomst medregne..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "§ 20",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "social_pension_til_at_kunne_få_folke",
+    "year": 2010,
+    "title": "Stk. 3. (252) Ved opgørelsen af den skattepligtige indkomst medregne...",
+    "chunk_id": "0f5f4f15-3545-43b1-980f-6706b48b5a9d",
+    "structure_id": "50.1",
+    "summary": "Fallback chunk for Stk. 3. (252) Ved opgørelsen af den skattepligtige indkomst medregne...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (252) Ved opgørelsen af den skattepligtige indkomst medregne...\nStk. 3. (252) Ved opgørelsen af den skattepligtige indkomst medregnes ikke vederlag for arbejde for en privat hvervgiver udført i eller i tilknytning til dennes private hjem(253) til en person, der opfylder alderskravet i lov om social pension til at kunne få folke- pension(254). Det er en betingelse, at arbejdet ikke udføres som et led i erhvervsmæssig virksomhed eller indberettes som fradragsberettiget ydelse af en privat hvervgiver efter reglerne i § 8 V. Vederlag efter 1. pkt., der inden for et indkomstår overstiger et grundbeløb på 10.000 kr. (2010-niveau), medregnes dog til den skattepligtige indkomst med den del af vederlaget, der overstiger grundbeløbet. Grundbeløbet reguleres efter personskattelovens § 20.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.464721",
+    "prompt_hash": "8b6e31fc7abfe8186c1c2f8233b89064",
+    "version": "1.0"
+  }
+}

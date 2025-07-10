@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "417a4f89-8725-4298-836e-7ab30c15abcf",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 5\tA. (60) Dette afsnit finder anvendelse på personer, som er skattepligtige efter kildeskattelovens § 2 eller kulbrinteskatteloven, eller som efter en indgået dobbeltbeskatningsoverenskomst er hjemmehørende i en anden stat, i Grønland eller på Færøerne. Hvis indkomst hidrørende fra personligt arbejde og fra selvstændig erhvervsvirksomhed, der kan beskattes her i landet - herunder efter en dobbeltbeskatningsoverenskomst - med tillæg af renteudgifter og kurstab på gæld, der er fradraget i denne indkomst, i et indkomstår udgør mindst 75 pct. afde efter dansk skattelovgivning opgjorte samlede indtægter med fradrag af samtlige udgifter afholdt for at erhverve indkomsten opgjort efter statsskattelovens § 6, litra a, kan den skattepligtige vælge at blive beskattet efter §§ 5 A-D.(61) Tilsvarende gælder i et indkomstår, hvor både den danske indkomst og den samlede indkomst er negativ, hvis den skattepligtige i det seneste indkomstår med dansk positiv indkomst er blevet beskattet efter dette afsnit.(62)"
+    ],
+    "section_info": {
+      "paragraf": "5"
+    },
+    "line_range": [
+      157,
+      158
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:24:37.906292"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 5\tA. (60) Dette afsnit finder anvendelse på personer, som er skattepligtige efter kildeskattelovens § 2 eller kulbrinteskatteloven, eller som efter en indgået dobbeltbeskatningsoverenskomst er hjemmehørende i en anden stat, i Grønland eller på Færøerne. Hvis indkomst hidrørende fra personligt arbejde og f",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "60",
+      "char_offset": 7,
+      "context": "§ 5\tA. (60) Dette afsnit finder"
+    },
+    {
+      "note_number": "61",
+      "char_offset": 785,
+      "context": "ttet efter §§ 5 A-D.(61) Tilsvarende gælder "
+    },
+    {
+      "note_number": "62",
+      "char_offset": 1007,
+      "context": " efter dette afsnit.(62)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 5\tA. (60) Dette afsnit finder anvendelse på personer, som er skattepligtige efter kildeskattelovens § 2 eller kulbrinteskatteloven, eller som efter en indgået dobbeltbeskatningsoverenskomst er hjemmehørende i en anden stat, i Grønland eller på Færøerne. Hvis indkomst hidrørende fra personligt arbejde og fra selvstændig erhvervsvirksomhed, der kan beskattes her i landet - herunder efter en dobbeltbeskatningsoverenskomst - med tillæg af renteudgifter og kurstab på gæld, der er fradraget i denne indkomst, i et indkomstår udgør mindst 75 pct. afde efter dansk skattelovgivning opgjorte samlede indtægter med fradrag af samtlige udgifter afholdt for at erhverve indkomsten opgjort efter statsskattelovens § 6, litra a, kan den skattepligtige vælge at blive beskattet efter §§ 5 A-D.(61) Tilsvarende gælder i et indkomstår, hvor både den danske indkomst og den samlede indkomst er negativ, hvis den skattepligtige i det seneste indkomstår med dansk positiv indkomst er blevet beskattet efter dette afsnit.(62): § 5\tA. (60) Dette afsnit finder anvendelse på personer, som er skattepligtige efter kildeskattelovens § 2 eller kulbrinteskatteloven, eller som efter en indgået dobbeltbeskatningsoverenskomst er hjemmehørende i en anden stat, i Grønland eller på Færøerne. Hvis indkomst hidrørende fra personligt arbejde og fra selvstændig erhvervsvirksomhed, der kan beskattes her i landet - herunder efter en dobbeltbeskatningsoverenskomst - med tillæg af renteudgifter og kurstab på gæld, der er fradraget i denne ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:24:37.915222",
+    "prompt_hash": "fd5415e5d94fb6e9e49098aa64855ae3",
+    "version": "1.0"
+  }
+}

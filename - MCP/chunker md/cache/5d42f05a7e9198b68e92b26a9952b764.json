@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 5",
+  "main_rule": "1, kan Landsskatteretten indkalde et køretøj til besigtigelse, hvis det findes nødvendigt",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (258) I sager omfattet af § 7, stk. 1, kan Landsskatteretten...",
+    "chunk_id": "c288bc68-a3ea-436a-ae20-997f7220adcc",
+    "structure_id": "4.21.3",
+    "summary": "Fallback chunk for Stk. 5. (258) I sager omfattet af § 7, stk. 1, kan Landsskatteretten...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (258) I sager omfattet af § 7, stk. 1, kan Landsskatteretten...\nStk. 5. (258) I sager omfattet af § 7, stk. 1, kan Landsskatteretten indkalde et køretøj til besigtigelse, hvis det findes nødvendigt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.929981",
+    "prompt_hash": "5d42f05a7e9198b68e92b26a9952b764",
+    "version": "1.0"
+  }
+}

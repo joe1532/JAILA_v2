@@ -1,0 +1,54 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 4",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteministeren kan fastsætte nærmere regler om digital kommunikation med forskellige skatteinstanser.",
+  "conditions": [
+    "anvendelse af digital signatur",
+    "kryptering af fortrolige oplysninger"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "digital kommunikation",
+    "fortrolige oplysninger",
+    "kryptering"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2023,
+    "title": "Digital kommunikation med skatteinstanser",
+    "chunk_id": "d3f8e2b7-9c4f-4f5e-8a2b-3f9d5a6e7c9f",
+    "structure_id": "3.27.2",
+    "summary": "Skatteministeren kan fastsætte regler for digital kommunikation med skatteinstanser, herunder krav til digital signatur og kryptering af fortrolige oplysninger."
+  },
+  "embedding_text": "Stk. 4. Skatteministeren kan fastsætte nærmere regler om digital kommunikation med told- og skatteforvaltningen, skatteankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden eller Tilsynet med told- og skatteforvaltningens it-område, herunder om anvendelse af digital signatur. Meddelelser fra disse instanser, der indeholder fortrolige oplysninger, skal krypteres eller sikres på anden forsvarlig måde.",
+  "quality_score": 0.95,
+  "practical_examples": [
+    "om anvendelse af digital signatur"
+  ],
+  "tags": [
+    "digital kommunikation",
+    "skatteforvaltning",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "digital kommunikation",
+      "skatteforvaltning",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:03:59.953236",
+    "prompt_hash": "2de8d5acae81a8b86729a98c111f52c7",
+    "version": "1.0"
+  }
+}

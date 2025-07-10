@@ -1,0 +1,50 @@
+{
+  "law": "arbejdsmarkedsbidrag",
+  "section": "§ 1",
+  "subsection": "stk. 3",
+  "main_rule": "Told- og skatteforvaltningen kan med virkning for fremtiden ..",
+  "conditions": [
+    "det er åbenbart, at den bidragspligtige som følge af lempelse eller af anden årsag ikke skal svare arbejdsmarkedsbidrag eller kun skal svare arbejdsmarkedsbidrag med et lavere beløb",
+    "en sådan afgørelse er truffet, udsteder told- og skatteforvaltningen en erklæring om fritagelse for at indeholde arbejdsmarkedsbidrag"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "arbejdsmarkedsbidrag",
+    "year": 2025,
+    "title": "Stk. 3. Told- og skatteforvaltningen kan med virkning for fremtiden ...",
+    "chunk_id": "77a5482d-d638-49b4-b06d-fafec04fe160",
+    "structure_id": "6.18.2",
+    "summary": "Fallback chunk for Stk. 3. Told- og skatteforvaltningen kan med virkning for fremtiden ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen kan med virkning for fremtiden ...\nStk. 3. Told- og skatteforvaltningen kan med virkning for fremtiden bestemme, at der ikke skal indeholdes arbejdsmarkedsbidrag, eller at indeholdelsen skal ske med en lavere procentsats end efter § 1 i lov om arbejdsmarkedsbidrag, når det er åbenbart, at den bidragspligtige som følge af lempelse eller af anden årsag ikke skal svare arbejdsmarkedsbidrag eller kun skal svare arbejdsmarkedsbidrag med et lavere beløb. Afgørelsen kan begrænses til at angå et bestemt bidragsgrundlag eller bidragsgrundlag, som opgøres for en bestemt periode eller eller indtil et bestemt maksimalbeløb. Når en sådan afgørelse er truffet, udsteder told- og skatteforvaltningen en erklæring om fritagelse for at indeholde arbejdsmarkedsbidrag.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.634835",
+    "prompt_hash": "a75f58bcead5e16dbdb3d816a673b978",
+    "version": "1.0"
+  }
+}

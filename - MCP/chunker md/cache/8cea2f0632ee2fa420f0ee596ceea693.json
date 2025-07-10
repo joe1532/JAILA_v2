@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "stk. 5",
+  "main_rule": "Er der sket udbetaling med et større beløb, end stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29",
+    "§ 30",
+    "stk. 5",
+    "stk. 1",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "underskud",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Er der sket udbetaling med et større beløb, end stk. 1-3 ber...",
+    "chunk_id": "5f1ba6dc-9704-4894-8e71-d7eb034cf249",
+    "structure_id": "74.4",
+    "summary": "Fallback chunk for Stk. 5. Er der sket udbetaling med et større beløb, end stk. 1-3 ber...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Er der sket udbetaling med et større beløb, end stk. 1-3 ber...\nStk. 5. Er der sket udbetaling med et større beløb, end stk. 1-3 berettiger til, opkræves det for meget udbetalte beløb. Selskabsskattelovens § 29 B, stk. 4, 3. pkt., og § 30 om opkrævning af restskat finder tilsvarende anvendelse. Det tilbagebetalte beløb omregnes til underskud for det pågældende indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.128393",
+    "prompt_hash": "8cea2f0632ee2fa420f0ee596ceea693",
+    "version": "1.0"
+  }
+}

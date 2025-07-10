@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 8. Skatteministeren fastsætter de nærmere regler om opgørelsen ...",
+    "chunk_id": "8558307d-6386-4da6-81a4-0daa5d74dd23",
+    "structure_id": "11.28.14",
+    "summary": "Fallback chunk for Stk. 8. Skatteministeren fastsætter de nærmere regler om opgørelsen ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Skatteministeren fastsætter de nærmere regler om opgørelsen ...\nStk. 8. Skatteministeren fastsætter de nærmere regler om opgørelsen af den del af formuen, der vedrører ejerboligen, om opgørelsen af henstandsbeløbet i øvrigt, samt om henstandsordningens gennemførelse.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.431068",
+    "prompt_hash": "46de63dfe5b339c43773fd97dba8d65a",
+    "version": "1.0"
+  }
+}

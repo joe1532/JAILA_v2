@@ -1,0 +1,59 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "Medlemmer af Folketinget, ministre og danske medlemmer af Eu..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 1",
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "fradrag",
+    "fradragsret",
+    "bopæl"
+  ],
+  "tags": [
+    "fradrag",
+    "bopæl",
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "bopæl_territorialitet": [
+      "bopæl",
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. Medlemmer af Folketinget, ministre og danske medlemmer af Eu...",
+    "chunk_id": "098db637-c544-458f-8c6c-fb4a162e596e",
+    "structure_id": "79.7",
+    "summary": "Fallback chunk for Stk. 8. Medlemmer af Folketinget, ministre og danske medlemmer af Eu...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Medlemmer af Folketinget, ministre og danske medlemmer af Eu...\nStk. 8. Medlemmer af Folketinget, ministre og danske medlemmer af Europa-Parlamentet kan ikke foretage fradrag efter stk. 1-4 for befordring i forbindelse med folketingshvervet. Det samme gælder, hvis de ovennævnte anvender et frikort eller frirejse til offentlige transportmidler i forbindelse med andre hverv eller andet arbejde. Stk. 9. (447)Den skattepligtige kan ved opgørelsen af fradrag for befordring frem og tilbage mellem sædvanlig bopæl og arbejdsplads mod dokumentation foretage fradrag for udgifter afholdt til benyttelse af Storebæltsforbindelsen og Øresundsforbindelsen.(448) Fradraget for benyttelse af Storebæltsforbindelsen kan foretages med 110 kr.(449) pr. passage ved benyttelse af bil eller motorcykel og med 15 kr. pr. passage for brugere af kollektiv trafik. Fradraget for benyttelse af Øresundsforbindelsen kan foretages med 50 kr. pr. passage ved benyttelse af bil eller motorcykel og med 8 kr. pr. passage for brugere af kollektiv trafik. Ved samkørsel i bil eller på motorcykel kan fradrag efter 1. pkt. alene foretages af den af de samkørende, som har afholdt udgiften til A/S Storebælt eller Øresundsbro Konsortiet for benyttelsen af forbindelsen. Modtager den pågældende udgiftsgodtgørelse for passageudgiften fra medkørende, er den pågældende ikke skattepligtig heraf, og de medkørende har ikke fradragsret for godtgørelsen.(450)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.503217",
+    "prompt_hash": "fdf2475ba9bb91028bbd58b5155227de",
+    "version": "1.0"
+  }
+}

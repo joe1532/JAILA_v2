@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c9d9e833-08d4-44d3-b541-c02f884b3b6f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige størrelse, når ydelsen løber ud over aftaleåret.(523) Er beskatningen af den løbende ydelse reguleret i anden lovgivning, er det dog de deri fastsatte bestemmelser, der finder anvendelse.",
+      "Stk. 5. Så længe saldoen er positiv, kan yderen ikke foretage fradrag for de betalte ydelser. I det indkomstår, hvori saldoen bliver negativ, kan yderen fradrage det negative beløb i den skattepligtige indkomst. I efterfølgende indkomstår kan de i det pågældende indkomstår betalte ydelser fradrages i den skattepligtige indkomst. Hvis den løbende ydelse endeligt ophører, inden saldoen bliver nul eller negativ, skal et beløb svarende til saldoen medregnes ved opgørelsen af yderens skattepligtige indkomst i det indkomstår, hvori den løbende ydelse er ophørt. Beløbet skal dog ikke medregnes i det omfang, det svarer til et beløb, der er fastsat som vederlag for et aktiv, hvis anskaffelsessum yderen hverken kan afskrive, fradrage eller lade indgå i opgørelsen af skattepligtig avance ved en afståelse af aktivet, eller til et beløb, der er fastsat som vederlag for et aktiv, der er overdraget med skattemæssig succession efter reglerne i aktieavancebeskatningslovens §§ 34, 35 og 35 A eller kildeskattelovens § 33 C.(527) I det omfang beløbet er fastsat som vederlag for et aktiv, hvis anskaffelsessum yderen ikke kan afskrive eller fradrage, men som vil kunne indgå i opgørelsen af skattepligtig avance ved en afståelse af aktivet,(528) og yderen ikke har afstået aktivet på tidspunktet for den løbende ydelses ophør, medregnes beløbet ikke efter 4. pkt., men nedsætter i stedet anskaffelsessummen for aktivet til det faktisk betalte beløb."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      852,
+      853
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:15:18.122753"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "527",
+      "char_offset": 1020,
+      "context": "skattelovens § 33 C.(527) I det omfang beløbe"
+    },
+    {
+      "note_number": "528",
+      "char_offset": 1236,
+      "context": "fståelse af aktivet,(528) og yderen ikke har "
+    }
+  ],
+  "text_for_embedding": "§ 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige størrelse, når ydelsen løber ud over aftaleåret.(523) Er beskatningen af den løbende ydelse reguleret i anden lovgivning, er det dog de deri fastsatte bestemmelser, der finder anvendelse. → Stk. 5. Så længe saldoen er positiv, kan yderen ikke foretage fradrag for de betalte ydelser. I det indkomstår, hvori saldoen bliver negativ, kan yderen fradrage det negative beløb i den skattepligtige indkomst. I efterfølgende indkomstår kan de i det pågældende indkomstår betalte ydelser fradrages i den skattepligtige indkomst. Hvis den løbende ydelse endeligt ophører, inden saldoen bliver nul eller negativ, skal et beløb svarende til saldoen medregnes ved opgørelsen af yderens skattepligtige indkomst i det indkomstår, hvori den løbende ydelse er ophørt. Beløbet skal dog ikke medregnes i det omfang, det svarer til et beløb, der er fastsat som vederlag for et aktiv, hvis anskaffelsessum yderen hverken kan afskrive, fradrage eller lade indgå i opgørelsen af skattepligtig avance ved en afståelse af aktivet, eller til et beløb, der er fastsat som vederlag for et aktiv, der er overdraget med skattemæssig succession efter reglerne i aktieavancebeskatningslovens §§ 34, 35 og 35 A eller kildeskattelovens § 33 C.(527) I det omfang beløbet er fastsat som vederlag for et aktiv, hvis anskaffelsessum yderen ikke kan afskrive eller fradrage, men som vil kunne indgå i opgørelsen af skattepligtig avance ved en afståelse af aktivet,(528) og yderen ikke har afstået aktivet på tidspunktet for den løbende ydelses ophør, medregnes beløbet ikke efter 4. pkt., men nedsætter i stedet anskaffelsessummen for aktivet til det faktisk betalte beløb.: Stk. 5. Så længe saldoen er positiv, kan yderen ikke foretage fradrag for de betalte ydelser. I det indkomstår, hvori saldoen bliver negativ, kan yderen fradrage det negative beløb i den skattepligtige indkomst. I efterfølgende indkomstår kan de i det pågældende indkomstår betalte ydelser fradrages i den skattepligtige indkomst. Hvis den løbende ydelse endeligt ophører, inden saldoen bliver nul eller negativ, skal et beløb svarende til saldoen medregnes ved opgørelsen af yderens skattepligtige i...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:15:18.122867",
+    "prompt_hash": "728eaa26f692b9273e5cc8dc09881ad5",
+    "version": "1.0"
+  }
+}

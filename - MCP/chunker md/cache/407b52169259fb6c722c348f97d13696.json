@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8a4c06d7-aba8-4a0d-99b8-56b088e32a6f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation.",
+      "Stk. 2. (220) De nye oplysninger skal forelægges myndigheden inden for en af følgende frister:",
+      "2)\tFristen efter § 48, stk. 3, for indbringelse af sagen for en domstol i 1. instans, eller inden dennes behandling af sagen er afsluttet."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      654,
+      655
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:14:04.133167"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektr",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation. → Stk. 2. (220) De nye oplysninger skal forelægges myndigheden inden for en af følgende frister: → 2)\tFristen efter § 48, stk. 3, for indbringelse af sagen for en domstol i 1. instans, eller inden dennes behandling af sagen er afsluttet.: 2)\tFristen efter § 48, stk. 3, for indbringelse af sagen for en domstol i 1. instans, eller inden dennes behandling af sagen er afsluttet....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:14:04.133446",
+    "prompt_hash": "407b52169259fb6c722c348f97d13696",
+    "version": "1.0"
+  }
+}

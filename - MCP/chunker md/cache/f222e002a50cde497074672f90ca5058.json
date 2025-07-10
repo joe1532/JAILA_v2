@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ec88c34e-f92c-42bb-9052-dd9a9025f0bd",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722)",
+      "Stk. 2. Den skattepligtige bestemmer selv, hvor stor en del af vederlaget der skal medregnes i indkomsten for det enkelte år inden for 10-års-perioden, jf. dog stk. 3 og 4. Beløb, der er medregnet i indkomsten for ét år, kan ikke senere overføres til et andet år. Ved afgivelsen af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 skal der gives oplysning om den del af vederlaget, der endnu ikke er medregnet i den skattepligtige indkomst."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      1313,
+      1314
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:33:40.326220"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722) → Stk. 2. Den skattepligtige bestemmer selv, hvor stor en del af vederlaget der skal medregnes i indkomsten for det enkelte år inden for 10-års-perioden, jf. dog stk. 3 og 4. Beløb, der er medregnet i indkomsten for ét år, kan ikke senere overføres til et andet år. Ved afgivelsen af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 skal der gives oplysning om den del af vederlaget, der endnu ikke er medregnet i den skattepligtige indkomst.: Stk. 2. Den skattepligtige bestemmer selv, hvor stor en del af vederlaget der skal medregnes i indkomsten for det enkelte år inden for 10-års-perioden, jf. dog stk. 3 og 4. Beløb, der er medregnet i indkomsten for ét år, kan ikke senere overføres til et andet år. Ved afgivelsen af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 skal der gives oplysning om den del af vederlaget, der endnu ikke er medregnet i den skattepligtige indkomst....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:33:40.326271",
+    "prompt_hash": "f222e002a50cde497074672f90ca5058",
+    "version": "1.0"
+  }
+}

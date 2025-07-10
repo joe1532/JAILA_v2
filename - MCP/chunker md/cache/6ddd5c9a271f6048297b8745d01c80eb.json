@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9588f412-c072-4744-94c8-313cfef8f989",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 25.\tLoven har virkning fra og med indkomståret 1987."
+    ],
+    "section_info": {
+      "paragraf": "25"
+    },
+    "line_range": [
+      270,
+      273
+    ],
+    "source_file": "Personskatteloven (2025-01-01 nr. 1284)_empty_headers.md",
+    "processed_at": "2025-07-10T14:06:25.867524"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Personskatteloven (2025-01-01 nr. 1284)_empty_headers.md\n**HIERARKI:** § 25.\tLoven har virkning fra og med indkomståret 1987.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 25.\\tLoven har virkning fra og med indkomståret 1987.']\n   - section_info",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 25.\tLoven har virkning fra og med indkomståret 1987.: § 25.\tLoven har virkning fra og med indkomståret 1987.\n§ 25\ta. (Ophævet).\n§ 25\tb. (Ophævet)....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:06:25.867860",
+    "prompt_hash": "6ddd5c9a271f6048297b8745d01c80eb",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2593df10-fb1c-4460-ba95-eb4c15542f44",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018.",
+      "Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves.",
+      "4)\tunderretning om ændring af forskudsopgørelsen efter SFL § 19"
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      2944,
+      2945
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:59:48.965660"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 4)\tunderretning om ændring af forskudsopgørelsen efter SFL § 19\n**CHUNK TYPE:** punkt\n**HEAD",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 4)\tunderretning om ændring af forskudsopgørelsen efter SFL § 19: 4)\tunderretning om ændring af forskudsopgørelsen efter SFL § 19...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:59:48.965906",
+    "prompt_hash": "e03cb1e74e3cc5c7f04868f1efcf9b04",
+    "version": "1.0"
+  }
+}

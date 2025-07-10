@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "(276)Der indeholdes ikke udbytteskat i udbytte, som et selsk..",
+  "conditions": [
+    "det pågældende udbytte ikke er omfattet af skattepligten, jf",
+    "det pågældende udbytte ikke er omfattet af skattepligten som følge af selskabsskattelovens § 2, stk"
+  ],
+  "exceptions": [
+    "anvendelse, når det pågældende udbytte ikke er omfattet af skattepligten som følge af selskabsskattelovens § 2, stk"
+  ],
+  "related_sections": [
+    "§ 2",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (276)Der indeholdes ikke udbytteskat i udbytte, som et selsk...",
+    "chunk_id": "e9eca1e3-5f0f-427c-a5b1-97a367a7e798",
+    "structure_id": "7.1.3",
+    "summary": "Fallback chunk for Stk. 4. (276)Der indeholdes ikke udbytteskat i udbytte, som et selsk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (276)Der indeholdes ikke udbytteskat i udbytte, som et selsk...\nStk. 4. (276)Der indeholdes ikke udbytteskat i udbytte, som et selskab, der er hjemmehørende i udlandet, modtager fra et selskab, der er hjemmehørende her i landet, jf. stk. 1, når det pågældende udbytte ikke er omfattet af skattepligten, jf. selskabsskattelovens § 2, stk. 1, litra c. 1. pkt. finder dog ikke anvendelse, når det pågældende udbytte ikke er omfattet af skattepligten som følge af selskabsskattelovens § 2, stk. 1, litra c, 5.-7. pkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.252878",
+    "prompt_hash": "45c449651d0530a9a8577fd6a7ef5344",
+    "version": "1.0"
+  }
+}

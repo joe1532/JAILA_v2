@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5487d27f-6e0b-47dd-bd9b-4943c4182f7a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147)",
+      "Stk. 9. (155) Personer og dødsboer, som for indkomståret 1998 eller senere skifter fra lagerprincippet til realisationsprincippet i henhold til § 25, skal anvende ultimoværdien for fordringer og gæld for det seneste indkomstår før ændring af opgørelsesmåden som henholdsvis anskaffelsessum for fordringen eller forpligtelsens værdi for gælden ved en senere opgørelse af gevinst og tab på de pågældende fordringer og gæld. Ved ændring fra realisationsprincippet til lagerprincippet anvendes fordringens anskaffelsessum eller forpligtelsens værdi ved stiftelsen, jf. dog stk. 11-15, som værdien primo for det første indkomstår, hvor ændringen har virkning fra."
+    ],
+    "section_info": {
+      "stykke": "9"
+    },
+    "line_range": [
+      445,
+      446
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:27:52.239354"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 9. (155) Personer og dødsboer, som for indkomståret 1998 eller senere skifter fra lagerprincippet til realisationsprincippet i henhold til § 25, sk",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "155",
+      "char_offset": 8,
+      "context": "Stk. 9. (155) Personer og dødsboe"
+    }
+  ],
+  "text_for_embedding": "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 9. (155) Personer og dødsboer, som for indkomståret 1998 eller senere skifter fra lagerprincippet til realisationsprincippet i henhold til § 25, skal anvende ultimoværdien for fordringer og gæld for det seneste indkomstår før ændring af opgørelsesmåden som henholdsvis anskaffelsessum for fordringen eller forpligtelsens værdi for gælden ved en senere opgørelse af gevinst og tab på de pågældende fordringer og gæld. Ved ændring fra realisationsprincippet til lagerprincippet anvendes fordringens anskaffelsessum eller forpligtelsens værdi ved stiftelsen, jf. dog stk. 11-15, som værdien primo for det første indkomstår, hvor ændringen har virkning fra.: Stk. 9. (155) Personer og dødsboer, som for indkomståret 1998 eller senere skifter fra lagerprincippet til realisationsprincippet i henhold til § 25, skal anvende ultimoværdien for fordringer og gæld for det seneste indkomstår før ændring af opgørelsesmåden som henholdsvis anskaffelsessum for fordringen eller forpligtelsens værdi for gælden ved en senere opgørelse af gevinst og tab på de pågældende fordringer og gæld. Ved ændring fra realisationsprincippet til lagerprincippet anvendes fordringen...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:27:52.239633",
+    "prompt_hash": "d890966b5341efbe4b90c37beb40370c",
+    "version": "1.0"
+  }
+}

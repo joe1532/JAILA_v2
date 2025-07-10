@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "(305)Ved opgørelsen af den skattepligtige indkomst kan udgif..",
+  "conditions": [],
+  "exceptions": [
+    "opnås fradrag for udgifter, der afholdes til plantning af flerårige energiafgrøder uden for EU/EØS, Grønland og Færøerne"
+  ],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (305)Ved opgørelsen af den skattepligtige indkomst kan udgif...",
+    "chunk_id": "f2178ae3-fd6b-4f29-ba4d-95d43949e1e3",
+    "structure_id": "62.2",
+    "summary": "Fallback chunk for Stk. 4. (305)Ved opgørelsen af den skattepligtige indkomst kan udgif...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (305)Ved opgørelsen af den skattepligtige indkomst kan udgif...\nStk. 4. (305)Ved opgørelsen af den skattepligtige indkomst kan udgifter til plantning af flerårige energiafgrøder i form af ask, el, elefantgræs, hassel, pil, poppel og præriegræs fradrages fuldt ud i\nden skattepligtige indkomst for det indkomstår, hvori udgiften er afholdt. Det er en betingelse, at den skattepligtiges areal med planter af de arter, som er nævnt i 1. pkt., i ren eller blandet bestand er på mindst 0,30 ha. Der kan dog ikke opnås fradrag for udgifter, der afholdes til plantning af flerårige energiafgrøder uden for EU/EØS, Grønland og Færøerne.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.637696",
+    "prompt_hash": "16d7123247c390657be82c39632ad0e7",
+    "version": "1.0"
+  }
+}

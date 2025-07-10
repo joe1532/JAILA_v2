@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "2 finder ikke anvendelse på afhændelser og ved ophør, n..",
+  "conditions": [
+    "et selskab fusionerer efter reglerne i fusionsskatteloven, hvis underskud for det faste driftssted efter udenlandske regler overføres til det modtagende selskab og det modtagende selskabs overskud beskattes her i landet efter lovgivningens almindelige regler"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "underskud",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Stk. 2 finder ikke anvendelse på afhændelser og ved ophør, n...",
+    "chunk_id": "a97d1c23-50f0-4a88-a247-148a78435d6b",
+    "structure_id": "174.6",
+    "summary": "Fallback chunk for Stk. 7. Stk. 2 finder ikke anvendelse på afhændelser og ved ophør, n...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Stk. 2 finder ikke anvendelse på afhændelser og ved ophør, n...\nStk. 7. Stk. 2 finder ikke anvendelse på afhændelser og ved ophør, når et selskab fusionerer efter reglerne i fusionsskatteloven, hvis underskud for det faste driftssted efter udenlandske regler overføres til det modtagende selskab og det modtagende selskabs overskud beskattes her i landet efter lovgivningens almindelige regler. I så fald foretages genbeskatning af underskud og fradragsbegrænsning efter stk. 2 og 3 hos det modtagende selskab.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.638700",
+    "prompt_hash": "a16369a77edf9d56b03f8476ef1e7939",
+    "version": "1.0"
+  }
+}

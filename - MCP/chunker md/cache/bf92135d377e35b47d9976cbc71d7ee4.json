@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "3 finder ikke anvendelse ved hel eller delvis ekstraord..",
+  "conditions": [
+    "indfrielsen sker ved optagelse af et realkredit- lån(84) med mindst samme restløbetid som restløbetiden på det lån, der indfries"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3",
+    "stk. 1",
+    "stk. 2",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Stk. 3 finder ikke anvendelse ved hel eller delvis ekstraord...",
+    "chunk_id": "0b2c04f1-30ae-4cff-aa01-c19535fc2c08",
+    "structure_id": "21.3",
+    "summary": "Fallback chunk for Stk. 4. Stk. 3 finder ikke anvendelse ved hel eller delvis ekstraord...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Stk. 3 finder ikke anvendelse ved hel eller delvis ekstraord...\nStk. 4. Stk. 3 finder ikke anvendelse ved hel eller delvis ekstraordinær indfrielse af det nye lån (omlægningslånet), jf. stk. 1, eller ved hel eller delvis ekstraordinær indfrielse af lån, der gennem en eller flere lånomlægninger fremtræder som erstatning for omlægningslånet, såfremt indfrielsen sker ved optagelse af et realkredit- lån(84) med mindst samme restløbetid som restløbetiden på det lån, der indfries.(85) Hvor flere lån indfries ved optagelse af et realkreditlån, er det en betingelse, at løbetiden på det nye lån mindst svarer til et vejet gennemsnit af restløbetiden på de lån, der indfries, sammenvejet efter størrelsen af kursværdien af pantebrevsrestgælden på indfrielsestidspunktet, hvor der er tale om kontantlån, og efter størrelsen af obligationsrestgælden på indfrielsestidspunktet, hvor der er tale om andre lån. Anvendelse af reglen i 1. pkt. er endvidere betinget af, at der maksimalt forløber 1 år mellem de to transaktioner - indfrielse og optagelse. Det resterende kurstab på tidspunktet for den ekstraordinære indfrielse fordeles over det nye låns samlede antal terminer med lige store beløb pr. termin. Ved det resterende kurstab på indfrielsestidspunktet forstås saldoen på amortisationskontoen ved den første omlægning, jf. stk. 2, sidste pkt., med fradrag af alle de kurstabsbeløb, der kan henføres til forfaldne terminer på omlægningslånet eller senere lån, som ligger før indfrielsen. Stk. 2, 2. og 3. pkt., finder tilsvarende anvendelse. Stk. 5. Ved debitorskifte overgår fradragsretten efter stk. 1 til den nye debitor. Fradraget i overdragelsesåret fordeles i forhold til antal dage, de pågældende har været debitorer, opgjort med udgangspunkt i overtagelsesdagen (skæringsdatoen).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.640038",
+    "prompt_hash": "bf92135d377e35b47d9976cbc71d7ee4",
+    "version": "1.0"
+  }
+}

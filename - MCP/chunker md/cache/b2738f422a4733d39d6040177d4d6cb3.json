@@ -1,0 +1,46 @@
+{
+  "law": "medarbejderinvesteringsselskaber",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Godkendelse kan kun ske, efter at told- og skatteforvaltning..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "hjemsted",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "hjemsted"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "medarbejderinvesteringsselskaber",
+    "year": 2025,
+    "title": "Stk. 5. Godkendelse kan kun ske, efter at told- og skatteforvaltning...",
+    "chunk_id": "b600adf4-b01b-43ad-9a49-5e2ec447e2f7",
+    "structure_id": "37.4",
+    "summary": "Fallback chunk for Stk. 5. Godkendelse kan kun ske, efter at told- og skatteforvaltning...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Godkendelse kan kun ske, efter at told- og skatteforvaltning...\nStk. 5. Godkendelse kan kun ske, efter at told- og skatteforvaltningen har indhentet udtalelse fra Erhvervsstyrelsen om, hvorvidt det pågældende selskab kan sidestilles med et medarbejderinvesteringsselskab med hjemsted i Danmark, jf. lov om medarbejderinvesteringsselskaber.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.026438",
+    "prompt_hash": "b2738f422a4733d39d6040177d4d6cb3",
+    "version": "1.0"
+  }
+}

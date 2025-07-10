@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Sagsfremstillingen skal sendes til udtalelse hos sagens part..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Sagsfremstillingen skal sendes til udtalelse hos sagens part...",
+    "chunk_id": "23ad44e8-66c2-4b18-83a8-c36bdbeeb989",
+    "structure_id": "3.1.2",
+    "summary": "Fallback chunk for Stk. 3. Sagsfremstillingen skal sendes til udtalelse hos sagens part...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Sagsfremstillingen skal sendes til udtalelse hos sagens part...\nStk. 3. Sagsfremstillingen skal sendes til udtalelse hos sagens parter med en svarfrist, der ikke uden parternes samtykke kan være på mindre end 15 dage regnet fra høringsskrivelsens datering, medmindre en anden frist er bestemt i lovgivningen. En part i sagen kan give afkald på denne høring.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:30.943976",
+    "prompt_hash": "b90a63aa987b5f3bcf5c0736bac783c1",
+    "version": "1.0"
+  }
+}

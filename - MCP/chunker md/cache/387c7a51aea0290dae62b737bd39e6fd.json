@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "stk. 5",
+  "main_rule": "(767)Der kan for befordringen frem og tilbage mellem sædvanl..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "bopæl"
+  ],
+  "tags": [
+    "bopæl",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (767)Der kan for befordringen frem og tilbage mellem sædvanl...",
+    "chunk_id": "b2046dbb-0a7e-40d7-8ab6-360759d2c173",
+    "structure_id": "162.4",
+    "summary": "Fallback chunk for Stk. 5. (767)Der kan for befordringen frem og tilbage mellem sædvanl...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (767)Der kan for befordringen frem og tilbage mellem sædvanl...\nStk. 5. (767)Der kan for befordringen frem og tilbage mellem sædvanlig bopæl og uddannelsesstedet eller kursusstedet eller mellem arbejdsstedet og uddannelsesstedet eller kursusstedet i egen bil eller motorcykel(768) ad den normale transportvej udbetales en befordringsgodtgørelse beregnet på grundlag af satsen, som Skatterådet fastsætter efter § 9 C, stk. 1(769). Tilsvarende gælder for befordringen mellem uddannelses- eller kursussteder eller inden for samme uddannelses- eller kursussted. Arbejdsgiveren mv., jf. stk. 1, kan skattefrit dække de faktiske udgifter til anden befor- dring(770). Har den uddannelsessøgende eller kursisten adgang til en af arbejdsgiveren mv., jf. stk. 1, betalt befordring med offentlige eller private transportmidler, medregnes udbetalt godtgørelse efter 1. og2. pkt. til den skattepligtige indkomst for den del af strækningen, hvor der er adgang til fri befordring. Har den uddannelsessøgende eller kursisten modtaget befordringsgodtgørelse efter § 9 B for den samme strækning, medregnes udbetalt godtgørelse efter 1. og 2. pkt. til den skattepligtige indkomst. Har den uddannelsessøgende eller kursisten modtaget befordringsgodtgørelse efter § 9 B til befordring i forbindelse med en uddannelse eller et kursus, kan der ikke senere overgås til godtgørelse efter 1. og 2. pkt. til befordring i forbindelse med samme uddannelse eller kursus.(771)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.245085",
+    "prompt_hash": "387c7a51aea0290dae62b737bd39e6fd",
+    "version": "1.0"
+  }
+}

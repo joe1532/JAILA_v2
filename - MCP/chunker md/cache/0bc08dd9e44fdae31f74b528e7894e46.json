@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "1-4 finder tilsvarende anvendelse på aftaler om en samlet ordning mellem en skyldner og dennes kreditorer om bortfald eller nedsættelse af skyldnerens gæld (frivillig akkord)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Reglerne i stk. 1-4 finder tilsvarende anvendelse på aftaler...",
+    "chunk_id": "b0616237-fc95-40e8-8210-ab9f7c7fdc51",
+    "structure_id": "20.2",
+    "summary": "Fallback chunk for Stk. 5. Reglerne i stk. 1-4 finder tilsvarende anvendelse på aftaler...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Reglerne i stk. 1-4 finder tilsvarende anvendelse på aftaler...\nStk. 5. Reglerne i stk. 1-4 finder tilsvarende anvendelse på aftaler om en samlet ordning mellem en skyldner og dennes kreditorer om bortfald eller nedsættelse af skyldnerens gæld (frivillig akkord).\nOmregning",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.957369",
+    "prompt_hash": "0bc08dd9e44fdae31f74b528e7894e46",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Ved separation eller skilsmisse mellem samlevende ægtefæller..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller...",
+    "chunk_id": "969b8df0-3bdf-4c68-888a-f34cf4036aa8",
+    "structure_id": "1.4.2",
+    "summary": "Fallback chunk for Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller...\nStk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller anses samlivet i skattemæssig henseende for ophævet på tidspunktet for separationen eller skilsmissen.(52)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.480220",
+    "prompt_hash": "77d00e7b23de3d78340cc58bf93b31dd",
+    "version": "1.0"
+  }
+}

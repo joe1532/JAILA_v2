@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e4b147bd-5512-4bc4-a1de-ee2a95b23b40",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 29.\t(79) Skattepligtige omfattet af § 2, eller § 12 skal medregne gevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter ved opgørelsen af den skattepligtige indkomst. Gevinst og tab medregnes efter de regler, der er angivet i dette kapitel og i kapitel 7."
+    ],
+    "section_info": {
+      "paragraf": "29"
+    },
+    "line_range": [
+      242,
+      243
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:52:02.204802"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 29.\t(79) Skattepligtige omfattet af § 2, eller § 12 skal medregne gevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter ved opgørelsen af den skattepligtige indkomst. Gevinst og tab medregnes efter de regler, der er angivet i dette kapitel og i kapitel 7.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "79",
+      "char_offset": 6,
+      "context": "§ 29.\t(79) Skattepligtige omfa"
+    }
+  ],
+  "text_for_embedding": "§ 29.\t(79) Skattepligtige omfattet af § 2, eller § 12 skal medregne gevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter ved opgørelsen af den skattepligtige indkomst. Gevinst og tab medregnes efter de regler, der er angivet i dette kapitel og i kapitel 7.: § 29.\t(79) Skattepligtige omfattet af § 2, eller § 12 skal medregne gevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter ved opgørelsen af den skattepligtige indkomst. Gevinst og tab medregnes efter de regler, der er angivet i dette kapitel og i kapitel 7....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:02.215674",
+    "prompt_hash": "52e224fb436ef2b81d66b630c702c03e",
+    "version": "1.0"
+  }
+}

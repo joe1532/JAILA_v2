@@ -1,0 +1,59 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 5",
+  "main_rule": "1, selv om de pågældende inden for de seneste 10 år har været skattepligtige efter § 2, stk",
+  "conditions": [
+    "den pågældendes ophold ved dansk universitet eller forskningsinstitution udelukkende er finansieret af midler hidrørende fra kilder uden for Danmark"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 1",
+    "stk. 5",
+    "stk. 4",
+    "stk. 3",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Personer som nævnt i stk. 4 anses for at opfylde betingelser...",
+    "chunk_id": "c0a20491-1abb-4ee7-8b7a-095dab01a536",
+    "structure_id": "6.13.4",
+    "summary": "Fallback chunk for Stk. 5. Personer som nævnt i stk. 4 anses for at opfylde betingelser...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Personer som nævnt i stk. 4 anses for at opfylde betingelser...\nStk. 5. Personer som nævnt i stk. 4 anses for at opfylde betingelserne i stk. 3, nr. 1, selv om de pågældende inden for de seneste 10 år har været skattepligtige efter § 2, stk. 1, nr. 1, af indkomst ved virksomhed af en samlet varighed på højst 12 måneder som gæsteundervisere og lignende på universiteter eller andre forskningsinstitutioner. Sådanne personer anses endvidere for at opfylde betingelserne i stk. 3, nr. 1, selv om der i den i 1. pkt. nævnte periode er indtrådt skattepligt efter § 1, når den pågældendes ophold ved dansk universitet eller forskningsinstitution udelukkende er finansieret af midler hidrørende fra kilder uden for Danmark.(188)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.298427",
+    "prompt_hash": "c744ef56ae63073a95adbd2cba57ba06",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 60",
+  "subsection": "stk. 2",
+  "main_rule": "I denne situation vil det objektive gerningsindhold være realiseret, når der er forløbet 14 dage efter meddelelsens modtagelse, og oplysningerne endnu ikke er indsendt til Skatteforvaltningen",
+  "conditions": [
+    "der er forløbet 14 dage efter meddelelsens modtagelse, og oplysningerne endnu ikke er indsendt til Skatteforvaltningen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 60",
+    "stk. 2",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "bøder",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "bøder"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 60. a, stk. 2, 1. pkt., medfører sammen med § 60 a, stk. 3, at en virksomhed, der ef...",
+    "chunk_id": "59290b27-26c9-419f-9480-d1443b0142e6",
+    "structure_id": "5.26",
+    "summary": "Fallback chunk for § 60. a, stk. 2, 1. pkt., medfører sammen med § 60 a, stk. 3, at en virksomhed, der ef...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 60. a, stk. 2, 1. pkt., medfører sammen med § 60 a, stk. 3, at en virksomhed, der ef...\nI denne situation vil det objektive gerningsindhold være realiseret, når der er forløbet 14 dage efter meddelelsens modtagelse, og oplysningerne endnu ikke er indsendt til Skatteforvaltningen. § 60 a, stk. 2, 2. pkt., vil ved anvendelse medføre, at der straffes med bøde, indtil påbuddet efterkommes.\nSkatteforvaltningen vil efter udløbet af fire-ugersfristen i § 60 a, stk. 1, og indtil påbuddet efterkommes, kunne udsende meddelelser til virksomheden om, at påbuddet skal efterkommes senest 14 dage efter meddelelsernes modtagelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:26.164911",
+    "prompt_hash": "17d1887fcd7b1c13adeb34f1c459002e",
+    "version": "1.0"
+  }
+}

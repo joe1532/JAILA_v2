@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "1-4 omfatter vedvarende energianlæg, der er knyttet til en husstand, og som ikke har et erhvervsmæssigt formål",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (329)Bestemmelserne i stk. 1-4 omfatter vedvarende energianl...",
+    "chunk_id": "145df4f9-5b8f-420c-abd9-f0e62c589e39",
+    "structure_id": "67.3",
+    "summary": "Fallback chunk for Stk. 5. (329)Bestemmelserne i stk. 1-4 omfatter vedvarende energianl...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (329)Bestemmelserne i stk. 1-4 omfatter vedvarende energianl...\nStk. 5. (329)Bestemmelserne i stk. 1-4 omfatter vedvarende energianlæg, der er knyttet til en husstand, og som ikke har et erhvervsmæssigt formål.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.775493",
+    "prompt_hash": "82c62b1549e2c3d4403d46f2aeef56e5",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,92 @@
+# MCP-Optimized Chunker Configuration
+# Configuration for robust legal document chunking with MCP optimization
+
+# Input/Output directories
+input_dir: "input"
+output_dir: "output"
+cache_dir: "cache"
+raw_cache_dir: "cache/raw"
+schema_dir: "schemas"
+
+# AI Model configuration
+model_name: "gpt-4o"  # Skiftet fra gemini-1.5-pro-latest til gpt-4o
+no_ai_mode: false  # Set to true to use only fallback parsing
+
+# Rate limiting (adjust based on API limits)
+rate_limit_requests_per_minute: 60  # Øget til GPT-4o limits
+rate_limit_tokens_per_minute: 100000  # Øget til GPT-4o limits
+
+# Retry and error handling
+max_retries: 3
+retry_delay: 1.0
+
+# Chunk size limits (optimized for MCP)
+chunk_size_min: 150  # Increased for better MCP structure
+chunk_size_max: 2500 # Increased to capture complete legal sections
+
+# Processing configuration
+enable_async: true
+max_workers: 4
+
+# Logging
+log_level: "INFO"  # Options: DEBUG, INFO, WARNING, ERROR
+
+# MCP-specific settings
+mcp_optimization:
+  enable_legal_parsing: true
+  enable_practical_examples: true
+  enable_cross_reference_detection: true
+  enable_legal_concepts_extraction: true
+  
+  # Quality thresholds for MCP fields
+  quality_thresholds:
+    min_legal_concepts: 2
+    min_conditions_or_exceptions: 1
+    min_main_rule_length: 50
+    
+  # Legal concept categories to prioritize
+  prioritized_legal_concepts:
+    - "skattepligt"
+    - "fradrag"
+    - "beskatning"
+    - "indkomst"
+    - "bopæl"
+    - "opholdskrav"
+    - "dobbeltbeskatning"
+    - "udlandslempelse"
+    - "kildeskat"
+    - "selvangivelse"
+    - "ansættelse"
+    - "klage"
+    - "genoptagelse"
+
+# Cache settings
+cache_settings:
+  enable_intelligent_cache: true
+  cache_ttl_days: 30
+  enable_raw_cache: true
+  auto_cleanup_old_cache: true
+
+# Validation settings
+validation:
+  enable_schema_validation: true
+  enable_quality_validation: true
+  min_quality_score: 0.5
+  
+  # MCP-specific validation
+  require_mcp_fields: true
+  mcp_required_fields:
+    - "law"
+    - "legal_concepts"
+  mcp_recommended_fields:
+    - "section"
+    - "main_rule"
+    - "conditions"
+    - "exceptions"
+
+# Output format settings
+output:
+  format: "jsonl"  # One JSON object per line
+  include_metadata_file: true
+  include_processing_report: true
+  preserve_original_text: true 

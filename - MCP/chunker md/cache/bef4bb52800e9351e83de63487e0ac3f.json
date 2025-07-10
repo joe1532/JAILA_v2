@@ -1,0 +1,49 @@
+{
+  "law": "beskatning af medlemmer af kontoførende in",
+  "section": "§ 16",
+  "subsection": "stk. 3",
+  "main_rule": "1 omfatter ikke et investeringsinstitut med minimumsbeskatning, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "§ 2",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "beskatning_af_medlemmer_af_kontoførende_in",
+    "year": 2025,
+    "title": "Stk. 3. Et investeringsselskab som nævnt i stk. 1 omfatter ikke et i...",
+    "chunk_id": "c9552b18-8797-4999-9891-b1333ada198c",
+    "structure_id": "26.2",
+    "summary": "Fallback chunk for Stk. 3. Et investeringsselskab som nævnt i stk. 1 omfatter ikke et i...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Et investeringsselskab som nævnt i stk. 1 omfatter ikke et i...\nStk. 3. Et investeringsselskab som nævnt i stk. 1 omfatter ikke et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C. Et investeringsselskab som nævnt i stk. 1 omfatter heller ikke en kontoførende forening, der opfylder betingelserne i § 2, 2. og 3. pkt., i lov om beskatning af medlemmer af kontoførende in- vesteringsforeninger.(72)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:42.883780",
+    "prompt_hash": "bef4bb52800e9351e83de63487e0ac3f",
+    "version": "1.0"
+  }
+}

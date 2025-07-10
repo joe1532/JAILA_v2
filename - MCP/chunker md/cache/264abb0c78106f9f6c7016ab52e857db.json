@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(783)Når et indskydende selskab, der er hjemmehørende her i ..",
+  "conditions": [
+    "et indskydende selskab, der er hjemmehørende her i",
+    "et indskydende selskab, der er hjemmehørende her i landet, i forbindelse med fusion, spaltning eller tilførsel af aktiver overdrager aktiver i et fast driftssted eller faste ejendomme, som er beliggende i en anden stat, der er medlem af Den Europæiske Union, til et modtagende selskab, der er hjemmehørende i en anden medlemsstat, nedsættes den danske beskatning ved overdragelsen",
+    "fusionen, spaltningen eller tilførslen ikke var omfattet af direktiv 2009/133/EF"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2009,
+    "title": "Stk. 3. (783)Når et indskydende selskab, der er hjemmehørende her i ...",
+    "chunk_id": "f2fc35fa-ed8b-4cfe-a34b-0040def028c5",
+    "structure_id": "170.2",
+    "summary": "Fallback chunk for Stk. 3. (783)Når et indskydende selskab, der er hjemmehørende her i ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (783)Når et indskydende selskab, der er hjemmehørende her i ...\nStk. 3. (783)Når et indskydende selskab, der er hjemmehørende her i landet, i forbindelse med fusion, spaltning eller tilførsel af aktiver overdrager aktiver i et fast driftssted eller faste ejendomme, som er beliggende i en anden stat, der er medlem af Den Europæiske Union, til et modtagende selskab, der er hjemmehørende i en anden medlemsstat, nedsættes den danske beskatning ved overdragelsen. Den danske beskatning nedsættes efter stk. 1 og 2 eller efter reglerne i dobbeltbeskatningsoverenskomsten med den medlemsstat, hvor det faste driftssted eller den faste ejendom er beliggende, med den skat, som denne medlemsstat kunne have pålignet overskud eller kapitalvinding i det faste driftssted eller den faste ejendom ved overdragelsen, såfremt fusionen, spaltningen eller tilførslen ikke var omfattet af direktiv 2009/133/EF.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.414831",
+    "prompt_hash": "264abb0c78106f9f6c7016ab52e857db",
+    "version": "1.0"
+  }
+}

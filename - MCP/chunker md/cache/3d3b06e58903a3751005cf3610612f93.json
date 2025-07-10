@@ -1,0 +1,45 @@
+{
+  "law": "arbejdsmarkedsbidrag",
+  "section": "§ 6",
+  "subsection": "stk. 2",
+  "main_rule": "På grundlag af de opgjorte helårsindkomster beregnes helårss..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "arbejdsmarkedsbidrag",
+    "year": 2025,
+    "title": "Stk. 2. På grundlag af de opgjorte helårsindkomster beregnes helårss...",
+    "chunk_id": "57c2e3ba-7701-47a2-b324-f783798c322c",
+    "structure_id": "11.5.1",
+    "summary": "Fallback chunk for Stk. 2. På grundlag af de opgjorte helårsindkomster beregnes helårss...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. På grundlag af de opgjorte helårsindkomster beregnes helårss...\nStk. 2. På grundlag af de opgjorte helårsindkomster beregnes helårsskat efter reglerne i personskattelovens §§ 6-9 og efter lov om arbejdsmarkedsbidrag. Af de herefter beregnede skatter betales så stor en del, som svarer til forholdet mellem delårsbeløbene og helårsbeløbene.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.685274",
+    "prompt_hash": "3d3b06e58903a3751005cf3610612f93",
+    "version": "1.0"
+  }
+}

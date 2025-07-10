@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 26",
+  "subsection": "stk. 13",
+  "main_rule": "afdrages henstandsbeløbet over de første 5 indkomstår efter skattepligtsophøret med en femtedel af det henstandsbeløb, der udgjorde henstandssaldoen ved henstandssaldoens etablering",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 26",
+    "stk. 13",
+    "stk. 3",
+    "stk. 6",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 13. For selskaber m.v. afdrages henstandsbeløbet over de første ...",
+    "chunk_id": "8c25256d-50d3-4017-abfe-a495f1208559",
+    "structure_id": "14.11",
+    "summary": "Fallback chunk for Stk. 13. For selskaber m.v. afdrages henstandsbeløbet over de første ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 13. For selskaber m.v. afdrages henstandsbeløbet over de første ...\nStk. 13. For selskaber m.v. afdrages henstandsbeløbet over de første 5 indkomstår efter skattepligtsophøret med en femtedel af det henstandsbeløb, der udgjorde henstandssaldoen ved henstandssaldoens etablering. Den resterende henstandssaldo forfalder helt eller delvis til betaling senest i de tilfælde, der er omfattet af stk. 3, nr. 1-3. Reglerne i selskabsskattelovens § 26, stk. 6 og 7, finder tilsvarende anvendelse med hensyn til fristen for betaling af afdrag og forrentning af henstandssaldoen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:55.138393",
+    "prompt_hash": "b5e72e37ade76d3c8778f9425ee69f38",
+    "version": "1.0"
+  }
+}

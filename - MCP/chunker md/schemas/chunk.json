@@ -31,8 +31,8 @@
         },
         "structure_id": {
           "type": "string",
-          "pattern": "^\\d+(\\.\\d+)*$",
-          "description": "Hierarchical structure identifier"
+          "pattern": "^(\\d+(\\.\\d+)*|)$",
+          "description": "Hierarchical structure identifier (can be empty)"
         },
         "summary": {
           "type": "string",

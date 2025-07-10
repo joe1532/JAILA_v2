@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "stk. 2",
+  "main_rule": "Ved et aktiebaseret investeringsselskab forstås et investeri..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "§ 22",
+    "§ 21",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ved et aktiebaseret investeringsselskab forstås et investeri...",
+    "chunk_id": "8168885e-b9e7-42c8-bbcc-95892fbaa6fa",
+    "structure_id": "28.1",
+    "summary": "Fallback chunk for Stk. 2. Ved et aktiebaseret investeringsselskab forstås et investeri...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved et aktiebaseret investeringsselskab forstås et investeri...\nStk. 2. Ved et aktiebaseret investeringsselskab forstås et investeringsselskab, der over for told- og skatteforvaltningen har meddelt, at investeringsselskabet er aktiebaseret. Det er endvidere en betingelse, at 50 pct. eller mere af selskabets aktivmasse i løbet af hvert kalenderår gennemsnitligt er placeret i værdipapirer m.v. omfattet af denne lov bortset fra aktier m.v. omfattet af § 19 C og investeringsbeviser omfattet af § 22, og at den resterende del af aktivmassen udelukkende er placeret i værdipapirer m.v.(81) Værdien af aktier eller investeringsbeviser i et andet aktiebaseret investeringsselskab, hvori investeringsselskabet ejer mindst 25 pct. af kapitalen, og værdien af investeringsbeviser i et aktiebaseret investeringsinstitut med minimumsbeskatning, jf. § 21, hvori investeringsselskabet ejer mindst 25 pct. af kapitalen, medregnes ikke.(82) I stedet medregnes den del af dette investeringsselskabs eller investeringsinstituts aktiver, som svarer til ejerforholdet.(83)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.034583",
+    "prompt_hash": "2a983d9c9d8d41ba4426e1d63bab08e9",
+    "version": "1.0"
+  }
+}

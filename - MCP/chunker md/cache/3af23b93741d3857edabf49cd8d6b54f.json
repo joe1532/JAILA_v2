@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 5",
+  "main_rule": "Der skal ikke foretages indeholdelse i udbytte m.v., der er ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 5",
+    "stk. 4",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Der skal ikke foretages indeholdelse i udbytte m.v., der er ...",
+    "chunk_id": "e38f30f9-dbf8-4ab2-b641-96ba7d61542d",
+    "structure_id": "7.1.4",
+    "summary": "Fallback chunk for Stk. 5. Der skal ikke foretages indeholdelse i udbytte m.v., der er ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Der skal ikke foretages indeholdelse i udbytte m.v., der er ...\nStk. 5. Der skal ikke foretages indeholdelse i udbytte m.v., der er skattefrit for modtageren i henhold til ligningslovens § 16 A, stk. 4, nr. 2, eller § 16 B, stk. 5.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.256070",
+    "prompt_hash": "3af23b93741d3857edabf49cd8d6b54f",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "En anmodning om udstedelse af skattekort fra en tredjelandss..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. En anmodning om udstedelse af skattekort fra en tredjelandss...",
+    "chunk_id": "0222e1e9-764d-41aa-a643-665b7e8039b0",
+    "structure_id": "6.9.1",
+    "summary": "Fallback chunk for Stk. 2. En anmodning om udstedelse af skattekort fra en tredjelandss...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. En anmodning om udstedelse af skattekort fra en tredjelandss...\nStk. 2. En anmodning om udstedelse af skattekort fra en tredjelandsstatsborger imødekommes alene, hvis told- og skatteforvaltningen kan konstatere, at den pågældende har ret til at arbejde i Dan- mark.(168)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.343916",
+    "prompt_hash": "3374d260820dd6ebae017fdbf8f3fc88",
+    "version": "1.0"
+  }
+}

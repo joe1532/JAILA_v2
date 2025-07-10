@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "1, kan først fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori betaling(46) sker, hvis renteudgifter mv",
+  "conditions": [
+    "de af et pengeinstitut, en bankier eller vekselerer tilskrives den skattepligtiges kassekredit\neller lignende løbende mellemværende, uden at kreditten herved overstiger det aftalte maksimum"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. (45)Renteudgifter mv., jf. stk. 1, kan først fradrages ved o...",
+    "chunk_id": "0a880d59-b5cb-4a1e-9ce2-436beac7a37d",
+    "structure_id": "11.7",
+    "summary": "Fallback chunk for Stk. 8. (45)Renteudgifter mv., jf. stk. 1, kan først fradrages ved o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (45)Renteudgifter mv., jf. stk. 1, kan først fradrages ved o...\nStk. 8. (45)Renteudgifter mv., jf. stk. 1, kan først fradrages ved opgørelsen af den skattepligtige indkomst i det indkomstår, hvori betaling(46) sker, hvis renteudgifter mv. for tidligere indkomstår i samme gældsforhold ikke er betalt inden udgangen af indkomståret. Dette gælder dog ikke, hvis den skattepligtige godtgør, at han ved udgangen af det år, indkomstopgørelsen vedrører, var i stand til at betale forfalden gæld(47) eller stille betryggende sikkerhed herfor i sine aktiver.(48) Renteudgifter mv. anses ved anvendelsen af reglerne i dette stykke for betalt, når de af et pengeinstitut, en bankier eller vekselerer tilskrives den skattepligtiges kassekredit\neller lignende løbende mellemværende, uden at kreditten herved overstiger det aftalte maksimum.(49)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.398352",
+    "prompt_hash": "b76bcc7696f1f55e8bc15ab878492598",
+    "version": "1.0"
+  }
+}

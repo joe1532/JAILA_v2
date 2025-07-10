@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "stk. 3",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29",
+    "§ 39",
+    "§ 43",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1997,
+    "title": "Stk. 3. §§ 29-33 og § 39 har virkning fra den 1. januar 1997, jf. do...",
+    "chunk_id": "eefcb834-73fb-42c9-ab6b-d30c96309184",
+    "structure_id": "46.2",
+    "summary": "Fallback chunk for Stk. 3. §§ 29-33 og § 39 har virkning fra den 1. januar 1997, jf. do...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. §§ 29-33 og § 39 har virkning fra den 1. januar 1997, jf. do...\nStk. 3. §§ 29-33 og § 39 har virkning fra den 1. januar 1997, jf. dog § 43.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.126756",
+    "prompt_hash": "9e225496ed1c75c6d9050dbe3cc6cce9",
+    "version": "1.0"
+  }
+}

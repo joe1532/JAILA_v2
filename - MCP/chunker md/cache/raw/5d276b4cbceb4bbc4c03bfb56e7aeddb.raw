@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f77db398-bc80-4da4-a8f5-b189338ac1c1",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10.",
+      "Stk. 2. (71) Gevinst eller tab på fordringer opgøres som forskellen mellem anskaffelsessummen og afståelsessummen. Som anskaffelsessum anvendes kursværdien på erhvervelsestidspunktet, medmindre den skattepligtige godtgør at have erhvervet fordringen for et højere beløb."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      222,
+      223
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:47:57.247424"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10. → Stk. 2. (71) Gevinst eller tab på fordringer opgøres som forskellen mellem anskaffelsessummen og afståelsessummen. Som anskaffelsessum anvendes kursværdien på erhvervelsestidspunktet, m",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "71",
+      "char_offset": 8,
+      "context": "Stk. 2. (71) Gevinst eller tab p"
+    }
+  ],
+  "text_for_embedding": "§ 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10. → Stk. 2. (71) Gevinst eller tab på fordringer opgøres som forskellen mellem anskaffelsessummen og afståelsessummen. Som anskaffelsessum anvendes kursværdien på erhvervelsestidspunktet, medmindre den skattepligtige godtgør at have erhvervet fordringen for et højere beløb.: Stk. 2. (71) Gevinst eller tab på fordringer opgøres som forskellen mellem anskaffelsessummen og afståelsessummen. Som anskaffelsessum anvendes kursværdien på erhvervelsestidspunktet, medmindre den skattepligtige godtgør at have erhvervet fordringen for et højere beløb....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:47:57.247782",
+    "prompt_hash": "5d276b4cbceb4bbc4c03bfb56e7aeddb",
+    "version": "1.0"
+  }
+}

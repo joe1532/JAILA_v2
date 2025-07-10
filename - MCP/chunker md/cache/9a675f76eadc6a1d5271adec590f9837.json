@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Hvis en gift person har negativ nettokapitalindkomst, modreg..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Hvis en gift person har negativ nettokapitalindkomst, modreg...",
+    "chunk_id": "f9c5294c-0c59-4562-af83-871fc250da75",
+    "structure_id": "7.2",
+    "summary": "Fallback chunk for Stk. 3. Hvis en gift person har negativ nettokapitalindkomst, modreg...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Hvis en gift person har negativ nettokapitalindkomst, modreg...\nStk. 3. Hvis en gift person har negativ nettokapitalindkomst, modregnes dette beløb i den anden ægtefælles positive nettokapita- lindkomst, inden skatten efter stk. 1 og2 beregnes. Det er en forudsætning, at ægtefællerne er samlevende ved indkomstårets ud- løb.(57)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:20.693220",
+    "prompt_hash": "9a675f76eadc6a1d5271adec590f9837",
+    "version": "1.0"
+  }
+}

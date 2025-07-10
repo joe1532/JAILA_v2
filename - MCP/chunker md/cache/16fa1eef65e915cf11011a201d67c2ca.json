@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "",
+  "main_rule": "(456) Ved opgørelsen af den skattepligtige indkomst kan eksportmedarbejdere u..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 9. E. (456) Ved opgørelsen af den skattepligtige indkomst kan eksportmedarbejdere u...",
+    "chunk_id": "a57d6a5c-1922-48b6-ab0e-947cd174c0e5",
+    "structure_id": "81",
+    "summary": "Fallback chunk for § 9. E. (456) Ved opgørelsen af den skattepligtige indkomst kan eksportmedarbejdere u...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 9. E. (456) Ved opgørelsen af den skattepligtige indkomst kan eksportmedarbejdere u...\ndende i indkomståret enten har haft uafbrudt ophold i udlandet i 2 måneder, eller at opholdene i udlandet i løbet af indkomståret i alt har omfattet mindst 100 døgn.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.575549",
+    "prompt_hash": "16fa1eef65e915cf11011a201d67c2ca",
+    "version": "1.0"
+  }
+}

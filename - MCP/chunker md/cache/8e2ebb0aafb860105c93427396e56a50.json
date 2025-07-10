@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 54",
+  "subsection": "",
+  "main_rule": "Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales..",
+  "conditions": [
+    "de ifølge regning skal betales"
+  ],
+  "exceptions": [
+    "beløbet som nævnt i § 35 c"
+  ],
+  "related_sections": [
+    "§ 54",
+    "§ 35"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage",
+    "værdiansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage",
+      "værdiansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales...",
+    "chunk_id": "5db4a931-86bd-4805-aa57-42d5221899fc",
+    "structure_id": "4.31",
+    "summary": "Fallback chunk for § 54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales...\n1)\tUdgifter til sagkyndig bistand, medmindre den sagkyndige er ansat hos den godtgørelsesberettigede.(289)\n2)\tRetsafgifter bortset fra beløbet som nævnt i § 35 c.(290)\n3)\tUdgifter til syn og skøn.(291)\n4)\tUdgifter til sagkyndige erklæringer og andet bevismateriale,\ni det omfang der ikke er tale om dokumentation for kontrol- lerede(292) transaktioner eller revisorerklæringer efter skattekontrollovens kapitel 4.\n5)\tPålagte sagsomkostninger.(293)\n6)\tUdgifter til en sagkyndigs udtalelse om, hvorvidt en afgørelse i en klage- eller retssag bør prøves ved domstolene.(294)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.123612",
+    "prompt_hash": "8e2ebb0aafb860105c93427396e56a50",
+    "version": "1.0"
+  }
+}

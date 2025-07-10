@@ -1,0 +1,48 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 6",
+  "main_rule": "En afgørelse, der træffes efter stk. 2, er bindende for både den skatte- eller afgiftspligtige og skattemyndighederne.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bindende afgørelse",
+    "skattepligt",
+    "afgiftspligt"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Bindende afgørelser",
+    "chunk_id": "d3b07384-d9a0-4f3b-8f7f-2b0e9c8c9e5a",
+    "structure_id": "3.26.5",
+    "summary": "Afgørelser truffet efter stk. 2 er bindende for både den skatte- eller afgiftspligtige og skattemyndighederne."
+  },
+  "embedding_text": "Stk. 6. En afgørelse, der træffes efter stk. 2, er bindende for både den skatte- eller afgiftspligtige og skattemyndighederne.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:03:45.035353",
+    "prompt_hash": "7eaebb265a28f6f3a6d688eec78e3789",
+    "version": "1.0"
+  }
+}

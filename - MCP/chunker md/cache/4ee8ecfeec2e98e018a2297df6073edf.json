@@ -1,0 +1,60 @@
+{
+  "law": "sygedagpenge",
+  "section": "§ 19",
+  "subsection": "stk. 3",
+  "main_rule": "Den arbejdsmarkedsbidragspligtige indkomst, for hvilken der ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "§ 16",
+    "§ 71",
+    "§ 87",
+    "§ 33",
+    "§ 52",
+    "§ 3",
+    "stk. 3",
+    "stk. 1",
+    "stk. 4",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "sygedagpenge",
+    "year": 2025,
+    "title": "Stk. 3. Den arbejdsmarkedsbidragspligtige indkomst, for hvilken der ...",
+    "chunk_id": "594c5db9-e026-4e6b-a5ee-0c32d25aede8",
+    "structure_id": "6.17.2",
+    "summary": "Fallback chunk for Stk. 3. Den arbejdsmarkedsbidragspligtige indkomst, for hvilken der ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Den arbejdsmarkedsbidragspligtige indkomst, for hvilken der ...\nStk. 3. Den arbejdsmarkedsbidragspligtige indkomst, for hvilken der skal foretages indeholdelse af arbejdsmarkedsbidrag, omfatter ud over de indkomster, der er nævnt i stk. 1 og 2:\n1)\tIndbetalinger til pensionsordninger som nævnt i pensionsbe\nskatningslovens § 19, herunder indbetalinger til Arbejdsmarkedets Tillægspension vedrørende arbejdsgiverbetalte dagpengeydelser i henhold til lov om sygedagpenge, som arbejdsgivere, tidligere arbejdsgivere og offentlige myndigheder foretager, og skattepligtige arbejdsgiverbetalte præmier for forsikringer, der dækker sundhedsbehandlinger m.v., og som efter aftale mellem en arbejdsgiver og en arbejdstager indgår som en ikke adskilt del af en livsforsikringsordning, der er omfattet af pensionsbeskatningslovens § 19.\n2)\tIndbetalinger til Arbejdsmarkedets Tillægspension, som foretages for modtagere af(207)\na)\tsygedagpenge i henhold til lov om sygedagpenge,\nb)\tbarseldagpenge i henhold til barselloven, c) delpension i henhold til lov om delpension,\nd)\tførtidspension, seniorpension eller tidlig pension i henhold til lov om social pension eller lov om højeste, mellemste, forhøjet almindelig eller almindelig førtidspension m.v.,\ne)\tkontanthjælp, revalideringsydelse eller ledighedsydelse efter § 16, stk. 1, nr. 2, og §§ 71 og 74 di lov om aktiv socialpolitik(208),\nf)\tydelser efter §§ 87 og 88 i barnets lov,\ng)\tfleksydelse efter lov om fleksydelse,\nh)\tdagpenge efter lov om arbejdsløshedsforsikring m.v.,\ni)\tgodtgørelse i henhold til lov om godtgørelse ved deltagelse i erhvervsrettet voksen- og efteruddannelse og j) efterløn i henhold til lov om arbejdsløshedsforsikring\nm.v.\n3)\tIndbetalinger til en supplerende arbejdsmarkedspension, som\ner omfattet af § 19, stk. 4, i pensionsbeskatningsloven efter §§ 33 b-33 e i lov om social pension.\n4)\tIndbetalinger, som de kommunale myndigheder foretager til en ordning omfattet af § 19 i pensionsbeskatningsloven for en person, der mod...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "indbetalinger til Arbejdsmarkedets Tillægspension vedrørende arbejdsgiverbetalte dagpengeydelser i henhold til lov om sygedagpenge, som arbejdsgivere, tidligere arbejdsgivere og offentlige myndigheder foretager, og skattepligtige arbejdsgiverbetalte præmier for forsikringer, der dækker sundhedsbehandlinger m"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.624119",
+    "prompt_hash": "4ee8ecfeec2e98e018a2297df6073edf",
+    "version": "1.0"
+  }
+}

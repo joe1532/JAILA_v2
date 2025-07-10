@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteankeforvaltningen stiller sekretariatsbistand til rådi..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Skatteankeforvaltningen stiller sekretariatsbistand til rådi...",
+    "chunk_id": "b3bec6f2-375e-4a23-8bd0-5389fbec9917",
+    "structure_id": "2.5.3",
+    "summary": "Fallback chunk for Stk. 4. Skatteankeforvaltningen stiller sekretariatsbistand til rådi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Skatteankeforvaltningen stiller sekretariatsbistand til rådi...\nStk. 4. Skatteankeforvaltningen stiller sekretariatsbistand til rådighed for skatteankenævnene, vurderingsankenævnene, motorankenævnene og Landsskatteretten.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:28.936348",
+    "prompt_hash": "7cbf5c06312aa7481e508128b3a0ab98",
+    "version": "1.0"
+  }
+}

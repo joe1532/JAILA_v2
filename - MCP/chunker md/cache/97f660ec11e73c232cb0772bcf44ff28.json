@@ -1,0 +1,45 @@
+{
+  "law": "kommunernes styrelse",
+  "section": "§ 60i",
+  "subsection": "stk. 10",
+  "main_rule": "(335)De kontrakter, der er indgået mellem ToldSkat og kommun..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 60i",
+    "stk. 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "kommunernes_styrelse",
+    "year": 2005,
+    "title": "Stk. 10. (335)De kontrakter, der er indgået mellem ToldSkat og kommun...",
+    "chunk_id": "3bfd3951-98fe-481d-93a0-3b31a7331732",
+    "structure_id": "5.1.9",
+    "summary": "Fallback chunk for Stk. 10. (335)De kontrakter, der er indgået mellem ToldSkat og kommun...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. (335)De kontrakter, der er indgået mellem ToldSkat og kommun...\nStk. 10. (335)De kontrakter, der er indgået mellem ToldSkat og kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60i lov om kommunernes styrelse, om udførelse af selskabsligning, sekretariatsbetjening af skatteankenævn og Grænsegænger- centeret i Øresundsområdet, bortfalder den 1. november 2005.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.928771",
+    "prompt_hash": "97f660ec11e73c232cb0772bcf44ff28",
+    "version": "1.0"
+  }
+}

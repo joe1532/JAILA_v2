@@ -1,0 +1,49 @@
+{
+  "law": "læhegn og tilskud til læplantning",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(304)Ved opgørelsen af den skattepligtige indkomst kan udgif..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "læhegn_og_tilskud_til_læplantning",
+    "year": 2025,
+    "title": "Stk. 3. (304)Ved opgørelsen af den skattepligtige indkomst kan udgif...",
+    "chunk_id": "6c59002f-a683-41cb-bee5-d2e2d82c71e4",
+    "structure_id": "62.1",
+    "summary": "Fallback chunk for Stk. 3. (304)Ved opgørelsen af den skattepligtige indkomst kan udgif...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (304)Ved opgørelsen af den skattepligtige indkomst kan udgif...\nStk. 3. (304)Ved opgørelsen af den skattepligtige indkomst kan udgifter, der afholdes til anlæg af læhegn samt supplerende lægivende løvtræplantning, jf. lov om læhegn og tilskud til læplantning, fradrages fuldt ud i den skattepligtige indkomst i det indkomstår, hvori udgiften er afholdt. Tilskud til læplantning ydet efter lov om læhegn medregnes i den skattepligtige indkomst i samme indkomstår, hvori udgifter efter 1. pkt. afholdes.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.488389",
+    "prompt_hash": "b085aef4777583508618f4c24ef129c8",
+    "version": "1.0"
+  }
+}

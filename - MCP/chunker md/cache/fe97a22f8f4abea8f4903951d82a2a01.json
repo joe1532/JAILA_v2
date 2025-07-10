@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "Selvstændigt erhvervsdrivende, der på grund af afstanden mel..",
+  "conditions": [],
+  "exceptions": [
+    "overstige et grundbeløb på 25"
+  ],
+  "related_sections": [
+    "stk. 8",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomst",
+    "bopæl"
+  ],
+  "tags": [
+    "fradrag",
+    "bopæl"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "bopæl_territorialitet": [
+      "bopæl"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 8. Selvstændigt erhvervsdrivende, der på grund af afstanden mel...",
+    "chunk_id": "a75fbb24-1fb0-437b-abc8-7af6f3038337",
+    "structure_id": "77.6",
+    "summary": "Fallback chunk for Stk. 8. Selvstændigt erhvervsdrivende, der på grund af afstanden mel...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Selvstændigt erhvervsdrivende, der på grund af afstanden mel...\nStk. 8. Selvstændigt erhvervsdrivende, der på grund af afstanden mellem bopæl og et midlertidigt arbejdssted ikke har mulighed for at overnatte på deres sædvanlige bopæl, kan vælge at foretage fradrag med de i stk. 2 og 3 fastsatte satser i stedet for de faktiske udgifter.(409) Fradrag med satserne i stk. 2 og 3 kan dog ikke overstige et grundbeløb på 25.000 kr. (2010-niveau) i et indkomst- år.(410)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.288951",
+    "prompt_hash": "fe97a22f8f4abea8f4903951d82a2a01",
+    "version": "1.0"
+  }
+}

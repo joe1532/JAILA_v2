@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "cf30b8d7-9a7e-4b0a-93e9-3ac58de4eeaf",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov.",
+      "3.\tSkatte-, vurderings- og motorankenævn"
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      1482,
+      1483
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:29:32.846988"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 3.\tSkatte-, vurderings- og motorankenævn\n**CHUNK TYPE:** punkt\n**HEA",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 3.\tSkatte-, vurderings- og motorankenævn: 3.\tSkatte-, vurderings- og motorankenævn...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:32.847280",
+    "prompt_hash": "2078664b95845479dd9d5ba086407beb",
+    "version": "1.0"
+  }
+}

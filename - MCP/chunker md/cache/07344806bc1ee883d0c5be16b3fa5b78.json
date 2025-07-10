@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 5",
+  "subsection": "",
+  "main_rule": "(19) Tab på en fordring kan ikke fradrages, såfremt renteindtægter af fordringen..",
+  "conditions": [
+    "renteindtægter af fordringen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 5. (19) Tab på en fordring kan ikke fradrages, såfremt renteindtægter af fordringen...",
+    "chunk_id": "8bbd7b26-98c5-4d1e-bf90-ca1eee9f770c",
+    "structure_id": "5",
+    "summary": "Fallback chunk for § 5. (19) Tab på en fordring kan ikke fradrages, såfremt renteindtægter af fordringen...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 5. (19) Tab på en fordring kan ikke fradrages, såfremt renteindtægter af fordringen...\nGæld(21)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.079730",
+    "prompt_hash": "07344806bc1ee883d0c5be16b3fa5b78",
+    "version": "1.0"
+  }
+}

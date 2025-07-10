@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5ae80acc-5dff-4076-927f-f8eba9e726ff",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t24. (56) Gevinst på gæld som følge af tvangsakkord i en rekonstruktion eller aftale om en samlet ordning mellem en debitor og dennes kreditorer om bortfald eller nedsættelse af debitors gæld (frivillig akkord) medregnes ikke ved opgørelsen af den skattepligtige indkomst.(57) Den skattefri gevinst opgøres som forskellen mellem gældens værdi ved påtagelsen og fordringens værdi for kreditor på tidspunktet for gældseftergivelsen. Med gældsnedsættelse sidestilles hel eller delvis konvertering af gælden til aktier eller konvertible obligationer.(58)",
+      "Stk. 3. Stk. 1 og 2 finder ikke anvendelse på gæld, der er omfattet af § 21, stk. 2.(59)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      155,
+      159
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:37:11.004692"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** §\t24. (56) Gevinst på gæld som følge af tvangsakkord i en rekonstruktion eller aftale om en samlet ordning mellem en debitor og dennes kreditorer om bortfald eller nedsættelse af debitors gæld (frivillig akkord) medregnes ikke ved opgørelsen af den skattepligtige indkomst.(57) Den skattefri gevinst opgøres som forskellen mellem gæl",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "59",
+      "char_offset": 84,
+      "context": "tet af § 21, stk. 2.(59)\nKap. 4 a. Ikke indb"
+    },
+    {
+      "note_number": "60",
+      "char_offset": 138,
+      "context": "kabskapital\n§ 24\ta. (60) Gevinst og tab på f"
+    }
+  ],
+  "text_for_embedding": "§\t24. (56) Gevinst på gæld som følge af tvangsakkord i en rekonstruktion eller aftale om en samlet ordning mellem en debitor og dennes kreditorer om bortfald eller nedsættelse af debitors gæld (frivillig akkord) medregnes ikke ved opgørelsen af den skattepligtige indkomst.(57) Den skattefri gevinst opgøres som forskellen mellem gældens værdi ved påtagelsen og fordringens værdi for kreditor på tidspunktet for gældseftergivelsen. Med gældsnedsættelse sidestilles hel eller delvis konvertering af gælden til aktier eller konvertible obligationer.(58) → Stk. 3. Stk. 1 og 2 finder ikke anvendelse på gæld, der er omfattet af § 21, stk. 2.(59): Stk. 3. Stk. 1 og 2 finder ikke anvendelse på gæld, der er omfattet af § 21, stk. 2.(59)\nKap. 4 a. Ikke indbetalt selskabskapital\n§ 24\ta. (60) Gevinst og tab på fordringer og gæld vedrørende ikke indbetalt selskabskapital medregnes ikke ved opgørelsen af den skattepligtige indkomst.\nKap. 5. Opgørelse af gevinst og tab på fordringer og gæld...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:37:11.004800",
+    "prompt_hash": "aab2634a0240f3a6da18feacd5080d98",
+    "version": "1.0"
+  }
+}

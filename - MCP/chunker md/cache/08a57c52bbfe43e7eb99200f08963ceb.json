@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "",
+  "main_rule": "(423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bopæl"
+  ],
+  "tags": [
+    "bopæl",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 9. B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan ...",
+    "chunk_id": "d35438d0-f78b-4886-89f1-b189231587f5",
+    "structure_id": "78",
+    "summary": "Fallback chunk for § 9. B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 9. B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan ...\na)\tBefordring mellem sædvanlig bopæl(425) og arbejdsplads i indtil 60 arbejdsdage inden for de forudgående 12 måne- der,(426)\nb)\tbefordring mellem arbejdspladser(427) og\nc)\tbefordring inden for samme arbejdsplads(428).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.325403",
+    "prompt_hash": "08a57c52bbfe43e7eb99200f08963ceb",
+    "version": "1.0"
+  }
+}

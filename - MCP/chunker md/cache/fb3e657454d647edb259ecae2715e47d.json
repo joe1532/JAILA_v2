@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a8104bc1-9725-481b-8934-c5b37ddbd958",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37.",
+      "Stk. 4. (65) Skattepligtige omfattet af § 2 kan vælge at anvende lagerprincippet, jf. § 33, stk. 1, ved opgørelsen af gevinst og tab på følgende fordringer og gæld:"
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      164,
+      165
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:39:06.494879"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 4. (65) Skattepligtige omfattet af § 2 kan vælge at anvende lager",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "65",
+      "char_offset": 8,
+      "context": "Stk. 4. (65) Skattepligtige omfa"
+    }
+  ],
+  "text_for_embedding": "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 4. (65) Skattepligtige omfattet af § 2 kan vælge at anvende lagerprincippet, jf. § 33, stk. 1, ved opgørelsen af gevinst og tab på følgende fordringer og gæld:: Stk. 4. (65) Skattepligtige omfattet af § 2 kan vælge at anvende lagerprincippet, jf. § 33, stk. 1, ved opgørelsen af gevinst og tab på følgende fordringer og gæld:...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:39:06.500111",
+    "prompt_hash": "fb3e657454d647edb259ecae2715e47d",
+    "version": "1.0"
+  }
+}

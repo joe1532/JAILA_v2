@@ -1,0 +1,50 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 14",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteankeforvaltningen foretager visitering af klager.",
+  "conditions": [
+    "visitering kan ændres",
+    "ingen afgørelse truffet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "visitering",
+    "klager",
+    "afgørelse"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2025,
+    "title": "Visitering af klager",
+    "chunk_id": "f3a9c1b2-4d5e-4b9f-8f3e-9c6a8b7e4d2f",
+    "structure_id": "4.2.3",
+    "summary": "Skatteankeforvaltningen kan ændre visitering af klager, hvis sagen skal afgøres af en anden myndighed."
+  },
+  "embedding_text": "Stk. 4. Skatteankeforvaltningen foretager visitering af klager, jf. stk. 1-3. En visitering kan ændres af skatteankeforvaltningen, hvis der endnu ikke er truffet afgørelse vedrørende klagen og det konstateres, at sagen efter reglerne i stk. 1 eller 3 skal eller kan afgøres af en anden myndighed end den, sagen er visiteret til.",
+  "quality_score": 0.9,
+  "tags": [
+    "visitering",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "visitering",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:05:20.648280",
+    "prompt_hash": "0ad5a2995d6bd725767dc79be5673908",
+    "version": "1.0"
+  }
+}

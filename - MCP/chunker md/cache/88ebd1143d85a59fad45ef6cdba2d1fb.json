@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "",
+  "main_rule": "januar forfattes der efter et af ministeren for skatter og afgifte..",
+  "conditions": [
+    "nogen, der er opført på den ældre ligningsliste, ikke optages på mandtalslisten, bemærkning om grunden hertil"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "§ 2",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bopæl"
+  ],
+  "tags": [
+    "bopæl",
+    "hjemsted",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl",
+      "hjemsted"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 20. Inden den 15. januar forfattes der efter et af ministeren for skatter og afgifte...",
+    "chunk_id": "7d350ca3-1bd8-4a1e-a359-3676cbdb86df",
+    "structure_id": "20",
+    "summary": "Fallback chunk for § 20. Inden den 15. januar forfattes der efter et af ministeren for skatter og afgifte...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 20. Inden den 15. januar forfattes der efter et af ministeren for skatter og afgifte...\nI et særligt afsnit af mandtalslisten opføres de skattepligtige, som uden at være bosatte eller have hjemsted i kommunen i den har indtægter af hvilke der i henhold til de kommunale beskatningsregler skal svares erhvervsskat, med angivelse af, om de antages at have bopæl (for dødsboer og aktieselskaber m m, jf. § 2, nr. 4 og 5, bestyrelse eller hovedkontor) her i landet og da hvor.\nFor de skattepligtige, der er flyttet til kommunen efter den sidste skatteligning, gøres bemærkning herom i mandtalslisten, og på lignende måde gøres der, såfremt nogen, der er opført på den ældre ligningsliste, ikke optages på mandtalslisten, bemærkning om grunden hertil.\nEn afskrift af mandtalslisten bliver inden den 15. januar at tilsende skatterådet for den skattekreds, hvortil kommunen hører.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:53.341462",
+    "prompt_hash": "88ebd1143d85a59fad45ef6cdba2d1fb",
+    "version": "1.0"
+  }
+}

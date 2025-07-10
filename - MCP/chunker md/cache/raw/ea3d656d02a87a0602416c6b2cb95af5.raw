@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "520f8611-9443-45aa-a224-41df59ad2799",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt:",
+      "1)\tFondens formål er at eje og drive den virksomhed, som direkte eller indirekte ejes af det selskab, hvis aktier overdra- ges(201)."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      502,
+      503
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:14:29.689632"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → 1)\tFondens formål er at eje og drive den virksomhed, som direkte eller indirekte ejes af det selskab, hvis aktier overdra- ges(",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "201",
+      "char_offset": 126,
+      "context": " aktier overdra- ges(201)."
+    }
+  ],
+  "text_for_embedding": "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → 1)\tFondens formål er at eje og drive den virksomhed, som direkte eller indirekte ejes af det selskab, hvis aktier overdra- ges(201).: 1)\tFondens formål er at eje og drive den virksomhed, som direkte eller indirekte ejes af det selskab, hvis aktier overdra- ges(201)....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:14:29.690082",
+    "prompt_hash": "ea3d656d02a87a0602416c6b2cb95af5",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "law": "Skatteloven",
+  "section": "§ 15",
+  "subsection": "stk. 6",
+  "main_rule": "Personer, som indstilles til udnævnelse efter stk. 3, 4 eller 5, har pligt til at modtage skatteministerens udnævnelse.",
+  "conditions": [
+    "indstillet til udnævnelse efter stk. 3, 4 eller 5"
+  ],
+  "exceptions": [
+    "Personer fyldt 60 år ved funktionsperiodens begyndelse",
+    "Personer med to hele sammenhængende funktionsperioder i nævn",
+    "Personer uden dansk indfødsret",
+    "Personer med rimelig grund til fritagelse"
+  ],
+  "related_sections": [
+    "stk. 3",
+    "stk. 4",
+    "stk. 5"
+  ],
+  "cross_references": [
+    "§ 15"
+  ],
+  "legal_concepts": [
+    "udnævnelse",
+    "skatteminister",
+    "fritagelse"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Udnævnelse og fritagelse",
+    "chunk_id": "d3f9c8e2-4b5b-4f8e-9c3b-2f6e5a9c8b7f",
+    "structure_id": "2.11.4",
+    "summary": "Personer indstillet til udnævnelse skal modtage denne, medmindre de opfylder visse undtagelseskriterier."
+  },
+  "embedding_text": "Stk. 6. Personer, som indstilles til udnævnelse efter stk. 3, 4 eller 5, har pligt til at modtage skatteministerens udnævnelse, medmindre de er afskåret herfra efter § 15. Følgende personer kan dog meddele skatteministeren, at de ikke ønsker at modtage udnævnelsen: 1) Personer, der ved funktionsperiodens begyndelse er fyldt 60 år. 2) Personer, der har været medlem af et skatte-, vurderings- eller motorankenævn i to hele sammenhængende funktionsperioder. 3) Personer, der ikke har dansk indfødsret. 4) Personer, der på grund af deres helbredstilstand, varetagelse af andet offentligt hverv, forretninger el.lign. har rimelig grund til at ønske sig fritaget for hvervet.",
+  "quality_score": 0.95,
+  "tags": [
+    "offentligt hverv",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.925,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "offentligt hverv",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:44:50.252889",
+    "prompt_hash": "0901220780e3677d8273f5894666d530",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Ved koncernforbundne juridiske personer forstås juridiske pe..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Ved koncernforbundne juridiske personer forstås juridiske pe...",
+    "chunk_id": "b7d86ac4-3b5c-4d12-bb53-bc20126030a0",
+    "structure_id": "2.2",
+    "summary": "Fallback chunk for Stk. 3. Ved koncernforbundne juridiske personer forstås juridiske pe...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Ved koncernforbundne juridiske personer forstås juridiske pe...\nStk. 3. Ved koncernforbundne juridiske personer forstås juridiske personer, hvor samme kreds af selskabsdeltagere har bestemmende indflydelse, eller hvor der er fælles ledelse.(11)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.179449",
+    "prompt_hash": "79fdba024826ef3268fb4ebb5961a4eb",
+    "version": "1.0"
+  }
+}

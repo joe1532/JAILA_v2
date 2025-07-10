@@ -1,0 +1,48 @@
+{
+  "law": "uddannelsesopsparing er indsat på en uddannelseskonto eller i henhold til lov om boligsparekontrakter er opsparet i henhold til en boligsparekontrakt",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "december 1993 i henhold til lov om uddannelsesopsparing er indsat på en uddannelseskonto eller i henhold til lov om boligsparekontrakter er opsparet i henhold til en boligsparekontrakt, medregnes alene ved opgørelsen af barnets skattepligtige indkomst",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "renter",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "uddannelsesopsparing_er_indsat_på_en_uddannelseskonto_eller_i_henhold_til_lov_om_boligsparekontrakter_er_opsparet_i_henhold_til_en_boligsparekontrakt",
+    "year": 1993,
+    "title": "Stk. 5. Renter af beløb, der senest den 31. december 1993 i henhold ...",
+    "chunk_id": "fe0ac696-952f-49bc-8381-56c251178145",
+    "structure_id": "1.6.4",
+    "summary": "Fallback chunk for Stk. 5. Renter af beløb, der senest den 31. december 1993 i henhold ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Renter af beløb, der senest den 31. december 1993 i henhold ...\nStk. 5. Renter af beløb, der senest den 31. december 1993 i henhold til lov om uddannelsesopsparing er indsat på en uddannelseskonto eller i henhold til lov om boligsparekontrakter er opsparet i henhold til en boligsparekontrakt, medregnes alene ved opgørelsen af barnets skattepligtige indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.544432",
+    "prompt_hash": "ce63e7e2a1f3cb04afba7f0045482e33",
+    "version": "1.0"
+  }
+}

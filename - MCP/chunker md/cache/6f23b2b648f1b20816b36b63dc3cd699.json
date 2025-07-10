@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Connection error.",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "0d2cffc9-08ed-4658-84c3-158533a3ef15",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722)",
+      "Stk. 11. (738)Stk. 1-10 finder ikke anvendelse, hvis tildelingen af købe- eller tegningsretter er omfattet af § 7 P, jf. dog § 7 P, stk. 12 og 13."
+    ],
+    "section_info": {
+      "stykke": "11"
+    },
+    "line_range": [
+      1337,
+      1338
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:55:33.567780"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "738",
+      "char_offset": 9,
+      "context": "Stk. 11. (738)Stk. 1-10 finder ikk"
+    }
+  ],
+  "text_for_embedding": "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722) → Stk. 11. (738)Stk. 1-10 finder ikke anvendelse, hvis tildelingen af købe- eller tegningsretter er omfattet af § 7 P, jf. dog § 7 P, stk. 12 og 13.: Stk. 11. (738)Stk. 1-10 finder ikke anvendelse, hvis tildelingen af købe- eller tegningsretter er omfattet af § 7 P, jf. dog § 7 P, stk. 12 og 13....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:55:33.571227",
+    "prompt_hash": "6f23b2b648f1b20816b36b63dc3cd699",
+    "version": "1.0"
+  }
+}

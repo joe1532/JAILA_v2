@@ -1,0 +1,58 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2",
+  "subsection": "stk. 1, nr. 4",
+  "main_rule": "Udøvelse af erhverv med fast driftssted her i landet medfører skattepligt.",
+  "conditions": [
+    "erhverv med fast driftssted",
+    "erhverv om bord på skib med hjemsted her"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "fast driftssted",
+    "erhvervsvirksomhed"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2023,
+    "title": "Udøver et erhverv med fast driftssted her i landet",
+    "chunk_id": "d3f9c7a1-4b2e-4c76-9a58-f30d36cf7a78",
+    "structure_id": "1.2.4",
+    "summary": "Skattepligt opstår ved udøvelse af erhverv med fast driftssted i Danmark, herunder indkomst fra sådanne virksomheder og aktier knyttet til driftsstedet."
+  },
+  "embedding_text": "Udøvelse af erhverv med fast driftssted her i landet medfører skattepligt. Dette inkluderer indkomst fra erhvervsvirksomhed, bortforpagtning, og aktier knyttet til driftsstedet.",
+  "quality_score": 0.9,
+  "practical_examples": [
+    "gevinst, tab og udbytte af aktier, der indgår i driftsstedets anlægskapital"
+  ],
+  "tags": [
+    "fast driftssted",
+    "skattepligt",
+    "bortforpagtning",
+    "tab",
+    "hjemsted"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt",
+      "hjemsted"
+    ],
+    "øvrige": [
+      "fast driftssted",
+      "bortforpagtning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:07.449374",
+    "prompt_hash": "d6931acd6ed70c463eaafd57c59df6b3",
+    "version": "1.0"
+  }
+}

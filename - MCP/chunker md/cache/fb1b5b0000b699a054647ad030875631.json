@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 21",
+  "subsection": "",
+  "main_rule": "En skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den næ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 21"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "ansættelse"
+  ],
+  "tags": [
+    "skattepligt",
+    "ansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "procedurer": [
+      "ansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 21. En skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den næ...",
+    "chunk_id": "d03973da-6c0d-423a-ba69-32a57d040f16",
+    "structure_id": "21",
+    "summary": "Fallback chunk for § 21. En skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den næ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 21. En skattepligtig bliver som regel at sætte i skat i den kommune, hvor han den næ...\nMinisteren for skatter og afgifter afgør alle tvivlsomme spørgsmål om, i hvilken kommune, en ansættelse skal finde sted.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:02.454596",
+    "prompt_hash": "fb1b5b0000b699a054647ad030875631",
+    "version": "1.0"
+  }
+}

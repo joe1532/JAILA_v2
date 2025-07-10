@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9f8a9d24-fe1e-472a-b23e-83e2fc545947",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10.",
+      "Stk. 4. (73) Skattepligtige omfattet af §§ 2 eller 13 skal ved afståelse af fordringer, som er registreret i en værdipapircentral inden for samme fondskode, eller fordringer udstedt på samme vilkår af samme udsteder anvende den gennemsnitlige anskaffelsessum for samtlige disse fordringer. Tilsvarende anvendes for selskabers gæld og personers gæld omfattet af § 19, der er udstedt på samme vilkår af samme udsteder, den gennemsnitlige anskaffelsessum for samtlige disse gældsforhold."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      226,
+      227
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:48:10.697758"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10. → Stk. 4. (73) Skattepligtige omfattet af §§ 2 eller 13 skal ved afståelse af fordringer, som er registreret i en værdipapircentral inden for samme fondskode, eller fordringer udstedt på ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "73",
+      "char_offset": 8,
+      "context": "Stk. 4. (73) Skattepligtige omfa"
+    }
+  ],
+  "text_for_embedding": "§ 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10. → Stk. 4. (73) Skattepligtige omfattet af §§ 2 eller 13 skal ved afståelse af fordringer, som er registreret i en værdipapircentral inden for samme fondskode, eller fordringer udstedt på samme vilkår af samme udsteder anvende den gennemsnitlige anskaffelsessum for samtlige disse fordringer. Tilsvarende anvendes for selskabers gæld og personers gæld omfattet af § 19, der er udstedt på samme vilkår af samme udsteder, den gennemsnitlige anskaffelsessum for samtlige disse gældsforhold.: Stk. 4. (73) Skattepligtige omfattet af §§ 2 eller 13 skal ved afståelse af fordringer, som er registreret i en værdipapircentral inden for samme fondskode, eller fordringer udstedt på samme vilkår af samme udsteder anvende den gennemsnitlige anskaffelsessum for samtlige disse fordringer. Tilsvarende anvendes for selskabers gæld og personers gæld omfattet af § 19, der er udstedt på samme vilkår af samme udsteder, den gennemsnitlige anskaffelsessum for samtlige disse gældsforhold....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:10.697971",
+    "prompt_hash": "665e0fa2361f119d4bb515f1889024b9",
+    "version": "1.0"
+  }
+}

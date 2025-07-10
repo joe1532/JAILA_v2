@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(127)Et forhold i en ansættelse af indkomstskat, ejendomsvær..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse"
+  ],
+  "tags": [
+    "indkomstskat",
+    "ejendomsskat",
+    "ansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat",
+      "ejendomsskat"
+    ],
+    "procedurer": [
+      "ansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (127)Et forhold i en ansættelse af indkomstskat, ejendomsvær...",
+    "chunk_id": "068c2520-b0fc-4d1e-b2f1-c98ad8484d1d",
+    "structure_id": "3.14.2",
+    "summary": "Fallback chunk for Stk. 3. (127)Et forhold i en ansættelse af indkomstskat, ejendomsvær...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (127)Et forhold i en ansættelse af indkomstskat, ejendomsvær...\nStk. 3. (127)Et forhold i en ansættelse af indkomstskat, ejendomsværdiskat, grundskyld eller dækningsafgift kan, hvis den skattepligtige ikke udtaler sig imod ansættelsen, ændres af told- og skatteforvaltningen af de grunde, der er nævnt i stk. 1, selv om skatteanke- forvaltningen, skatteankenævnet, Skatterådet eller Landsskatteretten tidligere har truffet afgørelse om forholdet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.973129",
+    "prompt_hash": "f36690c1b1c54ab80da8379b70ab45f8",
+    "version": "1.0"
+  }
+}

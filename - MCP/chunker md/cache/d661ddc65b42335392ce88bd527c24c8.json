@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "0d6eb87b-9189-4777-9e49-fd5e01d4f3c6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 1.\tDenne lov omfatter",
+      "Stk. 3. (6)Loven omfatter ikke gevinst og tab på fordringer og gæld, der indgår i beskatningen af avance ved salg af fast ejendom, der henhører til den skattepligtiges næringsvej, jf. statsskattelovens § 4, jf. § 5 a."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      22,
+      23
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:11:29.670247"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 1.\tDenne lov omfatter → Stk. 3. (6)Loven omfatter ikke gevinst og tab på fordringer og gæld, der indgår i beskatningen af avance ved salg af fast ejendom, der henhører til den skattepligtiges næringsvej, jf. statsskattelovens § 4, jf. § 5 a.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** sk",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "6",
+      "char_offset": 8,
+      "context": "Stk. 3. (6)Loven omfatter ikke "
+    }
+  ],
+  "text_for_embedding": "§ 1.\tDenne lov omfatter → Stk. 3. (6)Loven omfatter ikke gevinst og tab på fordringer og gæld, der indgår i beskatningen af avance ved salg af fast ejendom, der henhører til den skattepligtiges næringsvej, jf. statsskattelovens § 4, jf. § 5 a.: Stk. 3. (6)Loven omfatter ikke gevinst og tab på fordringer og gæld, der indgår i beskatningen af avance ved salg af fast ejendom, der henhører til den skattepligtiges næringsvej, jf. statsskattelovens § 4, jf. § 5 a....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:11:29.670316",
+    "prompt_hash": "d661ddc65b42335392ce88bd527c24c8",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 2",
+  "main_rule": "Koncernselskabsaktier anses for ejet direkte af de af det ej..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 2",
+    "§ 31",
+    "§ 16",
+    "§ 4",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3",
+    "stk. 4",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Koncernselskabsaktier anses for ejet direkte af de af det ej...",
+    "chunk_id": "82e91a20-9642-44b9-b51d-9a23d87eb8d8",
+    "structure_id": "6.1",
+    "summary": "Fallback chunk for Stk. 2. Koncernselskabsaktier anses for ejet direkte af de af det ej...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Koncernselskabsaktier anses for ejet direkte af de af det ej...\nStk. 2. Koncernselskabsaktier anses for ejet direkte af de af det ejende koncernselskabs (mellemholdingselskabets) aktionærer, som er omfattet af selskabsskattelovens § 1, § 2, stk. 1, litra a, eller §§ 31 A eller 32, fondsbeskatningslovens § 1 eller ligningslovens § 16 H, og som ejer mindst 10 pct. af aktiekapitalen i det underliggende selskab i ethvert led mellem aktionæren og mellemholdingselskabet. Det gælder dog kun, hvis alle betingelserne i § 4 A, stk. 3, nr. 1-5, er opfyldt. § 4 A, stk. 4-6, finder tilsvarende anvendelse. Stk. 3. Koncernselskabsaktier, jf. stk. 1, omfatter ikke konvertible obligationer og tegningsretter til konvertible obligationer.(29)\nDefinition af skattefri porteføljeaktier",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:15.914959",
+    "prompt_hash": "ef17f5f519c09ab4adeaed7b17abbe71",
+    "version": "1.0"
+  }
+}

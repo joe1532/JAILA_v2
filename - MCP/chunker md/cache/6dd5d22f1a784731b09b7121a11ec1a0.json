@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "stk. 9",
+  "main_rule": "7 for den ægtefælle, der har det højeste beregningsgrundlag efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "stk. 9",
+    "stk. 8",
+    "stk. 7",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Forskellen mellem skatten efter stk. 8 og skatten efter stk....",
+    "chunk_id": "f0169d06-e036-485d-88ec-db892d4970fc",
+    "structure_id": "9.7",
+    "summary": "Fallback chunk for Stk. 9. Forskellen mellem skatten efter stk. 8 og skatten efter stk....",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Forskellen mellem skatten efter stk. 8 og skatten efter stk....\nStk. 9. Forskellen mellem skatten efter stk. 8 og skatten efter stk. 7 for den ægtefælle, der har det højeste beregningsgrundlag efter stk. 7, udgør skatten af ægtefællernes samlede positive nettokapita- lindkomst, jf. dog § 19, stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:20.912652",
+    "prompt_hash": "6dd5d22f1a784731b09b7121a11ec1a0",
+    "version": "1.0"
+  }
+}

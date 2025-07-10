@@ -1,0 +1,53 @@
+{
+  "law": "social pension",
+  "section": "§ 1",
+  "subsection": "stk. 3",
+  "main_rule": "1 udgør 8 for indkomstårene 2018 og 2019 og 12 for indkomståret 2020 og efterfølgende indkomstår, jf",
+  "conditions": [
+    "den folkepensionsalder, jf"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "social_pension",
+    "year": 2018,
+    "title": "Stk. 3. Procenten nævnt i stk. 1 udgør 8 for indkomstårene 2018 og 2...",
+    "chunk_id": "ca5edb01-e2e0-4ccc-8bb0-148152113ce5",
+    "structure_id": "87.2",
+    "summary": "Fallback chunk for Stk. 3. Procenten nævnt i stk. 1 udgør 8 for indkomstårene 2018 og 2...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Procenten nævnt i stk. 1 udgør 8 for indkomstårene 2018 og 2...\nStk. 3. Procenten nævnt i stk. 1 udgør 8 for indkomstårene 2018 og 2019 og 12 for indkomståret 2020 og efterfølgende indkomstår, jf. dog 2. pkt. Fra og med det 15. indkomstår før det indkomstår, hvor personen når den folkepensionsalder, jf. § 1 a i lov om social pension, der gælder for den pågældende ved indkomstårets begyndelse, udgør procenten 20 for indkomståret 2018, 22 for indkomståret 2019 og 32 for indkomståret 2020 og efterfølgende indkomst- år(497).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.783924",
+    "prompt_hash": "509d7768ddd6453e9091e1deb58a09d6",
+    "version": "1.0"
+  }
+}

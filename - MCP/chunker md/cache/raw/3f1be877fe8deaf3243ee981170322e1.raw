@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e6cca492-757b-4f5f-906c-597ec3b1b21b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 3. Følgende udlodninger behandles efter reglerne om beskatning af gevinst og tab ved afståelse af aktier m.v.:",
+      "1)\tUdlodning af likvidationsprovenu foretaget i det kalenderår, hvori selskabet endeligt opløses, medmindre(655) udlodningen er omfattet af stk. 2, nr. 2, eller en af følgende betingelser er opfyldt:"
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      1035,
+      1041
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:46:13.480196"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 3. Følgende udlodninger behandles efter reglerne om beskatning af gevinst og tab ved afståelse af aktier m.v.: → 1)\tUdlodning af likvidationsprovenu foretaget i det kalenderår, hvori",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "655",
+      "char_offset": 107,
+      "context": "t opløses, medmindre(655) udlodningen er omfa"
+    },
+    {
+      "note_number": "656",
+      "char_offset": 1798,
+      "context": "ab, jf. § 2, stk. 3.(656)"
+    }
+  ],
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 3. Følgende udlodninger behandles efter reglerne om beskatning af gevinst og tab ved afståelse af aktier m.v.: → 1)\tUdlodning af likvidationsprovenu foretaget i det kalenderår, hvori selskabet endeligt opløses, medmindre(655) udlodningen er omfattet af stk. 2, nr. 2, eller en af følgende betingelser er opfyldt:: 1)\tUdlodning af likvidationsprovenu foretaget i det kalenderår, hvori selskabet endeligt opløses, medmindre(655) udlodningen er omfattet af stk. 2, nr. 2, eller en af følgende betingelser er opfyldt:\na)\tDet modtagende selskab ejer mindst 10 pct. af aktiekapitalen i det selskab, der likvideres, og udlodningen omfattes af selskabsskattelovens § 2, stk. 1, litra c.\nb)\tDet modtagende selskab ejer mindre end 10 pct. af aktiekapitalen, er skattepligtigt af udbytter, jf. selskabsskattelovens § 2, stk. ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:46:13.480271",
+    "prompt_hash": "3f1be877fe8deaf3243ee981170322e1",
+    "version": "1.0"
+  }
+}

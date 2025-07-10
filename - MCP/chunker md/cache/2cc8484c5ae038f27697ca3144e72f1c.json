@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Når der er foretaget en regulering af handelsværdien efter s..",
+  "conditions": [
+    "der er foretaget en regulering af handelsværdien efter s",
+    "der er foretaget en regulering af handelsværdien efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Når der er foretaget en regulering af handelsværdien efter s...",
+    "chunk_id": "abe551ad-0342-4ed1-b453-b7b468598bcf",
+    "structure_id": "62.14",
+    "summary": "Fallback chunk for Stk. 4. Når der er foretaget en regulering af handelsværdien efter s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Når der er foretaget en regulering af handelsværdien efter s...\nStk. 4. Når der er foretaget en regulering af handelsværdien efter stk. 1-3, bortfalder den resterende henstandssaldo.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:19.314229",
+    "prompt_hash": "2cc8484c5ae038f27697ca3144e72f1c",
+    "version": "1.0"
+  }
+}

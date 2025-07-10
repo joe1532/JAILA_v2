@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2162d09e-78c9-4c5a-8897-b787d3ed50c6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved at arbejdsgiveren yder denne et lån til dækning af udgifterne ved behandling for misbrug af medicin, alkohol eller andre rusmidler eller ved rygeafvænning. Såfremt arbejdsgiveren har valgt at tegne en forsikring til dækning af udgifter i forbindelse med de nævnte behandlinger, eller såfremt medarbejderen har tegnet en sådan forsikring og arbejdsgiveren dækker medarbejderens udgifter hertil, medregnes tilsvarende ikke forsikringspræmien eller det fra arbejdsgiveren modtagne beløb ved opgørelsen af medarbejderens skattepligtige indkomst.",
+      "Stk. 7. (751)Ved opgørelsen af den skattepligtige indkomst medregnes ikke værdien af test for covid-19, test for antistoffer for covid- 19 og personlige værnemidler, der har til formål at begrænse"
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      1362,
+      1364
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:58:46.775356"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "751",
+      "char_offset": 8,
+      "context": "Stk. 7. (751)Ved opgørelsen af de"
+    },
+    {
+      "note_number": "752",
+      "char_offset": 553,
+      "context": " kommunalbestyrelser(752). Skattefriheden eft"
+    },
+    {
+      "note_number": "753",
+      "char_offset": 819,
+      "context": "v og dennes husstand(753)."
+    }
+  ],
+  "text_for_embedding": "§ 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved at arbejdsgiveren yder denne et lån til dækning af udgifterne ved behandling for misbrug af medicin, alkohol eller andre rusmidler eller ved rygeafvænning. Såfremt arbejdsgiveren har valgt at tegne en forsikring til dækning af udgifter i forbindelse med de nævnte behandlinger, eller såfremt medarbejderen har tegnet en sådan forsikring og arbejdsgiveren dækker medarbejderens udgifter hertil, medregnes tilsvarende ikke forsikringspræmien eller det fra arbejdsgiveren modtagne beløb ved opgørelsen af medarbejderens skattepligtige indkomst. → Stk. 7. (751)Ved opgørelsen af den skattepligtige indkomst medregnes ikke værdien af test for covid-19, test for antistoffer for covid- 19 og personlige værnemidler, der har til formål at begrænse: Stk. 7. (751)Ved opgørelsen af den skattepligtige indkomst medregnes ikke værdien af test for covid-19, test for antistoffer for covid- 19 og personlige værnemidler, der har til formål at begrænse\nspredningen af smitte med covid-19, når test og værnemidler modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt eller som led i virket som medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, he...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:58:46.779631",
+    "prompt_hash": "59131da97f5dd68a82e6ea723d0ecd88",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "law": "Danmarks Forsknings",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Personer, hvis kvalifikationer som forskere ved påbegyndelse..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3",
+    "nr. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "danmarks_forsknings",
+    "year": 2025,
+    "title": "Stk. 4. Personer, hvis kvalifikationer som forskere ved påbegyndelse...",
+    "chunk_id": "b3b21dda-d251-4f26-80d9-73dcc0efbaba",
+    "structure_id": "6.13.3",
+    "summary": "Fallback chunk for Stk. 4. Personer, hvis kvalifikationer som forskere ved påbegyndelse...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Personer, hvis kvalifikationer som forskere ved påbegyndelse...\nStk. 4. Personer, hvis kvalifikationer som forskere ved påbegyndelsen af ansættelsesforholdet er godkendt afen offentlig forskningsinstitution eller Danmarks Frie Forskningsfond, jf. lov om Danmarks Forsknings- og Innovationspolitiske Råd og Danmarks Frie Forskningsfond, og som skal udføre forskningsarbejde, er ikke omfattet af vederlagskravet i stk. 3, nr. 3.(187)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.274672",
+    "prompt_hash": "d81158be59a483ff3d196e16a4000168",
+    "version": "1.0"
+  }
+}

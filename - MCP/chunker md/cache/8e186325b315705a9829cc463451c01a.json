@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "stk. 4",
+  "main_rule": "5, 6 og 7, finder § 29 dog anvendelse, hvis der er indgået modgående kontrakter eller forretninger",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29",
+    "§ 7",
+    "§ 4",
+    "stk. 4",
+    "stk. 1",
+    "stk. 2",
+    "nr. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (93)Uanset reglerne i stk. 1, nr. 5, 6 og 7, finder § 29 dog...",
+    "chunk_id": "e855719d-30f8-4a9d-ab24-6272b59aa1d8",
+    "structure_id": "33.3",
+    "summary": "Fallback chunk for Stk. 4. (93)Uanset reglerne i stk. 1, nr. 5, 6 og 7, finder § 29 dog...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (93)Uanset reglerne i stk. 1, nr. 5, 6 og 7, finder § 29 dog...\nStk. 4. (93)Uanset reglerne i stk. 1, nr. 5, 6 og 7, finder § 29 dog anvendelse, hvis der er indgået modgående kontrakter eller forretninger. Er der indgået modgående kontrakter eller forretninger i forhold til køberetter til aktier, der er omfattet af ligningslovens §§ 7 P eller 28, finder § 29 dog kun anvendelse for de modgående kontrakter eller forretninger, der ikke er omfattet af ligningslovens §§ 7 P eller 28.(94) Som modgående kontrakter eller forretninger betragtes også modgående kontrakter eller forretninger, der er indgået af den skattepligtiges ægtefælle eller af et koncernforbundet selskab, jf. § 4, stk. 2, og modgående kontrakter eller forretninger, der er indgået af et selskab mv., hvori den skattepligtige er hovedaktionær, jf. aktieavancebeskatningslovens § 4, eller omvendt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.465862",
+    "prompt_hash": "8e186325b315705a9829cc463451c01a",
+    "version": "1.0"
+  }
+}

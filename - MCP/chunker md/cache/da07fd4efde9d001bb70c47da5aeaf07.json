@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 5",
+  "subsection": "stk. 4",
+  "main_rule": "Ved senere afståelse af den genopførte ejendom kan den skatt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Ved senere afståelse af den genopførte ejendom kan den skatt...",
+    "chunk_id": "9cf5f2b1-5bbe-4740-bd2a-e874a8b16b7d",
+    "structure_id": "18.3",
+    "summary": "Fallback chunk for Stk. 4. Ved senere afståelse af den genopførte ejendom kan den skatt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Ved senere afståelse af den genopførte ejendom kan den skatt...\nStk. 4. Ved senere afståelse af den genopførte ejendom kan den skattepligtige ved opgørelsen af den regulerede anskaffelsessum efter § 5 og § 5 A kun medregne\n1)\tanskaffelsesudgifter, der er afholdt før skaden,\n2)\tvedligeholdelses- og forbedringsudgifter, der er afholdt før skaden, i det omfang de kan medregnes efter § 5, stk. 2,\n3)\tbeløb, hvormed udgifterne til genopførelsen måtte overstige forsikrings- eller erstatningssummen, og\n4)\tudgifter til vedligeholdelse og forbedring af den genopførte ejendom, i det omfang de kan medregnes efter § 5, stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:56.264687",
+    "prompt_hash": "da07fd4efde9d001bb70c47da5aeaf07",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 17",
+  "subsection": "stk. 4",
+  "main_rule": "Uanset skatteforvaltningslovens § 17 kan told- og skatteforv..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 17",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Uanset skatteforvaltningslovens § 17 kan told- og skatteforv...",
+    "chunk_id": "1e471ba0-c7d6-4ad7-a262-34bd433544d4",
+    "structure_id": "8.3.3",
+    "summary": "Fallback chunk for Stk. 4. Uanset skatteforvaltningslovens § 17 kan told- og skatteforv...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Uanset skatteforvaltningslovens § 17 kan told- og skatteforv...\nStk. 4. Uanset skatteforvaltningslovens § 17 kan told- og skatteforvaltningen oplyse den indeholdelsespligtige om godtgørelser som omhandlet i stk. 1 udbetalt af den pågældende indeholdelsespligtige, som told- og skatteforvaltningen anser for skattepligtige, herunder om modtagerne af sådanne godtgørelser, og om der er udsendt agterskrivelser eller årsopgørelser til modtagerne, hvori godtgørelserne er medregnet.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "om modtagerne af sådanne godtgørelser, og om der er udsendt agterskrivelser eller årsopgørelser til modtagerne, hvori godtgørelserne er medregnet"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.730609",
+    "prompt_hash": "02f44fbc9f321d072e51d0cdc5007ee0",
+    "version": "1.0"
+  }
+}

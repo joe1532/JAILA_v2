@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2346c8e8-a0e4-420e-9b00-b5313233e1ce",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 15\tB. (Ophævet).",
+      "Stk. 3. (595)Aktiver omfattet af bundfradraget i stk. 1, 2. pkt., er biler og varebiler som nævnt i stk. 2, nr. 1 og 2, der udleder 0 g CO2 pr. km, eller der udleder mere end 0 g CO2, men under 50 g CO2 pr. km."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      969,
+      970
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:34:51.659109"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 15\tB. (Ophævet). → Stk. 3. (595)Aktiver omfattet af bundfradraget i stk. 1, 2. pkt., er biler og varebiler som nævnt i stk. 2, nr. 1 og 2, der udleder 0 g CO2 pr. km, eller der udleder mere end 0 g CO2, men under 50 g CO2 pr. km.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "595",
+      "char_offset": 8,
+      "context": "Stk. 3. (595)Aktiver omfattet af "
+    }
+  ],
+  "text_for_embedding": "§ 15\tB. (Ophævet). → Stk. 3. (595)Aktiver omfattet af bundfradraget i stk. 1, 2. pkt., er biler og varebiler som nævnt i stk. 2, nr. 1 og 2, der udleder 0 g CO2 pr. km, eller der udleder mere end 0 g CO2, men under 50 g CO2 pr. km.: Stk. 3. (595)Aktiver omfattet af bundfradraget i stk. 1, 2. pkt., er biler og varebiler som nævnt i stk. 2, nr. 1 og 2, der udleder 0 g CO2 pr. km, eller der udleder mere end 0 g CO2, men under 50 g CO2 pr. km....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:34:51.659289",
+    "prompt_hash": "f5c2345c2775122ccae273db55e13948",
+    "version": "1.0"
+  }
+}

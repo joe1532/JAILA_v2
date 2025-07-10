@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Ved enhver ændring af sælgers afståelsessum for et aktiv som..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "ansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Ved enhver ændring af sælgers afståelsessum for et aktiv som...",
+    "chunk_id": "1d61fa67-b7b7-466b-9e8e-a9986c6aef19",
+    "structure_id": "6.4",
+    "summary": "Fallback chunk for Stk. 7. Ved enhver ændring af sælgers afståelsessum for et aktiv som...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Ved enhver ændring af sælgers afståelsessum for et aktiv som...\nStk. 7. Ved enhver ændring af sælgers afståelsessum for et aktiv som følge af en ændret skatteansættelse skal købers anskaffelsessum for det pågældende aktiv ændres tilsvarende. Ved enhver ændring\naf købers anskaffelsessum for et aktiv, skal sælgers afståelsessum for det pågældende aktiv ændres tilsvarende.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.003349",
+    "prompt_hash": "5844d732c87e6c7155b587bd7fc32cf2",
+    "version": "1.0"
+  }
+}

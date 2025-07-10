@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "fc85fed0-1480-4cc4-bcf2-3b2745c0c5f7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation.",
+      "Stk. 6. Klagen(201) afvises af skatteankeforvaltningen, hvis den indgives efter udløbet af fristen i stk. 3, eller hvis klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35. Skatteankeforvaltningen kan se bort fra en fristoverskridelse eller at klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35, hvis særlige omstændigheder taler derfor."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      603,
+      604
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:07:25.997464"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektr",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "201",
+      "char_offset": 14,
+      "context": "Stk. 6. Klagen(201) afvises af skattean"
+    }
+  ],
+  "text_for_embedding": "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation. → Stk. 6. Klagen(201) afvises af skatteankeforvaltningen, hvis den indgives efter udløbet af fristen i stk. 3, eller hvis klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35. Skatteankeforvaltningen kan se bort fra en fristoverskridelse eller at klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35, hvis særlige omstændigheder taler derfor.: Stk. 6. Klagen(201) afvises af skatteankeforvaltningen, hvis den indgives efter udløbet af fristen i stk. 3, eller hvis klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35. Skatteankeforvaltningen kan se bort fra en fristoverskridelse eller at klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35, hvis særlige omstændigheder taler derfor....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:07:26.015869",
+    "prompt_hash": "1f7d73d398f72cbb3fb190588e4d64dc",
+    "version": "1.0"
+  }
+}

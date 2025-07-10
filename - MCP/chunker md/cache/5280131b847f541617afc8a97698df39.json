@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "stk. 2",
+  "main_rule": "1 anses for opfyldt, hvis told- og skatteforvaltningen uanset tidsfristen i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "selvangivelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "selvangivelse",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Betingelserne i stk. 1 anses for opfyldt, hvis told- og skat...",
+    "chunk_id": "e913d715-2e90-4f78-8ed2-d251d2130355",
+    "structure_id": "15.1",
+    "summary": "Fallback chunk for Stk. 2. Betingelserne i stk. 1 anses for opfyldt, hvis told- og skat...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Betingelserne i stk. 1 anses for opfyldt, hvis told- og skat...\nStk. 2. Betingelserne i stk. 1 anses for opfyldt, hvis told- og skatteforvaltningen uanset tidsfristen i stk. 1 har modtaget oplysninger om erhvervelsen ved indberetning fra andre indberetningspligtige end den skattepligtige efter skatteindberetningslovens §§ 19 eller 20.(35) Betingelserne i stk. 1 anses uanset tidsfristen ligeledes for opfyldt, hvis den skattepligtige kan påvise, at de indberetninger, der er foretaget på dennes vegne, er ukorrekte.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.276183",
+    "prompt_hash": "5280131b847f541617afc8a97698df39",
+    "version": "1.0"
+  }
+}

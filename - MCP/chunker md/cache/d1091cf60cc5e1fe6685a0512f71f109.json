@@ -1,0 +1,47 @@
+{
+  "law": "Skatteministeriets lov",
+  "section": "§ 3",
+  "subsection": "stk. 3",
+  "main_rule": "Skatteministeriet overtager en forholdsmæssig del af de kommunalt ansatte.",
+  "conditions": [
+    "ikke omfattet af stk. 1 og 2",
+    "ikke udelukkende eller helt overvejende beskæftiget med kommunale opgaver"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "forholdsmæssig del",
+    "kommunalt ansatte"
+  ],
+  "metadata": {
+    "law_id": "skatteministeriets_lov",
+    "year": 2023,
+    "title": "Stk. 3. Skatteministeriet overtager herudover en forholdsmæssig del ...",
+    "chunk_id": "d3f9c5b2-8f4b-4f2e-9c3b-2f5d8f9a6b1e",
+    "structure_id": "5.6.2",
+    "summary": "Skatteministeriet overtager en del af de kommunalt ansatte, der ikke er omfattet af tidligere stykker og ikke primært beskæftiger sig med kommunale opgaver."
+  },
+  "embedding_text": "Stk. 3. Skatteministeriet overtager en forholdsmæssig del af de kommunalt ansatte, der ikke er omfattet af stk. 1 og 2, og som ikke udelukkende eller helt overvejende er beskæftiget med kommunale opgaver.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:17:57.118953",
+    "prompt_hash": "d1091cf60cc5e1fe6685a0512f71f109",
+    "version": "1.0"
+  }
+}

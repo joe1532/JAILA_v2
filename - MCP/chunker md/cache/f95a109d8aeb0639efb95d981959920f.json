@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Den skattepligtige indkomst, den personlige indkomst og den ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Den skattepligtige indkomst, den personlige indkomst og den ...",
+    "chunk_id": "e1fece3e-0517-49c9-96a7-92683f6893ff",
+    "structure_id": "4.8.3",
+    "summary": "Fallback chunk for Stk. 5. Den skattepligtige indkomst, den personlige indkomst og den ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Den skattepligtige indkomst, den personlige indkomst og den ...\nStk. 5. Den skattepligtige indkomst, den personlige indkomst og den arbejdsmarkedsbidragspligtige indkomst efter stk. 1 nedsættes med det beløb, der overføres til den medarbejdende ægtefælle efter stk. 3.(103)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:08.128943",
+    "prompt_hash": "f95a109d8aeb0639efb95d981959920f",
+    "version": "1.0"
+  }
+}

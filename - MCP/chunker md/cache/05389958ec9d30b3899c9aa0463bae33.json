@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 3",
+  "main_rule": "1 og 2 reguleres efter personskattelovens § 20.(486)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Grundbeløbene i stk. 1 og 2 reguleres efter personskattelove...",
+    "chunk_id": "6ec5771d-d96a-4276-8079-28a71369722e",
+    "structure_id": "86.2",
+    "summary": "Fallback chunk for Stk. 3. Grundbeløbene i stk. 1 og 2 reguleres efter personskattelove...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Grundbeløbene i stk. 1 og 2 reguleres efter personskattelove...\nStk. 3. Grundbeløbene i stk. 1 og 2 reguleres efter personskattelovens § 20.(486)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.628863",
+    "prompt_hash": "05389958ec9d30b3899c9aa0463bae33",
+    "version": "1.0"
+  }
+}

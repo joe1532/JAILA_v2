@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "98f7340b-08b7-4add-ad44-25ba08efa852",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 5.\t(55) Børn ansættes selvstændigt til skat.",
+      "Stk. 5. Renter af beløb, der senest den 31. december 1993 i henhold til lov om uddannelsesopsparing er indsat på en uddannelseskonto eller i henhold til lov om boligsparekontrakter er opsparet i henhold til en boligsparekontrakt, medregnes alene ved opgørelsen af barnets skattepligtige indkomst."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      154,
+      156
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:24:22.716616"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 5.\t(55) Børn ansættes selvstændigt til skat. → Stk. 5. Renter af beløb, der senest den 31. december 1993 i henhold til lov om uddannelsesopsparing er indsat på en uddannelseskonto eller i henhold til lov om boligsparekontrakter er opsparet i henhold til en boligsparekontrakt, medregnes alene ved opgørelse",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "59",
+      "char_offset": 308,
+      "context": "ndkomst.\nAFSNIT I A.(59) GRÆNSEGÆNGERE"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 5.\t(55) Børn ansættes selvstændigt til skat. → Stk. 5. Renter af beløb, der senest den 31. december 1993 i henhold til lov om uddannelsesopsparing er indsat på en uddannelseskonto eller i henhold til lov om boligsparekontrakter er opsparet i henhold til en boligsparekontrakt, medregnes alene ved opgørelsen af barnets skattepligtige indkomst.: Stk. 5. Renter af beløb, der senest den 31. december 1993 i henhold til lov om uddannelsesopsparing er indsat på en uddannelseskonto eller i henhold til lov om boligsparekontrakter er opsparet i henhold til en boligsparekontrakt, medregnes alene ved opgørelsen af barnets skattepligtige indkomst.\nAFSNIT I A.(59) GRÆNSEGÆNGERE...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:24:22.717155",
+    "prompt_hash": "0dcd1271f084ec1241c7642bd7ea7159",
+    "version": "1.0"
+  }
+}

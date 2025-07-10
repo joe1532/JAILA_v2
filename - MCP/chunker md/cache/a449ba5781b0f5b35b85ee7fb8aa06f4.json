@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 3",
+  "main_rule": "Er den skattepligtige gift, og overstiger den skattepligtige..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Er den skattepligtige gift, og overstiger den skattepligtige...",
+    "chunk_id": "35984d0f-154e-4cfa-9675-f7daa4050b78",
+    "structure_id": "19.2",
+    "summary": "Fallback chunk for Stk. 3. Er den skattepligtige gift, og overstiger den skattepligtige...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Er den skattepligtige gift, og overstiger den skattepligtige...\nStk. 3. Er den skattepligtige gift, og overstiger den skattepligtiges samlede tab summen af de samlede udbytter og gevinster, overføres det overskydende beløb i indkomståret til fradrag i nettobeløbet af ægtefællens samlede udbytter, gevinster og tab, hvis ægtefællerne er samlevende ved indkomstårets udgang, jf. kildeskattelovens § 4.(54) Tabet overføres ligeledes efter reglen i 1. pkt. til fradrag i nettobeløbet af ægtefællens samlede udbytter, gevinster og tab i de følgende indkomstår, hvis tabet ikke kan indeholdes i summen af den skattepligtiges udbytter og gevinster i det pågældende indkomstår. Stk. 1, 2. og 3. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:42.548890",
+    "prompt_hash": "a449ba5781b0f5b35b85ee7fb8aa06f4",
+    "version": "1.0"
+  }
+}

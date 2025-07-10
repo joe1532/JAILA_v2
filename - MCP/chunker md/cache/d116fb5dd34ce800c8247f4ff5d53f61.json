@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 43",
+  "subsection": "stk. 2",
+  "main_rule": "Foreløbige beløb, der tilsvares ved indeholdelse efter regle..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 43",
+    "§ 49",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Foreløbige beløb, der tilsvares ved indeholdelse efter regle...",
+    "chunk_id": "e086ad5b-ebc6-4346-beff-d77a6bbcecf4",
+    "structure_id": "6.2.1",
+    "summary": "Fallback chunk for Stk. 2. Foreløbige beløb, der tilsvares ved indeholdelse efter regle...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Foreløbige beløb, der tilsvares ved indeholdelse efter regle...\nStk. 2. Foreløbige beløb, der tilsvares ved indeholdelse efter reglerne i §§ 43-49, benævnes A-skat. Foreløbige beløb, som tilsvares ved indeholdelse efter reglerne i §§ 49 A-49 D, benævnes indeholdt arbejdsmarkedsbidrag Arbejdsmarkedsbidrag,(144) som tilsvares i henhold til skattebillet, benævnes foreløbigt arbejdsmarkedsbidrag. Skattepligtig indkomst, hvori A-skat skal indeholdes, benævnes A-indkomst. Skattepligtig indkomst, hvori arbejdsmarkedsbidrag skal indeholdes eller svares i henhold til skattebillet, benævnes arbejdsmarkedsbidragspligtig indkomst. Skattepligtig indkomst, hvori\nder hverken skal indeholdes A-skat eller den i afsnit VI omhandlede udbytteskat eller royaltyskat, benævnes B-indkomst. Foreløbige beløb, der tilsvares i henhold til skattebillet af B-indkomst, benævnes B-skat",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.219035",
+    "prompt_hash": "d116fb5dd34ce800c8247f4ff5d53f61",
+    "version": "1.0"
+  }
+}

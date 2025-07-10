@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke...",
+    "chunk_id": "9d35271a-a0e3-4679-9f3f-42b44fc1c857",
+    "structure_id": "12.20.2",
+    "summary": "Fallback chunk for Stk. 2. Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke...\nStk. 2. Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke er sammenfaldende, skal en af dem ændre sit indkomstår, så at det bliver sammenfaldende med den anden ægtefælles indkomst- år.(383) Ægtefællerne skal senest ved afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 vedrørende det kalenderår, hvori ægteskabet indgås, oplyse, hvilket fælles indkomstår de fremtidig agter at anvende. Er sådan oplysning ikke meddelt, fastsætter told- og skatteforvaltningen, hvilket af de af ægtefællerne hidtil benyttede indkomstår, der fremtidig skal anvendes af begge ægtefæller.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.432199",
+    "prompt_hash": "ce231d4106f98a4d268a13ae3151a423",
+    "version": "1.0"
+  }
+}

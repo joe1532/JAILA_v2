@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 65",
+  "subsection": "stk. 13",
+  "main_rule": "12(289) finder ikke anvendelse, hvis den indeholdelsesp..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 65",
+    "§ 2",
+    "§ 16",
+    "stk. 13",
+    "stk. 12",
+    "stk. 1",
+    "stk. 11",
+    "stk. 8",
+    "nr. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 13. Stk. 12(289) finder ikke anvendelse, hvis den indeholdelsesp...",
+    "chunk_id": "d761dddb-ae64-421e-b082-2872df98c10e",
+    "structure_id": "7.1.12",
+    "summary": "Fallback chunk for Stk. 13. Stk. 12(289) finder ikke anvendelse, hvis den indeholdelsesp...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 13. Stk. 12(289) finder ikke anvendelse, hvis den indeholdelsesp...\nStk. 13. Stk. 12(289) finder ikke anvendelse, hvis den indeholdelsespligtige godtgør, at udbyttets retmæssige ejer er skattemæssigt hjemmehørende i en stat, der er medlem af EU eller EØS, eller som har indgået en dobbeltbeskatningsoverenskomst med Danmark.(290) § 65 A. En person eller et dødsbo, som er skattepligtig efter § 2, stk. 1, nr. 6, og et selskab m.v., som er skattepligtigt efter selskabsskattelovens § 2, stk. 1, litra c, betaler en endelig skat med den sats, der fremgår af § 2, stk. 11, eller af selskabsskattelovens § 2, stk. 8, af udbytter, der omfattes af ligningslovens § 16 A, stk. 1 og 2,(291) men som ikke omfattes af indeholdelsespligten i § 65.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.091799",
+    "prompt_hash": "851d2601978b7d9fe28d54080f305ba9",
+    "version": "1.0"
+  }
+}

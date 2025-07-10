@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "1 finder, for så vidt angår bidrag i anledning af separation, kun anvendelse på bidrag, hvis størrelse er fastsat eller ændret efter ikrafttrædelsen af lov nr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1",
+    "nr. 517",
+    "nr. 538"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1942,
+    "title": "Stk. 4. Bestemmelserne i stk. 1 finder, for så vidt angår bidrag i a...",
+    "chunk_id": "74b01e9b-1613-40e4-a96c-9ee62e45d66b",
+    "structure_id": "88.3",
+    "summary": "Fallback chunk for Stk. 4. Bestemmelserne i stk. 1 finder, for så vidt angår bidrag i a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Bestemmelserne i stk. 1 finder, for så vidt angår bidrag i a...\nStk. 4. Bestemmelserne i stk. 1 finder, for så vidt angår bidrag i anledning af separation, kun anvendelse på bidrag, hvis størrelse er fastsat eller ændret efter ikrafttrædelsen af lov nr. 517 af 19. december 1942. Med hensyn til bidrag i anledning af skilsmisse finder bestemmelserne kun anvendelse på bidrag, der er fastsat eller ændret efter ikrafttrædelsen af lov nr. 538 af 22. december 1941.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.828251",
+    "prompt_hash": "0c94035c868518adae692e4554efae47",
+    "version": "1.0"
+  }
+}

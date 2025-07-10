@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "3, kan told- og skatteforvaltningen meddele sagens parter, at afgørelsen vil blive truffet som anført i sagsfremstillingen, medmindre den pågældende over for told- og skatteforvaltningen fremkommer med en begrundet skriftlig eller mundtlig udtalelse imod afgørelsen inden for en nærmere angivet frist, der ikke uden den pågældendes samtykke kan være på mindre end 15 dage regnet fra skrivelsens datering, medmindre en anden frist er bestemt i lovgivningen",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Hvis der foretages høring efter stk. 3, kan told- og skattef...",
+    "chunk_id": "3dddcb7f-0e11-4756-bccd-46cb6a640e68",
+    "structure_id": "3.1.3",
+    "summary": "Fallback chunk for Stk. 4. Hvis der foretages høring efter stk. 3, kan told- og skattef...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Hvis der foretages høring efter stk. 3, kan told- og skattef...\nStk. 4. Hvis der foretages høring efter stk. 3, kan told- og skatteforvaltningen meddele sagens parter, at afgørelsen vil blive truffet som anført i sagsfremstillingen, medmindre den pågældende over for told- og skatteforvaltningen fremkommer med en begrundet skriftlig eller mundtlig udtalelse imod afgørelsen inden for en nærmere angivet frist, der ikke uden den pågældendes samtykke kan være på mindre end 15 dage regnet fra skrivelsens datering, medmindre en anden frist er bestemt i lovgivningen. Har parterne ikke udtalt sig inden fristens udløb, kan afgørelsen træffes som varslet uden yderligere underretning.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:30.972591",
+    "prompt_hash": "cf778395665a78bf6637757fabdac345",
+    "version": "1.0"
+  }
+}

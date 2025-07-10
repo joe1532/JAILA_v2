@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "",
+  "main_rule": "---\nsource_file: Skatteforvaltningsloven (2025-04-11 nr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "nr. 1053"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Ukendt sektion",
+    "chunk_id": "25ce51fd-6f81-464d-bf29-531bd8eece53",
+    "structure_id": "",
+    "summary": "Fallback chunk for Ukendt sektion",
+    "status": "fallback"
+  },
+  "embedding_text": "---\nsource_file: Skatteforvaltningsloven (2025-04-11 nr. 1053).docx\nconverted_at: 2025-07-08T10:52:41.172093\nformat: legal_document\ntitle: Skatteforvaltningsloven\n---\n\nLovbekendtgørelse 2025-04-11 nr. 1053",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.650577",
+    "prompt_hash": "9be4af013fb8745b2862fffbbad819e4",
+    "version": "1.0"
+  }
+}

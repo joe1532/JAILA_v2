@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "75ee4d72-ab36-41a8-9685-5d9f1a84b905",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 3. Et selskab eller en forening m.v. anses for at være udenlandsk, hvis det er hjemmehørende i en fremmed stat, Færøerne eller Grønland, herunder efter bestemmelserne i en dobbeltbeskatningsoverenskomst. Indkomsten i selskabet opgøres efter territori- alprincippet,(700) jf. selskabsskattelovens § 8, stk. 2, 1.-3. pkt. Stk. 1 og 2 finder tilsvarende anvendelse på datterselskabets faste driftssteder, som er beliggende uden for den stat, hvori datterselskabet er hjemmehørende."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      1172,
+      1173
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:09:02.739430"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "700",
+      "char_offset": 270,
+      "context": "itori- alprincippet,(700) jf. selskabsskattel"
+    }
+  ],
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 3. Et selskab eller en forening m.v. anses for at være udenlandsk, hvis det er hjemmehørende i en fremmed stat, Færøerne eller Grønland, herunder efter bestemmelserne i en dobbeltbeskatningsoverenskomst. Indkomsten i selskabet opgøres efter territori- alprincippet,(700) jf. selskabsskattelovens § 8, stk. 2, 1.-3. pkt. Stk. 1 og 2 finder tilsvarende anvendelse på datterselskabets faste driftssteder, som er beliggende uden for den stat, hvori datterselskabet er hjemmehørende.: Stk. 3. Et selskab eller en forening m.v. anses for at være udenlandsk, hvis det er hjemmehørende i en fremmed stat, Færøerne eller Grønland, herunder efter bestemmelserne i en dobbeltbeskatningsoverenskomst. Indkomsten i selskabet opgøres efter territori- alprincippet,(700) jf. selskabsskattelovens § 8, stk. 2, 1.-3. pkt. Stk. 1 og 2 finder tilsvarende anvendelse på datterselskabets faste driftssteder, som er beliggende uden for den stat, hvori datterselskabet er hjemmehørende....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:09:02.739688",
+    "prompt_hash": "c084a70af0836d5061d224b92fd26313",
+    "version": "1.0"
+  }
+}

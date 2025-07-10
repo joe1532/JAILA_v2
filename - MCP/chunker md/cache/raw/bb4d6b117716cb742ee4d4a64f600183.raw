@@ -1,0 +1,50 @@
+{
+  "law": "Kommunalreformen",
+  "section": "§ 310",
+  "subsection": "stk. 9",
+  "main_rule": "Indstillingen af medlemmer og suppleanter til skatteankenævn eller vurderingsankenævn foretages af sammenlægningsudvalget.",
+  "conditions": [
+    "kommunesammenlægning",
+    "oprettelse af sammenlægningsudvalg"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "kommunesammenlægning",
+    "sammenlægningsudvalg",
+    "skatteankenævn",
+    "vurderingsankenævn"
+  ],
+  "metadata": {
+    "law_id": "kommunalreformen",
+    "year": 2006,
+    "title": "Indstilling til skatte- og vurderingsankenævn ved kommunesammenlægning",
+    "chunk_id": "d3b07384-d9a0-4e44-b33f-b8d593294d9a",
+    "structure_id": "5.1.8",
+    "summary": "Ved kommunesammenlægning foretages indstilling til skatte- og vurderingsankenævn af sammenlægningsudvalget."
+  },
+  "embedding_text": "Stk. 9. (334) Hvis en kommune indgår i en kommunesammenlægning og der oprettes et sammenlægningsudvalg til at forberede etableringen af den nye kommune, foretages indstillingen af medlemmer og suppleanter til det skatteankenævn eller det vurderingsankenævn, der udnævnes pr. 1. juli 2006, af sammenlægningsudvalget.",
+  "quality_score": 0.9,
+  "tags": [
+    "kommunesammenlægning",
+    "skatteankenævn",
+    "vurderingsankenævn"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "kommunesammenlægning",
+      "skatteankenævn",
+      "vurderingsankenævn"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:52.938538",
+    "prompt_hash": "bb4d6b117716cb742ee4d4a64f600183",
+    "version": "1.0"
+  }
+}

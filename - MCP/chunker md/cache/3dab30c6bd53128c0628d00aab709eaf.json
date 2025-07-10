@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "stk. 2",
+  "main_rule": "Selskaber, der vedtager eller beslutter(304) udbetaling elle..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "selvangivelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "selvangivelse",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Selskaber, der vedtager eller beslutter(304) udbetaling elle...",
+    "chunk_id": "46e79a2c-029d-45e9-adfa-309866e9791e",
+    "structure_id": "7.5.1",
+    "summary": "Fallback chunk for Stk. 2. Selskaber, der vedtager eller beslutter(304) udbetaling elle...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Selskaber, der vedtager eller beslutter(304) udbetaling elle...\nStk. 2. Selskaber, der vedtager eller beslutter(304) udbetaling eller godskrivning af udbytte, som ikke skal indberettes efter skatteindberetningslovens § 29, skal, uanset om der er pligt til at foretage indeholdelse af udbytteskat, i en af skatteministeren foreskreven form meddele oplysning om vedtagelsen. Meddelelsen skal indgives senest i den følgende måned efter nævnte vedtagelse eller beslut- ning(304) samtidig med udløbet af selskabets frist for indberetning til indkomstregisteret af indeholdt A-skat og arbejdsmarkedsbi- drag.(248) Selskaber, der vedtager eller beslutter(304) ikke at deklarere udbytte, er på told- og skatteforvaltningens begæring pligtige til inden en nærmere angiven frist at indsende oplysning om vedtagelsen. Indsendelse af de nævnte oplysninger kan fremtvinges ved pålæg af daglige bøder, der fastsættes af told- og skatteforvalt- ningen(305).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.496168",
+    "prompt_hash": "3dab30c6bd53128c0628d00aab709eaf",
+    "version": "1.0"
+  }
+}

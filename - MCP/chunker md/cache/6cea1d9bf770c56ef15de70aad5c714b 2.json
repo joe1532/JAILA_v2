@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2015,
+    "title": "Stk. 8. For personer, som den 28. februar 2015 havde henstand efter ...",
+    "chunk_id": "29c32fdf-609f-4fdf-bcf3-bb10bb8c223e",
+    "structure_id": "9.28.4",
+    "summary": "Fallback chunk for Stk. 8. For personer, som den 28. februar 2015 havde henstand efter ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. For personer, som den 28. februar 2015 havde henstand efter ...\nStk. 8. For personer, som den 28. februar 2015 havde henstand efter kildeskattelovens § 73 E, stk. 1, jf. lovbekendtgørelse nr. 1403 af 7. december 2010 som ændret ved § 5, nr. 2 og 3, i lov nr. 254 af 30. marts 2011 og § 11, nr. 2, i lov nr. 118 af 7. februar 2012, vedrørende betaling af en skat beregnet efter ejendomsavancebeskatningslovens § 6 B, jf. lovbekendtgørelse nr. 1200 af 30. september 2013, finder stk. 2-6, dødsboskattelovens §§ 51 og 65 og ejendomsavancebeskatningslovens § 6 B, stk. 3 og 4, jf. lovbekendtgørelse nr. 1200 af 30. september 2013, anvendelse på henstanden. For personer, som den 28. februar 2015 havde henstand efter kildeskattelovens § 73 E, stk. 1, jf. lovbekendtgørelse nr. 1403 af 7. december 2010 som ændret ved § 5, nr. 2 og 3, i lov nr. 254 af 30. marts 2011 og § 11, nr. 2, i lov nr. 118 af 7. februar 2012, vedrørende betaling af en skat beregnet efter afskrivningslovens § 40 D, jf. lovbekendtgørelse nr. 1106 af 9. september 2014, finder stk. 26 tilsvarende anvendelse på henstanden.(333)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.423530",
+    "prompt_hash": "6cea1d9bf770c56ef15de70aad5c714b",
+    "version": "1.0"
+  }
+}

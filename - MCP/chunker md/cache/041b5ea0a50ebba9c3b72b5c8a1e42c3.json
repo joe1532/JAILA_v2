@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 22",
+  "subsection": "stk. 3",
+  "main_rule": "pkt., finder ikke anvendelse ved omlægning af indkomstår efter § 22, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 22",
+    "§ 10",
+    "§ 13",
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Bestemmelsen i stk. 2, 2. pkt., finder ikke anvendelse ved o...",
+    "chunk_id": "e2862f8e-4985-4288-999d-d9c386ef0145",
+    "structure_id": "11.10.2",
+    "summary": "Fallback chunk for Stk. 3. Bestemmelsen i stk. 2, 2. pkt., finder ikke anvendelse ved o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Bestemmelsen i stk. 2, 2. pkt., finder ikke anvendelse ved o...\nStk. 3. Bestemmelsen i stk. 2, 2. pkt., finder ikke anvendelse ved omlægning af indkomstår efter § 22, stk. 2, jf. denne bestemmelses 5. pkt., hvis det indkomstår, som ønskes omlagt, udløber før ægtefællernes oplysningsfrist efter skattekontrollovens §§ 10 og 11, jf. § 13.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:11.286389",
+    "prompt_hash": "041b5ea0a50ebba9c3b72b5c8a1e42c3",
+    "version": "1.0"
+  }
+}

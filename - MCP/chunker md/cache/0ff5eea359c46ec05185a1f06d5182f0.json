@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(57) Hvis et barn, der ved begyndelsen af indkomståret ikke ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "erhvervsindkomst",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (57) Hvis et barn, der ved begyndelsen af indkomståret ikke ...",
+    "chunk_id": "1fb5ffc3-cd65-4ac7-883e-7a4393c62058",
+    "structure_id": "1.6.2",
+    "summary": "Fallback chunk for Stk. 3. (57) Hvis et barn, der ved begyndelsen af indkomståret ikke ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (57) Hvis et barn, der ved begyndelsen af indkomståret ikke ...\nStk. 3. (57) Hvis et barn, der ved begyndelsen af indkomståret ikke er fyldt 15 år, har arbejde i en erhvervsvirksomhed, der drives af dets forældre, stedforældre eller plejeforældre, kan disse ikke fradrage lønnen til barnet ved opgørelsen af den skattepligtige indkomst, og lønnen skal ikke medregnes ved opgørelsen af barnets skattepligtige indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.521805",
+    "prompt_hash": "0ff5eea359c46ec05185a1f06d5182f0",
+    "version": "1.0"
+  }
+}

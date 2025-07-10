@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Reguleringstallet udgør 100,0 for indkomstårene 2009- 2013.(..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2009,
+    "title": "Stk. 3. Reguleringstallet udgør 100,0 for indkomstårene 2009- 2013.(...",
+    "chunk_id": "914ee68e-f924-448c-9abb-68483b0202c3",
+    "structure_id": "28.2",
+    "summary": "Fallback chunk for Stk. 3. Reguleringstallet udgør 100,0 for indkomstårene 2009- 2013.(...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Reguleringstallet udgør 100,0 for indkomstårene 2009- 2013.(...\nStk. 3. Reguleringstallet udgør 100,0 for indkomstårene 2009- 2013.(107)\nFælles bestemmelser",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.996819",
+    "prompt_hash": "92c2352f1910c5e102e0306c8c7b7506",
+    "version": "1.0"
+  }
+}

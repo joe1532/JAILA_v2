@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "1 er betinget af, at personen rettidigt afgiver oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det indkomstår, hvori aktivet udgår af dansk beskatning",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 14",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Henstand efter stk. 1 er betinget af, at personen rettidigt ...",
+    "chunk_id": "818d7ccf-3db8-475a-b751-7376a6405fbb",
+    "structure_id": "8.11.1",
+    "summary": "Fallback chunk for Stk. 2. Henstand efter stk. 1 er betinget af, at personen rettidigt ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Henstand efter stk. 1 er betinget af, at personen rettidigt ...\nStk. 2. Henstand efter stk. 1 er betinget af, at personen rettidigt afgiver oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det indkomstår, hvori aktivet udgår af dansk beskatning. Valg af henstand skal meddeles sammen med afgivelsen af disse oplysninger. Forlænges oplysningsfristen efter skattekontrollovens § 14, stk. 1, skal oplysninger og beholdningsoversigt være afgivet inden den nye frist.(326)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.619783",
+    "prompt_hash": "3ef98886da2dc784335ce0d4845d6f65",
+    "version": "1.0"
+  }
+}

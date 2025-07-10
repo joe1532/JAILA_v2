@@ -1,0 +1,52 @@
+{
+  "law": "vurdering af landets faste ejendomme eller ejendomsvurderingsloven og sagen indbringes for domstolene efter",
+  "section": "§ 48",
+  "subsection": "stk. 4",
+  "main_rule": "Godtgørelse ydes endvidere ved domstolsprøvelse af sager, so..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 48",
+    "§ 4",
+    "§ 6",
+    "stk. 4",
+    "stk. 1",
+    "stk. 2",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "vurdering_af_landets_faste_ejendomme_eller_ejendomsvurderingsloven_og_sagen_indbringes_for_domstolene_efter",
+    "year": 2025,
+    "title": "Stk. 4. Godtgørelse ydes endvidere ved domstolsprøvelse af sager, so...",
+    "chunk_id": "37ed14ec-602c-4699-821a-367a03724976",
+    "structure_id": "4.32.3",
+    "summary": "Fallback chunk for Stk. 4. Godtgørelse ydes endvidere ved domstolsprøvelse af sager, so...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Godtgørelse ydes endvidere ved domstolsprøvelse af sager, so...\nStk. 4. Godtgørelse ydes endvidere ved domstolsprøvelse af sager, som er godtgørelsesberettigede efter stk. 1, nr. 1-4.(306) Det gælder dog ikke, hvis sagen angår vurdering i medfør af lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven og sagen indbringes for domstolene efter § 48, stk. 1 eller 2.(307) Godtgørelse ydes desuden ved domstolsprøvelse af afgørelser i sager, 1) som er blevet behandlet i et vurderingsankenævn, skattean- keforvaltningen,(308) jf. § 4 a, stk. 1, jf. §§ 6 og 6 b, eller § 4 a, stk. 2, eller i et motorankenævn, eller\n2) s\tom er nævnt i stk. 2 og 3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.819841",
+    "prompt_hash": "5b3debeb6b08d0e372c73a6ea83428e7",
+    "version": "1.0"
+  }
+}

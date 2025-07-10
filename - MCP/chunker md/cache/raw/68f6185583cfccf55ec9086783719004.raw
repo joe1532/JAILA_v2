@@ -1,0 +1,58 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 29",
+  "subsection": "",
+  "main_rule": "I det omfang en ansættelse af indkomstskat, ejendomsværdiskat, grundskyld kan omgøres, hvis visse betingelser er opfyldt.",
+  "conditions": [
+    "Dispositionen må ikke i overvejende grad have været båret af hensyn til at spare eller udskyde skatter.",
+    "Dispositionen skal utvivlsomt have haft utilsigtede skattemæssige virkninger, der er væsentlige.",
+    "Dispositionen skal have været lagt klart frem for myndighederne.",
+    "De privatretlige virkninger af den ændring af dispositionen, der ønskes tillagt skattemæssig virkning, skal være enkle og overskuelige.",
+    "Alle, der skatteretligt vil blive berørt af en tilladelse til omgørelse, skal tiltræde omgørelsesanmodningen."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstskat",
+    "ejendomsværdiskat",
+    "grundskyld",
+    "omgørelse",
+    "skattemæssige virkninger"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Omgørelse af skatteansættelser",
+    "chunk_id": "f3b9c9f1-8c8d-4e5b-9a6e-3f8b9c9f1e5b",
+    "structure_id": "3.16",
+    "summary": "§ 29 beskriver betingelserne for omgørelse af skatteansættelser, herunder krav til dispositionens hensigt og virkninger."
+  },
+  "embedding_text": "§ 29. I det omfang en ansættelse af indkomstskat, ejendomsværdiskat, grundskyld kan omgøres, hvis visse betingelser er opfyldt. Dispositionen må ikke i overvejende grad have været båret af hensyn til at spare eller udskyde skatter. Dispositionen skal utvivlsomt have haft utilsigtede skattemæssige virkninger, der er væsentlige. Dispositionen skal have været lagt klart frem for myndighederne. De privatretlige virkninger af den ændring af dispositionen, der ønskes tillagt skattemæssig virkning, skal være enkle og overskuelige. Alle, der skatteretligt vil blive berørt af en tilladelse til omgørelse, skal tiltræde omgørelsesanmodningen.",
+  "quality_score": 0.9,
+  "tags": [
+    "omgørelse",
+    "utilsigtede skattemæssige virkninger",
+    "indkomstskat",
+    "ejendomsværdiskat"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "øvrige": [
+      "omgørelse",
+      "utilsigtede skattemæssige virkninger",
+      "ejendomsværdiskat"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:57:02.706652",
+    "prompt_hash": "68f6185583cfccf55ec9086783719004",
+    "version": "1.0"
+  }
+}

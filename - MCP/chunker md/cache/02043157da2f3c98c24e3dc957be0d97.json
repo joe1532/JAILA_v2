@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 2",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 2. Bundfradraget udgør 1.888.300 kr. (2010-niveau). Bundfradrag...",
+    "chunk_id": "f1fd6b8b-0244-4b01-8ceb-598ebde703c7",
+    "structure_id": "11.1",
+    "summary": "Fallback chunk for Stk. 2. Bundfradraget udgør 1.888.300 kr. (2010-niveau). Bundfradrag...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Bundfradraget udgør 1.888.300 kr. (2010-niveau). Bundfradrag...\nStk. 2. Bundfradraget udgør 1.888.300 kr. (2010-niveau). Bundfradraget reguleres efter § 20(69).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.777034",
+    "prompt_hash": "02043157da2f3c98c24e3dc957be0d97",
+    "version": "1.0"
+  }
+}

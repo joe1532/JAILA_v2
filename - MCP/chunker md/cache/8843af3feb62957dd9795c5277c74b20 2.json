@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. (300)Til royalty henregnes betalinger af enhver art, der mod...",
+    "chunk_id": "dc23f80f-96a8-44c2-82eb-85b149517e61",
+    "structure_id": "8.6.6",
+    "summary": "Fallback chunk for Stk. 4. (300)Til royalty henregnes betalinger af enhver art, der mod...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (300)Til royalty henregnes betalinger af enhver art, der mod...\nStk. 4. (300)Til royalty henregnes betalinger af enhver art, der modtages som vederlag for anvendelsen af eller retten til at anvende ethvert patent, varemærke, mønster eller model, tegning, hemmelig formel eller fremstillingsmetode eller som vederlag for oplysninger om industrielle, kommercielle eller videnskabelige erfaringer.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.417485",
+    "prompt_hash": "8843af3feb62957dd9795c5277c74b20",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 2",
+  "main_rule": "1 finder ikke anvendelse for lønindkomst ved tjene..",
+  "conditions": [
+    "erhververen af den nævnte lønindkomst modtager ydelser efter § 7, nr"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "§ 9",
+    "stk. 2",
+    "stk. 1",
+    "nr. 15"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (805)Stk. 1 finder ikke anvendelse for lønindkomst ved tjene...",
+    "chunk_id": "e3bd9785-7f5c-4a9e-8e9d-65f43728d99c",
+    "structure_id": "171.1",
+    "summary": "Fallback chunk for Stk. 2. (805)Stk. 1 finder ikke anvendelse for lønindkomst ved tjene...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (805)Stk. 1 finder ikke anvendelse for lønindkomst ved tjene...\nStk. 2. (805)Stk. 1 finder ikke anvendelse for lønindkomst ved tjeneste uden for riget for den danske stat eller anden dansk offentlig myndighed, såfremt erhververen af den nævnte lønindkomst modtager ydelser efter § 7, nr. 15, eller § 9 A. Tilsvarende finder stk. 1 ikke anvendelse for lønindkomst erhvervet fra den danske stat eller anden offentlig myndighed, hvis lønnen er fastsat i henhold til en kollektiv aftale og det ikke udtrykkeligt fremgår af denne aftale, at lønnen er fastsat under hensyn til lempelse efter stk. 1(806).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.456518",
+    "prompt_hash": "cdfbfa05b129295d05d8534196c96d72",
+    "version": "1.0"
+  }
+}

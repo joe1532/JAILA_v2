@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "7c3ec694-1088-4ee1-bdb9-e08335d806b2",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST",
+      "§ 23.\tPersonlige skatter, bortset fra arbejdsmarkedsbidraget, og kirkeskat kan ikke fradrages ved opgørelsen af den skattepligtige indkomst. Det samme gælder personlige skatter, der pålignes i udlandet af indkomst eller formue, samt rente som nævnt i § 59, tillæg til restskat som nævnt i § 61, stk. 2, og renter som nævnt i § 63 og dødsboskattelovens § 89, stk. 6 og 7.",
+      "Stk. 2. Overskydende skat efter § 62, stk. 1, og godtgørelse efter § 62, stk. 2, medregnes ikke ved opgørelsen af den skattepligtige indkomst."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      256,
+      257
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:59:34.976781"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 23.\tPersonlige skatter, bortset fra arbejdsmarkedsbidraget, og kirkeskat kan ikke fradrages ved opgørelsen af den skattepligtige indkomst. Det samme gælder personlige skatter, der pålignes i udlandet af indkomst eller formue, samt rente som nævnt i § 59, tillæg til restskat som nævnt i § 6",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 23.\tPersonlige skatter, bortset fra arbejdsmarkedsbidraget, og kirkeskat kan ikke fradrages ved opgørelsen af den skattepligtige indkomst. Det samme gælder personlige skatter, der pålignes i udlandet af indkomst eller formue, samt rente som nævnt i § 59, tillæg til restskat som nævnt i § 61, stk. 2, og renter som nævnt i § 63 og dødsboskattelovens § 89, stk. 6 og 7. → Stk. 2. Overskydende skat efter § 62, stk. 1, og godtgørelse efter § 62, stk. 2, medregnes ikke ved opgørelsen af den skattepligtige indkomst.: Stk. 2. Overskydende skat efter § 62, stk. 1, og godtgørelse efter § 62, stk. 2, medregnes ikke ved opgørelsen af den skattepligtige indkomst....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:59:34.978686",
+    "prompt_hash": "5273363b94b10887d2c86e0363fa30c5",
+    "version": "1.0"
+  }
+}

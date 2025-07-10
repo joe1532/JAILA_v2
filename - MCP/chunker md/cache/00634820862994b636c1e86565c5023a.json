@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 65",
+  "subsection": "",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 65"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 65. (340)Loven gælder ikke for Færøerne og Grønland.",
+    "chunk_id": "880f0c86-d139-4bb1-9ea2-f1378a02b86b",
+    "structure_id": "5.4",
+    "summary": "Fallback chunk for § 65. (340)Loven gælder ikke for Færøerne og Grønland.",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 65. (340)Loven gælder ikke for Færøerne og Grønland.\nKapitel 21\nDelingsbestemmelser",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.937559",
+    "prompt_hash": "00634820862994b636c1e86565c5023a",
+    "version": "1.0"
+  }
+}

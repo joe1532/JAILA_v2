@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Der kan ikke foretages fradrag for udgifter til arbejde udfø..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "bopæl"
+  ],
+  "tags": [
+    "fradrag",
+    "bopæl"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "bopæl_territorialitet": [
+      "bopæl"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Der kan ikke foretages fradrag for udgifter til arbejde udfø...",
+    "chunk_id": "63ebe995-a86e-413d-9593-ab811c0ca87b",
+    "structure_id": "73.6",
+    "summary": "Fallback chunk for Stk. 7. Der kan ikke foretages fradrag for udgifter til arbejde udfø...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Der kan ikke foretages fradrag for udgifter til arbejde udfø...\nStk. 7. Der kan ikke foretages fradrag for udgifter til arbejde udført af personer, der har fast bopæl i den helårsbolig, hvor arbejdet udføres. Der kan heller ikke foretages fradrag for udgifter til arbejde i en fritidsbolig udført af en person, der ejer fritidsboligen, jf. stk.\n2, n\tr. 2, eller af en person, der har fast bopæl i samme helårsbolig som ejeren eller en af ejerne af fritidsboligen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.027953",
+    "prompt_hash": "0280dd7ca8d8f6aff185c2475122d08b",
+    "version": "1.0"
+  }
+}

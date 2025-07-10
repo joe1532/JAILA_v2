@@ -1,0 +1,45 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 4",
+  "subsection": "stk. 5",
+  "main_rule": "Skattefri porteføljeaktier omfatter ikke aktier omfattet af §§ 4A og 4B, konvertible obligationer eller tegningsretter til konvertible obligationer.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4A",
+    "§ 4B"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattefri porteføljeaktier",
+    "konvertible obligationer",
+    "tegningsretter"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Stk. 5. Skattefri porteføljeaktier omfatter ikke aktier omfattet af ...",
+    "chunk_id": "d3f8e7a2-4c5b-4f8e-9b3e-2f9c8e7d9b1f",
+    "structure_id": "7.4",
+    "summary": "Stk. 5 beskriver, hvilke aktier der ikke betragtes som skattefri porteføljeaktier, herunder aktier omfattet af §§ 4A og 4B samt konvertible obligationer og tegningsretter."
+  },
+  "embedding_text": "Stk. 5. Skattefri porteføljeaktier omfatter ikke aktier omfattet af §§ 4A og 4B, konvertible obligationer eller tegningsretter til konvertible obligationer.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattefri porteføljeaktier",
+    "fifo-princippet"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattefri porteføljeaktier",
+      "fifo-princippet"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:27:50.108566",
+    "prompt_hash": "61f8069f6413a564b6d5711ae9fbf550",
+    "version": "1.0"
+  }
+}

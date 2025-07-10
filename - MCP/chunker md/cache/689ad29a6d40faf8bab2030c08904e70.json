@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 7",
+  "main_rule": "Senest samtidig med afgivelsen af oplysninger til told- og s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 7",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Senest samtidig med afgivelsen af oplysninger til told- og s...",
+    "chunk_id": "1ab03cd7-6991-4538-8290-62dc9804dc26",
+    "structure_id": "57.5",
+    "summary": "Fallback chunk for Stk. 7. Senest samtidig med afgivelsen af oplysninger til told- og s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Senest samtidig med afgivelsen af oplysninger til told- og s...\nStk. 7. Senest samtidig med afgivelsen af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det indkomstår, hvor aktieombytningen er gennemført, skal det erhvervende selskab give told- og skatteforvaltningen oplysning om, at selskabet har deltaget i en aktieombytning efter reglerne i stk. 6. Hvis det erhvervende selskab afstår aktier som nævnt i stk. 6, 3. pkt., skal told- og skatteforvaltningen gives oplysning herom senest 1 måned efter afståelsen.(247)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.331068",
+    "prompt_hash": "689ad29a6d40faf8bab2030c08904e70",
+    "version": "1.0"
+  }
+}

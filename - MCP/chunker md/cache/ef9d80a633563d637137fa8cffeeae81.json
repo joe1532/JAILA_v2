@@ -1,0 +1,53 @@
+{
+  "law": "vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen",
+  "section": "§ 6",
+  "subsection": "stk. 2",
+  "main_rule": "(249)Er der klaget over en afgørelse som nævnt i § 6, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "§ 35",
+    "§ 4",
+    "§ 11",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "vurdering_af_landets_faste_ejendomme_eller_ejendomsvurderingsloven_vedrørende_ejendommen",
+    "year": 2025,
+    "title": "Stk. 2. (249)Er der klaget over en afgørelse som nævnt i § 6, stk.",
+    "chunk_id": "52732253-b662-451e-91b9-62b136c7b12e",
+    "structure_id": "4.15.1",
+    "summary": "Fallback chunk for Stk. 2. (249)Er der klaget over en afgørelse som nævnt i § 6, stk.",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (249)Er der klaget over en afgørelse som nævnt i § 6, stk.\nStk. 2. (249)Er der klaget over en afgørelse som nævnt i § 6, stk.\n1,\tnr. 1 eller 3, og skal Landsskatteretten træffe afgørelse i sagen efter § 35 b, stk. 1, 2. eller 3. pkt., § 4 a, stk. 3, eller § 6 a, stk. 1, jf. § 11, stk. 2, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klagen, for Landsskatteretten, der påkender disse afgørelser i forbindelse med klagen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.641466",
+    "prompt_hash": "ef9d80a633563d637137fa8cffeeae81",
+    "version": "1.0"
+  }
+}

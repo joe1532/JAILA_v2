@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e4e65ed9-714d-4929-9029-e01492eef3da",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 57.\tGiver en ansøgning om omkostningsgodtgørelse anledning til nærmere at undersøge, i hvilket omfang den godtgørelsesberettigede har fået medhold i sin sag, udbetales forskudsvis 50 pct. af det ansøgte godtgørelsesbeløb.(313)"
+    ],
+    "section_info": {
+      "paragraf": "57"
+    },
+    "line_range": [
+      869,
+      870
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:53:58.981785"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 57.\tGiver en ansøgning om omkostningsgodtgørelse anledning til nærmere at undersøge, i hvilket omfang den godtgørelsesberettigede har fået medhold i sin sag, udbetales forskudsvis 50 pct. af det ansøgte godtgørelsesbeløb.(313)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal ind",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "313",
+      "char_offset": 223,
+      "context": "e godtgørelsesbeløb.(313)"
+    }
+  ],
+  "text_for_embedding": "§ 57.\tGiver en ansøgning om omkostningsgodtgørelse anledning til nærmere at undersøge, i hvilket omfang den godtgørelsesberettigede har fået medhold i sin sag, udbetales forskudsvis 50 pct. af det ansøgte godtgørelsesbeløb.(313): § 57.\tGiver en ansøgning om omkostningsgodtgørelse anledning til nærmere at undersøge, i hvilket omfang den godtgørelsesberettigede har fået medhold i sin sag, udbetales forskudsvis 50 pct. af det ansøgte godtgørelsesbeløb.(313)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:58.982294",
+    "prompt_hash": "873668ee94e3cf854e3e06b694148165",
+    "version": "1.0"
+  }
+}

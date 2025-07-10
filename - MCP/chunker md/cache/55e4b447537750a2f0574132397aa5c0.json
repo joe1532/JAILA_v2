@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 9",
+  "main_rule": "Den skattepligtige kan over for den indeholdelsespligtige be..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Den skattepligtige kan over for den indeholdelsespligtige be...",
+    "chunk_id": "08b7c44c-7b5b-4232-8251-c87b00d28230",
+    "structure_id": "6.9.8",
+    "summary": "Fallback chunk for Stk. 9. Den skattepligtige kan over for den indeholdelsespligtige be...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Den skattepligtige kan over for den indeholdelsespligtige be...\nStk. 9. Den skattepligtige kan over for den indeholdelsespligtige begære, at denne indeholder A-skatten med en højere procent end angivet på skattekortet eller bikortet. Skatteministeren fastsætter de nærmere regler herom.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.424459",
+    "prompt_hash": "55e4b447537750a2f0574132397aa5c0",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "law": "højeste",
+  "section": "§ 7",
+  "subsection": "stk. 7",
+  "main_rule": "(89)Til den skattepligtige indkomst medregnes ikke:\n1)\tGaver, der hidrører fra indsamlede bidrag,(90) forudsat at gaven alene har karakter af en anerkendelse af modtagerens fortjenester eller er ydet i anledning af modtagerens alvorlige sygdom eller tilskadekomst eller er ydet til personer, der har været udsat for en ulykke, forbrydelse eller katastrofe, eller til disses efterladte.(91) Det er ligeledes en forudsætning, at gaven er oppebåret én gang for alle og ikke har karakter af vederlag, samt at indsamlingen ikke er sket på modtagerens initiativ",
+  "conditions": [
+    "godtgørelsen ydes i sammenhæng med, at de pågældende er blevet behandlet ved danske sygehuse eller er smittet af personer, der er blevet behandlet ved danske sygehuse, samt støtte, der udbetales af Blødererstatningsfonden til blødere, der efter behandling med blodprodukter ved danske sygehuse er blevet konstateret hiv-smittede, eller til disses efterladte og statslig godtgørelse til nyrepatienter med nefrogen systemisk fibrose (NSF), når godtgørelsen ydes, i sammenhæng med at patienterne har fået konstateret følgesygdommen NSF efter MR-scanning i det danske sundhedsvæsen med et gadoliniumholdigt kontrastmiddel",
+    "hædersprisen udelukkende har karakter af en anerkendelse af modtagerens fortjenester",
+    "hædersprisen udelukkende (101) har karakter af en anerkendelse af modtagerens kunstneriske fortjenester",
+    "erstatningen er tilkendt efter lov om erstatning og godtgørelse til tidligere udsendte soldater og andre statsansatte med sent diagnosticeret posttraumatisk belastningsreaktion",
+    "en\nansøgning m",
+    "støtten modtages, opfylder aldersbetingelsen efter lov om social pension for at modtage folkepension, som modtager førtidspension, seniorpension (109) eller tidlig pension, eller som modtager invaliditetsydelse med bistands- eller plejetillæg i henhold til lov om højeste, mellemste, forhøjet almindelig og almindelig førtidspension m",
+    "arbejdet udføres på egne formuegoder til privat brug for den pågældende",
+    "de pågældende indsatser ikke hører til den pågældendes erhverv (113)",
+    "gaven alene har karakter af en anerkendelse af modtagerens fortjenester eller er ydet i anledning af modtagerens alvorlige sygdom eller tilskadekomst eller er ydet til personer, der har været udsat for en ulykke, forbrydelse eller katastrofe, eller til disses efterladte"
+  ],
+  "exceptions": [
+    "de i nævnte lovs §§ 14-18 ommeldte dagpenge, den i §§ 19-21 ommeldte invaliditetserstatning, for så vidt denne ydes i overensstemmelse med reglerne i § 20 som en årlig rente, samt de i § 22 ommeldte renteydelser til efterladte"
+  ],
+  "related_sections": [
+    "§ 7",
+    "§ 14",
+    "§ 19",
+    "§ 20",
+    "§ 22",
+    "§ 62",
+    "§ 72",
+    "§ 97",
+    "§ 100",
+    "§ 59",
+    "§ 89",
+    "§ 86",
+    "§ 34",
+    "§ 162",
+    "§ 177",
+    "§ 15",
+    "§ 10",
+    "§ 5",
+    "§ 11",
+    "§ 32",
+    "§ 36",
+    "§ 85",
+    "§ 17",
+    "§ 27",
+    "§ 74",
+    "§ 63",
+    "§ 101",
+    "§ 37",
+    "§ 2",
+    "§ 46",
+    "§ 18",
+    "§ 4",
+    "§ 21",
+    "stk. 7",
+    "stk. 1",
+    "stk. 5",
+    "stk. 8",
+    "stk. 4",
+    "stk. 2",
+    "stk. 9",
+    "nr. 93",
+    "nr. 383",
+    "nr. 378",
+    "nr. 475",
+    "nr. 179"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "højeste",
+    "year": 1940,
+    "title": "§ 7. (89)Til den skattepligtige indkomst medregnes ikke:",
+    "chunk_id": "581ffef5-9ed3-425f-be1f-18445473082a",
+    "structure_id": "24",
+    "summary": "Fallback chunk for § 7. (89)Til den skattepligtige indkomst medregnes ikke:",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 7. (89)Til den skattepligtige indkomst medregnes ikke:\n1)\tGaver, der hidrører fra indsamlede bidrag,(90) forudsat at gaven alene har karakter af en anerkendelse af modtagerens fortjenester eller er ydet i anledning af modtagerens alvorlige sygdom eller tilskadekomst eller er ydet til personer, der har været udsat for en ulykke, forbrydelse eller katastrofe, eller til disses efterladte.(91) Det er ligeledes en forudsætning, at gaven er oppebåret én gang for alle og ikke har karakter af vederlag, samt at indsamlingen ikke er sket på modtagerens initiativ.\n2)\tHædersgaver udbetalt i henhold til lov nr. 93 af 20. marts 1940 om udbetaling af hædersgaver til danske sømænd og fiskere og deres efterladte.\n3)\tHædersgaver udbetalt i henhold til lov nr. 383 af 9. august 1945 om visse hædersgaver til danske søfarende og fiskere og deres efterladte.\n4)\tHædersgaver udbetalt i henhold til lov nr. 378 af 10. juli 1940 om udbetaling af hædersgaver til efterladte efter faldne og til sårede den 9. april 1940.\n5)\tHædersgaver, der i henhold til lov udbetales til sårede og til efterladte efter faldne af hær og flåde ved begivenhederne den 29. august 1943.\n6)\tLegater, der udbetales fra en fond, stiftelse, forening m.v. til militært personel eller civile, der er udsendt eller har været udsendt på tjeneste af den danske stat på militær mission i udlandet, og som under eller som følge af opholdet får fysiske eller psykiske skader, samt legater, der ydes til de pågælden- des pårørende, hvis den udsendte er kommet fysisk eller psykisk til skade eller er omkommet i forbindelse med ophol- det.(92)\n7)\tYdelser udbetalt i henhold til lov nr. 475 af 1. oktober 1945 om erstatning til besættelsestidens ofre, bortset fra de i nævnte lovs §§ 14-18 ommeldte dagpenge, den i §§ 19-21 ommeldte invaliditetserstatning, for så vidt denne ydes i overensstemmelse med reglerne i § 20 som en årlig rente, samt de i § 22 ommeldte renteydelser til efterladte.\n8)\tInvaliditetsbeløb, invaliditetsydelse, førtidsbeløb, e...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.788430",
+    "prompt_hash": "29f0cb45fe45a892c930b3183dfd0c02",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "4. anmoder om elektroniske skattekortoplysninger hos told- og skatteforva...",
+    "chunk_id": "042fefac-f8ce-4f63-88b1-aa854d2e48fa",
+    "structure_id": "10.2.4",
+    "summary": "Fallback chunk for 4. anmoder om elektroniske skattekortoplysninger hos told- og skatteforva...",
+    "status": "fallback"
+  },
+  "embedding_text": "4. anmoder om elektroniske skattekortoplysninger hos told- og skatteforva...\n\n4)\tanmoder om elektroniske skattekortoplysninger hos told- og skatteforvaltningen vedrørende personer, som man på anmodningstidspunktet ikke kan påregne at skulle udbetale A-ind- komst til.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.424158",
+    "prompt_hash": "af5a0b0d6e742bf7c64c6216624579dc",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1e8dd0aa-ecc1-4679-b8c2-1a833aa6ff40",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 52.\tDer ydes en godtgørelse på 50 pct. af de udgifter, som en person omfattet af § 53 ifølge regning skal betale eller har betalt til sagkyndig bistand m.v. som nævnt i § 54 i de sager, der er nævnt i § 55.(278) Dog ydes en godtgørelse på 100 pct., hvis den pågældende person i sagen har fået fuldt medhold eller medhold i overvejende grad.(279)",
+      "Stk. 4. (283) Afgørelse af, om udgifter som nævnt i stk. 3, der vil blive afholdt, skal godtgøres fuldt ud, træffes af:"
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      784,
+      785
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:37:06.423332"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 52.\tDer ydes en godtgørelse på 50 pct. af de udgifter, som en person omfattet af § 53 ifølge regning skal betale eller har betalt til sagkyndig bistand m.v. som nævnt i § 54 i de sager, der er nævnt i § 55.(278) Dog ydes en godtgørelse på 100 pct., hvis den pågældende person i sagen har fået fuldt medhold eller medhold i o",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "283",
+      "char_offset": 8,
+      "context": "Stk. 4. (283) Afgørelse af, om ud"
+    }
+  ],
+  "text_for_embedding": "§ 52.\tDer ydes en godtgørelse på 50 pct. af de udgifter, som en person omfattet af § 53 ifølge regning skal betale eller har betalt til sagkyndig bistand m.v. som nævnt i § 54 i de sager, der er nævnt i § 55.(278) Dog ydes en godtgørelse på 100 pct., hvis den pågældende person i sagen har fået fuldt medhold eller medhold i overvejende grad.(279) → Stk. 4. (283) Afgørelse af, om udgifter som nævnt i stk. 3, der vil blive afholdt, skal godtgøres fuldt ud, træffes af:: Stk. 4. (283) Afgørelse af, om udgifter som nævnt i stk. 3, der vil blive afholdt, skal godtgøres fuldt ud, træffes af:...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:37:06.423510",
+    "prompt_hash": "890d67304640fa1d69e163347ccf3b17",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 22",
+  "subsection": "stk. 7",
+  "main_rule": "(190)Ved aktiv udlejningsvirksomhed med fast ejendom, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 22",
+    "stk. 7",
+    "stk. 1",
+    "nr. 3",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. (190)Ved aktiv udlejningsvirksomhed med fast ejendom, jf. st...",
+    "chunk_id": "fcbb2efb-2163-4055-8958-050a7dde2cf0",
+    "structure_id": "49.6",
+    "summary": "Fallback chunk for Stk. 7. (190)Ved aktiv udlejningsvirksomhed med fast ejendom, jf. st...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (190)Ved aktiv udlejningsvirksomhed med fast ejendom, jf. st...\nStk. 7. (190)Ved aktiv udlejningsvirksomhed med fast ejendom, jf. stk. 1, nr. 3, 2. pkt., forstås udlejning eller bortforpagtning af fast ejendom, hvor overdrageren enten besidder en direkte og indirekte ejerandel(191) af den faste ejendom på mere end 50 pct. eller råder over mere end 50 pct. af stemmerne i den virksomhed, der ejer den faste ejendom, og opgaven med indgåelsen af aftaler af væsentlig økonomisk betydning for driften af udlejningsvirksomheden vedrørende den faste ejendom ikke i overvejende grad varetages af en uafhængig fysisk eller juridisk person, der sædvanligvis indgår aftalerne eller sædvanligvis spiller den afgørende rolle ved indgåelsen af aftalerne(192). Ved opgørelsen af ejerandelen og rådigheden over stemmerne efter 1. pkt. medregnes stemmer, der rådes over, og ejerandele, der direkte eller indirekte besiddes af den i stk. 1, nr. 1, og boafgiftslovens § 22, stk. 1 og 3, nævnte personkreds(193). Aktiv udlejningsvirksomhed efter 1. pkt. foreligger kun, hvis ejendommen har været ejet i mindst 1 år før overdragelsen og i hele denne periode har været aktivt udlejet, jf. 1. pkt., eller hvis den indgår i en samlet virksomhed med aktiv udlejning af fast ejendom, der har været ejet i mindst 1 år(194).\nOverdragelse til nære medarbejdere med succession\nPersoner",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.036351",
+    "prompt_hash": "99a017284c6a16297582883f53eba92b",
+    "version": "1.0"
+  }
+}

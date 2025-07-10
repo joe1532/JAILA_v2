@@ -1,0 +1,56 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 21",
+  "subsection": "stk. 2",
+  "main_rule": "Et svar er ikke bindende, i det omfang der er sket ændringer i forudsætninger, som har været afgørende for indholdet af svaret.",
+  "conditions": [
+    "ændringer i forudsætninger",
+    "ændringer i love eller bekendtgørelser"
+  ],
+  "exceptions": [
+    "strid med EU-retten"
+  ],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [
+    "EU-retten"
+  ],
+  "legal_concepts": [
+    "bindende svar",
+    "forudsætninger",
+    "EU-retten"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Bindende svar og ændringer",
+    "chunk_id": "d3f5e8b2-9c4b-4f8e-9a3e-5b7f8a9c1234",
+    "structure_id": "3.12.1",
+    "summary": "Et bindende svar er ikke længere bindende, hvis der sker ændringer i de forudsætninger, der var afgørende for svaret, eller hvis svaret er i strid med EU-retten."
+  },
+  "embedding_text": "Stk. 2. Et svar er ikke bindende, i det omfang der er sket ændringer i forudsætninger, som har været afgørende for indholdet af svaret, herunder ændringer i love eller bekendtgørelser, der har ligget til grund for svaret. Det samme gælder, i det omfang svaret viser sig at være i strid med EU-retten.",
+  "quality_score": 0.95,
+  "practical_examples": [
+    "ændringer i love eller bekendtgørelser, der har ligget til grund for svaret"
+  ],
+  "tags": [
+    "eu-retten",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "eu-retten",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:13.229764",
+    "prompt_hash": "43a28f449c5b323d6a29dbeb1f61f161",
+    "version": "1.0"
+  }
+}

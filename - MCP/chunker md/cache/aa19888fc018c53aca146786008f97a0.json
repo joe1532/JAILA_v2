@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 57",
+  "subsection": "stk. 6",
+  "main_rule": "(394)Godtgørelse, der ydes for udgifter til kost og logi i f..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 57",
+    "§ 58",
+    "§ 197",
+    "stk. 6",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "erhvervsindkomst",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (394)Godtgørelse, der ydes for udgifter til kost og logi i f...",
+    "chunk_id": "9a42190a-e321-45b4-aa8b-2bf7e5c01577",
+    "structure_id": "76.5",
+    "summary": "Fallback chunk for Stk. 6. (394)Godtgørelse, der ydes for udgifter til kost og logi i f...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (394)Godtgørelse, der ydes for udgifter til kost og logi i f...\nStk. 6. (394)Godtgørelse, der ydes for udgifter til kost og logi i forbindelse med formidlet døgnophold omfattet af § 57 og § 58, stk. 1, i barnets lov, medregnes ikke ved indkomstopgørelsen. Dette gælder dog kun den del af godtgørelsen, der ikke overstiger(395) satser, som fastsættes efter § 197 i barnets lov. Udgifter, der er godtgjort efter 1. pkt., kan ikke fradrages ved indkomstopgørelsen. Reglerne i 1.-3. pkt. finder ikke anvendelse, hvis formidlet døgnophold udøves som selvstændig erhvervsvirksomhed.(396)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.207821",
+    "prompt_hash": "aa19888fc018c53aca146786008f97a0",
+    "version": "1.0"
+  }
+}

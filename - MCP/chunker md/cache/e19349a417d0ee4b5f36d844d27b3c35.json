@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(108)En ansættelse, der beror på en ændret bedømmelse af et ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår",
+    "ansættelse"
+  ],
+  "tags": [
+    "ansættelse",
+    "værdiansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse",
+      "værdiansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (108)En ansættelse, der beror på en ændret bedømmelse af et ...",
+    "chunk_id": "addc46b8-db59-4a6d-b17f-5875b0dffa2a",
+    "structure_id": "3.13.2",
+    "summary": "Fallback chunk for Stk. 3. (108)En ansættelse, der beror på en ændret bedømmelse af et ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (108)En ansættelse, der beror på en ændret bedømmelse af et ...\nStk. 3. (108)En ansættelse, der beror på en ændret bedømmelse af et afskrivningsgrundlag for et indkomstår, der ligger uden for fristerne efter denne paragraf, kan foretages eller ændres efter stk. 1, medmindre ansættelsen beror på et skøn.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.809572",
+    "prompt_hash": "e19349a417d0ee4b5f36d844d27b3c35",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "158889fb-aec0-4a42-84d9-9bd64fa82643",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 3. Ved kapital- og venturefonde forstås investeringsenheder, der investerer i aktier med henblik på helt eller delvis at erhverve et eller flere selskaber m.v. med henblik på at deltage i ledelsen og driften af disse. Ved infrastrukturfonde forstås investeringsenheder, der tilvejebringer kapital med henblik på direkte eller indirekte investering i etablering eller udbygning af infrastrukturanlæg og - faciliteter og varetagelse af ejerskab til og eventuelt drift af sådanne anlæg og faciliteter."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      1200,
+      1201
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:14:53.360901"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 3. Ved kapital- og venturefonde forstås investeringsenheder, der investerer i aktier med henblik på helt eller delvis at erhverve et eller flere selskaber m.v. med henblik på at deltage i ledelsen og driften af disse. Ved infrastrukturfonde forstås investeringsenheder, der tilvejebringer kapital med henblik på direkte eller indirekte investering i etablering eller udbygning af infrastrukturanlæg og - faciliteter og varetagelse af ejerskab til og eventuelt drift af sådanne anlæg og faciliteter.: Stk. 3. Ved kapital- og venturefonde forstås investeringsenheder, der investerer i aktier med henblik på helt eller delvis at erhverve et eller flere selskaber m.v. med henblik på at deltage i ledelsen og driften af disse. Ved infrastrukturfonde forstås investeringsenheder, der tilvejebringer kapital med henblik på direkte eller indirekte investering i etablering eller udbygning af infrastrukturanlæg og - faciliteter og varetagelse af ejerskab til og eventuelt drift af sådanne anlæg og facilitet...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:14:53.361063",
+    "prompt_hash": "0bab3f52402947dea48227db4072c010",
+    "version": "1.0"
+  }
+}

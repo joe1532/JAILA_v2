@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "Ministeren for videnskab, teknologi og udvikling kan efter f..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. Ministeren for videnskab, teknologi og udvikling kan efter f...",
+    "chunk_id": "aef2f51e-3185-4664-89e1-385718fe1ade",
+    "structure_id": "6.13.7",
+    "summary": "Fallback chunk for Stk. 8. Ministeren for videnskab, teknologi og udvikling kan efter f...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Ministeren for videnskab, teknologi og udvikling kan efter f...\nStk. 8. Ministeren for videnskab, teknologi og udvikling kan efter forhandling med skatteministeren fastsætte nærmere regler for godkendelse efter stk. 4.(195)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.527070",
+    "prompt_hash": "91f66439eff1989ab49be1a79305d103",
+    "version": "1.0"
+  }
+}

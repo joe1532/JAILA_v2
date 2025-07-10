@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d3503256-92b1-408c-80dc-bcdad83e9d22",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 48.\t(266)En afgørelse truffet af skattemyndighederne kan indbringes for domstolene eller påklages, medmindre andet er bestemt efter anden lovgivning. Dog kan vurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 30. august 2013, som ændret ved § 1 i lov nr. 1635 af 26. december 2013, lov nr. 1535 af 27. december 2014 og § 1 i lov nr. 61 af 16. januar 2017 og afgørelser vedrørende disse efter samme lov, vurderinger og afgørelser efter ejendomsvurderingsloven og afgørelser om vurderinger efter reglerne i denne lovs kapitel 12 først indbringes for domstolene, når de er blevet prøvet eller afvist af den administrative klageinstans.",
+      "Stk. 2. Er en afgørelse påklaget til en administrativ klageinstans, kan klageren i stedet vælge at indbringe afgørelsen for domstolene indtil det tidspunkt, hvor klageren i forbindelse med en høring har modtaget oplysninger om indholdet af den afgørelse, som sagens oplysninger efter skatteankeforvaltningens vurdering vil føre til. Indbringes en afgørelse, der først har været påklaget til en administrativ klageinstans, for domstolene, kan retten tillade, at et nyt spørgsmål inddrages under retssagen, hvis det har en klar sammen-"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      755,
+      757
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:32:51.603656"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 48.\t(266)En afgørelse truffet af skattemyndighederne kan indbringes for domstolene eller påklages, medmindre andet er bestemt efter anden lovgivning. Dog kan vurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 3",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "267",
+      "char_offset": 700,
+      "context": ", eller der er grund(267) til at antage, at e"
+    }
+  ],
+  "text_for_embedding": "§ 48.\t(266)En afgørelse truffet af skattemyndighederne kan indbringes for domstolene eller påklages, medmindre andet er bestemt efter anden lovgivning. Dog kan vurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 30. august 2013, som ændret ved § 1 i lov nr. 1635 af 26. december 2013, lov nr. 1535 af 27. december 2014 og § 1 i lov nr. 61 af 16. januar 2017 og afgørelser vedrørende disse efter samme lov, vurderinger og afgørelser efter ejendomsvurderingsloven og afgørelser om vurderinger efter reglerne i denne lovs kapitel 12 først indbringes for domstolene, når de er blevet prøvet eller afvist af den administrative klageinstans. → Stk. 2. Er en afgørelse påklaget til en administrativ klageinstans, kan klageren i stedet vælge at indbringe afgørelsen for domstolene indtil det tidspunkt, hvor klageren i forbindelse med en høring har modtaget oplysninger om indholdet af den afgørelse, som sagens oplysninger efter skatteankeforvaltningens vurdering vil føre til. Indbringes en afgørelse, der først har været påklaget til en administrativ klageinstans, for domstolene, kan retten tillade, at et nyt spørgsmål inddrages under retssagen, hvis det har en klar sammen-: Stk. 2. Er en afgørelse påklaget til en administrativ klageinstans, kan klageren i stedet vælge at indbringe afgørelsen for domstolene indtil det tidspunkt, hvor klageren i forbindelse med en høring har modtaget oplysninger om indholdet af den afgørelse, som sagens oplysninger efter skatteankeforvaltningens vurdering vil føre til. Indbringes en afgørelse, der først har været påklaget til en administrativ klageinstans, for domstolene, kan retten tillade, at et nyt spørgsmål inddrages under retssa...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:32:51.603945",
+    "prompt_hash": "ddef7848cf1e65869298fe475c091a72",
+    "version": "1.0"
+  }
+}

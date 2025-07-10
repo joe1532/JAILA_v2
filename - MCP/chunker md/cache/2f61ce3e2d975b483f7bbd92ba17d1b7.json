@@ -1,0 +1,43 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 2",
+  "subsection": "stk. 7",
+  "main_rule": "Skatteministeren kan under ganske særlige omstændigheder afskedige et medlem af Landsskatteretten.",
+  "conditions": [
+    "ganske særlige omstændigheder"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afskedigelse",
+    "Landsskatteretten"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2023,
+    "title": "Afskedigelse af medlem af Landsskatteretten",
+    "chunk_id": "d3b07384-d9a7-4f3b-8f3b-2f9d49ac4e74",
+    "structure_id": "2.16.5",
+    "summary": "Skatteministeren har beføjelse til at afskedige et medlem af Landsskatteretten under særlige omstændigheder."
+  },
+  "embedding_text": "Stk. 7. Skatteministeren kan under ganske særlige omstændigheder afskedige et medlem af Landsskatteretten.",
+  "quality_score": 0.9,
+  "tags": [
+    "landsskatteretten"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "landsskatteretten"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:47:50.068625",
+    "prompt_hash": "2f61ce3e2d975b483f7bbd92ba17d1b7",
+    "version": "1.0"
+  }
+}

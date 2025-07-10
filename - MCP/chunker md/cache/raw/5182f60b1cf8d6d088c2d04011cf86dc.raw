@@ -1,0 +1,43 @@
+{
+  "law": "Skatteloven",
+  "section": "§ 47",
+  "subsection": "stk. 5",
+  "main_rule": "Skatteministeren fastsætter forretningsordenen for ankenævnene.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "forretningsorden",
+    "ankenævn"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Forretningsorden for ankenævn",
+    "chunk_id": "b3f5c9e2-4d7b-4f3a-9f5e-8c2f4e6a9d3e",
+    "structure_id": "2.13.3",
+    "summary": "Skatteministeren har ansvaret for at fastsætte forretningsordenen for ankenævnene."
+  },
+  "embedding_text": "Stk. 5. Skatteministeren fastsætter forretningsordenen for ankenævnene.",
+  "quality_score": 0.9,
+  "tags": [
+    "forretningsorden",
+    "ankenævn"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "forretningsorden",
+      "ankenævn"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:45:50.856449",
+    "prompt_hash": "5182f60b1cf8d6d088c2d04011cf86dc",
+    "version": "1.0"
+  }
+}

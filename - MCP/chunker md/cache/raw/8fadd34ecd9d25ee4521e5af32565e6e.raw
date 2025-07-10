@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e9b2f52a-884b-46d5-87f1-11125038f646",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147)",
+      "Stk. 8. (154) § 22, stk. 3, har virkning for kontantlån, der helt eller delvis indfries ekstraordinært den 1. januar 1996 eller senere, når lånet er stiftet den 1. januar 1996 eller senere eller lånet er overtaget den 1. januar 1996 eller senere, dog kun såfremt lånet er blevet udbetalt til den første debitor den 27. juni 1993 eller senere."
+    ],
+    "section_info": {
+      "stykke": "8"
+    },
+    "line_range": [
+      443,
+      444
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:27:32.832903"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 8. (154) § 22, stk. 3, har virkning for kontantlån, der helt eller delvis indfries ekstraordinært den 1. januar 1996 eller senere, når lånet er sti",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "154",
+      "char_offset": 8,
+      "context": "Stk. 8. (154) § 22, stk. 3, har v"
+    }
+  ],
+  "text_for_embedding": "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 8. (154) § 22, stk. 3, har virkning for kontantlån, der helt eller delvis indfries ekstraordinært den 1. januar 1996 eller senere, når lånet er stiftet den 1. januar 1996 eller senere eller lånet er overtaget den 1. januar 1996 eller senere, dog kun såfremt lånet er blevet udbetalt til den første debitor den 27. juni 1993 eller senere.: Stk. 8. (154) § 22, stk. 3, har virkning for kontantlån, der helt eller delvis indfries ekstraordinært den 1. januar 1996 eller senere, når lånet er stiftet den 1. januar 1996 eller senere eller lånet er overtaget den 1. januar 1996 eller senere, dog kun såfremt lånet er blevet udbetalt til den første debitor den 27. juni 1993 eller senere....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:27:32.833011",
+    "prompt_hash": "8fadd34ecd9d25ee4521e5af32565e6e",
+    "version": "1.0"
+  }
+}

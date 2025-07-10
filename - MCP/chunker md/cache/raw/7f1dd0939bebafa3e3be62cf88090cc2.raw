@@ -1,0 +1,54 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 36",
+  "subsection": "stk. 6",
+  "main_rule": "Fristerne i stk. 1 og 2 udløber først i det 6. år efter indkomstårets udløb.",
+  "conditions": [
+    "omfattet af aktieavancebeskatningslovens § 36, stk. 6, 3. pkt.",
+    "omfattet af fusionsskattelovens § 15 a, stk. 1, 5. pkt.",
+    "omfattet af fusionsskattelovens § 15 c, stk. 1, 5. pkt."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 15 a",
+    "§ 15 c"
+  ],
+  "cross_references": [
+    "Fusionsskatteloven § 15 a",
+    "Fusionsskatteloven § 15 c"
+  ],
+  "legal_concepts": [
+    "aktieombytning",
+    "spaltning",
+    "tilførsel af aktiver"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2025,
+    "title": "Frister for skattepligtige ved aktieombytning og spaltning",
+    "chunk_id": "d3f4e2a1-5b6c-4f8e-9c3b-2a7e4f9b8c6d",
+    "structure_id": "3.13.7",
+    "summary": "Fristerne for skattepligtige vedrørende aktieombytning, spaltning eller tilførsel af aktiver udløber i det 6. år efter indkomstårets udløb."
+  },
+  "embedding_text": "Fristerne i stk. 1 og 2 udløber først i det 6. år efter indkomstårets udløb for skattepligtige, der er omfattet af aktieavancebeskatningslovens § 36, stk. 6, 3. pkt., eller fusionsskattelovens § 15 a, stk. 1, 5. pkt., eller § 15 c, stk. 1, 5. pkt., for så vidt angår overdragelse af aktier, aktiver og passiver som led i en aktieombytning, spaltning eller tilførsel af aktiver.",
+  "quality_score": 0.9,
+  "tags": [
+    "aktieavancebeskatning",
+    "fusionsskattelov",
+    "indkomstår"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "aktieavancebeskatning",
+      "fusionsskattelov",
+      "indkomstår"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.587968",
+    "prompt_hash": "7f1dd0939bebafa3e3be62cf88090cc2",
+    "version": "1.0"
+  }
+}

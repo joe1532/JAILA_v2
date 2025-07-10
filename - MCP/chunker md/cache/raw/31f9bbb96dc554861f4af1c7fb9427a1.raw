@@ -1,0 +1,50 @@
+{
+  "law": "Retsplejeloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Bestemmelserne i retsplejeloven om indholdet af et anklageskrift i politisager finder tilsvarende anvendelse.",
+  "conditions": [
+    "tilkendegivelse nævnt i stk. 1"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "anklageskrift",
+    "politisager"
+  ],
+  "metadata": {
+    "law_id": "retsplejeloven",
+    "year": 2023,
+    "title": "Tilkendegivelse og anklageskrift",
+    "chunk_id": "d4f7e8b2-3c9b-4f8e-9a3d-2b5e4f9c6a7e",
+    "structure_id": "4.40.1",
+    "summary": "Bestemmelserne i retsplejeloven om anklageskrifter anvendes på tilkendegivelser nævnt i stk. 1."
+  },
+  "embedding_text": "Stk. 2. Med hensyn til den i stk. 1 nævnte tilkendegivelse finder bestemmelserne i retsplejeloven om indholdet af et anklageskrift i politisager tilsvarende anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "retsplejelov",
+    "anklageskrift",
+    "politisager"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "anklageskrift"
+    ],
+    "øvrige": [
+      "retsplejelov",
+      "politisager"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:35.561478",
+    "prompt_hash": "31f9bbb96dc554861f4af1c7fb9427a1",
+    "version": "1.0"
+  }
+}

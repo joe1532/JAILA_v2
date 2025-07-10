@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "77b973f9-9d72-42cb-9788-775fbe075c24",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t55. Godtgørelse ydes i følgende tilfælde:(297)",
+      "Stk. 3. Bestemmelsen i stk. 1, nr. 4, gælder dog ikke ved anmodning om genoptagelse af en afgørelse,(305) hvor skatteankeforvaltningen har truffet afgørelse efter § 4 a, stk. 1, jf. §§ 6 og 6 b, eller efter § 4 a, stk. 2."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      857,
+      858
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:51:09.705955"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t55. Godtgørelse ydes i følgende tilfælde:(297) → Stk. 3. Bestemmelsen i stk. 1, nr. 4, gælder dog ikke ved anmodning om genoptagelse af en afgørelse,(305) hvor skatteankeforvaltningen har truffet afgørelse efter § 4 a, stk. 1, jf. §§ 6 og 6 b, eller efter § 4 a, stk. 2.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV T",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "305",
+      "char_offset": 100,
+      "context": "lse af en afgørelse,(305) hvor skatteankeforv"
+    }
+  ],
+  "text_for_embedding": "§\t55. Godtgørelse ydes i følgende tilfælde:(297) → Stk. 3. Bestemmelsen i stk. 1, nr. 4, gælder dog ikke ved anmodning om genoptagelse af en afgørelse,(305) hvor skatteankeforvaltningen har truffet afgørelse efter § 4 a, stk. 1, jf. §§ 6 og 6 b, eller efter § 4 a, stk. 2.: Stk. 3. Bestemmelsen i stk. 1, nr. 4, gælder dog ikke ved anmodning om genoptagelse af en afgørelse,(305) hvor skatteankeforvaltningen har truffet afgørelse efter § 4 a, stk. 1, jf. §§ 6 og 6 b, eller efter § 4 a, stk. 2....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:09.706145",
+    "prompt_hash": "eeec7dd00f6f5b8b8c9a01f27eafe21b",
+    "version": "1.0"
+  }
+}

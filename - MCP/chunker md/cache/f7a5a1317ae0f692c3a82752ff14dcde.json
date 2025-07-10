@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "",
+  "main_rule": "Gevinst og tab på egne aktier medregnes ikke ved opgørelsen af den skattepligtig..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "tab",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 10. Gevinst og tab på egne aktier medregnes ikke ved opgørelsen af den skattepligtig...",
+    "chunk_id": "02fb6a9f-72e6-4616-8864-2d0915fb107f",
+    "structure_id": "15",
+    "summary": "Fallback chunk for § 10. Gevinst og tab på egne aktier medregnes ikke ved opgørelsen af den skattepligtig...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 10. Gevinst og tab på egne aktier medregnes ikke ved opgørelsen af den skattepligtig...\nFusion mellem andelsforeninger og selskaber m.v.\nSelskaber m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.168165",
+    "prompt_hash": "f7a5a1317ae0f692c3a82752ff14dcde",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(260)Landsskatteretten kan ved klage over en afgørelse efter..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (260)Landsskatteretten kan ved klage over en afgørelse efter...",
+    "chunk_id": "b178239a-1bcd-4651-bb8c-c0fcee54778c",
+    "structure_id": "4.22.1",
+    "summary": "Fallback chunk for Stk. 2. (260)Landsskatteretten kan ved klage over en afgørelse efter...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (260)Landsskatteretten kan ved klage over en afgørelse efter...\nStk. 2. (260)Landsskatteretten kan ved klage over en afgørelse efter ejendomsvurderingsloven kun ændre ejendomsværdien eller grundværdien, hvis det resulterer i en ændring af ejendomsværdien eller grundværdien, der er større end 20 pct.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.941501",
+    "prompt_hash": "9e95e6eaa6db64b39e5dc5b44da1f605",
+    "version": "1.0"
+  }
+}

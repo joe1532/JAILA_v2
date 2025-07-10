@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 5",
+  "main_rule": "1-4 finder ikke anvendelse på personer, der ansøger om ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Stk. 1-4 finder ikke anvendelse på personer, der ansøger om ...",
+    "chunk_id": "4a0b13fb-c969-4790-b11b-9389be316964",
+    "structure_id": "2.1.4",
+    "summary": "Fallback chunk for Stk. 5. Stk. 1-4 finder ikke anvendelse på personer, der ansøger om ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Stk. 1-4 finder ikke anvendelse på personer, der ansøger om ...\nStk. 5. Stk. 1-4 finder ikke anvendelse på personer, der ansøger om opholdstilladelse efter udlændingelovens § 7.(64)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.572856",
+    "prompt_hash": "83743c04feae267b9e5f34a3d1002790",
+    "version": "1.0"
+  }
+}

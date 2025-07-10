@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 13",
+  "subsection": "stk. 3",
+  "main_rule": "(54) Indberettes den skattepligtige renteindtægt efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 13",
+    "§ 22",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (54) Indberettes den skattepligtige renteindtægt efter stk. ...",
+    "chunk_id": "70505805-dec3-49c5-b1b0-0bdc025409bf",
+    "structure_id": "23.2",
+    "summary": "Fallback chunk for Stk. 3. (54) Indberettes den skattepligtige renteindtægt efter stk. ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (54) Indberettes den skattepligtige renteindtægt efter stk. ...\nStk. 3. (54) Indberettes den skattepligtige renteindtægt efter stk. 2 ikke efter skatteindberetningslovens § 13 for det indkomstår, hvori lånet er stiftet, kan debitor vælge, at beskatningen af gevinsten omfattet af stk. 1 i stedet skal ske efter § 22, stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.457727",
+    "prompt_hash": "c8a89376d8c22e6ffd1559343c96eca9",
+    "version": "1.0"
+  }
+}

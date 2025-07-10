@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "43b498be-e139-4908-8a5b-9ce1074ebd95",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 9.\t(86) Hvis en person bliver fuldt skattepligtig efter § 1, eller hvis en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst bliver hjemmehørende her i landet, anses aktiver og passiver, som ikke i forvejen er omfattet af dansk beskatning, for anskaffet på det faktiske anskaffelsestidspunkt til handelsværdien på tilflytningstidspunktet, jf. dog stk. 2.",
+      "Stk. 4. Udgifter afholdt før tilflytningstidspunktet kan kun fradrages i den skattepligtige indkomst, hvis der på afholdelsestidspunktet var fradragsret for disse udgifter i medfør af § 2."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      214,
+      215
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:34:37.895333"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 9.\t(86) Hvis en person bliver fuldt skattepligtig efter § 1, eller hvis en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst bliver hjemmehørende her i landet, anses aktiver og passiver, som ikke i forvejen er omfattet af dansk beskatning, for anskaffet på d",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 9.\t(86) Hvis en person bliver fuldt skattepligtig efter § 1, eller hvis en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst bliver hjemmehørende her i landet, anses aktiver og passiver, som ikke i forvejen er omfattet af dansk beskatning, for anskaffet på det faktiske anskaffelsestidspunkt til handelsværdien på tilflytningstidspunktet, jf. dog stk. 2. → Stk. 4. Udgifter afholdt før tilflytningstidspunktet kan kun fradrages i den skattepligtige indkomst, hvis der på afholdelsestidspunktet var fradragsret for disse udgifter i medfør af § 2.: Stk. 4. Udgifter afholdt før tilflytningstidspunktet kan kun fradrages i den skattepligtige indkomst, hvis der på afholdelsestidspunktet var fradragsret for disse udgifter i medfør af § 2....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:34:37.895533",
+    "prompt_hash": "6f26e9b3057b42049e23f1ce0fd5e642",
+    "version": "1.0"
+  }
+}

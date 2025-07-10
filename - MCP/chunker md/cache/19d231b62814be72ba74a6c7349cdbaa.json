@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "§ 18",
+  "subsection": "stk. 4",
+  "main_rule": "(150) § 18 har virkning for tab, der vedrører tiden efter de..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 18",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1994,
+    "title": "Stk. 4. (150) § 18 har virkning for tab, der vedrører tiden efter de...",
+    "chunk_id": "15be8aa5-f6ac-409e-b474-6f5333d346a9",
+    "structure_id": "48.3",
+    "summary": "Fallback chunk for Stk. 4. (150) § 18 har virkning for tab, der vedrører tiden efter de...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (150) § 18 har virkning for tab, der vedrører tiden efter de...\nStk. 4. (150) § 18 har virkning for tab, der vedrører tiden efter den 30. november 1994.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.345438",
+    "prompt_hash": "19d231b62814be72ba74a6c7349cdbaa",
+    "version": "1.0"
+  }
+}

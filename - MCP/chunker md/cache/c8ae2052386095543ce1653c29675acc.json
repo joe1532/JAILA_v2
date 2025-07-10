@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(676)Beviserne i et investeringsinstitut med minimumsbeskatn..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (676)Beviserne i et investeringsinstitut med minimumsbeskatn...",
+    "chunk_id": "9a73258c-7139-49aa-a852-63c2d8421232",
+    "structure_id": "123.1",
+    "summary": "Fallback chunk for Stk. 2. (676)Beviserne i et investeringsinstitut med minimumsbeskatn...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (676)Beviserne i et investeringsinstitut med minimumsbeskatn...\nStk. 2. (676)Beviserne i et investeringsinstitut med minimumsbeskatning eller afdelinger heri skal berettige alle deltagere til samme forholdsmæssige andel af årets afkast af hvert enkelt aktiv eller passiv i instituttet eller en afdeling heri. Det forholdsmæssige afkast opgøres efter forholdet mellem bevisets pålydende og pålydende af samtlige beviser i instituttet eller en afdeling heri.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.989399",
+    "prompt_hash": "c8ae2052386095543ce1653c29675acc",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 86",
+  "subsection": "stk. 4",
+  "main_rule": "Betales bøden i rette tid, eller bliver den efter vedtagelse inddrevet eller afsonet, bortfalder videre forfølgning.",
+  "conditions": [
+    "bøde betales i rette tid",
+    "bøde inddrevet",
+    "bøde afsonet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 86",
+    "stk. 3",
+    "stk. 4"
+  ],
+  "cross_references": [
+    "Skattekontrolloven § 86, stk. 4"
+  ],
+  "legal_concepts": [
+    "bøde",
+    "inddrivelse",
+    "afsoning"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2023,
+    "title": "Stk. 3. Betales bøden i rette tid, eller bliver den efter vedtagelse...",
+    "chunk_id": "d3f9c5e2-8f4b-4f2b-9c2e-3f7b9a5e6d2a",
+    "structure_id": "4.40.2",
+    "summary": "Hvis bøden betales, inddrives eller afsones rettidigt, bortfalder videre forfølgning."
+  },
+  "embedding_text": "Stk. 3. Betales bøden i rette tid, eller bliver den efter vedtagelse inddrevet eller afsonet, bortfalder videre forfølgning. Skattekontrollovens § 86, stk. 4, om opkrævning og inddrivelse finder tilsvarende anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "inddrivelse",
+    "skattekontrollov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "skattekontrollov"
+    ],
+    "øvrige": [
+      "inddrivelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:43.596388",
+    "prompt_hash": "90ccfafcfaf35a4bb80f633f489090bd",
+    "version": "1.0"
+  }
+}

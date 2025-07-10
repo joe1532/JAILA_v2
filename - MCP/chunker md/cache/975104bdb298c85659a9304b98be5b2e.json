@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "",
+  "main_rule": "Indkomstskat til staten udredes årlig efter de i nærværende lov indeholdte regle..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "indkomstskat"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 1. Indkomstskat til staten udredes årlig efter de i nærværende lov indeholdte regle...",
+    "chunk_id": "70011cef-8e73-49dd-b577-64c6c20ac2f8",
+    "structure_id": "1",
+    "summary": "Fallback chunk for § 1. Indkomstskat til staten udredes årlig efter de i nærværende lov indeholdte regle...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 1. Indkomstskat til staten udredes årlig efter de i nærværende lov indeholdte regle...\nA. Indkomstskatten",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:53.258065",
+    "prompt_hash": "975104bdb298c85659a9304b98be5b2e",
+    "version": "1.0"
+  }
+}

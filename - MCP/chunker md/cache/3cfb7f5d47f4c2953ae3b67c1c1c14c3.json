@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 65",
+  "subsection": "stk. 3",
+  "main_rule": "(274)Skatteministeren kan fastsætte regler om, at der ikke s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 65",
+    "§ 2",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (274)Skatteministeren kan fastsætte regler om, at der ikke s...",
+    "chunk_id": "953834a6-1528-42cb-ab02-95f508a8b52a",
+    "structure_id": "7.1.2",
+    "summary": "Fallback chunk for Stk. 3. (274)Skatteministeren kan fastsætte regler om, at der ikke s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (274)Skatteministeren kan fastsætte regler om, at der ikke s...\nStk. 3. (274)Skatteministeren kan fastsætte regler om, at der ikke skal indeholdes udbytteskat i udbytter, der ikke skal medregnes ved opgørelsen af modtagerens skattepligtige indkomst. Skatteministeren kan endvidere fastsætte regler om offentliggørelse af en database over selskaber og foreninger m.v., som er berettiget til at modtage udbytte uden indeholdelse af udbytteskat.(275) § 65 C, stk. 2, finder tilsvarende anvendelse vedrørende indeholdelse af udbytteskat. Skatteministeren kan fastsætte regler om nødvendig dokumentation for foreninger m.v., som er berettiget til at modtage udbytte uden indeholdelse af udbytteskat, jf. selskabsskattelovens § 2, stk. 1, litra c, 11. pkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:10.531617",
+    "prompt_hash": "3cfb7f5d47f4c2953ae3b67c1c1c14c3",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Ved personens død forfalder det resterende beløb på henstand..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Ved personens død forfalder det resterende beløb på henstand...",
+    "chunk_id": "759ba374-c9cc-4e9e-a8e7-e17d0959a683",
+    "structure_id": "8.12.4",
+    "summary": "Fallback chunk for Stk. 5. Ved personens død forfalder det resterende beløb på henstand...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Ved personens død forfalder det resterende beløb på henstand...\nStk. 5. Ved personens død forfalder det resterende beløb på henstandssaldoen til betaling.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.693490",
+    "prompt_hash": "dc090a17cfb0d19297ae37decc9bea67",
+    "version": "1.0"
+  }
+}

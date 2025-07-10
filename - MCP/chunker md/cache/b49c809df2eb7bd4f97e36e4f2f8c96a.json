@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Enhver, der er indeholdelsespligtig efter afsnit V og VI, sk..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Enhver, der er indeholdelsespligtig efter afsnit V og VI, sk...",
+    "chunk_id": "c06045d3-b311-4aaa-9830-8f378d7a726f",
+    "structure_id": "10.6.1",
+    "summary": "Fallback chunk for Stk. 2. Enhver, der er indeholdelsespligtig efter afsnit V og VI, sk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Enhver, der er indeholdelsespligtig efter afsnit V og VI, sk...\nStk. 2. Enhver, der er indeholdelsespligtig efter afsnit V og VI, skal inden 8 dage give told- og skatteforvaltningen meddelelse om a) indtræden af indeholdelsespligt, b) ændringer, herunder ophør af indeholdelsespligt, og c) tilgang og afgang af modtagere af A-indkomst samt arbejdsmarkedsbidragspligtig indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "ophør af indeholdelsespligt, og c) tilgang og afgang af modtagere af A-indkomst samt arbejdsmarkedsbidragspligtig indkomst"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.947239",
+    "prompt_hash": "b49c809df2eb7bd4f97e36e4f2f8c96a",
+    "version": "1.0"
+  }
+}

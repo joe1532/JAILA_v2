@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "82c06723-72b5-46a3-b6a1-aaba92953c24",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 7. Der gives nedslag efter § 33, stk. 1 og 7, for trustens danske og udenlandske skatter. Der gives dog kun nedslag for den del af årets samlede skatter, der svarer til forholdet mellem den skattepligtiges andel af indkomsten og den samlede indkomst. 1. og 2. pkt. finder tilsvarende anvendelse for skatter på trustindkomsten betalt af trustforvalteren."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      1256,
+      1257
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:24:38.874062"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 7. Der gives nedslag efter § 33, stk. 1 og 7, for trustens danske og udenlandske skatter. Der gives dog kun nedslag for den del af årets samlede skatter, der svarer til forholdet mellem den skattepligtiges andel af indkomsten og den samlede indkomst. 1. og 2. pkt. finder tilsvarende anvendelse for skatter på trustindkomsten betalt af trustforvalteren.: Stk. 7. Der gives nedslag efter § 33, stk. 1 og 7, for trustens danske og udenlandske skatter. Der gives dog kun nedslag for den del af årets samlede skatter, der svarer til forholdet mellem den skattepligtiges andel af indkomsten og den samlede indkomst. 1. og 2. pkt. finder tilsvarende anvendelse for skatter på trustindkomsten betalt af trustforvalteren....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:24:38.881848",
+    "prompt_hash": "87d4633eb6803992bf3efe4cb8026fdf",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Investeringsinstituttet skal indsende oplysninger til told- ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Investeringsinstituttet skal indsende oplysninger til told- ...",
+    "chunk_id": "0ccc1d5f-8d75-485c-be01-d71f63162bfd",
+    "structure_id": "33.4",
+    "summary": "Fallback chunk for Stk. 5. Investeringsinstituttet skal indsende oplysninger til told- ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Investeringsinstituttet skal indsende oplysninger til told- ...\nStk. 5. Investeringsinstituttet skal indsende oplysninger til told- og skatteforvaltningen til vurdering af, om anbringelsesgrænsen i stk. 2 er overholdt. Oplysningerne skal indsendes senest samtidig med oplysninger til bedømmelse af, om investeringsinstituttet overholder betingelserne for at være et investeringsinstitut med minimumsbeskatning. Hvis anbringelsesgrænsen ikke er overholdt, skal investeringsinstituttet offentliggøre dette.(108)\nInvesteringsbeviser i obligationsbaserede investeringsinstitutter med minimumsbeskatning\nPersoner",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.270623",
+    "prompt_hash": "ce8292469fbaafc783848ead02e048a7",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 19",
+  "subsection": "stk. 2",
+  "main_rule": "Ved et investeringsselskab forstås et selskab, hvis virksomhed består i investering i værdipapirer, og hvor andele i selskabet skal tilbagekøbes for midler af selskabets formue til en kursværdi, der ikke er væsentligt mindre end den indre værdi.",
+  "conditions": [
+    "investering i værdipapirer",
+    "tilbagekøb af andele på forlangende",
+    "mindst 8 deltagere"
+  ],
+  "exceptions": [
+    "kravet om tilbagekøb opfyldt inden for en vis frist",
+    "kollektiv investering uden pligt til tilbagekøb"
+  ],
+  "related_sections": [
+    "kursgevinstlovens § 4, stk. 2",
+    "denne lovs § 4, stk. 2"
+  ],
+  "cross_references": [
+    "Europa-Parlamentets og Rådets direktiv 2009/65/EF"
+  ],
+  "legal_concepts": [
+    "investeringsselskab",
+    "værdipapirer",
+    "tilbagekøb",
+    "kollektiv investering"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Ved et investeringsselskab forstås",
+    "chunk_id": "b7f3c9e2-8c4b-4d3f-9f3b-2f5e4a6b9c3d",
+    "structure_id": "26",
+    "summary": "Definerer, hvad der forstås ved et investeringsselskab, herunder krav til investering i værdipapirer og tilbagekøb af andele."
+  },
+  "embedding_text": "§ 19. Ved et investeringsselskab forstås et investeringsinstitut i henhold til Europa-Parlamentets og Rådets direktiv 2009/65/EF. Et selskab, hvis virksomhed består i investering i værdipapirer, og hvor andele i selskabet skal tilbagekøbes for midler af selskabets formue til en kursværdi, der ikke er væsentligt mindre end den indre værdi. Kravet om tilbagekøb på forlangende er opfyldt, selv om kravet kun imødekommes inden for en vis frist. Uanset at der ikke er pligt til tilbagekøb, anses selskabet for et investeringsselskab, hvis dets virksomhed består i kollektiv investering i værdipapirer. Ved kollektiv investering forstås, at selskabet har mindst 8 deltagere. Koncernforbundne og nærtstående deltagere, jf. kursgevinstlovens § 4, stk. 2, og denne lovs § 4, stk. 2, regnes i denne sammenhæng for én deltager.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsselskab",
+    "kursværdi",
+    "indre værdi",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.96,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "investeringsselskab",
+      "kursværdi",
+      "indre værdi",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:31:21.851301",
+    "prompt_hash": "961b0aea17e23d2ca8144a4c4dd9f15d",
+    "version": "1.0"
+  }
+}

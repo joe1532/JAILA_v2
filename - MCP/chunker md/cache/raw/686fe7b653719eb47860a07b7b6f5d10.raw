@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "408b34f8-18e6-4581-885a-07cc577cfc1a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      924,
+      930
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:51:10.712950"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - h",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "92",
+      "char_offset": 113,
+      "context": " 17 A blev ophævet.\n(92)\tJf. hertil bkg 2022"
+    },
+    {
+      "note_number": "93",
+      "char_offset": 251,
+      "context": " 19 B, stk. 4 og 6.\n(93)\tIndsat ved L 2019 8"
+    },
+    {
+      "note_number": "94",
+      "char_offset": 278,
+      "context": "dsat ved L 2019 84.\n(94)\tFor en beskrivelse "
+    },
+    {
+      "note_number": "95",
+      "char_offset": 398,
+      "context": " ad § 19 A, stk. 1.\n(95)\tEt investeringssels"
+    },
+    {
+      "note_number": "96",
+      "char_offset": 611,
+      "context": " være aktiebaseret.\n(96)\tÆndret ved L 2019 1"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet.: 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet.\n(92)\tJf. hertil bkg 2022 1173 om indsendelse af meddelelse og oplysninger i henhold til aktieavancebeskatningslovens § 19 B, stk. 4 og 6.\n(93)\tIndsat ved L 2019 84.\n(94)\tFor en beskrivelse af lagerprincippet og definitionen af investeringsselskab henvises til noter ad § 19 A, stk. 1.\n(95)\tEt investeringsselskab er obligationsbaseret, medmindre det udtrykkeligt opfylder betingelserne i...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:10.713105",
+    "prompt_hash": "686fe7b653719eb47860a07b7b6f5d10",
+    "version": "1.0"
+  }
+}

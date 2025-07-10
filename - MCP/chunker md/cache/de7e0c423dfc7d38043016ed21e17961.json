@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "1-5, medregnes ikke til anskaffelsessummen ved opgørelsen af skattepligtig fortjeneste eller tab ved afståelse af fast ejendom",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "tab",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Udgifter, der er fratrukket efter stk. 1-5, medregnes ikke t...",
+    "chunk_id": "1dc26d12-6007-47f7-9f6b-cb9cf7dfdd90",
+    "structure_id": "62.5",
+    "summary": "Fallback chunk for Stk. 7. Udgifter, der er fratrukket efter stk. 1-5, medregnes ikke t...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Udgifter, der er fratrukket efter stk. 1-5, medregnes ikke t...\nStk. 7. Udgifter, der er fratrukket efter stk. 1-5, medregnes ikke til anskaffelsessummen ved opgørelsen af skattepligtig fortjeneste eller tab ved afståelse af fast ejendom.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.528200",
+    "prompt_hash": "de7e0c423dfc7d38043016ed21e17961",
+    "version": "1.0"
+  }
+}

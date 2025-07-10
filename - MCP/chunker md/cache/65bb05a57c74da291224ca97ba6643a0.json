@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Told- og skatteforvaltningen stiller sekretariatsbistand til..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Told- og skatteforvaltningen stiller sekretariatsbistand til...",
+    "chunk_id": "25eb5f41-e7e0-4c44-af0e-4a16885170e4",
+    "structure_id": "2.4.4",
+    "summary": "Fallback chunk for Stk. 5. Told- og skatteforvaltningen stiller sekretariatsbistand til...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Told- og skatteforvaltningen stiller sekretariatsbistand til...\nStk. 5. Told- og skatteforvaltningen stiller sekretariatsbistand til rådighed for Skatterådet.\nKapitel 2 a\nSkatteankeforvaltningen(10)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.798783",
+    "prompt_hash": "65bb05a57c74da291224ca97ba6643a0",
+    "version": "1.0"
+  }
+}

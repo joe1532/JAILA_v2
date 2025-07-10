@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "6b22d349-76e7-4763-b9ff-ff709bdc3734",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 15\tB. (Ophævet).",
+      "Stk. 5. Ophæves fredningen for en bygning, kan der ved opgørelsen af den skattepligtige indkomst fradrages udgifter som nævnt i stk. 1 og 2 i resten af det indkomstår, hvori fredningen er ophævet, og i de 5 efterfølgende indkomstår, hvis bygningen er udpeget som bevaringsværdig efter kapitel 5 i lov om bygningsfredning og bevaring af bygninger og bymiljøer. Udgifter til vedligeholdelse, jf. stk. 1, og udgifter til istandsættelse, jf. stk. 2 og 3, der afholdes efter fredningens ophævelse, kan kun fradrages, hvis udgifterne vedrører bygningens ydre fremtræden, der benævnes klimaskærmen. Udgifter til istandsættelse, som er afholdt inden ophævelsen af fredningen, og som ikke er fradraget ved opgørelsen af den skattepligtige indkomst, kan efter ophævelsen af fredningen fortsat fradrages."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      931,
+      932
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:28:08.525892"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 15\tB. (Ophævet). → Stk. 5. Ophæves fredningen for en bygning, kan der ved opgørelsen af den skattepligtige indkomst fradrages udgifter som nævnt i stk. 1 og 2 i resten af det indkomstår, hvori fredningen er ophævet, og i de 5 efterfølgende indkomstår, hvis bygningen er udpeget som bevaringsværdig efter kapitel 5 i lov om bygningsfredn",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 15\tB. (Ophævet). → Stk. 5. Ophæves fredningen for en bygning, kan der ved opgørelsen af den skattepligtige indkomst fradrages udgifter som nævnt i stk. 1 og 2 i resten af det indkomstår, hvori fredningen er ophævet, og i de 5 efterfølgende indkomstår, hvis bygningen er udpeget som bevaringsværdig efter kapitel 5 i lov om bygningsfredning og bevaring af bygninger og bymiljøer. Udgifter til vedligeholdelse, jf. stk. 1, og udgifter til istandsættelse, jf. stk. 2 og 3, der afholdes efter fredningens ophævelse, kan kun fradrages, hvis udgifterne vedrører bygningens ydre fremtræden, der benævnes klimaskærmen. Udgifter til istandsættelse, som er afholdt inden ophævelsen af fredningen, og som ikke er fradraget ved opgørelsen af den skattepligtige indkomst, kan efter ophævelsen af fredningen fortsat fradrages.: Stk. 5. Ophæves fredningen for en bygning, kan der ved opgørelsen af den skattepligtige indkomst fradrages udgifter som nævnt i stk. 1 og 2 i resten af det indkomstår, hvori fredningen er ophævet, og i de 5 efterfølgende indkomstår, hvis bygningen er udpeget som bevaringsværdig efter kapitel 5 i lov om bygningsfredning og bevaring af bygninger og bymiljøer. Udgifter til vedligeholdelse, jf. stk. 1, og udgifter til istandsættelse, jf. stk. 2 og 3, der afholdes efter fredningens ophævelse, kan kun...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:28:08.526197",
+    "prompt_hash": "2b52a7742901cfb73ce9b96d74ad4368",
+    "version": "1.0"
+  }
+}

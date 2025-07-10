@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "cb2f89fd-56b9-46e7-adea-5da8d97bd443",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved at arbejdsgiveren yder denne et lån til dækning af udgifterne ved behandling for misbrug af medicin, alkohol eller andre rusmidler eller ved rygeafvænning. Såfremt arbejdsgiveren har valgt at tegne en forsikring til dækning af udgifter i forbindelse med de nævnte behandlinger, eller såfremt medarbejderen har tegnet en sådan forsikring og arbejdsgiveren dækker medarbejderens udgifter hertil, medregnes tilsvarende ikke forsikringspræmien eller det fra arbejdsgiveren modtagne beløb ved opgørelsen af medarbejderens skattepligtige indkomst.",
+      "Stk. 5. Det er en betingelse for skattefriheden for forsikringspræmier efter stk. 1, 3. pkt., at det af forsikringsbetingelserne fremgår, at forsikringen kun dækker behandling efter stk. 1, der opfylder kravene i stk. 4."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      1358,
+      1359
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:58:25.925142"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved at arbejdsgiveren yder denne et lån til dækning af udgifterne ved behandling for misbrug af medicin, alkohol eller andre rusmidler eller ved rygeafvænning. Såfremt arbejdsgiveren har valgt at tegne en forsikring til dækning af udgifter i forbindelse med de nævnte behandlinger, eller såfremt medarbejderen har tegnet en sådan forsikring og arbejdsgiveren dækker medarbejderens udgifter hertil, medregnes tilsvarende ikke forsikringspræmien eller det fra arbejdsgiveren modtagne beløb ved opgørelsen af medarbejderens skattepligtige indkomst. → Stk. 5. Det er en betingelse for skattefriheden for forsikringspræmier efter stk. 1, 3. pkt., at det af forsikringsbetingelserne fremgår, at forsikringen kun dækker behandling efter stk. 1, der opfylder kravene i stk. 4.: Stk. 5. Det er en betingelse for skattefriheden for forsikringspræmier efter stk. 1, 3. pkt., at det af forsikringsbetingelserne fremgår, at forsikringen kun dækker behandling efter stk. 1, der opfylder kravene i stk. 4....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:58:25.925478",
+    "prompt_hash": "213561d23be5005620f8934f0017ce31",
+    "version": "1.0"
+  }
+}

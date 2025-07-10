@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 9",
+  "main_rule": "4 tillægges skattemæssig virkning fra tidspunktet for den vurdering, der har været udtaget til prøvelse i den første sag, der resulterede i en underkendelse af praksis, henholdsvis fra det tidspunkt, hvor praksisændringen bliver gældende",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 9",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "genoptagelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. (162)Genoptagelse efter stk. 4 tillægges skattemæssig virkni...",
+    "chunk_id": "3c73d0cb-3c42-4a5f-ac26-1ff547f87f91",
+    "structure_id": "3.20.8",
+    "summary": "Fallback chunk for Stk. 9. (162)Genoptagelse efter stk. 4 tillægges skattemæssig virkni...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. (162)Genoptagelse efter stk. 4 tillægges skattemæssig virkni...\nStk. 9. (162)Genoptagelse efter stk. 4 tillægges skattemæssig virkning fra tidspunktet for den vurdering, der har været udtaget til prøvelse i den første sag, der resulterede i en underkendelse af praksis, henholdsvis fra det tidspunkt, hvor praksisændringen bliver gældende. I tilfælde, hvor genoptagelse som følge af endelig underkendelse af hidtidig praksis ved dom eller afgørelse fra skatteanke- forvaltningen, et vurderingsankenævn eller Landsskatteretten er til ugunst for andre ejendomme end den, som dommen eller kendelsen vedrører, tillægges genoptagelsen for sådanne ejendommes vedkommende skattemæssig virkning for vurderinger foretaget efter det tidspunkt, hvor genoptagelse finder sted.\nRevision(163)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:35.776384",
+    "prompt_hash": "9019a58c8213c67000ffbc73a05f53b3",
+    "version": "1.0"
+  }
+}

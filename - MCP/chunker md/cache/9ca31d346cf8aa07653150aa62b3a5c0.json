@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Direktøren for Skatteankestyrelsen bemyndiges til at udnævne..",
+  "conditions": [],
+  "exceptions": [
+    "uansøgte afskedigelser"
+  ],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Direktøren for Skatteankestyrelsen bemyndiges til at udnævne...",
+    "chunk_id": "1bcb2312-f3ba-4916-8ad9-c66e07555c95",
+    "structure_id": "5.17.1",
+    "summary": "Fallback chunk for Stk. 2. Direktøren for Skatteankestyrelsen bemyndiges til at udnævne...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Direktøren for Skatteankestyrelsen bemyndiges til at udnævne...\nStk. 2. Direktøren for Skatteankestyrelsen bemyndiges til at udnævne og afskedige tjenestemænd i lønramme 1-35 i Skatteankestyrelsen, bortset fra uansøgte afskedigelser.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:03.970955",
+    "prompt_hash": "9ca31d346cf8aa07653150aa62b3a5c0",
+    "version": "1.0"
+  }
+}

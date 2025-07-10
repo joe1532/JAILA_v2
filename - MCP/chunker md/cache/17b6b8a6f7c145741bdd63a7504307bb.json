@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2",
+  "conditions": [
+    "der ikke ønskes omberegning efter ligningslovens § 28, stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 14",
+    "§ 28",
+    "stk. 2",
+    "stk. 1",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (332) Henstand efter stk. 1 er betinget af, at der ved frafl...",
+    "chunk_id": "b8251aac-53b2-4e90-81d9-868bc1c00947",
+    "structure_id": "8.13.1",
+    "summary": "Fallback chunk for Stk. 2. (332) Henstand efter stk. 1 er betinget af, at der ved frafl...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (332) Henstand efter stk. 1 er betinget af, at der ved frafl...\nStk. 2. (332) Henstand efter stk. 1 er betinget af, at der ved fraflytning m.v. afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2. Forlænges oplysningsfristen efter skattekontrollovens § 14, stk. 1, skal oplysninger og beholdningsoversigt være afgivet inden den nye frist. Henstand er endvidere betinget af, at der ved senere hel eller delvis udnyttelse eller afståelse af købe- og tegningsretterne omfattet af ligningslovens § 28 afgives oplysninger til told- og skatteforvaltningen om det modtagne vederlag, og at der ved senere hel eller delvis afståelse af aktiverne afgives oplysninger til told- og skatteforvaltningen om gevinsten eller tabet på disse. Såfremt der ikke ønskes omberegning efter ligningslovens § 28, stk. 7, er det dog alene en betingelse, at der indgives meddelelse til told- og skatteforvaltningen om afståelsen eller udnyttelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.728747",
+    "prompt_hash": "17b6b8a6f7c145741bdd63a7504307bb",
+    "version": "1.0"
+  }
+}

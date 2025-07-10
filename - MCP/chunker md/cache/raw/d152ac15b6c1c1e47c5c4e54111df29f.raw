@@ -1,0 +1,59 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 61",
+  "subsection": "stk. 3",
+  "main_rule": "Det er en betingelse for henstand, at det beløb, der søges henstand for, opkræves særskilt.",
+  "conditions": [
+    "beløb opkræves særskilt",
+    "henstand ikke for beløb overført som tilsvar"
+  ],
+  "exceptions": [
+    "henstand ikke for registreringsafgift med depositum"
+  ],
+  "related_sections": [
+    "§ 61",
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [
+    "lov om registreringsafgift af motorkøretøjer"
+  ],
+  "legal_concepts": [
+    "henstand",
+    "registreringsafgift",
+    "restskat"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2023,
+    "title": "Henstandsbetingelser",
+    "chunk_id": "d3b07384-d9a1-4c3b-8f3d-9f1a7e7b8f3c",
+    "structure_id": "4.27.1",
+    "summary": "Betingelser for henstand omfatter særskilt opkrævning af beløb og udelukker henstand for beløb overført som tilsvar eller registreringsafgift med depositum."
+  },
+  "embedding_text": "Stk. 2. Det er en betingelse for henstand, at det beløb, der søges henstand for, opkræves særskilt. Der gives ikke henstand med beløb, der efter kildeskattelovens § 61, stk. 3, overføres som tilsvar for et efterfølgende år. Der gives heller ikke henstand med betaling af registreringsafgift, i det omfang der efter lov om registreringsafgift af motorkøretøjer m.v. skal stilles depositum for registreringsafgiftens betaling.",
+  "quality_score": 0.95,
+  "tags": [
+    "henstand",
+    "kildeskatteloven",
+    "registreringsafgift",
+    "restskat"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "lovområder": [
+      "kildeskatteloven"
+    ],
+    "øvrige": [
+      "henstand",
+      "registreringsafgift",
+      "restskat"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:11:19.128613",
+    "prompt_hash": "d152ac15b6c1c1e47c5c4e54111df29f",
+    "version": "1.0"
+  }
+}

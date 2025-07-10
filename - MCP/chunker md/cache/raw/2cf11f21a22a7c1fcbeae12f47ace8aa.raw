@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a72293eb-5e8d-4b7b-aeee-8eb3a1f646ca",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov.",
+      "3.\tpkt., jf. § 5, stk. 2. At ansættelse og opkrævning af grundskyld og dækningsafgift nu varetages af Skatteforvaltningen har envidere den betydning, at § 33, stk. 8, 3. og 4. pkt., om frister for behandling af sager om ekstraordinær genoptagelse eller foretagelse af en vurdering finder anvendelse i forhold til Skatteforvaltningens ansættelse af grundskyld og dækningsafgift."
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      1286,
+      1477
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:28:32.931742"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 3.\tpkt., jf. § 5, stk. 2. At ansættelse og opkrævning af grundskyld ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "18",
+      "char_offset": 378,
+      "context": " og dækningsafgift.\n(18)\tÆndret ved L 2025 3"
+    },
+    {
+      "note_number": "19",
+      "char_offset": 496,
+      "context": " judicielle system.\n(19)\tIndsat ved L 2025 3"
+    },
+    {
+      "note_number": "20",
+      "char_offset": 793,
+      "context": " skatteankenævnene.\n(20)\tEfter § 5, stk. 2, "
+    },
+    {
+      "note_number": "21",
+      "char_offset": 6305,
+      "context": "eankeforvaltningen.\n(21)\tSkatteministeren be"
+    },
+    {
+      "note_number": "22",
+      "char_offset": 7309,
+      "context": "msvurderingsloven).\n(22)\tEfter L 2017 688 er"
+    },
+    {
+      "note_number": "23",
+      "char_offset": 8155,
+      "context": "katteankestyrelsen.\n(23)\tMed § 6 a ved L 201"
+    },
+    {
+      "note_number": "24",
+      "char_offset": 17873,
+      "context": "ige omstændigheder.\n(24)\tFormanden for vurde"
+    },
+    {
+      "note_number": "25",
+      "char_offset": 19253,
+      "context": "nkt i sagsforløbet.\n(25)\tMed den ved L 2017 "
+    },
+    {
+      "note_number": "26",
+      "char_offset": 22041,
+      "context": "gørelse, jf. § 6 b,\n(26)\tMed § 6 b, stk. 2, "
+    },
+    {
+      "note_number": "27",
+      "char_offset": 23432,
+      "context": "nkt i sagsforløbet.\n(27)\tBestemmelsen regule"
+    },
+    {
+      "note_number": "28",
+      "char_offset": 26412,
+      "context": "f. SFL § 7, stk. 2.\n(28)\tVed L 2021 2193 ble"
+    },
+    {
+      "note_number": "29",
+      "char_offset": 26779,
+      "context": "et til § 5, stk. 7.\n(29)\tEfter stk. 2 skal s"
+    },
+    {
+      "note_number": "30",
+      "char_offset": 27561,
+      "context": "or til § 7, stk. 1.\n(30)\tSom følge af L 2017"
+    },
+    {
+      "note_number": "31",
+      "char_offset": 41956,
+      "context": "alglovs §§ 5 og 92.\n(31)\tVed L 2019 1125 er "
+    },
+    {
+      "note_number": "32",
+      "char_offset": 43199,
+      "context": "f ankenævnstyperne.\n(32)\tNævnene er alle kol"
+    },
+    {
+      "note_number": "33",
+      "char_offset": 49821,
+      "context": " er ikke delegeret.\n(33)\tReglerne om ankenæv"
+    },
+    {
+      "note_number": "34",
+      "char_offset": 51658,
+      "context": " SFL § 4 a, stk. 2.\n(34)\tForretningsorden fo"
+    },
+    {
+      "note_number": "35",
+      "char_offset": 51918,
+      "context": " ved bkg 2021 2372.\n(35)\tVederlæggelse fremg"
+    },
+    {
+      "note_number": "36",
+      "char_offset": 52065,
+      "context": " for motorankenævn.\n(36)\tNy vurderingsankenæ"
+    },
+    {
+      "note_number": "37",
+      "char_offset": 55936,
+      "context": "tyrelsens direktør.\n(37)\tAf skatteforvaltnin"
+    },
+    {
+      "note_number": "38",
+      "char_offset": 56987,
+      "context": "mand som voterende.\n(38)\tMed skatteforvaltni"
+    },
+    {
+      "note_number": "39",
+      "char_offset": 58665,
+      "context": "tes udstedt i 2020.\n(39)\tMed skatteforvaltni"
+    },
+    {
+      "note_number": "40",
+      "char_offset": 59896,
+      "context": "retssager generelt.\n(40)\tMed § 10 a, stk. 5,"
+    },
+    {
+      "note_number": "41",
+      "char_offset": 61887,
+      "context": "på vegne af nævnet.\n(41)\tDen tidligere forre"
+    },
+    {
+      "note_number": "2017",
+      "char_offset": 63996,
+      "context": "arer til 84.800 kr. (2017). Det præcise niveau"
+    },
+    {
+      "note_number": "42",
+      "char_offset": 64129,
+      "context": "speriode ad gangen.\n(42)\tBestemmelsen afgræn"
+    },
+    {
+      "note_number": "43",
+      "char_offset": 71324,
+      "context": "religget tidligere.\n(43)\tBestemmelsen regule"
+    },
+    {
+      "note_number": "44",
+      "char_offset": 74711,
+      "context": "s fra bestemmelsen.\n(44)\tVed L 2023 679 er a"
+    },
+    {
+      "note_number": "45",
+      "char_offset": 75024,
+      "context": " Landsskatteretten.\n(45)\tÆndret ved L 2005 1"
+    },
+    {
+      "note_number": "46",
+      "char_offset": 75150,
+      "context": "gsmænd afskaffedes.\n(46)\tMed L 2010 545 er æ"
+    },
+    {
+      "note_number": "47",
+      "char_offset": 76524,
+      "context": " funktionsperioden.\n(47)\tMed L 2010 545 der "
+    },
+    {
+      "note_number": "48",
+      "char_offset": 77970,
+      "context": "emskabet til ophør.\n(48)\tBestemmelsen regule"
+    },
+    {
+      "note_number": "49",
+      "char_offset": 80312,
+      "context": "edende retsformand.\n(49)\tTidligere gjaldt, a"
+    },
+    {
+      "note_number": "50",
+      "char_offset": 81949,
+      "context": "relsens kompetence.\n(50)\tBestemmelsen i § 13"
+    },
+    {
+      "note_number": "51",
+      "char_offset": 83556,
+      "context": "nkefor- valtningen.\n(51)\tSe bkg 2021 2373 om"
+    },
+    {
+      "note_number": "52",
+      "char_offset": 83621,
+      "context": " Landsskatteretten.\n(52)\tBestemmelsen i stk."
+    }
+  ],
+  "text_for_embedding": "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 3.\tpkt., jf. § 5, stk. 2. At ansættelse og opkrævning af grundskyld og dækningsafgift nu varetages af Skatteforvaltningen har envidere den betydning, at § 33, stk. 8, 3. og 4. pkt., om frister for behandling af sager om ekstraordinær genoptagelse eller foretagelse af en vurdering finder anvendelse i forhold til Skatteforvaltningens ansættelse af grundskyld og dækningsafgift.: 3.\tpkt., jf. § 5, stk. 2. At ansættelse og opkrævning af grundskyld og dækningsafgift nu varetages af Skatteforvaltningen har envidere den betydning, at § 33, stk. 8, 3. og 4. pkt., om frister for behandling af sager om ekstraordinær genoptagelse eller foretagelse af en vurdering finder anvendelse i forhold til Skatteforvaltningens ansættelse af grundskyld og dækningsafgift.\n(18)\tÆndret ved L 2025 369 og indebærer, at værdiansættelsesspørgsmål fortsat skal behandles i det judicielle system.\n(19)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:32.932354",
+    "prompt_hash": "2cf11f21a22a7c1fcbeae12f47ace8aa",
+    "version": "1.0"
+  }
+}

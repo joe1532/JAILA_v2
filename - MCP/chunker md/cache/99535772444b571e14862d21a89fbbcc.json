@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "0a4937aa-b019-40ab-8157-85638f366e9a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7.",
+      "Stk. 2. Udgifter til ensidigt påtagne forpligtelser som nævnt i stk. 1 kan fradrages, hvis ydelsen tilfalder foreninger, stiftelser, institutioner mv. eller religiøse samfund som godkendt efter stk. 3. Fradrag indrømmes kun for årlige ydelser, der ikke overstiger 15% af yderens personlige indkomst med tillæg af positiv kapitalindkomst. For selskaber og andre skattepligtige institutioner indrømmes fradrag kun for årlige ydelser, der ikke overstiger 15% af yderens"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      825,
+      827
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:09:29.738241"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7. → Stk. 2. Udgifter til ensidigt påtagne forpligtelser som nævnt i stk. 1 kan fradrages, hvis ydelsen tilfalder foreninger, stiftelser, inst",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "508",
+      "char_offset": 603,
+      "context": "ngen i 2. og 3. pkt.(508) Fradraget er beting"
+    }
+  ],
+  "text_for_embedding": "§ 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7. → Stk. 2. Udgifter til ensidigt påtagne forpligtelser som nævnt i stk. 1 kan fradrages, hvis ydelsen tilfalder foreninger, stiftelser, institutioner mv. eller religiøse samfund som godkendt efter stk. 3. Fradrag indrømmes kun for årlige ydelser, der ikke overstiger 15% af yderens personlige indkomst med tillæg af positiv kapitalindkomst. For selskaber og andre skattepligtige institutioner indrømmes fradrag kun for årlige ydelser, der ikke overstiger 15% af yderens: Stk. 2. Udgifter til ensidigt påtagne forpligtelser som nævnt i stk. 1 kan fradrages, hvis ydelsen tilfalder foreninger, stiftelser, institutioner mv. eller religiøse samfund som godkendt efter stk. 3. Fradrag indrømmes kun for årlige ydelser, der ikke overstiger 15% af yderens personlige indkomst med tillæg af positiv kapitalindkomst. For selskaber og andre skattepligtige institutioner indrømmes fradrag kun for årlige ydelser, der ikke overstiger 15% af yderens\nskattepligtige indkomst. Årlige y...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:09:29.744544",
+    "prompt_hash": "99535772444b571e14862d21a89fbbcc",
+    "version": "1.0"
+  }
+}

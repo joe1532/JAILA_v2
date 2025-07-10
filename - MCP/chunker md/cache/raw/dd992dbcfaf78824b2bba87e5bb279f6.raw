@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8f756e83-16cd-415c-9464-4af81c29f948",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)",
+      "Stk. 3. Hvis erhververen på grund af sit hjemsted ikke er skattepligtig her til landet efter kildeskattelovens § 1, gælder stk. 2 kun, i det omfang aktierne efter overdragelsen indgår i en virksomhed, som er skattepligtig for erhververen efter kildeskattelovens § 2, stk. 1, nr. 4. Hvis erhververen er skattepligtig her til landet efter kildeskattelovens § 1, men i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst med en fremmed stat, Færøerne eller Grønland må anses for hjemmehørende dér, gælder stk. 2 kun, i det omfang aktierne efter overdragelsen indgår i en virksomhed, som Danmark i henhold til dobbeltbeskatningsaftalen har beskatningsretten til.(182)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      473,
+      474
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:10:06.688986"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → Stk. 3. Hvis erhververen på grund af sit hjemsted ikke er skattepligtig her til landet efter kildeskattelovens § 1, gælder stk. 2 kun, i det omfang ak",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "182",
+      "char_offset": 669,
+      "context": "skatningsretten til.(182)"
+    }
+  ],
+  "text_for_embedding": "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → Stk. 3. Hvis erhververen på grund af sit hjemsted ikke er skattepligtig her til landet efter kildeskattelovens § 1, gælder stk. 2 kun, i det omfang aktierne efter overdragelsen indgår i en virksomhed, som er skattepligtig for erhververen efter kildeskattelovens § 2, stk. 1, nr. 4. Hvis erhververen er skattepligtig her til landet efter kildeskattelovens § 1, men i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst med en fremmed stat, Færøerne eller Grønland må anses for hjemmehørende dér, gælder stk. 2 kun, i det omfang aktierne efter overdragelsen indgår i en virksomhed, som Danmark i henhold til dobbeltbeskatningsaftalen har beskatningsretten til.(182): Stk. 3. Hvis erhververen på grund af sit hjemsted ikke er skattepligtig her til landet efter kildeskattelovens § 1, gælder stk. 2 kun, i det omfang aktierne efter overdragelsen indgår i en virksomhed, som er skattepligtig for erhververen efter kildeskattelovens § 2, stk. 1, nr. 4. Hvis erhververen er skattepligtig her til landet efter kildeskattelovens § 1, men i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst med en fremmed stat, Færøerne eller Grønland må anses for hjemmehørende...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:10:06.689642",
+    "prompt_hash": "dd992dbcfaf78824b2bba87e5bb279f6",
+    "version": "1.0"
+  }
+}

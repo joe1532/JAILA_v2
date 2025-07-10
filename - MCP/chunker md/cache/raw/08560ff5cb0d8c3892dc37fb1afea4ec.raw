@@ -1,0 +1,55 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "I sager om tilbagebetaling af uretmæssigt opkrævede skatter og afgifter kan tilbagebetaling ske på grundlag af en tabsprocent.",
+  "conditions": [
+    "beløb mellem 25.000 kr. og 500.000 kr.",
+    "told- og skatteforvaltningen gør gældende overvæltning"
+  ],
+  "exceptions": [
+    "beløb under 25.000 kr. anvender stk. 1"
+  ],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "tilbagebetaling",
+    "overvæltning",
+    "tabsprocent"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Tilbagebetaling af uretmæssigt opkrævede skatter og afgifter",
+    "chunk_id": "d3f4e5b6-8c7d-4a9b-9f2e-3b5e6f7a8c9d",
+    "structure_id": "3.26.1",
+    "summary": "Regler for tilbagebetaling af uretmæssigt opkrævede skatter og afgifter, hvor beløbet er mellem 25.000 kr. og 500.000 kr., og hvor der er tale om overvæltning."
+  },
+  "embedding_text": "I sager om tilbagebetaling af uretmæssigt opkrævede skatter og afgifter, der vedrører beløb mellem 25.000 kr. og 500.000 kr., kan tilbagebetaling ske på grundlag af en tabsprocent, som told- og skatteforvaltningen kan fastsætte. For beløb under 25.000 kr. finder stk. 1 anvendelse.",
+  "quality_score": 0.95,
+  "tags": [
+    "tilbagebetalingskrav",
+    "overvæltning",
+    "told- og skatteforvaltningen",
+    "tabsprocent"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tabsprocent"
+    ],
+    "øvrige": [
+      "tilbagebetalingskrav",
+      "overvæltning",
+      "told- og skatteforvaltningen"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:03:16.357142",
+    "prompt_hash": "08560ff5cb0d8c3892dc37fb1afea4ec",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "law": "Lønmodtagernes Garantifond",
+  "section": "§ 2",
+  "subsection": "stk. 3",
+  "main_rule": "I forhold til indkomstmodtageren træder det beløb, som Lønmo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 3",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "lønmodtagernes_garantifond",
+    "year": 2025,
+    "title": "Stk. 3. I forhold til indkomstmodtageren træder det beløb, som Lønmo...",
+    "chunk_id": "c48de9b1-1690-4ad2-98d7-b38f4adf6049",
+    "structure_id": "10.4.2",
+    "summary": "Fallback chunk for Stk. 3. I forhold til indkomstmodtageren træder det beløb, som Lønmo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. I forhold til indkomstmodtageren træder det beløb, som Lønmo...\nStk. 3. I forhold til indkomstmodtageren træder det beløb, som Lønmodtagernes Garantifond fratrækker efter § 2, stk. 1, 2. pkt., i lov om Lønmodtagernes Garantifond, og beløb, som feriegarantiordningen eller en kollektivt aftalt garanti for uforrentet opsparingsordning (fritvalgsordning), særlig feriefridagsordning eller søgnehelligdagsordning fratrækker efter stk. 2, i stedet for A-skat, arbejdsmarkedsbidrag og eventuelle lønindeholdte beløb af indkom- sten(351).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.166078",
+    "prompt_hash": "f51b6a4c118cf275ecfd1ebbdb489eb0",
+    "version": "1.0"
+  }
+}

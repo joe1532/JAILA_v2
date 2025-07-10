@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2d3d3acc-be2a-4427-b1d0-eaedb3576c21",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 29.\t(740)Har en selvstændig erhvervsvirksomhed(741) flere end 10 personer(742) som ejere, hvoraf nogle ejere ikke deltager i virksomhedens drift i væsentligt omfang(743), skal virksomheden for sidstnævnte ejere udarbejde et fælles skatteregnskab efter skattelovgivningens almindelige regler. Dog skal renteindtægter og renteudgifter mv., jf. § 5, fordeles over den periode, renterne vedrører. Afskrivninger og nedskrivninger skal foretages med samme satser for de pågældende ejere, jf. dog stk. 3, 2. pkt."
+    ],
+    "section_info": {
+      "paragraf": "29"
+    },
+    "line_range": [
+      1344,
+      1345
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:55:48.647283"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 29.\t(740)Har en selvstændig erhvervsvirksomhed(741) flere end 10 personer(742) som ejere, hvoraf nogle ejere ikke deltager i virksomhedens drift i væsentligt omfang(743), skal virksomheden for sidstnævnte ejere udarbejde et fælles skatteregnskab efter skattelovgivningens almindelige regler. Dog skal renteindtægter og renteudgifter mv.",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "740",
+      "char_offset": 6,
+      "context": "§ 29.\t(740)Har en selvstændig e"
+    },
+    {
+      "note_number": "741",
+      "char_offset": 48,
+      "context": "g erhvervsvirksomhed(741) flere end 10 person"
+    },
+    {
+      "note_number": "742",
+      "char_offset": 75,
+      "context": "lere end 10 personer(742) som ejere, hvoraf n"
+    },
+    {
+      "note_number": "743",
+      "char_offset": 166,
+      "context": " i væsentligt omfang(743), skal virksomheden "
+    }
+  ],
+  "text_for_embedding": "§ 29.\t(740)Har en selvstændig erhvervsvirksomhed(741) flere end 10 personer(742) som ejere, hvoraf nogle ejere ikke deltager i virksomhedens drift i væsentligt omfang(743), skal virksomheden for sidstnævnte ejere udarbejde et fælles skatteregnskab efter skattelovgivningens almindelige regler. Dog skal renteindtægter og renteudgifter mv., jf. § 5, fordeles over den periode, renterne vedrører. Afskrivninger og nedskrivninger skal foretages med samme satser for de pågældende ejere, jf. dog stk. 3, 2. pkt.: § 29.\t(740)Har en selvstændig erhvervsvirksomhed(741) flere end 10 personer(742) som ejere, hvoraf nogle ejere ikke deltager i virksomhedens drift i væsentligt omfang(743), skal virksomheden for sidstnævnte ejere udarbejde et fælles skatteregnskab efter skattelovgivningens almindelige regler. Dog skal renteindtægter og renteudgifter mv., jf. § 5, fordeles over den periode, renterne vedrører. Afskrivninger og nedskrivninger skal foretages med samme satser for de pågældende ejere, jf. dog stk. 3, ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:55:48.647432",
+    "prompt_hash": "3b6e9b30ac9427b4c188833e7a8326e4",
+    "version": "1.0"
+  }
+}

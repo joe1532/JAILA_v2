@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "838fd095-3176-41e2-91b2-635b225b84d4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov.",
+      "10.\tPositivliste over sager om bindende svar, der skal/kan forelægges for Skatterådet. Se nærmere styresignalets afsnit 11."
+    ],
+    "section_info": {
+      "nummer": "10"
+    },
+    "line_range": [
+      1167,
+      1183
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:26:39.140349"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 10.\tPositivliste over sager om bindende svar, der skal/kan forelægge",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "6",
+      "char_offset": 290,
+      "context": "urderingsstyrelsen.\n(6)\tÆndret ved L 2005 1"
+    },
+    {
+      "note_number": "7",
+      "char_offset": 2052,
+      "context": "t åbenbart ulovlig.\n(7)\tBestemmelsen regule"
+    },
+    {
+      "note_number": "8",
+      "char_offset": 6103,
+      "context": "ningens hjemmeside.\n(8)\tBestemmelsen regule"
+    }
+  ],
+  "text_for_embedding": "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 10.\tPositivliste over sager om bindende svar, der skal/kan forelægges for Skatterådet. Se nærmere styresignalets afsnit 11.: 10.\tPositivliste over sager om bindende svar, der skal/kan forelægges for Skatterådet. Se nærmere styresignalets afsnit 11.\nDer er tale om en rammeaftale, som løbende vil blive opdateret på baggrund af samarbejdet mellem Skatterådet, Skattestyrelsen, Motorstyrelsen og Vurderingsstyrelsen.\n(6)\tÆndret ved L 2005 1409 om registreringsafgiftsloven, hvorved den hidtil gældende ordning med vurderingsmænd afskaffedes.\nSKM 2008 305 SKAT: Beskrivelse af de procedurer, der gælder for ankenævnsafgørelser, ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:26:39.145316",
+    "prompt_hash": "65a7890d54f83c0d62b293d74e05e391",
+    "version": "1.0"
+  }
+}

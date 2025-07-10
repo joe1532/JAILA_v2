@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 61",
+  "subsection": "stk. 2",
+  "main_rule": "(258) Hvis restskat, der ikke bliver indregnet efter § 61, s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 61",
+    "§ 62",
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "renter",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (258) Hvis restskat, der ikke bliver indregnet efter § 61, s...",
+    "chunk_id": "9fa322a6-0aff-4529-9c61-21606d7b0d99",
+    "structure_id": "6.45.1",
+    "summary": "Fallback chunk for Stk. 2. (258) Hvis restskat, der ikke bliver indregnet efter § 61, s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (258) Hvis restskat, der ikke bliver indregnet efter § 61, s...\nStk. 2. (258) Hvis restskat, der ikke bliver indregnet efter § 61, stk. 3, reguleret med tillæg og renter efter §§ 61-63 i alt udgør et mindre beløb end 500 kr., opkræves den ikke. Tilsvarende gælder skattebeløb, der opstår som følge af ændring af ansættelsen efter § 62 A. Ved beregningen tillægges beløb efter 1. og 2. pkt., der ikke tidligere er opkrævet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:10.396031",
+    "prompt_hash": "475a04ac32ab75e0f23995cc6d599b30",
+    "version": "1.0"
+  }
+}

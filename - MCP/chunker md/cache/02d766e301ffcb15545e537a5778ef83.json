@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 9",
+  "main_rule": "Ved afståelse af et investeringsbevis i et investeringsinsit..",
+  "conditions": [
+    "afståelsen sker inden beslutningstidspunktet eller inden det tidspunkt, hvor rettidig indsendelse af korrekte oplysninger skulle have fundet sted, og den skattepligtige ikke på grund af udfaldet af en stedfunden generalforsamling havde grund til at antage, at beslutningen ville blive truffet, eller at der ikke ville ske rettidig indsendelse af korrekte oplysning- er"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "§ 19",
+    "§ 33",
+    "stk. 9",
+    "stk. 8",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Ved afståelse af et investeringsbevis i et investeringsinsit...",
+    "chunk_id": "01d3630b-b45e-4465-aefb-b2be2c0095c0",
+    "structure_id": "35.8",
+    "summary": "Fallback chunk for Stk. 9. Ved afståelse af et investeringsbevis i et investeringsinsit...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Ved afståelse af et investeringsbevis i et investeringsinsit...\nStk. 9. Ved afståelse af et investeringsbevis i et investeringsinsitut med minimumsbeskatning, der har været omfattet af ligningslovens § 16 C, og hvor investeringsbeviset på grund af instituttets beslutning herom eller på grund af manglende rettidig indsendelse af korrekte oplysninger om minimumsindkomst m.v. omfattes af §§ 19 A, 19 B eller 19 C, opgøres den skattepligtige indkomst fra afståelsen, som om stk. 8, §§ 19 A-19 C og § 33, stk. 1, ikke var gældende. Det gælder dog kun, såfremt afståelsen sker inden beslutningstidspunktet eller inden det tidspunkt, hvor rettidig indsendelse af korrekte oplysninger skulle have fundet sted, og den skattepligtige ikke på grund af udfaldet af en stedfunden generalforsamling havde grund til at antage, at beslutningen ville blive truffet, eller at der ikke ville ske rettidig indsendelse af korrekte oplysning- er.(132)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.452576",
+    "prompt_hash": "02d766e301ffcb15545e537a5778ef83",
+    "version": "1.0"
+  }
+}

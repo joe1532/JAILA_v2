@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "3 finder anvendelse samlet for alle skattepligtige..",
+  "conditions": [
+    "flere skattepligtige har udgifter som nævnt i stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (320)Stk. 3 finder anvendelse samlet for alle skattepligtige...",
+    "chunk_id": "0fa42202-61fc-4beb-9e80-732f5f2a62c7",
+    "structure_id": "65.3",
+    "summary": "Fallback chunk for Stk. 4. (320)Stk. 3 finder anvendelse samlet for alle skattepligtige...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (320)Stk. 3 finder anvendelse samlet for alle skattepligtige...\nStk. 4. (320)Stk. 3 finder anvendelse samlet for alle skattepligtige, der har en forbindelse som omhandlet i § 2. Grundbeløbet i stk. 3 fordeles forholdsmæssigt mellem de skattepligtige, som har en forbindelse som omhandlet i § 2, såfremt flere skattepligtige har udgifter som nævnt i stk. 3 til den samme person i samme indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.635054",
+    "prompt_hash": "76de5e5c155ab6e512da8c456d036ab4",
+    "version": "1.0"
+  }
+}

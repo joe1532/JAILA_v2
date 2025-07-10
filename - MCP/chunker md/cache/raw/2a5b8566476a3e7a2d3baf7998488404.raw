@@ -1,0 +1,272 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ddd9e0b2-689d-494f-b5d1-761e802f742b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "5.\tSkattepligtige porteføljeaktier - aktieavancebeskatningslovens § 9."
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      803,
+      923
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:51:03.243034"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 5.\tSkattepligtige porteføljeaktier - aktieavancebeskatningslovens § 9.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 48",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "45",
+      "char_offset": 2581,
+      "context": "ssige konsekvenser.\n(45)\tBestemmelsen omhand"
+    },
+    {
+      "note_number": "46",
+      "char_offset": 4534,
+      "context": "er lagerprincippet.\n(46)\tTab kan kun fradrag"
+    },
+    {
+      "note_number": "47",
+      "char_offset": 6445,
+      "context": "mæssig begrundelse.\n(47)\tIndsat ved L 2024 1"
+    },
+    {
+      "note_number": "48",
+      "char_offset": 8301,
+      "context": "t af 7-årsperioden.\n(48)\tKonvertible obligat"
+    },
+    {
+      "note_number": "49",
+      "char_offset": 9247,
+      "context": "cernselskabsaktier.\n(49)\tDet i bestemmelsen "
+    },
+    {
+      "note_number": "50",
+      "char_offset": 9495,
+      "context": "samt bkg 2021 1952.\n(50)\tEfter bestemmelsen "
+    },
+    {
+      "note_number": "51",
+      "char_offset": 9815,
+      "context": "egel aktieindkomst.\n(51)\tSenest ændret ved L"
+    },
+    {
+      "note_number": "52",
+      "char_offset": 12102,
+      "context": "er efter 2019-1001.\n(52)\tSenest ændret ved L"
+    },
+    {
+      "note_number": "53",
+      "char_offset": 12821,
+      "context": " SKM 2010.324 SKAT.\n(53)\tSenest ændret ved L"
+    },
+    {
+      "note_number": "54",
+      "char_offset": 17484,
+      "context": " finder anvendelse.\n(54)\tIndsat ved L 2009 4"
+    },
+    {
+      "note_number": "55",
+      "char_offset": 18811,
+      "context": "t af § 46, stk. 16.\n(55)\tPersoners fradragsr"
+    },
+    {
+      "note_number": "56",
+      "char_offset": 19481,
+      "context": "r som nettobeløbet.\n(56)\tBetingelsen for tab"
+    },
+    {
+      "note_number": "57",
+      "char_offset": 22562,
+      "context": "ttes efterfølgende.\n(57)\tReglen er begrundet"
+    },
+    {
+      "note_number": "58",
+      "char_offset": 23571,
+      "context": "er ikke nødvendige.\n(58)\tSenest ændret ved L"
+    },
+    {
+      "note_number": "59",
+      "char_offset": 24798,
+      "context": "l handelsfacilitet.\n(59)\tIfølge ejendomsavan"
+    },
+    {
+      "note_number": "60",
+      "char_offset": 26685,
+      "context": "cebeskatningsloven.\n(60)\tBestemmelsen gælder"
+    },
+    {
+      "note_number": "61",
+      "char_offset": 28662,
+      "context": "suden JV C.B.2.5.3.\n(61)\tBestemmelsen omfatt"
+    },
+    {
+      "note_number": "62",
+      "char_offset": 42041,
+      "context": "om noten til § 5 A.\n(62)\tIndsat ved L 2011 2"
+    },
+    {
+      "note_number": "63",
+      "char_offset": 42572,
+      "context": "evinst, jf. § 23 A.\n(63)\tDermed sikres, at g"
+    },
+    {
+      "note_number": "64",
+      "char_offset": 43479,
+      "context": "som et anlægsaktiv.\n(64)\tÆndret ved L 2019 1"
+    },
+    {
+      "note_number": "65",
+      "char_offset": 43737,
+      "context": " samme ændringslov.\n(65)\tReglen i § 10 om eg"
+    },
+    {
+      "note_number": "66",
+      "char_offset": 43912,
+      "context": "herefter skattefri.\n(66)\tOphævet ved L 2019 "
+    },
+    {
+      "note_number": "67",
+      "char_offset": 44262,
+      "context": "emliggende selskab.\n(67)\tBeløb, som en andel"
+    },
+    {
+      "note_number": "68",
+      "char_offset": 47460,
+      "context": "yrettens afgørelse.\n(68)\tVed udlodning af li"
+    },
+    {
+      "note_number": "69",
+      "char_offset": 47667,
+      "context": "pnået dispensation.\n(69)\tUndtagelsen i stk. "
+    },
+    {
+      "note_number": "70",
+      "char_offset": 49737,
+      "context": "amme aktionærkreds.\n(70)\tDefinitionen omfatt"
+    },
+    {
+      "note_number": "71",
+      "char_offset": 62926,
+      "context": "ere bkg. 2021.2104.\n(71)\tIndsat ved L 2009 9"
+    },
+    {
+      "note_number": "72",
+      "char_offset": 63771,
+      "context": "nvesteringsselskab.\n(72)\tBestemmelsen undtag"
+    },
+    {
+      "note_number": "73",
+      "char_offset": 64633,
+      "context": "førende foreninger.\n(73)\tSom det fremgår af "
+    },
+    {
+      "note_number": "74",
+      "char_offset": 65444,
+      "context": "rholdingselskaber«.\n(74)\tIndsat ved L 2019 8"
+    },
+    {
+      "note_number": "75",
+      "char_offset": 65471,
+      "context": "dsat ved L 2019 84.\n(75)\tVed et investerings"
+    },
+    {
+      "note_number": "76",
+      "char_offset": 66608,
+      "context": "esteringsbeviserne.\n(76)\tIfølge § 19 A, stk."
+    },
+    {
+      "note_number": "77",
+      "char_offset": 67329,
+      "context": "stårets begyndelse.\n(77)\tDet fremgår af § 19"
+    },
+    {
+      "note_number": "78",
+      "char_offset": 67893,
+      "context": "ts m.v. næringsvej.\n(78)\tIfølge § 19 A, stk."
+    },
+    {
+      "note_number": "79",
+      "char_offset": 68394,
+      "context": "visningen til § 18.\n(79)\tIndsat ved L 2019 8"
+    },
+    {
+      "note_number": "80",
+      "char_offset": 68421,
+      "context": "dsat ved L 2019 84.\n(80)\tEfter § 19 B, stk. "
+    },
+    {
+      "note_number": "81",
+      "char_offset": 68969,
+      "context": "uden begrænsninger.\n(81)\tDer skal således bo"
+    },
+    {
+      "note_number": "82",
+      "char_offset": 69493,
+      "context": "n gang i kvartalet.\n(82)\tI stedet medregnes "
+    },
+    {
+      "note_number": "83",
+      "char_offset": 69680,
+      "context": "e en konsolidering.\n(83)\tDefinitionen af akt"
+    },
+    {
+      "note_number": "84",
+      "char_offset": 69969,
+      "context": "nistrationsbygning.\n(84)\tFinansielle kontrak"
+    },
+    {
+      "note_number": "85",
+      "char_offset": 70148,
+      "context": "nderliggende aktiv.\n(85)\tDet er hensigten at"
+    },
+    {
+      "note_number": "86",
+      "char_offset": 70831,
+      "context": "samt bkg 2022 1173.\n(86)\tIndsat ved L 2021 1"
+    },
+    {
+      "note_number": "87",
+      "char_offset": 71307,
+      "context": "e fra etableringen.\n(87)\tDet vil sige, hvis "
+    },
+    {
+      "note_number": "88",
+      "char_offset": 71430,
+      "context": "et er aktiebaseret.\n(88)\tReglen regulerer de"
+    },
+    {
+      "note_number": "89",
+      "char_offset": 72769,
+      "context": "obligationsbaseret.\n(89)\tFormålet hermed er "
+    },
+    {
+      "note_number": "90",
+      "char_offset": 72913,
+      "context": "baseret er opfyldt.\n(90)\t§ 12 fastslår, at p"
+    },
+    {
+      "note_number": "91",
+      "char_offset": 73501,
+      "context": "rsonens næringsvej.\n(91)\tÆndret ved L 2019 1"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 5.\tSkattepligtige porteføljeaktier - aktieavancebeskatningslovens § 9.: 5.\tSkattepligtige porteføljeaktier - aktieavancebeskatningslovens § 9.\nOm der er tale om skattefri eller skattepligtige porteføljeaktier beror på bestemmelsen i § 4 C. Det er således i første række en betingelse for skattefrihed, at der er tale om unoterede aktier ejet af et selskab mv., der ejer mindre end 10 pct. af aktiekapitalen i porteføljeselskabet. Om den nærmere afgrænsning henvises til noten til § 4 C.\nHvorvidt der er tale om datter- eller koncernselskabsaktier beror på hhv. ABL §§ 4 A ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:03.248209",
+    "prompt_hash": "2a5b8566476a3e7a2d3baf7998488404",
+    "version": "1.0"
+  }
+}

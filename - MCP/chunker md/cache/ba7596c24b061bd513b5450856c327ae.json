@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Skatteministeren kan fastsætte bestemmelser om opkrævning og..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Skatteministeren kan fastsætte bestemmelser om opkrævning og...",
+    "chunk_id": "637233de-ad3a-4723-956a-9d9551c5d749",
+    "structure_id": "64.4",
+    "summary": "Fallback chunk for Stk. 5. Skatteministeren kan fastsætte bestemmelser om opkrævning og...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Skatteministeren kan fastsætte bestemmelser om opkrævning og...\nStk. 5. Skatteministeren kan fastsætte bestemmelser om opkrævning og afregning af bidrag efter stk. 4.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.716845",
+    "prompt_hash": "ba7596c24b061bd513b5450856c327ae",
+    "version": "1.0"
+  }
+}

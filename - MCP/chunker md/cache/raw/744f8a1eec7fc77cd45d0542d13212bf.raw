@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "de016adc-dcee-484f-b2ee-def0b08685b7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722)",
+      "Stk. 2. Stk. 1 finder tilsvarende anvendelse for køberetter til aktier eller tegningsretter til aktier, der modtages fra et selskab, der er koncernforbundet med det selskab, hvor personen er ansat m.m., jf. kursgevinstlovens § 4, stk. 2. Det er en betingelse, at køberetten henholdsvis tegningsretten er udstedt af det selskab, der yder køberetten henholdsvis tegningsretten."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      1320,
+      1321
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:34:53.845401"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722) → Stk. 2. Stk. 1 finder tilsvarende anvendelse for køberetter til aktier eller tegningsretter til aktier, der modtages fra et selskab, der er koncernforbundet med det selskab, hvor personen er ansat m.m., jf. kursgevinstlovens § 4, stk. 2. Det er en betingelse, at køberetten henholdsvis tegningsretten er udstedt af det selskab, der yder køberetten henholdsvis tegningsretten.: Stk. 2. Stk. 1 finder tilsvarende anvendelse for køberetter til aktier eller tegningsretter til aktier, der modtages fra et selskab, der er koncernforbundet med det selskab, hvor personen er ansat m.m., jf. kursgevinstlovens § 4, stk. 2. Det er en betingelse, at køberetten henholdsvis tegningsretten er udstedt af det selskab, der yder køberetten henholdsvis tegningsretten....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:34:53.845523",
+    "prompt_hash": "744f8a1eec7fc77cd45d0542d13212bf",
+    "version": "1.0"
+  }
+}

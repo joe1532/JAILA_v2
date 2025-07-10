@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Fradraget henføres til det indkomstår, hvor betalingen for a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Fradraget henføres til det indkomstår, hvor betalingen for a...",
+    "chunk_id": "97bd7406-4f67-4f39-b71d-548e4d54d736",
+    "structure_id": "73.3",
+    "summary": "Fallback chunk for Stk. 4. Fradraget henføres til det indkomstår, hvor betalingen for a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Fradraget henføres til det indkomstår, hvor betalingen for a...\nStk. 4. Fradraget henføres til det indkomstår, hvor betalingen for arbejdet er sket. Fradraget henføres dog til det indkomstår, hvor arbejdet er udført, hvis betaling for arbejdet er sket inden for 2 måneder efter indkomstårets udløb(364).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.976011",
+    "prompt_hash": "d96be3df48251bdd81ea93b7fa939860",
+    "version": "1.0"
+  }
+}

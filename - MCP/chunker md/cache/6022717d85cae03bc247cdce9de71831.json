@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(485)For indkomståret 2018 udgør procenten 2,5, og grundbelø..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2018,
+    "title": "Stk. 2. (485)For indkomståret 2018 udgør procenten 2,5, og grundbelø...",
+    "chunk_id": "79d6164d-3d8e-45e7-960c-89f2bb17145f",
+    "structure_id": "86.1",
+    "summary": "Fallback chunk for Stk. 2. (485)For indkomståret 2018 udgør procenten 2,5, og grundbelø...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (485)For indkomståret 2018 udgør procenten 2,5, og grundbelø...\nStk. 2. (485)For indkomståret 2018 udgør procenten 2,5, og grundbeløbet 1.200 kr. (2010-niveau). For indkomståret 2019 udgør procenten 3,75, og grundbeløbet 1.800 kr. (2010-niveau). For indkomståret 2020 og efterfølgende indkomstår udgør procenten 4,5, og grundbeløbet 2.200 kr. (2010-niveau).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.626677",
+    "prompt_hash": "6022717d85cae03bc247cdce9de71831",
+    "version": "1.0"
+  }
+}

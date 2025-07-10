@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 94",
+  "subsection": "stk. 2",
+  "main_rule": "Helårsindkomsten og delårsindkomsten beregnes efter § 94",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 94",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Helårsindkomsten og delårsindkomsten beregnes efter § 94. Ve...",
+    "chunk_id": "39dce562-1e96-4470-9fae-1a116ba15675",
+    "structure_id": "11.6.1",
+    "summary": "Fallback chunk for Stk. 2. Helårsindkomsten og delårsindkomsten beregnes efter § 94. Ve...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Helårsindkomsten og delårsindkomsten beregnes efter § 94. Ve...\nStk. 2. Helårsindkomsten og delårsindkomsten beregnes efter § 94. Ved beregningen ses der bort fra indtægter og udgifter, som er nævnt i stk. 1. Disse indtægter og udgifter tillægges og fradrages i den beregnede helårsindkomst og delårsindkomst. Herved fremkommer henholdsvis den regulerede helårsindkomst og den regulerede delårsindkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.700136",
+    "prompt_hash": "490b3ba8d35e1fffbc6606c642bd3b9d",
+    "version": "1.0"
+  }
+}

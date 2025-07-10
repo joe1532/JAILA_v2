@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8f40e7f5-cf55-470c-9345-43d86fb2ad2d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 2. Henstand efter stk. 1 er betinget af, at der ved fraflytning m.v. afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2. Der skal indgives en beholdningsoversigt, jf. § 38 A, stk. 1, sammen med oplysningerne til told- og skatteforvaltningen efter skattekontrollovens § 2. Forlænges oplysningsfristen efter skattekontrollovens § 14, stk. 1, skal oplysninger og beholdningsoversigt være afgivet inden den nye frist."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      347,
+      348
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:10:22.020958"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 2. Henstand efter stk. 1 er betinget af, at der ved fraflytning m.v. afgives oplysninger til told- og skatteforvaltnin",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 2. Henstand efter stk. 1 er betinget af, at der ved fraflytning m.v. afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2. Der skal indgives en beholdningsoversigt, jf. § 38 A, stk. 1, sammen med oplysningerne til told- og skatteforvaltningen efter skattekontrollovens § 2. Forlænges oplysningsfristen efter skattekontrollovens § 14, stk. 1, skal oplysninger og beholdningsoversigt være afgivet inden den nye frist.: Stk. 2. Henstand efter stk. 1 er betinget af, at der ved fraflytning m.v. afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2. Der skal indgives en beholdningsoversigt, jf. § 38 A, stk. 1, sammen med oplysningerne til told- og skatteforvaltningen efter skattekontrollovens § 2. Forlænges oplysningsfristen efter skattekontrollovens § 14, stk. 1, skal oplysninger og beholdningsoversigt være afgivet inden den nye frist....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:10:22.021879",
+    "prompt_hash": "0a08107ed412732df57eb62336db4127",
+    "version": "1.0"
+  }
+}

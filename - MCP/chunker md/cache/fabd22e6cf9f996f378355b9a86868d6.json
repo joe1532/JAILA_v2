@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 2",
+  "main_rule": "Den del af fortjenesten, der ikke skal medregnes, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Den del af fortjenesten, der ikke skal medregnes, jf. stk. 1...",
+    "chunk_id": "46cb13da-9160-451f-8327-e0c9da43cb1e",
+    "structure_id": "17.1",
+    "summary": "Fallback chunk for Stk. 2. Den del af fortjenesten, der ikke skal medregnes, jf. stk. 1...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Den del af fortjenesten, der ikke skal medregnes, jf. stk. 1...\nStk. 2. Den del af fortjenesten, der ikke skal medregnes, jf. stk. 1, opgøres som forskellen mellem den del af den samlede kontantomregnede afståelsessum, der vedrører stuehuset med tilhørende grund og have eller ejerboligen, og den del af den samlede anskaffelsessum opgjort efter § 4, stk. 2 eller 3, der vedrører stuehuset med tilhørende grund og have eller ejerboligen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:55.782693",
+    "prompt_hash": "fabd22e6cf9f996f378355b9a86868d6",
+    "version": "1.0"
+  }
+}

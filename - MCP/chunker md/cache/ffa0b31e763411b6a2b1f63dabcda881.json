@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 33",
+  "subsection": "stk. 6",
+  "main_rule": "Investeringsselskabet skal indsende oplysninger til told- og..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "§ 5",
+    "§ 19",
+    "stk. 6",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Investeringsselskabet skal indsende oplysninger til told- og...",
+    "chunk_id": "9bdaddc0-b95d-40da-a203-7c4c2704529c",
+    "structure_id": "28.5",
+    "summary": "Fallback chunk for Stk. 6. Investeringsselskabet skal indsende oplysninger til told- og...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Investeringsselskabet skal indsende oplysninger til told- og...\nStk. 6. Investeringsselskabet skal indsende oplysninger til told- og skatteforvaltningen til vurdering af, om anbringelsesgrænsen i stk. 2 er overholdt.(89) Oplysningerne skal indsendes senest den 1. juli året efter. Indsendes oplysninger ikke rettidigt, anses investeringsselskabet for at have skiftet skattemæssig status til et obligationsbaseret investeringsselskab, jf. § 33 og selskabsskattelovens § 5 F, og reglerne i § 19 C finder anvendelse. Hvis anbringelsesgrænsen ikke er overholdt, skal investeringsselskabet offentliggøre dette.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.149180",
+    "prompt_hash": "ffa0b31e763411b6a2b1f63dabcda881",
+    "version": "1.0"
+  }
+}

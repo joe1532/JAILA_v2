@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 13",
+  "main_rule": "1-11 og 14 finder tilsvarende anvendelse ved overdragel..",
+  "conditions": [
+    "overdragelsen til den tidligere ejer sker, inden for de første 5 år efter at overdrageren har erhvervet virksomheden eller andelen heraf"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 13",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "erhvervsindkomst",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 13. Stk. 1-11 og 14 finder tilsvarende anvendelse ved overdragel...",
+    "chunk_id": "0407c626-98d9-4f60-b9ae-583afed5287b",
+    "structure_id": "4.21.10",
+    "summary": "Fallback chunk for Stk. 13. Stk. 1-11 og 14 finder tilsvarende anvendelse ved overdragel...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 13. Stk. 1-11 og 14 finder tilsvarende anvendelse ved overdragel...\nStk. 13. Stk. 1-11 og 14 finder tilsvarende anvendelse ved overdragelse af en erhvervsvirksomhed, en af flere erhvervsvirksomheder eller en andel af en eller flere erhvervsvirksomheder til en tidligere ejer, når overdragelsen til den tidligere ejer sker, inden for de første 5 år efter at overdrageren har erhvervet virksomheden eller andelen heraf. Det er en betingelse, at overdrageren erhvervede virksomheden eller andelen heraf fra den tidligere ejer, og at overdrageren indtrådte i den tidligere ejers skattemæssige stilling ved erhvervelsen. 1. og2. pkt. finder tilsvarende anvendelse ved en tidligere ejers erhvervelse af en erhvervsvirksomhed, en af flere erhvervsvirksomheder eller en andel af en eller flere erhvervsvirksomheder fra et dødsbo.(138)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.118719",
+    "prompt_hash": "728d135d16e511896258c5c4c2fe360b",
+    "version": "1.0"
+  }
+}

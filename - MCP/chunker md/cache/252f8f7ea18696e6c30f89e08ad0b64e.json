@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 11",
+  "subsection": "stk. 3",
+  "main_rule": "Told- og skatteforvaltningen kan se bort fra overskridelse a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 11",
+    "§ 13",
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Told- og skatteforvaltningen kan se bort fra overskridelse a...",
+    "chunk_id": "6fc472b4-f044-4765-9491-8642163fea77",
+    "structure_id": "8.11.2",
+    "summary": "Fallback chunk for Stk. 3. Told- og skatteforvaltningen kan se bort fra overskridelse a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen kan se bort fra overskridelse a...\nStk. 3. Told- og skatteforvaltningen kan se bort fra overskridelse af oplysningsfristen efter skattekontrollovens § 11, jf. § 13, jf. stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.630668",
+    "prompt_hash": "252f8f7ea18696e6c30f89e08ad0b64e",
+    "version": "1.0"
+  }
+}

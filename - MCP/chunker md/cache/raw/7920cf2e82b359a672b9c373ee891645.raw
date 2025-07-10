@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a20544ac-a929-4e42-9e8c-fd504427ed18",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 60.\t(322)Med bøde straffes den, der forsætligt eller groft uagtsomt afgiver urigtige eller vildledende oplysninger eller fortier oplysninger til brug for beregningen af omkostningsgodtgørelse. Stk. 2. (323)Den, der med forsæt til uberettiget at opnå udbetaling af omkostningsgodtgørelse overtræder stk. 1, straffes med bøde eller fængsel indtil 1 år og 6 måneder, medmindre højere straf er forskyldt efter straffelovens § 289.",
+      "Stk. 3. Der kan pålægges selskaber m.v. (juridiske personer) strafansvar efter reglerne i straffelovens 5. kapitel."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      892,
+      894
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:58:10.834303"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 60.\t(322)Med bøde straffes den, der forsætligt eller groft uagtsomt afgiver urigtige eller vildledende oplysninger eller fortier oplysninger til brug for beregningen af omkostningsgodtgørelse. Stk. 2. (323)Den, der med forsæt til uberettiget at opnå udbetaling af omkostningsgodtgørelse overtræder stk. 1, straffes med bøde ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "324",
+      "char_offset": 124,
+      "context": "5. kapitel.\n§ 60\ta. (324)Virksomheder, der ef"
+    }
+  ],
+  "text_for_embedding": "§ 60.\t(322)Med bøde straffes den, der forsætligt eller groft uagtsomt afgiver urigtige eller vildledende oplysninger eller fortier oplysninger til brug for beregningen af omkostningsgodtgørelse. Stk. 2. (323)Den, der med forsæt til uberettiget at opnå udbetaling af omkostningsgodtgørelse overtræder stk. 1, straffes med bøde eller fængsel indtil 1 år og 6 måneder, medmindre højere straf er forskyldt efter straffelovens § 289. → Stk. 3. Der kan pålægges selskaber m.v. (juridiske personer) strafansvar efter reglerne i straffelovens 5. kapitel.: Stk. 3. Der kan pålægges selskaber m.v. (juridiske personer) strafansvar efter reglerne i straffelovens 5. kapitel.\n§ 60\ta. (324)Virksomheder, der efter § 58 a, stk. 2, modtager et påbud om indsendelse af materiale og undlader senest 4 uger efter den i påbuddet fastsatte frist at efterkomme påbuddet, straffes med bøde....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:58:10.834603",
+    "prompt_hash": "7920cf2e82b359a672b9c373ee891645",
+    "version": "1.0"
+  }
+}

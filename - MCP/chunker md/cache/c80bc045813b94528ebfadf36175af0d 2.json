@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "g. Beløb efter personskattelovens § 8 a, st...",
+    "chunk_id": "dacdcca6-6399-419a-b471-7ecc413c7899",
+    "structure_id": "7.78.7",
+    "summary": "Fallback chunk for g. Beløb efter personskattelovens § 8 a, st...",
+    "status": "fallback"
+  },
+  "embedding_text": "g. Beløb efter personskattelovens § 8 a, st...\n\ng)\tBeløb efter personskattelovens § 8 a, stk. 5.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.407044",
+    "prompt_hash": "c80bc045813b94528ebfadf36175af0d",
+    "version": "1.0"
+  }
+}

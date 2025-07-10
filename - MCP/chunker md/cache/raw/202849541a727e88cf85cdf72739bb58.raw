@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e9410ac6-0926-423f-9e0a-6eb631a92236",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 38.\t(249)Gevinst og tab på aktier omfattet af reglerne i denne lov betragtes som realiseret, hvis gevinsten eller tabet vedrører en aktie, der er omfattet af dansk beskatning, og den danske beskatningsret ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3.(250) Gevinst og tab på aktier, som ved en afståelse 3 år eller mere efter erhvervelsen omfattes af § 44, men som på tidspunktet for skattepligtens ophør har været ejet i mindre end 3 år, betragtes dog ikke som realiseret efter 1. pkt. Når en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst indgået mellem Danmark og en fremmed stat, Færøerne eller Grønland bliver hjemmehørende uden for Danmark, sidestilles dette ved anvendelse af reglerne i 1. pkt., stk. 2-5, og §§ 39-39 B med ophør af skattepligt."
+    ],
+    "section_info": {
+      "paragraf": "38"
+    },
+    "line_range": [
+      570,
+      571
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:27:06.979204"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 38.\t(249)Gevinst og tab på aktier omfattet af reglerne i denne lov betragtes som realiseret, hvis gevinsten eller tabet vedrører en aktie, der er omfattet af dansk beskatning, og den danske beskatningsret ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3.(250) Gevinst og tab på aktier, som ved en a",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "249",
+      "char_offset": 6,
+      "context": "§ 38.\t(249)Gevinst og tab på ak"
+    },
+    {
+      "note_number": "250",
+      "char_offset": 279,
+      "context": "jf. dog stk. 2 og 3.(250) Gevinst og tab på a"
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(249)Gevinst og tab på aktier omfattet af reglerne i denne lov betragtes som realiseret, hvis gevinsten eller tabet vedrører en aktie, der er omfattet af dansk beskatning, og den danske beskatningsret ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3.(250) Gevinst og tab på aktier, som ved en afståelse 3 år eller mere efter erhvervelsen omfattes af § 44, men som på tidspunktet for skattepligtens ophør har været ejet i mindre end 3 år, betragtes dog ikke som realiseret efter 1. pkt. Når en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst indgået mellem Danmark og en fremmed stat, Færøerne eller Grønland bliver hjemmehørende uden for Danmark, sidestilles dette ved anvendelse af reglerne i 1. pkt., stk. 2-5, og §§ 39-39 B med ophør af skattepligt.: § 38.\t(249)Gevinst og tab på aktier omfattet af reglerne i denne lov betragtes som realiseret, hvis gevinsten eller tabet vedrører en aktie, der er omfattet af dansk beskatning, og den danske beskatningsret ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3.(250) Gevinst og tab på aktier, som ved en afståelse 3 år eller mere efter erhvervelsen omfattes af § 44, men som på tidspunktet for skattepligtens ophør har været ejet i mindre end 3 år, betragtes dog ikke som realiseret...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:27:06.979471",
+    "prompt_hash": "202849541a727e88cf85cdf72739bb58",
+    "version": "1.0"
+  }
+}

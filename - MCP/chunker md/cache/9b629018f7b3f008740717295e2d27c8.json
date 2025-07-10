@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "cf477997-4aa0-4471-a709-ed33f6f9a473",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t55. Godtgørelse ydes i følgende tilfælde:(297)",
+      "3)\tVed Landsskatterettens behandling afen sag, som Skatteministeriet har indbragt efter § 40, stk. 1.(300)"
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      847,
+      848
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:49:09.400555"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t55. Godtgørelse ydes i følgende tilfælde:(297) → 3)\tVed Landsskatterettens behandling afen sag, som Skatteministeriet har indbragt efter § 40, stk. 1.(300)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_leve",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "300",
+      "char_offset": 101,
+      "context": " efter § 40, stk. 1.(300)"
+    }
+  ],
+  "text_for_embedding": "§\t55. Godtgørelse ydes i følgende tilfælde:(297) → 3)\tVed Landsskatterettens behandling afen sag, som Skatteministeriet har indbragt efter § 40, stk. 1.(300): 3)\tVed Landsskatterettens behandling afen sag, som Skatteministeriet har indbragt efter § 40, stk. 1.(300)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:09.400757",
+    "prompt_hash": "9b629018f7b3f008740717295e2d27c8",
+    "version": "1.0"
+  }
+}

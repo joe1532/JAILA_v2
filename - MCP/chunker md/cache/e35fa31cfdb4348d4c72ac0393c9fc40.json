@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "",
+  "main_rule": "# Afsnit III\nKlage og domstolsprøvelse samt omkostningsgodtgørelse\nKapitel 13\ta\nFælles regler om klage",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Afsnit III",
+    "chunk_id": "f6d53b4a-b99d-4c94-875c-13f902ff178d",
+    "structure_id": "4",
+    "summary": "Fallback chunk for Afsnit III",
+    "status": "fallback"
+  },
+  "embedding_text": "Afsnit III\nKlage og domstolsprøvelse samt omkostningsgodtgørelse\nKapitel 13\ta\nFælles regler om klage",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.380974",
+    "prompt_hash": "e35fa31cfdb4348d4c72ac0393c9fc40",
+    "version": "1.0"
+  }
+}

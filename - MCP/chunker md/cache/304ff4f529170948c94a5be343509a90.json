@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 5",
+  "subsection": "stk. 2",
+  "main_rule": "Det beløb, som anskaffelsessummen forhøjes med efter §\nStk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Det beløb, som anskaffelsessummen forhøjes med efter §",
+    "chunk_id": "462f3267-c64f-4d71-81d6-4695e2fdac4e",
+    "structure_id": "9.1",
+    "summary": "Fallback chunk for Stk. 2. Det beløb, som anskaffelsessummen forhøjes med efter §",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Det beløb, som anskaffelsessummen forhøjes med efter §\nStk. 2. Det beløb, som anskaffelsessummen forhøjes med efter §\n5, stk. 1, reguleres efter stk. 1 fra det kalenderår, tillægget vedrører, til det kalenderår, hvori ejendommen afstås.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.614410",
+    "prompt_hash": "304ff4f529170948c94a5be343509a90",
+    "version": "1.0"
+  }
+}

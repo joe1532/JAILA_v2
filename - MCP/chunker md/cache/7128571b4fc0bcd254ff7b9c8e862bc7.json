@@ -1,0 +1,52 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 16 H",
+  "subsection": "stk. 5",
+  "main_rule": "Hvis aktierne ejet af selskabsaktionærer som nævnt i stk. 3, nr. 5, er tillagt udbyttepræference, medregnes følgende aktiebesiddelser i mellemholdingselskabet ved opgørelsen i stk. 3, nr. 5.",
+  "conditions": [
+    "Aktier ejet af selskabsaktionærer nævnt i stk. 3, nr. 5",
+    "Udbyttepræference"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3, nr. 5"
+  ],
+  "cross_references": [
+    "Ligningsloven § 16 H, stk. 6"
+  ],
+  "legal_concepts": [
+    "aktiebesiddelser",
+    "udbyttepræference",
+    "bestemmende indflydelse",
+    "nærtstående"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Stk. 5. Hvis aktierne ejet af selskabsaktionærer som nævnt i stk. 3,...",
+    "chunk_id": "d3b07384-d9a1-4c3b-9f6f-8e8f8f8f8f8f",
+    "structure_id": "5.4",
+    "summary": "Reglen beskriver, hvordan aktiebesiddelser med udbyttepræference ejet af selskabsaktionærer skal medregnes i mellemholdingselskabet."
+  },
+  "embedding_text": "Stk. 5. Hvis aktierne ejet af selskabsaktionærer som nævnt i stk. 3, nr. 5, er tillagt udbyttepræference, medregnes følgende aktiebesiddelser i mellemholdingselskabet ved opgørelsen i stk. 3, nr. 5: Aktiebesiddelser tilhørende personlige aktionærer med bestemmende indflydelse, jf. ligningslovens § 16 H, stk. 6, i selskabsaktionæren. Aktiebesiddelser tilhørende personer, der er nærtstående til de personlige aktionærer, jf. ligningslovens § 16 H. Porteføljeaktiebesiddelser tilhørende selskaber m.v., hvorover personkredsen nævnt i nr. 1 og 2 har bestemmende indflydelse, jf. ligningslovens § 16 H, stk. 6. Porteføljeaktiebesiddelser tilhørende fonde m.v. stiftet af personkredsen nævnt i nr. 1 og 2, jf. ligningslovens § 16 H, stk. 6.",
+  "quality_score": 0.9,
+  "tags": [
+    "udbyttepræference",
+    "bestemmende indflydelse",
+    "porteføljeaktiebesiddelser"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "udbyttepræference",
+      "bestemmende indflydelse",
+      "porteføljeaktiebesiddelser"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:26:04.445831",
+    "prompt_hash": "7128571b4fc0bcd254ff7b9c8e862bc7",
+    "version": "1.0"
+  }
+}

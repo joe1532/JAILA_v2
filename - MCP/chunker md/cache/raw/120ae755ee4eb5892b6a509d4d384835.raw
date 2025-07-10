@@ -1,0 +1,56 @@
+{
+  "law": "Lov om skatteankenævn",
+  "section": "§ 34",
+  "subsection": "stk. 3",
+  "main_rule": "Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af skatteankenævn og en suppleant for hvert af disse medlemmer efter indstilling fra kommunalbestyrelserne.",
+  "conditions": [
+    "Kun personer, der er valgbare til en kommunalbestyrelse, kan indstilles",
+    "Hver kommunalbestyrelse skal indstille én person til hver af kommunens pladser i nævnet og én person som suppleant"
+  ],
+  "exceptions": [
+    "Ministeren kan under særlige omstændigheder undlade at udnævne en indstillet person"
+  ],
+  "related_sections": [
+    "§ 25 i lov om kommunernes styrelse"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skatteankenævn",
+    "kommunalbestyrelse",
+    "indstilling",
+    "udnævnelse"
+  ],
+  "metadata": {
+    "law_id": "lov_om_skatteankenaevn",
+    "year": 2023,
+    "title": "Udnævnelse af medlemmer til skatteankenævn",
+    "chunk_id": "d3b07384-d9a7-4f1e-9c3b-8f9f8e8f8e8f",
+    "structure_id": "2.11.1",
+    "summary": "Skatteministeren udnævner medlemmer og suppleanter til skatteankenævn efter indstilling fra kommunalbestyrelserne. Kun valgbare personer kan indstilles, og særlige medlemmer skal have skattefaglig indsigt."
+  },
+  "embedding_text": "Stk. 3. Skatteministeren eller den, som ministeren bemyndiger dertil, udnævner medlemmer af skatteankenævn og en suppleant for hvert af disse medlemmer efter indstilling fra kommunalbestyrelserne i de kommuner, som skatteankenævnskredsen omfatter. Kun personer, der er valgbare til en kommunalbestyrelse, kan indstilles af den pågældende kommunalbestyrelse. Ved indstillingen finder § 25 i lov om kommunernes styrelse tilsvarende anvendelse.",
+  "quality_score": 0.95,
+  "tags": [
+    "skatteankenævn",
+    "kommunalbestyrelse",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.9400000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteankenævn",
+      "kommunalbestyrelse",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:44:14.345224",
+    "prompt_hash": "120ae755ee4eb5892b6a509d4d384835",
+    "version": "1.0"
+  }
+}

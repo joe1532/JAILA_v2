@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "64daf61e-5c19-4c7d-90e6-c84e30b455c2",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-7. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden måned efter fremsendelse af betalingskravet med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Stk. 9, 2. og 3. pkt., finder tilsvarende anvendelse.",
+      "2)\tDen samlede nettogevinst på de fordringer og kontrakter, som personen ejer på tilflytningstidspunktet, opgjort på grundlag af handelsværdien på tilflytningstidspunktet og den anskaffelsessum, der indgik ved beregningen efter § 37, stk. 4."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      374,
+      375
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:14:28.848832"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-7. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden måned efter fremsendelse af betalingskravet med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Stk. 9, 2. og 3. pkt., finder tilsvarende anvendelse. → 2)\tDen samlede nettogevinst på de fordringer og kontrakter, som personen ejer på tilflytningstidspunktet, opgjort på grundlag af handelsværdien på tilflytningstidspunktet og den anskaffelsessum, der indgik ved beregningen efter § 37, stk. 4.: 2)\tDen samlede nettogevinst på de fordringer og kontrakter, som personen ejer på tilflytningstidspunktet, opgjort på grundlag af handelsværdien på tilflytningstidspunktet og den anskaffelsessum, der indgik ved beregningen efter § 37, stk. 4....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:14:28.848947",
+    "prompt_hash": "d275493318127f3ff58bdb19def0fd0f",
+    "version": "1.0"
+  }
+}

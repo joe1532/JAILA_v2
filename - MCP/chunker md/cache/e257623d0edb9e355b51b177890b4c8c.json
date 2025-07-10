@@ -1,0 +1,51 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Told- og skatteforvaltningen kan genoptage en vurdering på samme betingelser som nævnt i stk. 1.",
+  "conditions": [
+    "betingelser som nævnt i stk. 1"
+  ],
+  "exceptions": [
+    "jf. dog stk. 3"
+  ],
+  "related_sections": [
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse",
+    "vurdering",
+    "told- og skatteforvaltningen"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2025,
+    "title": "Genoptagelse af vurdering",
+    "chunk_id": "d3f8c5a2-4b6b-4f8e-9a3d-2f7e5c9b8e3f",
+    "structure_id": "3.20.1",
+    "summary": "Told- og skatteforvaltningen kan genoptage en vurdering på samme betingelser som nævnt i stk. 1, med undtagelser i stk. 3."
+  },
+  "embedding_text": "Stk. 2. (155)Told- og skatteforvaltningen kan genoptage en vurdering på samme betingelser som nævnt i stk. 1, jf. dog stk. 3. Told- og skatteforvaltningen kan endvidere inden for fristen i stk. 1, jf. dog stk. 3, foretage en vurdering eller en del af en vurdering, hvis en sådan mangler eller ved en fejl ikke er foretaget.",
+  "quality_score": 0.9,
+  "tags": [
+    "vurdering",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "vurdering",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:58:32.455704",
+    "prompt_hash": "e257623d0edb9e355b51b177890b4c8c",
+    "version": "1.0"
+  }
+}

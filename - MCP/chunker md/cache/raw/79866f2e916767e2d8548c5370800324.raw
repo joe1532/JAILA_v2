@@ -1,0 +1,55 @@
+{
+  "law": "Pensionsbeskatningsloven",
+  "section": "§ 20",
+  "subsection": "stk. 1 og 2",
+  "main_rule": "Erhverver indkomst i form af udbetalinger som nævnt i pensionsbeskatningslovens § 20, stk. 1 og 2.",
+  "conditions": [
+    "udbetalinger omfattet af pensionsbeskatningslovens § 46, stk. 1"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 49 A",
+    "§ 49 B"
+  ],
+  "cross_references": [
+    "pensionsbeskatningslovens § 46",
+    "pensionsbeskatningslovens § 49 A",
+    "pensionsbeskatningslovens § 49 B"
+  ],
+  "legal_concepts": [
+    "indkomst",
+    "udbetalinger",
+    "pensionsbeskatning"
+  ],
+  "metadata": {
+    "law_id": "pensionsbeskatningsloven",
+    "year": 2023,
+    "title": "Erhverver indkomst i form af udbetalinger",
+    "chunk_id": "d3f5e8b2-4c3a-4f8b-9a8f-2c9f5e9b6a7c",
+    "structure_id": "1.2.9",
+    "summary": "Sektionen beskriver skattepligt ved indkomst fra udbetalinger nævnt i pensionsbeskatningslovens § 20, stk. 1 og 2, samt relaterede bestemmelser."
+  },
+  "embedding_text": "Erhverver indkomst i form af udbetalinger som nævnt i pensionsbeskatningslovens § 20, stk. 1 og 2, samt indkomst i form af kontante udbetalinger af efterlønsbidrag som nævnt i pensionsbeskatningslovens § 49 A, stk. 3 og 5, og kontante tilbagebetalinger af fleksydelsesbidrag som nævnt i pensionsbeskatningslovens § 49 B, stk. 3 og 5.",
+  "quality_score": 0.9,
+  "tags": [
+    "pensionsbeskatning",
+    "indkomstskat",
+    "efterlønsbidrag"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "øvrige": [
+      "pensionsbeskatning",
+      "efterlønsbidrag"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:03:12.786274",
+    "prompt_hash": "79866f2e916767e2d8548c5370800324",
+    "version": "1.0"
+  }
+}

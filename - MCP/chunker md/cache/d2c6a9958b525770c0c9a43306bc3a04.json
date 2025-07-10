@@ -1,0 +1,45 @@
+{
+  "law": "skattemæssige afskrivninger mv",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "1-4 kan udgifter til anskaffelse af maskiner, inventar og lignende driftsmidler og fast ejendom kun fradrages eller afskrives efter lov om skattemæssige afskrivninger mv",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "skattemæssige_afskrivninger_mv",
+    "year": 2025,
+    "title": "Stk. 8. Uanset stk. 1-4 kan udgifter til anskaffelse af maskiner, in...",
+    "chunk_id": "d8e007b9-39f8-4707-b35d-b162c6feae75",
+    "structure_id": "62.6",
+    "summary": "Fallback chunk for Stk. 8. Uanset stk. 1-4 kan udgifter til anskaffelse af maskiner, in...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Uanset stk. 1-4 kan udgifter til anskaffelse af maskiner, in...\nStk. 8. Uanset stk. 1-4 kan udgifter til anskaffelse af maskiner, inventar og lignende driftsmidler og fast ejendom kun fradrages eller afskrives efter lov om skattemæssige afskrivninger mv.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.535022",
+    "prompt_hash": "d2c6a9958b525770c0c9a43306bc3a04",
+    "version": "1.0"
+  }
+}

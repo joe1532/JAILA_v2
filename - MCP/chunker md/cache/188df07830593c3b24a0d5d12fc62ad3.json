@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a9ce0292-b3e5-424d-8535-eadfecbe16a0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 2. Stk. 1 finder tilsvarende anvendelse på skattepligtige, der bliver omfattet af bestemmelser, som er nævnt i stk. 1, selv om de ikke var fuldt skattepligtige på henholdsvis stiftelsestidspunktet og indskudstidspunktet, hvis de tidligere har været fuldt skattepligtige, og hvis stiftelsen eller indskuddet af aktiver er foretaget inden for de sidste 10 år forud for den fulde skattepligts genindtræden. 1. pkt. finder tilsvarende anvendelse, hvis stiftelsen eller indskuddet foretages af en nærtstående til den skattepligtige, jf. § 16 H, stk. 6,",
+      "3.\tog 4. pkt(707)."
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      1237,
+      1238
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:21:32.103506"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "707",
+      "char_offset": 12,
+      "context": "3.\tog 4. pkt(707)."
+    }
+  ],
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 2. Stk. 1 finder tilsvarende anvendelse på skattepligtige, der bliver omfattet af bestemmelser, som er nævnt i stk. 1, selv om de ikke var fuldt skattepligtige på henholdsvis stiftelsestidspunktet og indskudstidspunktet, hvis de tidligere har været fuldt skattepligtige, og hvis stiftelsen eller indskuddet af aktiver er foretaget inden for de sidste 10 år forud for den fulde skattepligts genindtræden. 1. pkt. finder tilsvarende anvendelse, hvis stiftelsen eller indskuddet foretages af en nærtstående til den skattepligtige, jf. § 16 H, stk. 6, → 3.\tog 4. pkt(707).: 3.\tog 4. pkt(707)....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:21:32.171460",
+    "prompt_hash": "188df07830593c3b24a0d5d12fc62ad3",
+    "version": "1.0"
+  }
+}

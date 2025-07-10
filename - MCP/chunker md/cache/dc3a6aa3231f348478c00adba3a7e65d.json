@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "nævnt i skattekontrollovens § 2 skal samtidig underrettes om, at afgørelsen vil blive truffet som varslet, medmindre den pågældende over for told- og skatteforvaltningen fremkommer med en begrundet skriftlig eller mundtlig udtalelse imod afgørelsen inden for en nærmere angivet frist, der ikke uden den pågældendes samtykke kan være på mindre end 15 dage regnet fra skrivelsens datering, medmindre en anden frist er bestemt i lovgivningen",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (70)Den skattepligtige m.v. nævnt i skattekontrollovens § 2 ...",
+    "chunk_id": "17c48d46-b6b2-4eae-af4d-c3106c70ab0e",
+    "structure_id": "3.2.1",
+    "summary": "Fallback chunk for Stk. 2. (70)Den skattepligtige m.v. nævnt i skattekontrollovens § 2 ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (70)Den skattepligtige m.v. nævnt i skattekontrollovens § 2 ...\nStk. 2. (70)Den skattepligtige m.v. nævnt i skattekontrollovens § 2 skal samtidig underrettes om, at afgørelsen vil blive truffet som varslet, medmindre den pågældende over for told- og skatteforvaltningen fremkommer med en begrundet skriftlig eller mundtlig udtalelse imod afgørelsen inden for en nærmere angivet frist, der ikke uden den pågældendes samtykke kan være på mindre end 15 dage regnet fra skrivelsens datering, medmindre en anden frist er bestemt i lovgivningen. Har den skattepligtige m.v. nævnt i skattekontrollovens § 2 ikke udtalt sig inden fristens udløb, kan afgørelsen træffes som varslet uden yderligere underretning.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.061280",
+    "prompt_hash": "dc3a6aa3231f348478c00adba3a7e65d",
+    "version": "1.0"
+  }
+}

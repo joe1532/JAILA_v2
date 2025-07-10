@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Direktøren for Spillemyndigheden bemyndiges til at udnævne o..",
+  "conditions": [],
+  "exceptions": [
+    "uansøgte afskedigelser"
+  ],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Direktøren for Spillemyndigheden bemyndiges til at udnævne o...",
+    "chunk_id": "ef7476e0-6e5b-4d36-94de-c7addc2e1e5f",
+    "structure_id": "5.17.2",
+    "summary": "Fallback chunk for Stk. 3. Direktøren for Spillemyndigheden bemyndiges til at udnævne o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Direktøren for Spillemyndigheden bemyndiges til at udnævne o...\nStk. 3. Direktøren for Spillemyndigheden bemyndiges til at udnævne og afskedige tjenestemænd i lønramme 1-35 i Spillemyndigheden, bortset fra uansøgte afskedigelser.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:41.515670",
+    "prompt_hash": "f3c1fc1e84e575c8882f488e585d288e",
+    "version": "1.0"
+  }
+}

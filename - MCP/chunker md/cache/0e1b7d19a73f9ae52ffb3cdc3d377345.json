@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Af det beløb, der efter foranstående skal udbetales den skat..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Af det beløb, der efter foranstående skal udbetales den skat...",
+    "chunk_id": "35f0ee42-4db0-436f-8f86-da99db2f6357",
+    "structure_id": "6.42.2",
+    "summary": "Fallback chunk for Stk. 4. Af det beløb, der efter foranstående skal udbetales den skat...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Af det beløb, der efter foranstående skal udbetales den skat...\nStk. 4. Af det beløb, der efter foranstående skal udbetales den skattepligtige, udbetales kun det hele kronebeløb.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:10.335882",
+    "prompt_hash": "0e1b7d19a73f9ae52ffb3cdc3d377345",
+    "version": "1.0"
+  }
+}

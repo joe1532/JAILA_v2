@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Schema validation failed: 'uuid-her' does not match '^[a-f0-9-]+$'",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "fce29819-99ad-4e71-9ad4-58f1370af5e7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl"
+  },
+  "embedding_text": "\nChunk følgende juridiske markdown sektion til MCP-optimeret format med følgende krav:\n\n1. VIGTIG: BEVAR ALLE juridiske henvisninger præcist:\n   - § henvisninger (f.eks. \"§ 2, stk. 1, nr. 3\")  \n   - Lovforkortelser (f.eks. \"LL § 16, stk. 2\", \"KGL § 17\")\n   - Fodnoter og numre (f.eks. \"(1)\", \"(2)\", \"nr. 1-5\")\n   - Kombinerede henvisninger (f.eks. \"jf. § 6b\")\n\n2. MCP-OPTIMEREDE FELTER (NYT - MEGET VIGTIGT):\n   - law: Lovens navn (f.eks. \"Ligningsloven\", \"Kildeskatteloven\")\n   - section: § nummer (",
+  "quality_score": 0.1,
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 forhøjes, i det omfang den skattepligtige af udbyttepræferenceaktier i det pågældende selskab har modtaget tilsvarende udbytter, som ikke allerede har reduceret tabsfradrag efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tabsfradrag",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tabsfradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:28:53.410037",
+    "prompt_hash": "d1d9e717b25bd7b4b45964313ff9430b",
+    "version": "1.0"
+  }
+}

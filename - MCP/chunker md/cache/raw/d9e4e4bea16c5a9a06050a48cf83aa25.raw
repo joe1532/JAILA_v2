@@ -1,0 +1,50 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 70",
+  "subsection": "stk. 3",
+  "main_rule": "Stk. 2 gælder ikke, hvis udsættelse vil medføre overskridelse af fristen for indgåelse eller opnåelse af enighed om indgåelse af aftale.",
+  "conditions": [
+    "overskridelse af fristen for indgåelse",
+    "opnåelse af enighed om indgåelse af aftale"
+  ],
+  "exceptions": [
+    "den ansatte ikke har ret til aktindsigt efter reglerne i stk. 9"
+  ],
+  "related_sections": [
+    "§ 70"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "aktindsigt",
+    "aftaleindgåelse"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Stk. 3. (357)Stk. 2 gælder ikke, hvis udsættelse vil medføre overskr...",
+    "chunk_id": "d3f9c5b8-4f6e-4a2b-9f8e-3b7f5c9e8a2d",
+    "structure_id": "5.12.2",
+    "summary": "Stk. 3 beskriver undtagelser til stk. 2, hvor udsættelse kan medføre fristoverskridelse eller manglende aktindsigt."
+  },
+  "embedding_text": "Stk. 3. (357)Stk. 2 gælder ikke, hvis udsættelse vil medføre overskridelse af fristen for indgåelse eller opnåelse af enighed om indgåelse af aftale efter § 70, eller hvis den ansatte ikke har ret til aktindsigt efter reglerne i stk. 9 med hensyn til de pågældende oplysninger.",
+  "quality_score": 0.9,
+  "tags": [
+    "aktindsigt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "aktindsigt",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:19:07.229617",
+    "prompt_hash": "d9e4e4bea16c5a9a06050a48cf83aa25",
+    "version": "1.0"
+  }
+}

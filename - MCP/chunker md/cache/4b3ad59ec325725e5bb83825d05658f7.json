@@ -1,0 +1,52 @@
+{
+  "law": "børnetilskud og forskudsvis udbetaling af børnebidrag",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(476)Personer, der er enlige forsørgere og omfattet af stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1",
+    "stk. 2",
+    "stk. 6",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "børnetilskud_og_forskudsvis_udbetaling_af_børnebidrag",
+    "year": 2025,
+    "title": "Stk. 3. (476)Personer, der er enlige forsørgere og omfattet af stk. ...",
+    "chunk_id": "a9af4ffb-fa66-4566-bcee-a619cb4f329e",
+    "structure_id": "85.2",
+    "summary": "Fallback chunk for Stk. 3. (476)Personer, der er enlige forsørgere og omfattet af stk. ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (476)Personer, der er enlige forsørgere og omfattet af stk. ...\nStk. 3. (476)Personer, der er enlige forsørgere og omfattet af stk. 1, kan ud over fradraget opgjort efter stk. 2 og eventuelt stk. 6(477) ved opgørelsen af den skattepligtige indkomst fradrage procenten anført i stk. 4 i samme grundlag og under samme betingelser som nævnt i stk. 1, 1.- 4., 6. og 7. pkt. Ved enlige forsørgere forstås i denne bestemmelse personer, der er berettiget til og modtager ekstra børnetilskud efter lov om børnetilskud og forskudsvis udbetaling af børnebidrag. Den angivne procent kan fradrages med en fjerdedel for hvert kvartal, for hvilket de enlige forsørgere får det ekstra børnetilskud. Fradraget kan højst udgøre grundbeløbet i stk. 4.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.599832",
+    "prompt_hash": "4b3ad59ec325725e5bb83825d05658f7",
+    "version": "1.0"
+  }
+}

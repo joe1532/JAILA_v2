@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 3",
+  "main_rule": "Gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 21",
+    "§ 16",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 2. Gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v. i de...",
+    "chunk_id": "9ecef07a-dfe2-4492-9f4d-38e6a7d09f44",
+    "structure_id": "2",
+    "summary": "Fallback chunk for § 2. Gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v. i de...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 2. Gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v. i de...\n3, n\tr. 1, skal henregnes til udbytte.(7) Ved udlodning af likvidationsprovenu fra et investeringsinstitut med minimumsbeskatning, der er omfattet af § 21, finder 1. pkt. alene anvendelse, i det omfang udlodningen overstiger minimumsindkomsten, jf. ligningslovens § 16 C, stk. 3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:41.214268",
+    "prompt_hash": "86c1da8f591a79ec498c8f1491080bf2",
+    "version": "1.0"
+  }
+}

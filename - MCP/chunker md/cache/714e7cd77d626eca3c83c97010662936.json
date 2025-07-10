@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(160)Erstatnings og forsikringssummer sidestilles med afståe..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (160)Erstatnings og forsikringssummer sidestilles med afståe...",
+    "chunk_id": "6706cb81-3d38-422b-930f-36e26fa0c463",
+    "structure_id": "45.1",
+    "summary": "Fallback chunk for Stk. 2. (160)Erstatnings og forsikringssummer sidestilles med afståe...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (160)Erstatnings og forsikringssummer sidestilles med afståe...\nStk. 2. (160)Erstatnings og forsikringssummer sidestilles med afståelsessummer.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.118025",
+    "prompt_hash": "714e7cd77d626eca3c83c97010662936",
+    "version": "1.0"
+  }
+}

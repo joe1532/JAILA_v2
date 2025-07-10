@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 7",
+  "main_rule": "For skattepligtige, der beskattes som deltagere i et interes..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 19",
+    "stk. 7",
+    "stk. 1",
+    "nr. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. For skattepligtige, der beskattes som deltagere i et interes...",
+    "chunk_id": "a4d68f5c-4825-4164-8907-2fafee42a592",
+    "structure_id": "47.5",
+    "summary": "Fallback chunk for Stk. 7. For skattepligtige, der beskattes som deltagere i et interes...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. For skattepligtige, der beskattes som deltagere i et interes...\nStk. 7. For skattepligtige, der beskattes som deltagere i et interessentskab og overgår til beskatning som medlemmer af en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, eller et investeringsselskab, jf. § 19, anses overgangen som afståelse af interessentskabets aktier til handelsværdien på det pågældende tidspunkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.163576",
+    "prompt_hash": "72846a67f17e3bbeaee79af2c286ed22",
+    "version": "1.0"
+  }
+}

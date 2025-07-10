@@ -1,0 +1,54 @@
+{
+  "law": "social pension",
+  "section": "§ 1",
+  "subsection": "stk. 5",
+  "main_rule": "1, kan i hvert af de 2 seneste indkomstår før det indkomstår, hvor folkepensionsalderen nås, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 5",
+    "stk. 1",
+    "stk. 2",
+    "stk. 4",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "social_pension",
+    "year": 2025,
+    "title": "Stk. 5. (479)Personer, der er omfattet af stk. 1, kan i hvert af de ...",
+    "chunk_id": "5ed098e0-ac95-4e78-92b5-aaf2409fe91c",
+    "structure_id": "85.4",
+    "summary": "Fallback chunk for Stk. 5. (479)Personer, der er omfattet af stk. 1, kan i hvert af de ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (479)Personer, der er omfattet af stk. 1, kan i hvert af de ...\nStk. 5. (479)Personer, der er omfattet af stk. 1, kan i hvert af de 2 seneste indkomstår før det indkomstår, hvor folkepensionsalderen nås, jf. § 1 ailov om social pension, ud over fradraget opgjort efter stk. 2 og eventuelt stk. 4 ved opgørelsen af den skattepligtige indkomst fradrage procenten anført i stk. 6 i samme grundlag og under samme betingelser som nævnt i stk. 1, 1.-4., 6. og 7. pkt. Fradraget kan højst udgøre grundbeløbet i stk. 6.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.726377",
+    "prompt_hash": "b58a3b79403a678d6cb52ab6c6a5c144",
+    "version": "1.0"
+  }
+}

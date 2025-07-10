@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 4",
+  "main_rule": "Skattepligtige omfattet af § 7 skal anvende lagerprincippet ..",
+  "conditions": [
+    "den pågældende anvender lagerprincippet ved opgørelse af gevinst og tab på obligationer, der er optaget til handel på et reguleret marked"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "§ 17",
+    "§ 22",
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Skattepligtige omfattet af § 7 skal anvende lagerprincippet ...",
+    "chunk_id": "52f37b1c-fd73-4e20-8ac3-7be04a7aba4d",
+    "structure_id": "35.3",
+    "summary": "Fallback chunk for Stk. 4. Skattepligtige omfattet af § 7 skal anvende lagerprincippet ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Skattepligtige omfattet af § 7 skal anvende lagerprincippet ...\nStk. 4. Skattepligtige omfattet af § 7 skal anvende lagerprincippet ved opgørelse af gevinst og tab på investeringsbeviser omfattet af § 17, stk. 3. Endvidere skal skattepligtige omfattet af § 7 anvende lagerprincippet ved opgørelse af gevinst og tab på investeringsbeviser omfattet af § 22, såfremt den pågældende anvender lagerprincippet ved opgørelse af gevinst og tab på obligationer, der er optaget til handel på et reguleret marked.(120)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.881158",
+    "prompt_hash": "85a314351f452329618e7d627bc88c63",
+    "version": "1.0"
+  }
+}

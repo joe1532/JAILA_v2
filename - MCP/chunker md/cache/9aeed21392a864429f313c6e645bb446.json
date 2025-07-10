@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "7956ce93-5779-4a70-9895-b57cb9824951",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 9.\t(86) Hvis en person bliver fuldt skattepligtig efter § 1, eller hvis en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst bliver hjemmehørende her i landet, anses aktiver og passiver, som ikke i forvejen er omfattet af dansk beskatning, for anskaffet på det faktiske anskaffelsestidspunkt til handelsværdien på tilflytningstidspunktet, jf. dog stk. 2.",
+      "Stk. 5. Stk. 1-4 finder tilsvarende anvendelse på personer, der bliver skattepligtige efter § 2, og som ikke umiddelbart forinden har været skattepligtige efter § 1.(87)"
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      216,
+      217
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:34:53.899405"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 9.\t(86) Hvis en person bliver fuldt skattepligtig efter § 1, eller hvis en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst bliver hjemmehørende her i landet, anses aktiver og passiver, som ikke i forvejen er omfattet af dansk beskatning, for anskaffet på d",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "87",
+      "char_offset": 165,
+      "context": "epligtige efter § 1.(87)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 9.\t(86) Hvis en person bliver fuldt skattepligtig efter § 1, eller hvis en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst bliver hjemmehørende her i landet, anses aktiver og passiver, som ikke i forvejen er omfattet af dansk beskatning, for anskaffet på det faktiske anskaffelsestidspunkt til handelsværdien på tilflytningstidspunktet, jf. dog stk. 2. → Stk. 5. Stk. 1-4 finder tilsvarende anvendelse på personer, der bliver skattepligtige efter § 2, og som ikke umiddelbart forinden har været skattepligtige efter § 1.(87): Stk. 5. Stk. 1-4 finder tilsvarende anvendelse på personer, der bliver skattepligtige efter § 2, og som ikke umiddelbart forinden har været skattepligtige efter § 1.(87)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:34:53.899488",
+    "prompt_hash": "9aeed21392a864429f313c6e645bb446",
+    "version": "1.0"
+  }
+}

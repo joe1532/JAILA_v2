@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 35",
+  "subsection": "stk. 6",
+  "main_rule": "Klagen(201) afvises af skatteankeforvaltningen, hvis den ind..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35",
+    "stk. 6",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Klagen(201) afvises af skatteankeforvaltningen, hvis den ind...",
+    "chunk_id": "87f609a3-3b59-4fe7-a806-96f2e9a7873b",
+    "structure_id": "4.1.4",
+    "summary": "Fallback chunk for Stk. 6. Klagen(201) afvises af skatteankeforvaltningen, hvis den ind...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Klagen(201) afvises af skatteankeforvaltningen, hvis den ind...\nStk. 6. Klagen(201) afvises af skatteankeforvaltningen, hvis den indgives efter udløbet af fristen i stk. 3, eller hvis klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35. Skatteankeforvaltningen kan se bort fra en fristoverskridelse eller at klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35, hvis særlige omstændigheder taler derfor.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.652258",
+    "prompt_hash": "bdf0b33647313d65f05731977e632d9c",
+    "version": "1.0"
+  }
+}

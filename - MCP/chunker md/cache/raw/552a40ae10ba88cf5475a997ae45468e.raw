@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "709f88c3-d0a0-42b7-b0f0-6add979cc975",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 14\tB. (Ophævet).",
+      "Stk. 4. Hvis de samlede udgifter til vedligeholdelse og forbedring af en udlejningsejendom, som ejeren har afholdt i et indkomstår, overstiger summen af de fratrukne og udbetalte beløb efter stk. 3 vedr. samme indkomstår, anses de i stk. 3 nævnte beløb for fortrinsvis at være anvendt til forbedring af ejendommen."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      894,
+      895
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:23:06.785607"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 14\tB. (Ophævet). → Stk. 4. Hvis de samlede udgifter til vedligeholdelse og forbedring af en udlejningsejendom, som ejeren har afholdt i et indkomstår, overstiger summen af de fratrukne og udbetalte beløb efter stk. 3 vedr. samme indkomstår, anses de i stk. 3 nævnte beløb for fortrinsvis at være anvendt til forbedring af ejendommen.\n**",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 14\tB. (Ophævet). → Stk. 4. Hvis de samlede udgifter til vedligeholdelse og forbedring af en udlejningsejendom, som ejeren har afholdt i et indkomstår, overstiger summen af de fratrukne og udbetalte beløb efter stk. 3 vedr. samme indkomstår, anses de i stk. 3 nævnte beløb for fortrinsvis at være anvendt til forbedring af ejendommen.: Stk. 4. Hvis de samlede udgifter til vedligeholdelse og forbedring af en udlejningsejendom, som ejeren har afholdt i et indkomstår, overstiger summen af de fratrukne og udbetalte beløb efter stk. 3 vedr. samme indkomstår, anses de i stk. 3 nævnte beløb for fortrinsvis at være anvendt til forbedring af ejendommen....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:23:06.785859",
+    "prompt_hash": "552a40ae10ba88cf5475a997ae45468e",
+    "version": "1.0"
+  }
+}

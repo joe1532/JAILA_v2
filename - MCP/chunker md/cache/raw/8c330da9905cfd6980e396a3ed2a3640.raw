@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "0fa205c5-535c-4c0f-84b0-7492211d1d04",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 32. (98)Skattepligtige omfattet af § 12 kan fradrage tab på kontrakter, i det omfang det angives i stk. 2-5. Uanset 1. pkt. kan tab fradrages, hvis kontrakten indeholder ret eller pligt til at afstå eller erhverve aktier og den skattepligtige er omfattet af aktieavancebeskatningslovens § 17 eller kontrakten har tilknytning til erhvervsmæssig virksomhed. 2. pkt. gælder ikke tab på aftaler vedrørende fast ejendom, jf. stk. 5.",
+      "Stk. 2. (99)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan fradrages i indkomstårets gevinst på kontrakter. Yderligere tab kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakter, dog ikke et tidligere indkomstår end 2002. Tab, der ikke kan fradrages efter 1. eller 2. pkt., kan overføres til fradrag i en eventuel ægtefælles nettogevinster i indkomståret på kontrakter. Det er dog en betingelse, at ægtefællerne er samlevende ved indkomstårets udgang, jf. kildeskattelovens § 4."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      301,
+      302
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:03:11.158004"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 32. (98)Skattepligtige omfattet af § 12 kan fradrage tab på kontrakter, i det omfang det angives i stk. 2-5. Uanset 1. pkt. kan tab fradrages, hvis kontrakten indeholder ret eller pligt til at afstå eller erhverve aktier og den skattepligtige er omfattet af aktieavancebeskatningslovens § 17 eller kontrakten har tilknytning til er",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "99",
+      "char_offset": 8,
+      "context": "Stk. 2. (99)Tab på en kontrakt s"
+    }
+  ],
+  "text_for_embedding": "§ 32. (98)Skattepligtige omfattet af § 12 kan fradrage tab på kontrakter, i det omfang det angives i stk. 2-5. Uanset 1. pkt. kan tab fradrages, hvis kontrakten indeholder ret eller pligt til at afstå eller erhverve aktier og den skattepligtige er omfattet af aktieavancebeskatningslovens § 17 eller kontrakten har tilknytning til erhvervsmæssig virksomhed. 2. pkt. gælder ikke tab på aftaler vedrørende fast ejendom, jf. stk. 5. → Stk. 2. (99)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan fradrages i indkomstårets gevinst på kontrakter. Yderligere tab kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakter, dog ikke et tidligere indkomstår end 2002. Tab, der ikke kan fradrages efter 1. eller 2. pkt., kan overføres til fradrag i en eventuel ægtefælles nettogevinster i indkomståret på kontrakter. Det er dog en betingelse, at ægtefællerne er samlevende ved indkomstårets udgang, jf. kildeskattelovens § 4.: Stk. 2. (99)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan fradrages i indkomstårets gevinst på kontrakter. Yderligere tab kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakter, dog ikke et tidligere indkomstår end 2002. Tab, der ikke kan fradrages efter 1. eller 2. pkt., kan overføres til fradrag i en eventuel ægtefælles nettogevinster i indkomståret på kontrakter. Det er dog en betingelse, at ægtefællerne er samlevende ved in...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:03:11.159309",
+    "prompt_hash": "8c330da9905cfd6980e396a3ed2a3640",
+    "version": "1.0"
+  }
+}

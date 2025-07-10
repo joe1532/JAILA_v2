@@ -1,0 +1,59 @@
+{
+  "law": "",
+  "section": "§ 40",
+  "subsection": "stk. 3",
+  "main_rule": "(25) Anskaffelsessummen forhøjes tillige med vederlag betalt..",
+  "conditions": [
+    "den skattepligtige er blevet beskattet af kvotens værdi ved tildelingen, kan det beskattede beløb tillægges anskaffelsessummen",
+    "mælkekvoten er købt eller tildelt den 19",
+    "den skattepligtige kun afstår en del af en fast ejendom, nedsættes det betalte vederlag efter forholdet mellem anskaffelsessummen for den del af ejendommen, der ikke udgør boligdelen, og anskaffelsessummen for den del af ejendommen, der afstås"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 40",
+    "§ 5",
+    "stk. 3",
+    "stk. 1",
+    "stk. 4",
+    "stk. 5",
+    "stk. 6",
+    "stk. 7",
+    "nr. 6",
+    "nr. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1993,
+    "title": "Stk. 3. (25) Anskaffelsessummen forhøjes tillige med vederlag betalt...",
+    "chunk_id": "2a90c244-0853-4270-a91a-1b7c7c6baf59",
+    "structure_id": "8.2",
+    "summary": "Fallback chunk for Stk. 3. (25) Anskaffelsessummen forhøjes tillige med vederlag betalt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (25) Anskaffelsessummen forhøjes tillige med vederlag betalt...\nStk. 3. (25) Anskaffelsessummen forhøjes tillige med vederlag betalt ved køb eller tildeling af mælkekvoter, der ikke er omfattet af afskrivningslovens § 40 C. Såfremt den skattepligtige er blevet beskattet af kvotens værdi ved tildelingen, kan det beskattede beløb tillægges anskaffelsessummen. Er ejendommen omfattet af § 5 A, forhøjes den regulerede anskaffelsessum efter § 5 A, stk. 1, i det år, hvor mælkekvoten erhverves. Forhøjelse af anskaffelsessummen efter 1. pkt., jf. 3. pkt., er betinget af, at der for den pågældende mælkekvote samtidig skal ske en nedsættelse af anskaffelsessummen efter reglerne i stk. 4, nr. 6, stk. 5, nr. 5, stk. 6 eller stk. 7. Reglen i 4. pkt., finder kun anvendelse, såfremt mælkekvoten er købt eller tildelt den 19. maj 1993 eller senere og afstås den 18. juni 1993 eller senere. Såfremt den skattepligtige kun afstår en del af en fast ejendom, nedsættes det betalte vederlag efter forholdet mellem anskaffelsessummen for den del af ejendommen, der ikke udgør boligdelen, og anskaffelsessummen for den del af ejendommen, der afstås.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:02.005066",
+    "prompt_hash": "ffeaa4076cacdad09bfc569488ee0974",
+    "version": "1.0"
+  }
+}

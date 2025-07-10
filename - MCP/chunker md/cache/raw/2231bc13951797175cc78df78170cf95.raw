@@ -1,0 +1,55 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 35",
+  "subsection": "stk. 3",
+  "main_rule": "Afgørelse om genoptagelse kan træffes af en retsformand eller en kontorchef i skatteankeforvaltningen.",
+  "conditions": [
+    "bemyndigelse fra den ledende retsformand"
+  ],
+  "exceptions": [
+    "Uanset stk. 1"
+  ],
+  "related_sections": [
+    "§ 35",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse",
+    "retsformand",
+    "kontorchef",
+    "skatteankeforvaltning"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Afgørelse om genoptagelse",
+    "chunk_id": "d3b07384-d9a1-4f3b-8f3b-9f3b9f3b9f3b",
+    "structure_id": "2.17.2",
+    "summary": "Afgørelse om genoptagelse efter § 35 kan træffes af en retsformand eller kontorchef i skatteankeforvaltningen med bemyndigelse."
+  },
+  "embedding_text": "Stk. 3. (50) Uanset stk. 1 kan afgørelse om genoptagelse efter § 35 g af en påkendt klage træffes af en retsformand eller en kontorchef i skatteankeforvaltningen efter bemyndigelse fra den ledende retsformand.",
+  "quality_score": 0.9,
+  "tags": [
+    "genoptagelse",
+    "skatteankeforvaltning",
+    "bemyndigelse"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skatteankeforvaltning",
+      "bemyndigelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:16.114109",
+    "prompt_hash": "2231bc13951797175cc78df78170cf95",
+    "version": "1.0"
+  }
+}

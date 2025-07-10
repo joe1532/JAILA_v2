@@ -1,0 +1,55 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 33",
+  "subsection": "stk. 2",
+  "main_rule": "Et investeringsinstitut med minimumsbeskatning er aktiebaseret, hvis 50 pct. eller mere af instituttets aktivmasse i løbet af hvert kalenderår gennemsnitligt er placeret i værdipapirer m.v. omfattet af denne lov.",
+  "conditions": [
+    "50 pct. eller mere af aktivmasse i værdipapirer",
+    "gennemsnitligt i løbet af hvert kalenderår"
+  ],
+  "exceptions": [
+    "aktier m.v. omfattet af § 19 C",
+    "investeringsbeviser omfattet af § 22"
+  ],
+  "related_sections": [
+    "§ 19 B",
+    "§ 19 C",
+    "§ 22"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "investeringsinstitut",
+    "minimumsbeskatning",
+    "aktiebaseret",
+    "aktivmasse"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Stk. 2. Et investeringsinstitut med minimumsbeskatning er aktiebaseret",
+    "chunk_id": "d3b07384-d9a1-4f4b-9f3b-2b7f3e2d9f3b",
+    "structure_id": "33.1",
+    "summary": "Regler for hvornår et investeringsinstitut med minimumsbeskatning betragtes som aktiebaseret, herunder undtagelser for visse aktiver."
+  },
+  "embedding_text": "Et investeringsinstitut med minimumsbeskatning er aktiebaseret, hvis 50 pct. eller mere af instituttets aktivmasse i løbet af hvert kalenderår gennemsnitligt er placeret i værdipapirer m.v. omfattet af denne lov, bortset fra aktier m.v. omfattet af § 19 C og investeringsbeviser omfattet af § 22. Værdien af investeringsbeviser i et andet aktiebaseret investeringsinstitut med minimumsbeskatning, hvori investeringsinstituttet ejer mindst 25 pct. af kapitalen, og værdien af aktier og investeringsbeviser i et aktiebaseret investeringsselskab, jf. § 19 B, hvori investeringsinstituttet ejer mindst 25 pct. af kapitalen, medregnes ikke.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsinstitut",
+    "minimumsbeskatning",
+    "aktiebaseret"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "investeringsinstitut",
+      "minimumsbeskatning",
+      "aktiebaseret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:33:59.774282",
+    "prompt_hash": "5924861036b17fcf554bf0849b8e1125",
+    "version": "1.0"
+  }
+}

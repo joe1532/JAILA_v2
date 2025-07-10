@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "(751)Ved opgørelsen af den skattepligtige indkomst medregnes..",
+  "conditions": [
+    "test og værnemidler modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt eller som led i virket som medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser(752)"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. (751)Ved opgørelsen af den skattepligtige indkomst medregnes...",
+    "chunk_id": "b9265f01-c676-4c90-bfab-991c90b654e3",
+    "structure_id": "160.6",
+    "summary": "Fallback chunk for Stk. 7. (751)Ved opgørelsen af den skattepligtige indkomst medregnes...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (751)Ved opgørelsen af den skattepligtige indkomst medregnes...\nStk. 7. (751)Ved opgørelsen af den skattepligtige indkomst medregnes ikke værdien af test for covid-19, test for antistoffer for covid- 19 og personlige værnemidler, der har til formål at begrænse\nspredningen af smitte med covid-19, når test og værnemidler modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt eller som led i virket som medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser(752). Skattefriheden efter 1. pkt. omfatter test af personen selv og dennes husstand for covid-19 og test for antistoffer for covid-19 og personlige værnemidler, der har til formål at begrænse spredningen af smitte med covid-19, til personen selv og dennes husstand(753).",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "Folketinget, regionsråd og kommunalbestyrelser(752)"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.013094",
+    "prompt_hash": "dab5afac94a4ab8b00b96b6820cb3f52",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "Told- og skatteforvaltningen kan fastsætte regler om den med..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 4",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. Told- og skatteforvaltningen kan fastsætte regler om den med...",
+    "chunk_id": "98b51bca-1772-4fa7-b2a5-8b637f5a8af6",
+    "structure_id": "28.7",
+    "summary": "Fallback chunk for Stk. 8. Told- og skatteforvaltningen kan fastsætte regler om den med...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Told- og skatteforvaltningen kan fastsætte regler om den med...\nStk. 8. Told- og skatteforvaltningen kan fastsætte regler om den meddelelse, der skal indsendes efter stk. 4, og de oplysninger, der skal indsendes efter stk. 6.(92)\nAktier og investeringsbeviser i obligationsbaserede investeringsselskaber\nPersoner",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.159440",
+    "prompt_hash": "b97fa49ef1593ad33920306ea9dd54f0",
+    "version": "1.0"
+  }
+}

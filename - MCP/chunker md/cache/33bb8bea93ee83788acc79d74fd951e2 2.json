@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Har nogen, der er skattepligtig efter selskabsskattelovens §...",
+    "chunk_id": "0be7a5b8-3641-4f4d-8d63-68bfad43bc06",
+    "structure_id": "8.16.2",
+    "summary": "Fallback chunk for Stk. 2. Har nogen, der er skattepligtig efter selskabsskattelovens §...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Har nogen, der er skattepligtig efter selskabsskattelovens §...\nStk. 2. Har nogen, der er skattepligtig efter selskabsskattelovens § 1 eller § 2, stk. 1, litra a, eller fondsbeskatningsloven, erhvervet udbytte, hvori der efter § 65 er indeholdt udbytteskat, modregnes udbytteskatten i den indkomstskat, der af den skattepligtige skal betales for det indkomstår, i hvilket udbyttet er erhvervet.(307) Stk. 3. (308)Har nogen, som ikke er skattepligtig her i landet, erhvervet udbytte, hvori der efter § 65 er indeholdt udbytteskat, udbetales der efter begæring den pågældende et beløb svarende til udbytteskatten.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.419037",
+    "prompt_hash": "33bb8bea93ee83788acc79d74fd951e2",
+    "version": "1.0"
+  }
+}

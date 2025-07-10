@@ -1,0 +1,50 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 13 A",
+  "subsection": "stk. 2",
+  "main_rule": "Stk. 1 finder ikke anvendelse for aktier, som i den skattepligtiges ejertid har været optaget til handel på et reguleret marked eller en multilateral handelsfacilitet.",
+  "conditions": [
+    "aktier optaget til handel på reguleret marked",
+    "aktier optaget på multilateral handelsfacilitet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 13 A"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "aktier",
+    "reguleret marked",
+    "multilateral handelsfacilitet"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2025,
+    "title": "Tab på aktier optaget til handel",
+    "chunk_id": "d3b07384-d9a0-4f3e-8f9d-8c1e4b5e7f3c",
+    "structure_id": "18.1",
+    "summary": "Stk. 1 gælder ikke for aktier handlet på regulerede markeder; tab behandles efter § 13 A."
+  },
+  "embedding_text": "Stk. 2. Stk. 1 finder ikke anvendelse for aktier, som i den skattepligtiges ejertid har været optaget til handel på et reguleret marked eller en multilateral handelsfacilitet. Tab på sådanne aktier behandles i stedet efter § 13 A.",
+  "quality_score": 0.9,
+  "tags": [
+    "reguleret marked",
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "reguleret marked"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:36.814958",
+    "prompt_hash": "4d2cfd27df075df7188098a5c8d748f8",
+    "version": "1.0"
+  }
+}

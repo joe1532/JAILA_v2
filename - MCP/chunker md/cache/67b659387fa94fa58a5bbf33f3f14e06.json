@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 12",
+  "subsection": "stk. 5",
+  "main_rule": "(74) Hvis en skattepligtig omfattet af § 12, der ikke driver..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 12",
+    "§ 13",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (74) Hvis en skattepligtig omfattet af § 12, der ikke driver...",
+    "chunk_id": "28a52a5c-cdc7-4cae-8da8-98e368da59c7",
+    "structure_id": "28.4",
+    "summary": "Fallback chunk for Stk. 5. (74) Hvis en skattepligtig omfattet af § 12, der ikke driver...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (74) Hvis en skattepligtig omfattet af § 12, der ikke driver...\nStk. 5. (74) Hvis en skattepligtig omfattet af § 12, der ikke driver næringsvirksomhed ved finansiering, jf. § 13, ejer fordringer, som er registreret i en værdipapircentral inden for samme fondskode eller er udstedt på samme vilkår af samme udsteder, anses de først erhvervede fordringer for de først afståede. Tilsvarende anses den gæld, der er optaget først, for først indfriet, hvis gælden er optaget på samme vilkår hos samme långiver.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.648466",
+    "prompt_hash": "67b659387fa94fa58a5bbf33f3f14e06",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "law": "Skatteloven",
+  "section": "§ 16",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteministeren fastsætter en forretningsorden for Skatterådet.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "forretningsorden",
+    "Skatterådet"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Stk. 4. Skatteministeren fastsætter en forretningsorden for Skatterådet",
+    "chunk_id": "d4f7e8b2-3c9a-4f5b-8b2e-9f3c7e5d6a1f",
+    "structure_id": "2.4.3",
+    "summary": "Skatteministeren har bemyndigelse til at fastsætte en forretningsorden for Skatterådet."
+  },
+  "embedding_text": "Stk. 4. Skatteministeren fastsætter en forretningsorden for Skatterådet.",
+  "quality_score": 0.9,
+  "tags": [
+    "forretningsorden"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "forretningsorden"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:41:59.361671",
+    "prompt_hash": "7468369a8bb20c332b4cc152e371ce74",
+    "version": "1.0"
+  }
+}

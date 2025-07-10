@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "1 og 2 skal angive det eller de indkomstår, afskæringen vedrører, og en begrundelse herfor og indeholde en klagevejledning",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. En afgørelse efter stk. 1 og 2 skal angive det eller de indk...",
+    "chunk_id": "5bbe77e2-e7bc-4115-b28a-475be18c457a",
+    "structure_id": "6.27.2",
+    "summary": "Fallback chunk for Stk. 3. En afgørelse efter stk. 1 og 2 skal angive det eller de indk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. En afgørelse efter stk. 1 og 2 skal angive det eller de indk...\nStk. 3. En afgørelse efter stk. 1 og 2 skal angive det eller de indkomstår, afskæringen vedrører, og en begrundelse herfor og indeholde en klagevejledning.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.785252",
+    "prompt_hash": "6d5233b0ef6a73d279892a5da0cf290d",
+    "version": "1.0"
+  }
+}

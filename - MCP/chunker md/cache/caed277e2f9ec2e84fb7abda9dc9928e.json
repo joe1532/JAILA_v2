@@ -1,0 +1,46 @@
+{
+  "law": "Ukendt",
+  "section": "Ukendt",
+  "subsection": "stk. 5",
+  "main_rule": "Bestemmelsen omfatter ikke gaveafgift.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "gaveafgift"
+  ],
+  "metadata": {
+    "law_id": "ukendt",
+    "year": 2023,
+    "title": "Bestemmelsen omfatter ikke gaveafgift",
+    "chunk_id": "d3b5f9e2-8f4b-4c3b-9c3e-2f5b8c9e5f7a",
+    "structure_id": "3.14.4",
+    "summary": "Stk. 5 fastslår, at bestemmelsen ikke omfatter gaveafgift."
+  },
+  "embedding_text": "Stk. 5. (129)Bestemmelsen omfatter ikke gaveafgift. Kapitel 10 Omgørelse og lign. vedrørende indkomstskat, ejendomsværdiskat, grundskyld og dækningsafgift(102) Skatteforbehold",
+  "quality_score": 0.9,
+  "tags": [
+    "gaveafgift",
+    "omgørelse",
+    "indkomstskat"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "øvrige": [
+      "gaveafgift",
+      "omgørelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:48.354374",
+    "prompt_hash": "caed277e2f9ec2e84fb7abda9dc9928e",
+    "version": "1.0"
+  }
+}

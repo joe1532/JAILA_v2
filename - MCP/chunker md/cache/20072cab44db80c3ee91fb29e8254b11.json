@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5015981a-bd86-4edb-ad1d-78f4885a218a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-7. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden måned efter fremsendelse af betalingskravet med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Stk. 9, 2. og 3. pkt., finder tilsvarende anvendelse."
+    ],
+    "section_info": {
+      "stykke": "10"
+    },
+    "line_range": [
+      371,
+      373
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:14:10.353503"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "119",
+      "char_offset": 9,
+      "context": "Stk. 10. (119) Told- og skatteforv"
+    },
+    {
+      "note_number": "120",
+      "char_offset": 667,
+      "context": "anvendelse.\n§ 38 b. (120) Får personen på ny "
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-7. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden måned efter fremsendelse af betalingskravet med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Stk. 9, 2. og 3. pkt., finder tilsvarende anvendelse.: Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-7. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:14:10.353904",
+    "prompt_hash": "20072cab44db80c3ee91fb29e8254b11",
+    "version": "1.0"
+  }
+}

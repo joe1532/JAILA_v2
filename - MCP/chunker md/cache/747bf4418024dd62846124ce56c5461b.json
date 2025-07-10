@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "(285)Den godtgørelsesberettigedes krav på godtgørelse efter ..",
+  "conditions": [
+    "på godtgørelse efter",
+    "på godtgørelse efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. (285)Den godtgørelsesberettigedes krav på godtgørelse efter ...",
+    "chunk_id": "70fe526e-56e0-4c08-a346-12702e6f0173",
+    "structure_id": "4.28.7",
+    "summary": "Fallback chunk for Stk. 8. (285)Den godtgørelsesberettigedes krav på godtgørelse efter ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (285)Den godtgørelsesberettigedes krav på godtgørelse efter ...\nStk. 8. (285)Den godtgørelsesberettigedes krav på godtgørelse efter stk. 1-3 kan ikke sælges, pantsættes eller på anden måde overdrages. Kravet kan dog overdrages, herunder pantsættes, til den sagkyndige. Kravet kan i øvrigt ikke gøres til genstand for retsforfølgning eller modregning over for den godtgørelsesberettigede.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "pantsættes, til den sagkyndige"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.110935",
+    "prompt_hash": "747bf4418024dd62846124ce56c5461b",
+    "version": "1.0"
+  }
+}

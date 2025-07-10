@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 25",
+  "subsection": "stk. 5",
+  "main_rule": "1 kan told- og skatteforvaltningen videregive oplysninger til et pensionsinstitut om kunder i pensionsinstituttet, der er identificeret i henhold til pensionsbeskatningslovens § 25 B, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 25",
+    "stk. 5",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Uanset bestemmelsen i stk. 1 kan told- og skatteforvaltninge...",
+    "chunk_id": "79434035-2da6-47c9-9969-5fa8ea1b787f",
+    "structure_id": "2.22.4",
+    "summary": "Fallback chunk for Stk. 5. Uanset bestemmelsen i stk. 1 kan told- og skatteforvaltninge...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Uanset bestemmelsen i stk. 1 kan told- og skatteforvaltninge...\nStk. 5. Uanset bestemmelsen i stk. 1 kan told- og skatteforvaltningen videregive oplysninger til et pensionsinstitut om kunder i pensionsinstituttet, der er identificeret i henhold til pensionsbeskatningslovens § 25 B, stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:30.813937",
+    "prompt_hash": "19debe5b332f6f4fa4b2ef823b575319",
+    "version": "1.0"
+  }
+}

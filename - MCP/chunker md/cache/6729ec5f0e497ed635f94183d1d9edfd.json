@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 26",
+  "subsection": "stk. 13",
+  "main_rule": "(159) Ved opgørelsen af gevinst og tab på fordringer og gæld..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 26",
+    "stk. 13",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1990,
+    "title": "Stk. 13. (159) Ved opgørelsen af gevinst og tab på fordringer og gæld...",
+    "chunk_id": "5a390ba7-b3a5-43a0-8aa6-980b9953651d",
+    "structure_id": "48.12",
+    "summary": "Fallback chunk for Stk. 13. (159) Ved opgørelsen af gevinst og tab på fordringer og gæld...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 13. (159) Ved opgørelsen af gevinst og tab på fordringer og gæld...\nStk. 13. (159) Ved opgørelsen af gevinst og tab på fordringer og gæld i fremmed valuta, der er erhvervet henholdsvis påtaget før den 27. december 1990, og som ikke havde tilknytning til erhvervsmæssig virksomhed, kan personer og dødsboer ved anvendelsen af reglerne i § 26, stk. 2 og 3, i stedet for anskaffelsessummen henholdsvis værdien ved forpligtelsens påtagelse benytte værdien den 27. december 1990. Valget skal træffes samlet for samtlige fordringer og forpligtelser under ét.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.439606",
+    "prompt_hash": "6729ec5f0e497ed635f94183d1d9edfd",
+    "version": "1.0"
+  }
+}

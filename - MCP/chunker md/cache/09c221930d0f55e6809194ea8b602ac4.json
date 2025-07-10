@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Anskaffelsessummen for aktieretter og tegningsretter, der er..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Anskaffelsessummen for aktieretter og tegningsretter, der er...",
+    "chunk_id": "8cb4b75c-f43d-443e-abac-d1b22a7a8160",
+    "structure_id": "38.1",
+    "summary": "Fallback chunk for Stk. 2. Anskaffelsessummen for aktieretter og tegningsretter, der er...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Anskaffelsessummen for aktieretter og tegningsretter, der er...\nStk. 2. Anskaffelsessummen for aktieretter og tegningsretter, der er tildelt den skattepligtige i dennes egenskab af aktionær i selskabet, er 0 kr.(140)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.000162",
+    "prompt_hash": "09c221930d0f55e6809194ea8b602ac4",
+    "version": "1.0"
+  }
+}

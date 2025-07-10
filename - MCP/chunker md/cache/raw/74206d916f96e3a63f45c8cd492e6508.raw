@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "43b4b97e-072a-4e0c-a5c4-8a0aae69465e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., har bestemmelsen dog virkning for tab på fordringer og gevinst på gæld, der realiseres den 27. december 1990 eller senere, for så vidt angår fordringer og gæld i danske kroner, som ikke er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser.(126)",
+      "Stk. 12. (138) Selskaber mv., som efter tidligere gældende regler har fået tilladelse til at anvende en anden opgørelsesmåde end realisationsprincippet ved opgørelsen af gevinst og tab på fordringer og gæld, bevarer denne tilladelse. 1. pkt. gælder dog ikke for selskaber mv., der er omfattet af § 25, stk. 5, eller § 28."
+    ],
+    "section_info": {
+      "stykke": "12"
+    },
+    "line_range": [
+      416,
+      417
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:22:37.953491"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige se",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "138",
+      "char_offset": 9,
+      "context": "Stk. 12. (138) Selskaber mv., som "
+    }
+  ],
+  "text_for_embedding": "§ 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., har bestemmelsen dog virkning for tab på fordringer og gevinst på gæld, der realiseres den 27. december 1990 eller senere, for så vidt angår fordringer og gæld i danske kroner, som ikke er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser.(126) → Stk. 12. (138) Selskaber mv., som efter tidligere gældende regler har fået tilladelse til at anvende en anden opgørelsesmåde end realisationsprincippet ved opgørelsen af gevinst og tab på fordringer og gæld, bevarer denne tilladelse. 1. pkt. gælder dog ikke for selskaber mv., der er omfattet af § 25, stk. 5, eller § 28.: Stk. 12. (138) Selskaber mv., som efter tidligere gældende regler har fået tilladelse til at anvende en anden opgørelsesmåde end realisationsprincippet ved opgørelsen af gevinst og tab på fordringer og gæld, bevarer denne tilladelse. 1. pkt. gælder dog ikke for selskaber mv., der er omfattet af § 25, stk. 5, eller § 28....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:22:37.954793",
+    "prompt_hash": "74206d916f96e3a63f45c8cd492e6508",
+    "version": "1.0"
+  }
+}

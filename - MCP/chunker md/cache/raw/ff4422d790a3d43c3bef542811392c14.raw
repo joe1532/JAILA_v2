@@ -1,0 +1,49 @@
+{
+  "law": "Ukendt lov",
+  "section": "§ 38",
+  "subsection": "stk. 7",
+  "main_rule": "Skatteministeren kan undlade at udnævne de indstillede personer, hvis de ikke afspejler et repræsentativt udsnit af befolkningen.",
+  "conditions": [
+    "indstilling efter stk. 3-5",
+    "repræsentativt udsnit af befolkningen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 4",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "udnævnelse",
+    "indstilling",
+    "repræsentativt udsnit"
+  ],
+  "metadata": {
+    "law_id": "ukendt_lov",
+    "year": 2023,
+    "title": "Stk. 7. (31)Afspejler de personer, der indstilles efter stk. 3-5, ik...",
+    "chunk_id": "d4f7e8c2-3b9f-4c8a-9b3d-2f5e9b8c6a7e",
+    "structure_id": "2.11.5",
+    "summary": "Skatteministeren kan afvise indstillede personer, hvis de ikke repræsenterer befolkningen tilstrækkeligt."
+  },
+  "embedding_text": "Stk. 7. (31)Afspejler de personer, der indstilles efter stk. 3-5, ikke i tilstrækkelig grad et repræsentativt udsnit af befolkningen, kan skatteministeren undlade at udnævne de indstillede personer og anmode om, at der foretages en ny indstilling.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:44:59.023496",
+    "prompt_hash": "ff4422d790a3d43c3bef542811392c14",
+    "version": "1.0"
+  }
+}

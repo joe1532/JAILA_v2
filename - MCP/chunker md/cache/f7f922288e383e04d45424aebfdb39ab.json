@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "65aa4927-79d8-4d6f-9d0f-afc8b8ce114c",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold:",
+      "Stk. 2. (75) Er den skattepligtige gift, og havde ægtefællerne ved udgangen af indkomståret samme bopæl, anses ægtefællen ved skatteberegningen som værende fuldt skattepligtig efter kildeskattelovens § 1. Er den skattepligtiges ægtefælle afgået ved døden i løbet af indkomståret, og havde ægtefællerne samme bopæl på dødsdagen, anses ægtefællen ved skatteberegningen for at have været fuldt skattepligtig efter kildeskattelovens § 1 fra indkomstårets begyndelse til og med dødsdagen. Ved skatteberegningen tages hensyn til ægtefællens samlede indkomst opgjort efter danske regler, medmindre ægtefællen selv vælger beskatning efter dette afsnit.(76) Der overføres kun underskud mellem ægtefællerne i henhold til personskattelovens § 13, stk. 2 og4, samt virksomhedsskattelovens § 13, såfremt begge ægtefæller, i det indkomstår underskuddet er opstået, vælger beskatning efter dette afsnit.(77) Er begge ægtefæller skattepligtige efter kildeskattelovens § 1, finder 1.-4. pkt. ikke anvendelse.(78)"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      188,
+      190
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:30:32.803171"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold: → Stk. 2. (75) Er den skattepligtige gift, og havde ægtefæl",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "75",
+      "char_offset": 8,
+      "context": "Stk. 2. (75) Er den skattepligti"
+    },
+    {
+      "note_number": "76",
+      "char_offset": 644,
+      "context": " efter dette afsnit.(76) Der overføres kun u"
+    },
+    {
+      "note_number": "77",
+      "char_offset": 888,
+      "context": " efter dette afsnit.(77) Er begge ægtefæller"
+    },
+    {
+      "note_number": "78",
+      "char_offset": 991,
+      "context": "kt. ikke anvendelse.(78)\n§ 5\tD. Den skattepl"
+    },
+    {
+      "note_number": "79",
+      "char_offset": 1260,
+      "context": " omgøre beslutningen(79). Tilkendegivelse he"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold: → Stk. 2. (75) Er den skattepligtige gift, og havde ægtefællerne ved udgangen af indkomståret samme bopæl, anses ægtefællen ved skatteberegningen som værende fuldt skattepligtig efter kildeskattelovens § 1. Er den skattepligtiges ægtefælle afgået ved døden i løbet af indkomståret, og havde ægtefællerne samme bopæl på dødsdagen, anses ægtefællen ved skatteberegningen for at have været fuldt skattepligtig efter kildeskattelovens § 1 fra indkomstårets begyndelse til og med dødsdagen. Ved skatteberegningen tages hensyn til ægtefællens samlede indkomst opgjort efter danske regler, medmindre ægtefællen selv vælger beskatning efter dette afsnit.(76) Der overføres kun underskud mellem ægtefællerne i henhold til personskattelovens § 13, stk. 2 og4, samt virksomhedsskattelovens § 13, såfremt begge ægtefæller, i det indkomstår underskuddet er opstået, vælger beskatning efter dette afsnit.(77) Er begge ægtefæller skattepligtige efter kildeskattelovens § 1, finder 1.-4. pkt. ikke anvendelse.(78): Stk. 2. (75) Er den skattepligtige gift, og havde ægtefællerne ved udgangen af indkomståret samme bopæl, anses ægtefællen ved skatteberegningen som værende fuldt skattepligtig efter kildeskattelovens § 1. Er den skattepligtiges ægtefælle afgået ved døden i løbet af indkomståret, og havde ægtefællerne samme bopæl på dødsdagen, anses ægtefællen ved skatteberegningen for at have været fuldt skattepligtig efter kildeskattelovens § 1 fra indkomstårets begyndelse til og med dødsdagen. Ved skatteberegn...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:30:32.803472",
+    "prompt_hash": "f7f922288e383e04d45424aebfdb39ab",
+    "version": "1.0"
+  }
+}

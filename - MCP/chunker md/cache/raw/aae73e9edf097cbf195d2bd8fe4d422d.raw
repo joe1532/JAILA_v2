@@ -1,0 +1,49 @@
+{
+  "law": "Lov om kommunale borgerservicecentre og fælleskommunale callcentre",
+  "section": "§ 3",
+  "subsection": "stk. 3",
+  "main_rule": "Hvis kommunalbestyrelsen bestemmer, at opgaver, som skatteministeren har tillagt kommunalbestyrelsen efter stk. 2, ikke skal udføres af et borgerservicecenter, finder § 3, stk. 6, jf. § 3, stk. 1 og 2, tilsvarende anvendelse.",
+  "conditions": [
+    "opgaver tillagt af skatteministeren",
+    "ikke udføres af borgerservicecenter"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3, stk. 6",
+    "§ 3, stk. 1",
+    "§ 3, stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "kommunalbestyrelse",
+    "borgerservicecenter",
+    "tavshedspligt"
+  ],
+  "metadata": {
+    "law_id": "lov_om_kommunale_borgerservicecentre",
+    "year": 2023,
+    "title": "Stk. 3. (60) Hvis kommunalbestyrelsen bestemmer...",
+    "chunk_id": "e3b0c442-98fc-1c14-9af7-4f4c3b3b3b3b",
+    "structure_id": "2.21.2",
+    "summary": "Kommunalbestyrelsen kan beslutte, at opgaver ikke udføres af borgerservicecenter, med henvisning til § 3, stk. 6."
+  },
+  "embedding_text": "Stk. 3. (60) Hvis kommunalbestyrelsen bestemmer, at opgaver, som skatteministeren har tillagt kommunalbestyrelsen efter stk. 2, ikke skal udføres af et borgerservicecenter, finder § 3, stk. 6, jf. § 3, stk. 1 og 2, i lov om kommunale borgerservicecentre og fælleskommunale callcentre tilsvarende anvendelse. Tavshedspligt",
+  "quality_score": 0.9,
+  "tags": [
+    "kommunalbestyrelse",
+    "tavshedspligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "kommunalbestyrelse",
+      "tavshedspligt"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:30.930637",
+    "prompt_hash": "aae73e9edf097cbf195d2bd8fe4d422d",
+    "version": "1.0"
+  }
+}

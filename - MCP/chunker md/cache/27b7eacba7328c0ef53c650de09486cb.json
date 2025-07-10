@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Et svar, der vedrører fortolkningen af en dobbeltbeskatnings..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Et svar, der vedrører fortolkningen af en dobbeltbeskatnings...",
+    "chunk_id": "d2cfb1b0-28b2-48b7-b117-a28e8d487368",
+    "structure_id": "3.12.2",
+    "summary": "Fallback chunk for Stk. 3. Et svar, der vedrører fortolkningen af en dobbeltbeskatnings...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Et svar, der vedrører fortolkningen af en dobbeltbeskatnings...\nStk. 3. Et svar, der vedrører fortolkningen af en dobbeltbeskatningsoverenskomst, er ikke bindende, i det omfang en udenlandsk respektive en færøsk eller en grønlandsk skattemyndighed lægger en anden vurdering af det pågældende spørgsmål til grund. 1. pkt. gælder også for fortolkningen af minimumsbeskatningsloven, hvis en udenlandsk skattemyndighed lægger en anden vurdering af det pågældende spørgsmål til grund.(100)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.791474",
+    "prompt_hash": "27b7eacba7328c0ef53c650de09486cb",
+    "version": "1.0"
+  }
+}

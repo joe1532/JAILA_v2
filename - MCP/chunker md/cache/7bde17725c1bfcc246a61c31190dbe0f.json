@@ -1,0 +1,164 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 2",
+  "main_rule": "### 27) Erhverver indkomst her fra landet i form af vederlag til domsmænd og nævninge ved domstolene",
+  "conditions": [
+    "en pensionist efter planloven har erhvervet ret til at anvende sommerhuset hele året",
+    "det viser sig, at opholdet vil blive udstrakt eller rent faktisk har strakt sig over mindst 6 måneder, foretages beskatningen - med virkning tilbage til opholdets begyndelse - efter reglerne for fuldt skattepligtige",
+    "de med eller uden afbrydelse har opholdt sig her i mere end 365 dage inden for et samlet tidsrum af 2 år, jf",
+    "arbejdsgiveren enten har hjemting her i landet eller er skattepligtig af erhvervsvirksomhed med fast driftssted her, jf",
+    "lønudgiften som driftsudgift skal henføres til den danske filials driftsregnskab",
+    "arbejdet er påbegyndt, hvorimod tidspunktet for lønudbetalingen er uden betydning",
+    "opholdet eller arbejdet påbegyndes for arbejdsgiveren i Danmark",
+    "en udenlansk arbejdstager er ansat hos en udenlandsk arbejdsgiver, der har indgået aftale med en dansk virksomhed om at stille de udenlandske arbejdstagere til rådighed for udførelse af arbejde her i landet",
+    "en arbejdsgiver heri landet udbetaler vederlag for arbejde udført i udlandet, på Færøerne eller i Grønland, er den pågældende indkomstmodtager således ikke skattepligtig\nderaf, medmindre han er fuldt skattepligtig efter § 1",
+    "arbejdstageren er fritstillet, og arbejdsgiveren dermed giver afkald på arbejdsydelsen, udspringer både opsigelsesperiodens længde og den indkomst, der oppebæres i opsigelsesperioden, af det arbejde, der fysisk er udført i Danmark",
+    "arbejdet vedrører etablering, drift og benyttelse af kunstige øer, installationer og anlæg",
+    "personen opholder sig på f",
+    "sådan indkomst erhverves i forbindelse med ophør af ansættelsesforhold, der omfatter arbejde udført her i landet, og lønindkomsten har været undergivet dansk beskatning",
+    "udlejeren ikke er ansvarlig for eller bærer risikoen for arbejdsresultatet, jf",
+    "der er tale om ar- bejdsudleje, bragt i overensstemmelse med kommentaren til OECD's modeloverenskomst art",
+    "der foreligger hhv",
+    "ansatte i et udenlandsk selskab deltager i koncern-interne møder og lignende i Danmark",
+    "den i sagen omhandlede skatteyder anvendte udenlandske okulatører i planteskolens rosenproduktion",
+    "de pågældende kabler eller rørledninger udelukkende benyttes til transit gennem Danmarks eksklusive økonomiske zone",
+    "skatteyderen sætter sin bolig til salg vil udgangspunktet være, at der fortsat er rådighed over en bolig",
+    "den ansatte både arbejder i Danmark og i udlandet, skal der foretages en forholdsmæssig fordeling",
+    "er opfyldt, følges hidtidig praksis, dvs",
+    "statuering af fuld skattepligt, at et skib er optaget i Dansk Skibsregister",
+    "skattepligten efter nr",
+    "rådighed af en vis tidsmæssig udstrækning"
+  ],
+  "exceptions": [
+    "anset for foreligge i TfS 1994 497 LSR",
+    "lejligheden havde økonomiske interesser af betydning i Danmark ligesom skatteyderen fortsat opholdt sig og arbejdede i USA"
+  ],
+  "related_sections": [
+    "§ 6",
+    "§ 1",
+    "§ 7",
+    "§ 8",
+    "§ 2",
+    "§ 44",
+    "§ 46",
+    "§ 48",
+    "§ 4",
+    "§ 18",
+    "§ 48B",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3",
+    "stk. 4",
+    "stk. 14",
+    "stk. 6",
+    "nr. 1",
+    "nr. 2",
+    "nr. 3",
+    "nr. 4",
+    "nr. 32",
+    "nr. 135"
+  ],
+  "cross_references": [
+    "KSL § 1, stk. 1, nr. 1",
+    "KSL § 1",
+    "KSL § 1, stk. 1, nr. 3"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "skattepligtig",
+    "fradrag",
+    "beskatning",
+    "indkomst",
+    "indkomstår",
+    "bopæl",
+    "dobbeltbeskatning",
+    "kildeskat",
+    "selvangivelse",
+    "ansættelse",
+    "genoptagelse"
+  ],
+  "tags": [
+    "indkomstskat",
+    "fradrag",
+    "bopæl",
+    "hjemsted",
+    "skattepligt",
+    "dobbeltbeskatning",
+    "ansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "bopæl_territorialitet": [
+      "bopæl",
+      "hjemsted",
+      "skattepligt"
+    ],
+    "internationale": [
+      "dobbeltbeskatning"
+    ],
+    "procedurer": [
+      "ansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1988,
+    "title": "27) Erhverver indkomst her fra landet i form af vederlag til domsmænd og nævninge ved domstolene.",
+    "chunk_id": "baddf090-fd02-4dc9-acfc-0ca51e5d488d",
+    "structure_id": "1.2.27",
+    "summary": "Fallback chunk for 27) Erhverver indkomst her fra landet i form af vederlag til domsmænd og nævninge ved domstolene.",
+    "status": "fallback"
+  },
+  "embedding_text": "27) Erhverver indkomst her fra landet i form af vederlag til domsmænd og nævninge ved domstolene.\n\n(1)\tI afsnit I er reglerne om betingelserne for personers skattepligt til staten samlet. Princippet efter kildeskatteordningen er, at skattepligten består netop i den periode, hvori skattepligtsbetingelserne er opfyldt, jf. § 6. Se hertil cirk 1988 135 kap. 1. Skattepligtsreglerne er behandlet i Thøger Nielsen: Indkomstbeskatning II, s. 112-173, **Anders Nørgaard Laursen, Lærebog om indkomstskat, 19. udg., 2021, kap. 26 og 37, Thøger Nielsen og Gustaf Lindencrona: Det internationale generationsskifte, 1983, Edward Andersson, Nils Mattsson, Aage Michelsen og Frederik Zimmer: Det nordiska skatteavtalet med kommentarer, 2. udg. 1991, Malene Kerzel: Skatteretten 1, 9. udg., 2021, afsnit V, kap. 1 og 2., Niels Winther-Sørensen: Beskatning\naf international erhvervsindkomst - Indkomstopgørelsen for et fast driftssted, 2000, Peter Koerver Schmidt, Michael Tell og Katja Dyppel Weber: International skatteret, 2015, kap. 2, Aage Michelsen, Anders Nørgaard Laursen og Anja Svendgaard Dalgas: International Skatteret, 4. udg., 2017, kap. 7 og 11, Anders Oreby Hansen og Nikolaj Bjørnholm: Lempelse af dobbeltbeskatning, 2002 samt JV afsnit C.F.\n(2)\tOmfanget af den fulde skattepligt i Danmark står og falder med fortolkningen af bopælsbegrebet i nr. 1. Hvad der skal forstås ved bopæl defineres ikke nærmere i kildeskatteloven. Det fremgår imidlertid klart af motiverne til kildeskatteloven, jf. cirk 1988 135, at bopæl skal forstås på samme måde som efter statsskatteloven. I det nævnte cirkulære hedder det bl.a.: »Ved afgørelsen af, om denne betingelse er opfyldt, følges hidtidig praksis, dvs. at der navnlig lægges vægt på, om den pågældende ved at grunde husstand, leje sig bolig eller ved andre foranstaltninger har tilkendegivet at han agter at have hjemsted her«. Der er med andre ord tale om et bredt tilknytningskriterium, hvor der både lægges vægt på objektive og subjektive tilknytningsp...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "i forbindelse med ophold i Danmark i arbejdsmæssig eller anden økonomisk sammenhæng, kan et sommerhus efter omstændighederne konstituere en bopæl i Danmark",
+    "alene har udlejet sin bolig uopsigeligt i en 2 års periode",
+    "består i vedligeholdelse eller nedtagning af anlæg, er således også omfattet af bestemmelsen",
+    "omfatte vederlag for aktiviteter knyttet til etablering, drift og benyttelse af den planlagte energiø i Nordsøen og havvindmølleparker i forbindelse her- med",
+    "i undergrunden i den danske del af Nordsøen",
+    "kunstige øer eller installationer uden for 12-sømile grænsen",
+    "ansvar for fejl og mangler eller for forsinkelser i arbejdet",
+    "består i vedligeholdelse eller nedtagning af anlæg, er dermed tillige omfattet af bestemmelsen",
+    "tillige vederlag for personligt arbejde for personer, der er arbejdsudlejet til virksomheder, der har aktiviteter vedrørende lagring af CO2 i Danmarks eksklusive økonomiske zone, f",
+    "på, at bopælsbegrebet i dansk skatteret beror på et bredere tilknytningskriterium",
+    "stilles krav om rådighed af en vis tidsmæssig udstrækning",
+    "at han på skift arbejdede 28 dage og holdt fri 28 dage",
+    "at den efter salget var ejet i sameje mellem hans samlever, hans datter og et selskab, hvor skatteyderen var medstifter og i en periode og så var bestyrelsesmedlem og administrerende direktør",
+    "vil også et værelse hos forældre kunne anses for en bolig i det omfang skatteyderen har rådighed herover",
+    "at det er en betingelse for statuering af fuld skattepligt, at et skib er optaget i Dansk Skibsregister",
+    "- som danske statsborgere - være skattepligtige til Danmark ved udsendelse til tjeneste uden for riget af den danske stat, region, kommune eller andre offentlige institutioner m",
+    "ikke muligt at fradrage finansieringsudgifter vedrørende anskaffelse af aktiver, hvis afkast Danmark på grund afen dobbeltbeskatningsaftale ikke kan beskatte, jf",
+    "ikke overstige 3 måneder, ligesom gæsteforskeren alene må modtage beløb, som ikke overstiger Skatterådets satser samt beløb til dækning af rejseudgiften til og fra Danmark",
+    "ikke skattepligtig\nderaf, medmindre han er fuldt skattepligtig efter § 1",
+    "kunne alene den del af lønnen, som kunne henføres til eventuelt arbejde på land uden tilknytning til selve arbejdet som pilot, eksempelvis arbejde med uddannelse af andre, holdes uden for beskatningen i Danmark",
+    "at alle former for arbejde, der har direkte sammenhæng med kunstige øer, installationer og anlæg i Danmarks eksklusive økonomiske zone, er omfattet",
+    "også omfattet af bestemmelsen",
+    "fortsat ikke foreligge ophold her i landet i relation til bestemmelsen i § 2, stk",
+    "ikke med skattemæssig virkning aftale sig til, at det arbejde, der udgør en integreret del af den danske virksomheds forretningsområde, og som udføres i selve virksomheden, skattemæssigt skal anses som entreprise",
+    "at arbejdsopgaven ikke længere kan anses for en integreret del af den danske virksomhed",
+    "i hovedsagen den økonomiske risiko for det udførte arbejde, vil dette pege i retning af selvstændig erhvervsvirksomhed",
+    "at alle former for virksomhed, der har direkte sammenhæng med kunstige øer, installationer og anlæg i Danmarks eksklusive økonomiske zone, er omfattet",
+    "ikke blive undergivet dansk beskatning, når de pågældende kabler eller rørledninger udelukkende benyttes til transit gennem Danmarks eksklusive økonomiske zone",
+    "af lejeværdien af deres eventuelle huse i et EU-land, idet fritagelsen for skattepligt kun gælder deres løn, vederlag og honorarer modtaget fra EU, jf",
+    "omkostningerne til boligen, blev betalt",
+    "om det er ufrivilligt, er uden betydning",
+    "inden for samme branche, uden at de ansatte skal beskattes efter reglerne om arbejdsudleje",
+    "under hensyn til hvem der reelt skal anses for arbejdsgiver for de tjenesteydelser, der udføres for en dansk virksomhed"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:29:30.455643",
+    "prompt_hash": "7bde17725c1bfcc246a61c31190dbe0f",
+    "version": "1.0"
+  }
+}

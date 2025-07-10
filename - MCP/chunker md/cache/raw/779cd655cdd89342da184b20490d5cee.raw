@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "cbbcdeca-aff1-4a7f-b38f-3cfd05caa7d1",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 39.\t(259) Personer kan få henstand med betaling af den beregnede skat, jf. § 38, stk. 5, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne i en dobbeltbeskatningsoverenskomst er blevet hjemmehørende uden for Danmark, jf. § 38, stk. 1, 3. pkt.",
+      "Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed.(261) Er personens fraflytning sket til et land, der er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der ikke er omfattet af den nævnte overenskomst eller det nævnte direktiv, er fortsat henstand betinget af, at der stilles betryggende sikkerhed, jf. 2. pkt.(262) Er personens fraflytning sket til et land, der ikke er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning.(263)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      582,
+      583
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:29:52.141606"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 39.\t(259) Personer kan få henstand med betaling af den beregnede skat, jf. § 38, stk. 5, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne i en dobbeltbeskatningsoverenskomst er blevet hjemmehørende uden for Danmark, jf. § 38, stk. 1, 3. pkt. → Stk. 3. Sker p",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "261",
+      "char_offset": 502,
+      "context": "tryggende sikkerhed.(261) Er personens frafly"
+    },
+    {
+      "note_number": "262",
+      "char_offset": 852,
+      "context": "kkerhed, jf. 2. pkt.(262) Er personens frafly"
+    },
+    {
+      "note_number": "263",
+      "char_offset": 1168,
+      "context": "hed efter anmodning.(263)"
+    }
+  ],
+  "text_for_embedding": "§ 39.\t(259) Personer kan få henstand med betaling af den beregnede skat, jf. § 38, stk. 5, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne i en dobbeltbeskatningsoverenskomst er blevet hjemmehørende uden for Danmark, jf. § 38, stk. 1, 3. pkt. → Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed.(261) Er personens fraflytning sket til et land, der er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der ikke er omfattet af den nævnte overenskomst eller det nævnte direktiv, er fortsat henstand betinget af, at der stilles betryggende sikkerhed, jf. 2. pkt.(262) Er personens fraflytning sket til et land, der ikke er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning.(263): Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhe...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:29:52.144636",
+    "prompt_hash": "779cd655cdd89342da184b20490d5cee",
+    "version": "1.0"
+  }
+}

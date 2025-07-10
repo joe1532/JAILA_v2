@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(782)Såfremt der med den fremmede stat, med Grønland eller m..",
+  "conditions": [
+    "der med den fremmede stat, med Grønland eller m",
+    "der med den fremmede stat, med Grønland eller med Færøerne er indgået en overenskomst til undgåelse af dobbeltbeskatning, skal der dog ikke gives fradrag for et større skattebeløb end det, som denne stat, Grønland eller Færøerne efter overenskomsten har et ubetinget krav på at oppebære",
+    "på at oppebære"
+  ],
+  "exceptions": [
+    "gives fradrag for et større skattebeløb end det, som denne stat, Grønland eller Færøerne efter overenskomsten har et ubetinget krav på at oppebære"
+  ],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "dobbeltbeskatning"
+  ],
+  "tags": [
+    "fradrag",
+    "dobbeltbeskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "internationale": [
+      "dobbeltbeskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (782)Såfremt der med den fremmede stat, med Grønland eller m...",
+    "chunk_id": "216e1998-c89f-452d-8266-561f591413b1",
+    "structure_id": "170.1",
+    "summary": "Fallback chunk for Stk. 2. (782)Såfremt der med den fremmede stat, med Grønland eller m...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (782)Såfremt der med den fremmede stat, med Grønland eller m...\nStk. 2. (782)Såfremt der med den fremmede stat, med Grønland eller med Færøerne er indgået en overenskomst til undgåelse af dobbeltbeskatning, skal der dog ikke gives fradrag for et større skattebeløb end det, som denne stat, Grønland eller Færøerne efter overenskomsten har et ubetinget krav på at oppebære.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.290681",
+    "prompt_hash": "709993295498badff2d3499e45b63e68",
+    "version": "1.0"
+  }
+}

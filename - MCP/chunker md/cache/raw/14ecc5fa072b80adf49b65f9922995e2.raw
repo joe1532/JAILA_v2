@@ -1,0 +1,46 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§ 6",
+  "subsection": "stk. 1",
+  "main_rule": "Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "Ejendomsavancebeskatningslovens § 8, stk. 1, nr. 3"
+  ],
+  "cross_references": [
+    "Lov om vurdering af landets faste ejendomme"
+  ],
+  "legal_concepts": [
+    "vurderingsankenævn",
+    "klager",
+    "told- og skatteforvaltning"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 2023,
+    "title": "Vurderingsankenævnets afgørelser",
+    "chunk_id": "d3b07384-d9a1-4b3b-9f3b-2f3e4c8e5b6a",
+    "structure_id": "2.7",
+    "summary": "Vurderingsankenævnene behandler klager over afgørelser fra told- og skatteforvaltningen."
+  },
+  "embedding_text": "§ 6. Vurderingsankenævnene afgør klager over told- og skatteforvaltningens afgørelser. Relateret til Ejendomsavancebeskatningslovens § 8, stk. 1, nr. 3 og Lov om vurdering af landets faste ejendomme.",
+  "quality_score": 0.95,
+  "tags": [
+    "ejendomsvurdering",
+    "ejendomsavancebeskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "ejendomsvurdering",
+      "ejendomsavancebeskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:43:21.151170",
+    "prompt_hash": "14ecc5fa072b80adf49b65f9922995e2",
+    "version": "1.0"
+  }
+}

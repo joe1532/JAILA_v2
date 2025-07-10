@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 2",
+  "main_rule": "Udgifter til ejendomsskatter på ejendomme, der indeholder en..",
+  "conditions": [
+    "stuehuset er beliggende på en ejendom, der efter ejendomsvurderingsloven anses for en landbrugsejendom"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Udgifter til ejendomsskatter på ejendomme, der indeholder en...",
+    "chunk_id": "f289f1ee-8d0a-4a54-b137-8b49d1724d7d",
+    "structure_id": "94.1",
+    "summary": "Fallback chunk for Stk. 2. Udgifter til ejendomsskatter på ejendomme, der indeholder en...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Udgifter til ejendomsskatter på ejendomme, der indeholder en...\nStk. 2. Udgifter til ejendomsskatter på ejendomme, der indeholder en eller to selvstændige lejligheder, kan ikke fradrages, hvis ejendommen i indkomståret har tjent til bolig for ejeren. Fradrag indrømmes endvidere ikke for udgifter til ejendomsskatter, som vedrører et stuehus med tilhørende grund og have, hvis stuehuset i indkomståret har tjent til bolig for ejeren. Begrænsningen i 2. pkt. gælder, når stuehuset er beliggende på en ejendom, der efter ejendomsvurderingsloven anses for en landbrugsejendom. Fradrag indrømmes tilsvarende ikke for ejendomme omfattet af ejendomsskattelovens § 3, stk. 1, nr. 4 og 6-10. Tilsvarende gælder ejendomme af den art, der er nævnt i ejendomsskattelovens § 3, stk. 1, nr. 4, 9 og 10, som er beliggende i udlandet, på Færøerne eller i Grønland. Fradrag indrømmes heller ikke for udgifter til ejendomsskatter på ubebyggede grunde, der er erhvervet med henblik på privat benyttelse, og som ikke senere er overgået til erhvervsmæssig benyttelse.(540) Stk. 3. Begrænsningen i stk. 2, 1.-4. pkt., gælder ikke i det omfang, ejendommen eller stuehuset er benyttet erhvervsmæssigt i indkomståret. Der bortses dog fra uvæsentlig erhvervsmæssig benyttel- se.(541)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.114576",
+    "prompt_hash": "be4e1ce86f21f8fe94080f87c1a78247",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Told- og skatteforvaltningen kan træffe afgørelse om, at arb..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Told- og skatteforvaltningen kan træffe afgørelse om, at arb...",
+    "chunk_id": "b80381e9-578e-4810-9306-6fbb5b52fdbd",
+    "structure_id": "10.9.3",
+    "summary": "Fallback chunk for Stk. 4. Told- og skatteforvaltningen kan træffe afgørelse om, at arb...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Told- og skatteforvaltningen kan træffe afgørelse om, at arb...\nStk. 4. Told- og skatteforvaltningen kan træffe afgørelse om, at arbejdsgiveren kun skal refundere en del af udgifterne efter stk. 3, hvis særlige forhold taler herfor(363).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:11.105286",
+    "prompt_hash": "5727533a7d1a9e484201286dd4a87c2d",
+    "version": "1.0"
+  }
+}

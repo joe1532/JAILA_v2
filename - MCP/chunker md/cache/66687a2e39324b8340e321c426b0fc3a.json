@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 10",
+  "main_rule": "(119) Told- og skatteforvaltningen kan anmode personen om in..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 10",
+    "stk. 2",
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om in...",
+    "chunk_id": "b58a9748-c77f-4d93-b76a-d40ff15acec4",
+    "structure_id": "44.9",
+    "summary": "Fallback chunk for Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om in...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. (119) Told- og skatteforvaltningen kan anmode personen om in...\nStk. 10. (119) Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-7. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden måned efter fremsendelse af betalingskravet med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Stk. 9, 2. og 3. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.069208",
+    "prompt_hash": "66687a2e39324b8340e321c426b0fc3a",
+    "version": "1.0"
+  }
+}

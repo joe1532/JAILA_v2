@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 2",
+  "main_rule": "(292)Udgør den skattemæssige anskaffelsessum for aktierne el..",
+  "conditions": [
+    "afståelsen er omfattet af § 2, stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "§ 16",
+    "§ 2",
+    "stk. 2",
+    "stk. 1",
+    "nr. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (292)Udgør den skattemæssige anskaffelsessum for aktierne el...",
+    "chunk_id": "b8c9f8c3-f136-4d2a-aefd-7573e0170a32",
+    "structure_id": "7.1.13",
+    "summary": "Fallback chunk for Stk. 2. (292)Udgør den skattemæssige anskaffelsessum for aktierne el...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (292)Udgør den skattemæssige anskaffelsessum for aktierne el...\nStk. 2. (292)Udgør den skattemæssige anskaffelsessum for aktierne eller anparterne opgjort efter virksomhedsomdannelseslovens § 4, stk. 2-4, et negativt beløb, forhøjes den i ligningslovens § 16 B nævnte afståelsessum med et beløb svarende til den negative værdi, når afståelsen er omfattet af § 2, stk. 1, nr. 6. Det samme gælder en i ligningslovens § 16 A nævnt udlodning, hvis udlodning sker i forbindelse med en nedsættelse af aktie- eller anpartskapitalen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.148143",
+    "prompt_hash": "e0d27caaee0d7c8c4ef02c08880f034f",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 4",
+  "subsection": "stk. 4",
+  "main_rule": "Told- og skatteforvaltningen har adgang til den sagkyndiges lokaler for at gennemgå regnskabsmateriale.",
+  "conditions": [
+    "behørig legitimation",
+    "uden retskendelse"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "told- og skatteforvaltning",
+    "kontrol",
+    "omkostningsgodtgørelse"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2023,
+    "title": "Stk. 4. Told- og skatteforvaltningen har, hvis det skønnes nødvendig...",
+    "chunk_id": "d3b07384-d9a0-4f3b-9f8e-2e0d5e4f8f9c",
+    "structure_id": "4.36.2",
+    "summary": "Told- og skatteforvaltningen kan uden retskendelse få adgang til sagkyndiges lokaler for kontrolformål."
+  },
+  "embedding_text": "Stk. 4. Told- og skatteforvaltningen har, hvis det skønnes nødvendigt, til enhver tid mod behørig legitimation uden retskendelse adgang til den sagkyndiges lokaler for at gennemgå regnskabsmateriale med bilag og andre dokumenter, som kan have betydning for told- og skatteforvaltningens kontrol med udbetaling af omkostningsgodtgørelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "kontrol",
+    "regnskabsmateriale"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "kontrol"
+    ],
+    "øvrige": [
+      "regnskabsmateriale"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:02.179225",
+    "prompt_hash": "09cb661228e672c6ceb9625e62c9d3f9",
+    "version": "1.0"
+  }
+}

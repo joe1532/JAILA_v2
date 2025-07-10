@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. Afgives oplysningerne efter skattekontrollovens § 2 eller me...",
+    "chunk_id": "919f1b1b-5713-4a59-9c9d-eb7f46b59788",
+    "structure_id": "9.26.8",
+    "summary": "Fallback chunk for Stk. 6. Afgives oplysningerne efter skattekontrollovens § 2 eller me...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Afgives oplysningerne efter skattekontrollovens § 2 eller me...\nStk. 6. Afgives oplysningerne efter skattekontrollovens § 2 eller meddelelse, jf. stk. 2, ikke rettidigt, bortfalder henstanden, og skatten anses for forfalden på det tidspunkt, hvor skatten ville være forfalden, hvis der ikke var givet henstand. Skatten forrentes efter",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.423194",
+    "prompt_hash": "ea78249568d8bfcb91a54ee0f9e3a9eb",
+    "version": "1.0"
+  }
+}

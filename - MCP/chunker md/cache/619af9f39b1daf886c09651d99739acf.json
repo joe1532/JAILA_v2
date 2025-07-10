@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8913749b-cee4-4d68-92fa-f45f0aab52d9",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for",
+      "Stk. 7. Repræsentanterne for de ansatte har tavshedspligt vedrørende den orientering, der er givet i medfør af stk. 1. Oplysninger om overførslen af en ansat kan dog videregives til den ansatte, som oplysningen vedrører."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      987,
+      988
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:15:27.705530"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for → Stk. 7. Repræsentanterne for de ansatte har tavshedspligt vedrørende den orientering, der er givet i medfør af stk. 1. Oplysninger om overførslen af en ansat kan dog videregives til den ansat",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for → Stk. 7. Repræsentanterne for de ansatte har tavshedspligt vedrørende den orientering, der er givet i medfør af stk. 1. Oplysninger om overførslen af en ansat kan dog videregives til den ansatte, som oplysningen vedrører.: Stk. 7. Repræsentanterne for de ansatte har tavshedspligt vedrørende den orientering, der er givet i medfør af stk. 1. Oplysninger om overførslen af en ansat kan dog videregives til den ansatte, som oplysningen vedrører....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:27.705961",
+    "prompt_hash": "619af9f39b1daf886c09651d99739acf",
+    "version": "1.0"
+  }
+}

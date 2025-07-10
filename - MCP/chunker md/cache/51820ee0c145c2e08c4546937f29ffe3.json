@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 2",
+  "main_rule": "2, opgøres på grundlag af den oprindelige anskaffelsessum henholdsvis afståelsessummen omregnet til valutakursen på tidspunktet for fordringens erhvervelse",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "§ 14",
+    "§ 32",
+    "§ 34",
+    "§ 35",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Det ikke-fradragsberettigede tab, jf. § 4, stk. 1, og § 14, ...",
+    "chunk_id": "bc974269-1076-4966-aa47-a712d7090ac6",
+    "structure_id": "29.1",
+    "summary": "Fallback chunk for Stk. 2. Det ikke-fradragsberettigede tab, jf. § 4, stk. 1, og § 14, ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Det ikke-fradragsberettigede tab, jf. § 4, stk. 1, og § 14, ...\nStk. 2. Det ikke-fradragsberettigede tab, jf. § 4, stk. 1, og § 14, stk. 2, opgøres på grundlag af den oprindelige anskaffelsessum henholdsvis afståelsessummen omregnet til valutakursen på tidspunktet for fordringens erhvervelse. Det herefter opgjorte tab omregnes med valutakursen på skæringstidspunktet, jf. skattekontrollovens §§ 32 og 33, § 34, stk. 3-5, og § 35, stk. 2 og 3, for hvert skift i den skattemæssige regnskabsvaluta fra fordringens erhvervelse til fordringens afståelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.222244",
+    "prompt_hash": "51820ee0c145c2e08c4546937f29ffe3",
+    "version": "1.0"
+  }
+}

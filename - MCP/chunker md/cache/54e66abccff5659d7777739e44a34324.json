@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e533a83b-a400-4cdb-9d59-39f91cbe8413",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold:",
+      "5)\tUnderholdsbidrag, jf. ligningslovens §§ 10 og 11."
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      180,
+      181
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:29:02.128368"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold: → 5)\tUnderholdsbidrag, jf. ligningslovens §§ 10 og 11.\n**CH",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold: → 5)\tUnderholdsbidrag, jf. ligningslovens §§ 10 og 11.: 5)\tUnderholdsbidrag, jf. ligningslovens §§ 10 og 11....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:02.128447",
+    "prompt_hash": "54e66abccff5659d7777739e44a34324",
+    "version": "1.0"
+  }
+}

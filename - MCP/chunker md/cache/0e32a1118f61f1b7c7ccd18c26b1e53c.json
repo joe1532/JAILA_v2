@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "(239)I sager om vurdering af fast ejendom kan vurderingsanke..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. (239)I sager om vurdering af fast ejendom kan vurderingsanke...",
+    "chunk_id": "d34ab584-e608-4e5c-abdd-8ae60d3ce033",
+    "structure_id": "4.11.6",
+    "summary": "Fallback chunk for Stk. 7. (239)I sager om vurdering af fast ejendom kan vurderingsanke...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (239)I sager om vurdering af fast ejendom kan vurderingsanke...\nStk. 7. (239)I sager om vurdering af fast ejendom kan vurderingsankenævnet bestemme, at der skal foretages besigtigelse af den pågældende ejendom. Nævnet kan bemyndige skatteankeforvaltnin- gen til som sekretariat for nævnet at foretage besigtigelsen på nævnets vegne. Vurderingsankenævnet kan tillige tilkalde sagkyndige til at yde bistand i sager om vurdering af fast ejendom.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.860909",
+    "prompt_hash": "0e32a1118f61f1b7c7ccd18c26b1e53c",
+    "version": "1.0"
+  }
+}

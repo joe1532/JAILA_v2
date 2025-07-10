@@ -1,0 +1,70 @@
+{
+  "law": "den skattemæssige behandling af husdyrbesætninger",
+  "section": "§ 3",
+  "subsection": "stk. 1",
+  "main_rule": "Personlig indkomst omfatter alle de indkomster, der indgår i den skattepligtige ..",
+  "conditions": [],
+  "exceptions": [
+    "de i § 4, stk"
+  ],
+  "related_sections": [
+    "§ 3",
+    "§ 4",
+    "§ 9",
+    "§ 8",
+    "§ 25",
+    "§ 18",
+    "§ 2o",
+    "§ 1",
+    "§ 22",
+    "stk. 1",
+    "stk. 3",
+    "stk. 4",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "fradrag",
+    "indkomst"
+  ],
+  "tags": [
+    "indkomstskat",
+    "fradrag",
+    "tab",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "den_skattemæssige_behandling_af_husdyrbesætninger",
+    "year": 2025,
+    "title": "§ 3. Personlig indkomst omfatter alle de indkomster, der indgår i den skattepligtige ...",
+    "chunk_id": "f72e9285-a2d1-47e3-b2ea-78e202494627",
+    "structure_id": "3",
+    "summary": "Fallback chunk for § 3. Personlig indkomst omfatter alle de indkomster, der indgår i den skattepligtige ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 3. Personlig indkomst omfatter alle de indkomster, der indgår i den skattepligtige ...\n1)\tudgifter, som i årets løb er anvendt til at erhverve, sikre og vedligeholde indkomst ved selvstændig erhvervsvirksom- hed,(4) dog med undtagelse af de i § 4, stk. 1, nr. 1, 2, 7 og 8,(5) og ligningslovens §§ 9 G og 13(6) nævnte udgifter,\n2)\t(7) udgifter, som nævnt i ligningslovens §§ 8, stk. 1, 8 B, 8\nK, 8 L, 8N, 14, stk. 1, 14F og 30 A,(8) og overført indkomst efter kildeskattelovens § 25 A, stk. 3-5, ved selvstændig er- hvervsvirksomhed,(9)\n3)\tbidrag og præmier til pensionsordninger mv. i samme omfang\nsom nævnt i pensionsbeskatningslovens §§ 18 og 52,(10) jf. dog § 4 a, stk. 3,(11)\n4)\tforskelsbeløb og nedskrivning på husdyrbesætninger efter lov om den skattemæssige behandling af husdyrbesætninger §§2og8,\n5)\tnedskrivning af varelager efter varelagerlovens § 1, stk. 4,\n6)\tarbejdsmarkedsbidrag og obligatoriske udenlandske sociale bidrag(12) i samme omfang som nævnt i ligningslovens § 8 M,(13)\n7)\thenlæggelser efter § 22 b og § 22 d i virksomhedsskatte- loven,(14)\n8)\tudgifter, der er fradragsberettigede efter ligningslovens § 9 B,(15)\n9)\ttilbagebetalt skattepligtig kontanthjælp i samme omfang som nævnt i ligningslovens § 8 O,\n10)\tskattemæssige afskrivninger, tab og fradrag efter afskrivningsloven og statsskatteloven for selvstændige erhvervsdriven- de(16) og\n11)\tindskud på iværksætterkonto efter lov om indskud på etableringskonto og iværksætterkonto",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:19.814005",
+    "prompt_hash": "644fd4d77e53116a1a652f69a388d8cf",
+    "version": "1.0"
+  }
+}

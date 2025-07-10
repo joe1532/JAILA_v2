@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 22",
+  "subsection": "stk. 11",
+  "main_rule": "Ved opgørelsen af gevinst eller tab på investeringsforenings..",
+  "conditions": [
+    "personen ved en afståelse af investeringsforeningsbeviset den 18"
+  ],
+  "exceptions": [
+    "udgøre et højere beløb end investeringsforeningsbevisets handelsværdi den 19"
+  ],
+  "related_sections": [
+    "§ 22",
+    "stk. 11",
+    "stk. 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "markedsværdi",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "værdiansættelse": [
+      "markedsværdi"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1994,
+    "title": "Stk. 11. Ved opgørelsen af gevinst eller tab på investeringsforenings...",
+    "chunk_id": "2addc20c-cd8d-46df-9d71-6825ad6aa99d",
+    "structure_id": "70.9",
+    "summary": "Fallback chunk for Stk. 11. Ved opgørelsen af gevinst eller tab på investeringsforenings...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 11. Ved opgørelsen af gevinst eller tab på investeringsforenings...\nStk. 11. Ved opgørelsen af gevinst eller tab på investeringsforeningsbeviser omfattet af § 22, der er erhvervet før den 19. januar 1994, kan personer anvende investeringsforeningsbevisets handelsværdi den 19. januar 1994 i stedet for anskaffelsessummen, såfremt personen ved en afståelse af investeringsforeningsbeviset den 18. januar 1994 ikke havde skullet medregne en eventuel gevinst henholdsvis ikke havde kunnet fradrage et eventuelt tab ved opgørelsen af den skattepligtige indkomst, jf. dog tillige stk. 10. Anskaffelsessummen til brug for opgørelsen af gevinst eller tab ved en afståelse den 19. januar 1994 eller senere kan dog ikke udgøre et højere beløb end investeringsforeningsbevisets handelsværdi den 19. januar 1994 eller bevisets handelsværdi på afståelsestidspunktet.(316)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.804504",
+    "prompt_hash": "30801a6715341e8a3f60e9f5d057a58e",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 9",
+  "main_rule": "Ved den skattepligtiges indkomstopgørelse medregnes den del ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 9",
+    "stk. 1",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "underskud",
+    "CFC-regler",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "øvrige": [
+      "CFC-regler",
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Ved den skattepligtiges indkomstopgørelse medregnes den del ...",
+    "chunk_id": "1c5b7785-64a5-4a13-b995-ee521e248e9b",
+    "structure_id": "128.8",
+    "summary": "Fallback chunk for Stk. 9. Ved den skattepligtiges indkomstopgørelse medregnes den del ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Ved den skattepligtiges indkomstopgørelse medregnes den del ...\nStk. 9. Ved den skattepligtiges indkomstopgørelse medregnes den del af selskabets fremførte underskud, som svarer til, hvad CFC- indkomsten efter stk. 1, nr. 2, udgør af den samlede skattepligtige indkomst. Den øvrige del af underskuddet bortfalder. Tilsvarende gælder underskud, der er overført fra andre selskaber som led i en sambeskatning eller andet regelsæt, hvorved underskud kan overføres. Selskabets fremførte og overførte underskud kan dog højst medregnes med et beløb svarende til underskuddet opgjort efter danske regler.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.408822",
+    "prompt_hash": "99ad5990efe4009d1d40010416441b28",
+    "version": "1.0"
+  }
+}

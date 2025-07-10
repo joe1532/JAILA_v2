@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "1 ikke til den skattepligtige indkomst:\n1)\tSkole- eller deltagerbetaling",
+  "conditions": [
+    "godtgørelsen ikke overstiger satsen i stk"
+  ],
+  "exceptions": [
+    "ydes skattefrit, medmindre arbejdsgiveren mv"
+  ],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1",
+    "stk. 4",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Følgende ydelser medregnes efter stk. 1 ikke til den skattep...",
+    "chunk_id": "aca6a700-7f0c-449e-934a-c39d66ca1cbc",
+    "structure_id": "162.2",
+    "summary": "Fallback chunk for Stk. 3. Følgende ydelser medregnes efter stk. 1 ikke til den skattep...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Følgende ydelser medregnes efter stk. 1 ikke til den skattep...\nStk. 3. Følgende ydelser medregnes efter stk. 1 ikke til den skattepligtige indkomst:\n1)\tSkole- eller deltagerbetaling. Ydelser til dækning af udgifter til erhvervelse af kørekort til almindelig bil kan dog ikke ydes skattefrit, medmindre arbejdsgiveren mv., jf. stk. 1, har pligt til at afholde ydelsen i henhold til gældende lovgiv- ning.(765)\n2)\tYdelser til dækning af bog- og materialeudgifter, som er relevante for uddannelsen eller kurset.(766)\n3)\tGodtgørelser til dækning af udgifter til logi, kost og småfor- nødenheder, jf. stk. 4.\n4)\tBefordringsgodtgørelser, såfremt godtgørelsen ikke overstiger satsen i stk. 5.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.303658",
+    "prompt_hash": "c459e6d8226ae6b4c447972003ac6df8",
+    "version": "1.0"
+  }
+}

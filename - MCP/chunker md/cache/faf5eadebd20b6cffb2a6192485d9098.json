@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "649026a7-6303-4eb5-9faa-5844e10bedba",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 69.\t(346) Tjenestemænd, der overføres efter § 67, overgår til ansættelse i staten på vilkår, der i øvrigt svarer til de hidtidige vilkår. Stk. 2. (347)Tjenestemænd omfattet af stk. 1 får ved pensionering fra denne ansættelse udbetalt den samlede tjenestemandspension af staten.",
+      "Stk. 6. Stk(351). 2-5 finder tilsvarende anvendelse for ansatte med en pensionsordning, der i det væsentlige giver samme rettigheder som tjenestemændenes pensionsordninger."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      962,
+      963
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:11:04.609863"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 69.\t(346) Tjenestemænd, der overføres efter § 67, overgår til ansættelse i staten på vilkår, der i øvrigt svarer til de hidtidige vilkår. Stk. 2. (347)Tjenestemænd omfattet af stk. 1 får ved pensionering fra denne ansættelse udbetalt den samlede tjenestemandspension af staten. → Stk. 6. Stk(351). 2-5 finder tilsvarende anv",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "351",
+      "char_offset": 11,
+      "context": "Stk. 6. Stk(351). 2-5 finder tilsvar"
+    }
+  ],
+  "text_for_embedding": "§ 69.\t(346) Tjenestemænd, der overføres efter § 67, overgår til ansættelse i staten på vilkår, der i øvrigt svarer til de hidtidige vilkår. Stk. 2. (347)Tjenestemænd omfattet af stk. 1 får ved pensionering fra denne ansættelse udbetalt den samlede tjenestemandspension af staten. → Stk. 6. Stk(351). 2-5 finder tilsvarende anvendelse for ansatte med en pensionsordning, der i det væsentlige giver samme rettigheder som tjenestemændenes pensionsordninger.: Stk. 6. Stk(351). 2-5 finder tilsvarende anvendelse for ansatte med en pensionsordning, der i det væsentlige giver samme rettigheder som tjenestemændenes pensionsordninger....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:11:04.611108",
+    "prompt_hash": "faf5eadebd20b6cffb2a6192485d9098",
+    "version": "1.0"
+  }
+}

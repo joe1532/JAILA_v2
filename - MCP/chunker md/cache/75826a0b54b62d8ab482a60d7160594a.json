@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 74",
+  "subsection": "stk. 1",
+  "main_rule": "Med bøde(335) straffes den, som forsætligt eller ved grov uagtsomhed(336)\n1)\tundlader at opfylde pligt til at foretage indeholdelse af Askat, arbejdsmarkedsbidrag, udbytteskat m.v., royaltyskat, renteskat eller skat som nævnt i § 65 B, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 74",
+    "§ 65",
+    "§ 66",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "bøder",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "bøder"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 74. Med bøde(335) straffes den, som forsætligt eller ved grov uagtsomhed(336)",
+    "chunk_id": "f9163353-4661-4121-8fb4-1ec511b75baa",
+    "structure_id": "9.1",
+    "summary": "Fallback chunk for § 74. Med bøde(335) straffes den, som forsætligt eller ved grov uagtsomhed(336)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 74. Med bøde(335) straffes den, som forsætligt eller ved grov uagtsomhed(336)\n1)\tundlader at opfylde pligt til at foretage indeholdelse af Askat, arbejdsmarkedsbidrag, udbytteskat m.v., royaltyskat, renteskat eller skat som nævnt i § 65 B, stk. 1,(337)\n2)\tundlader rettidigt at afgive de i § 66, stk. 2, eller § 66 A, stk.\n1,\tomhandlede oplysninger,\n3)\tafgiver urigtige eller vildledende oplysninger om de i § 66, stk. 2, eller § 66 A, stk. 1, omhandlede forhold, eller\n4)\tanmoder om elektroniske skattekortoplysninger hos told- og skatteforvaltningen vedrørende personer, som man på anmodningstidspunktet ikke kan påregne at skulle udbetale A-ind- komst til.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.799714",
+    "prompt_hash": "75826a0b54b62d8ab482a60d7160594a",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "law": "",
+  "section": "§ 14",
+  "subsection": "stk. 1",
+  "main_rule": "1, moderniseret, således at benævnelsen udloddende obligationsbaserede investeringsforeninger blev erstattet med obligationsbaserede investeringsinstitutter med minimumsbeskatning, også kaldet IMB, jf",
+  "conditions": [
+    "et sælgerpantebrev som betaling for sin håndværkerydelse, vil dette sælgerpantebrev principielt skulle næringsbeskattes - også af senere værdistigninger og -fald",
+    "gælden er stiftet som led i finansieringsnæring, er gældseftergivelsen omfattet af § 19",
+    "ved optagelsen af lånet",
+    "fordringerne er handlet af danske institutioner, vil disse sædvanligvis have indberetningspligt efter skatteindberetningslovens §§ 19 og 20",
+    "betingelserne i § 17 ikke er opfyldt",
+    "fradragsretten"
+  ],
+  "exceptions": [
+    "fra sikkerhedsstillelse",
+    "for skattepligtige, som er eller har været hovedaktionær i skyldnerselskabet"
+  ],
+  "related_sections": [
+    "§ 14",
+    "§ 17",
+    "§ 16",
+    "§ 22",
+    "§ 4",
+    "§ 10",
+    "§ 13",
+    "§ 19",
+    "§ 15",
+    "§ 3",
+    "§ 6",
+    "§ 25",
+    "§ 5",
+    "§ 24",
+    "§ 21",
+    "§ 23",
+    "§ 125",
+    "stk. 1",
+    "stk. 2",
+    "stk. 5",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "skattepligtig",
+    "fradragsret",
+    "fradrag",
+    "beskatning",
+    "indkomst",
+    "selvangivelse"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattepligt",
+    "forældelse",
+    "selvangivelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "procedurer": [
+      "forældelse"
+    ],
+    "øvrige": [
+      "selvangivelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2012,
+    "title": "§ 14. 's anvendelse af ordet \"jf. dog ... § 17\" i stk. 1, 1. pkt. har givet anledning ...",
+    "chunk_id": "a69fa713-bbd0-4383-82d1-aad204fb3b51",
+    "structure_id": "51",
+    "summary": "Fallback chunk for § 14. 's anvendelse af ordet \"jf. dog ... § 17\" i stk. 1, 1. pkt. har givet anledning ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 14. 's anvendelse af ordet \"jf. dog ... § 17\" i stk. 1, 1. pkt. har givet anledning ...\n(31)\tVed L 2012 433 blev ordlyden i §14, stk. 1, moderniseret, således at benævnelsen udloddende obligationsbaserede investeringsforeninger blev erstattet med obligationsbaserede investeringsinstitutter med minimumsbeskatning, også kaldet IMB, jf. den samtidige ændring af ligningslovens § 16 C. Det er ikke nødvendigt, at der er tale om en enhed, som er et selvstændigt retssubjekt og et selvstændigt skattesubjekt. Ordet udloddende er erstattet af minimumsbeskatning for at gøre det klart, at der ikke kræves udlodning.\n(32)\tDer skal foretages en nettoopgørelse af gevinst eller tab, der inkluderer gevinst og tab på de fordringer og den gæld, der er nævnt i bestemmelsen. Hertil kommer gevinst og tab efter aktieavancebeskatningslovens § 22. Af administrative grunde gælder der imidlertid en såkaldt »bagatelgrænse«, således at alene kursgevinster eller tab af en vis størrelse udløser beskatning eller fradragsret. Det er kun, hvis årets nettogevinst eller nettotab overstiger 2.000 kr., at det skal påvirke indkomstopgørelsen.\nDa bagatelgrænsen er fastsat af administrative og praktiske grunde, fastlåses mindstegrænsen for gevinster og tab på fordringer på 2.000 kr. Bagatelgrænsen gælder ikke for tab efter kursgevinstlovens § 17.\n(33)\tSom udgangspunkt er der fuld adgang til fradrag for tab på fordringer, hvis nettotabet overstiger 2.000 kr. Dette gælder dog ikke for skattepligtige, som er eller har været hovedaktionær i skyldnerselskabet. For tab på disse fordringer er der ingen fradragsret. I SKM 2017 243 ØLR blev det fastslået, at bestemmelsen også omfatter tab på fordringer på et selskab, som den fysiske person ejer indirekte gennem andre selskaber. Østre Landsret fandt, at bestem-\nmelsen omfattede fodringer på selskaber, hvorover kreditor har en bestemmende indflydelse som omhandlet i aktieavancebeskatningslovens § 4. Det samme gælder for tab på fordringer, hvor debitor i øvrigt er nær...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "foreligge, hvis lånet kan indfries med et mindre beløb end låneprovenuet, imens tab på gæld f",
+    "at benævnelsen udloddende obligationsbaserede investeringsforeninger blev erstattet med obligationsbaserede investeringsinstitutter med minimumsbeskatning, også kaldet IMB, jf",
+    "at alene kursgevinster eller tab af en vis størrelse udløser beskatning eller fradragsret",
+    "at anvendelsen af begrebet \"selvangivelse\", er blevet erstattet af ordet \"oplysning\"",
+    "at merværdien udløste en fordring på selskabet",
+    "at der indførtes en generelt fradragsret for tab på fordringer",
+    "ikke omfattet af bestemmelsen",
+    "sælgerpantebreve, der erhverves som vederlag i næring, skal beskattes efter kursgevinstlovens bestemmelser"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:29.729983",
+    "prompt_hash": "02883d85a67b195d2d14914f9c8221d0",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "erhvervet ved udlodning fra et dødsbo, hvor boopgørelsen er indleveret efter fristen i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. For aktier og investeringsbeviser m.v. erhvervet ved udlodni...",
+    "chunk_id": "b104f04a-94a1-41cf-85ed-abd34d5ff654",
+    "structure_id": "30.3",
+    "summary": "Fallback chunk for Stk. 4. For aktier og investeringsbeviser m.v. erhvervet ved udlodni...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. For aktier og investeringsbeviser m.v. erhvervet ved udlodni...\nStk. 4. For aktier og investeringsbeviser m.v. erhvervet ved udlodning fra et dødsbo, hvor boopgørelsen er indleveret efter fristen i stk. 1, anses betingelsen i stk. 1 for opfyldt, hvis udlodningsmodtageren senest samtidig med indlevering af boopgørelsen afgiver de i stk. 1 angivne oplysninger til told- og skatteforvaltningen.\nInvesteringsbeviser i andre akkumulerende investeringsforeninger\nSelskaber m.v. og personer",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.735486",
+    "prompt_hash": "5debb5a7d66103de2d9e2a4f4a3b0221",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "45ca2a73-b0a5-4eb6-ae12-3f9c140cafba",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.:",
+      "8)\tBeløb, der er anvendt til indløsning af beviser, i det omfang beløbet kan henføres til indtægter som nævnt i stk. 4, nr. 110, der er erhvervet før eller som følge af indløsningen, jf. dog stk. 9."
+    ],
+    "section_info": {
+      "nummer": "8"
+    },
+    "line_range": [
+      1131,
+      1132
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:02:10.884490"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.: → 8)\tBeløb, der er anvendt til indløsning af beviser, i det omfang beløbet kan henføres til indtægter som",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.: → 8)\tBeløb, der er anvendt til indløsning af beviser, i det omfang beløbet kan henføres til indtægter som nævnt i stk. 4, nr. 110, der er erhvervet før eller som følge af indløsningen, jf. dog stk. 9.: 8)\tBeløb, der er anvendt til indløsning af beviser, i det omfang beløbet kan henføres til indtægter som nævnt i stk. 4, nr. 110, der er erhvervet før eller som følge af indløsningen, jf. dog stk. 9....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:02:10.888305",
+    "prompt_hash": "47552dc949522f92e035e91689531506",
+    "version": "1.0"
+  }
+}

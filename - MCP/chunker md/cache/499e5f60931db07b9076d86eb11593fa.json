@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 45",
+  "subsection": "stk. 2",
+  "main_rule": "Told- og skatteforvaltningen opgør bidragsgrundlaget og bidr..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 45",
+    "§ 44",
+    "§ 49",
+    "stk. 2",
+    "nr. 7",
+    "nr. 1",
+    "nr. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Told- og skatteforvaltningen opgør bidragsgrundlaget og bidr...",
+    "chunk_id": "189331fd-3dc9-4624-91fe-cd1834dea73d",
+    "structure_id": "6.18.1",
+    "summary": "Fallback chunk for Stk. 2. Told- og skatteforvaltningen opgør bidragsgrundlaget og bidr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Told- og skatteforvaltningen opgør bidragsgrundlaget og bidr...\nStk. 2. Told- og skatteforvaltningen opgør bidragsgrundlaget og bidragets størrelse for personer med indkomster, som efter § 45 er gjort til B-indkomst, vederlag m.v., der er Bindkomst efter § 44, og vederlag og honorarer m.v. som nævnt i § 49 A, stk. 2, nr. 7, der er B-indkomst. Tilsvarende opgør told- og skatteforvaltningen på grundlag afde oplysninger, der er lagt til grund ved skatteansættelsen, bidragsgrundlaget og beregner bidragets størrelse for sommerbolig, lystbåd, helårsbolig, vederlag i form af aktier, tegnings-\nretter til aktier eller køberetter til aktier, jf. § 49 A, stk. 2, nr. 1-6, og bil, jf. § 49 A, stk. 2, nr. 6.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.634210",
+    "prompt_hash": "499e5f60931db07b9076d86eb11593fa",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "For indeholdelsespligtige, der er omfattet af opkrævningslov..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 2",
+    "stk. 6",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. For indeholdelsespligtige, der er omfattet af opkrævningslov...",
+    "chunk_id": "db87e5b1-2117-424d-941d-953f2d189c41",
+    "structure_id": "6.33.1",
+    "summary": "Fallback chunk for Stk. 2. For indeholdelsespligtige, der er omfattet af opkrævningslov...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For indeholdelsespligtige, der er omfattet af opkrævningslov...\nStk. 2. For indeholdelsespligtige, der er omfattet af opkrævningslovens § 2, stk. 6, gælder stk. 1 alene forudlønnede.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.814440",
+    "prompt_hash": "ad5e31db95a11a03cad79e9fb6e9989c",
+    "version": "1.0"
+  }
+}

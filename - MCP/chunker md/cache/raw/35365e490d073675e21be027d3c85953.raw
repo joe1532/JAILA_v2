@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e475d65d-e1fa-40f4-9377-1d3278a533c7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, efter reglerne i stk. 2-6. Fradragsretten er betinget af, at",
+      "2)\teventuelle medarbejdere i virksomheder, der drives af den selvstændigt erhvervsdrivende, bortset fra virksomheder omfattet af personskattelovens § 4, stk. 1, nr. 9 eller 11, med mindst to ejere som led i virksomhedernes generelle personalepolitik senest samtidig med etableringen af ordningen for den selvstændigt erhvervsdrivende er tilbudt(757) en tilsvarende ordning med skattefrihed for arbejdsgiverbetalt behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning, jf. § 30. Hvis der efter § 30, stk. 3, 2. pkt., er fastsat generelle anciennitetskrav, skal den selvstændigt erhvervsdrivende og en eventuel ægtefælle opfylde et tilsvarende anciennitetskrav."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      1371,
+      1372
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T16:00:26.200110"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modta",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "757",
+      "char_offset": 344,
+      "context": "sdrivende er tilbudt(757) en tilsvarende ordn"
+    }
+  ],
+  "text_for_embedding": "§ 30\tA. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, der driver selvstændig erhvervsvirksomhed, fradrage udgifter til behandling af misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning for sig selv og for en ægtefælle, som ikke i overvejende grad driver virksomheden, men som modtager en del af virksomhedens overskud, jf. kildeskattelovens § 25 A, stk. 3, efter reglerne i stk. 2-6. Fradragsretten er betinget af, at → 2)\teventuelle medarbejdere i virksomheder, der drives af den selvstændigt erhvervsdrivende, bortset fra virksomheder omfattet af personskattelovens § 4, stk. 1, nr. 9 eller 11, med mindst to ejere som led i virksomhedernes generelle personalepolitik senest samtidig med etableringen af ordningen for den selvstændigt erhvervsdrivende er tilbudt(757) en tilsvarende ordning med skattefrihed for arbejdsgiverbetalt behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning, jf. § 30. Hvis der efter § 30, stk. 3, 2. pkt., er fastsat generelle anciennitetskrav, skal den selvstændigt erhvervsdrivende og en eventuel ægtefælle opfylde et tilsvarende anciennitetskrav.: 2)\teventuelle medarbejdere i virksomheder, der drives af den selvstændigt erhvervsdrivende, bortset fra virksomheder omfattet af personskattelovens § 4, stk. 1, nr. 9 eller 11, med mindst to ejere som led i virksomhedernes generelle personalepolitik senest samtidig med etableringen af ordningen for den selvstændigt erhvervsdrivende er tilbudt(757) en tilsvarende ordning med skattefrihed for arbejdsgiverbetalt behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning, j...",
+  "_cache_metadata": {
+    "created": "2025-07-10T16:00:26.204582",
+    "prompt_hash": "35365e490d073675e21be027d3c85953",
+    "version": "1.0"
+  }
+}

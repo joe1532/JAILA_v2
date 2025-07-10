@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 17",
+  "subsection": "stk. 6",
+  "main_rule": "Konvertible obligationer, der er erhvervet før den 1",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 17",
+    "§ 44",
+    "stk. 6",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "markedsværdi",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "værdiansættelse": [
+      "markedsværdi"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1981,
+    "title": "Stk. 6. Konvertible obligationer, der er erhvervet før den 1. juli 1...",
+    "chunk_id": "3a5419f5-dcd2-4e85-ae2b-e28a81515adc",
+    "structure_id": "70.5",
+    "summary": "Fallback chunk for Stk. 6. Konvertible obligationer, der er erhvervet før den 1. juli 1...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Konvertible obligationer, der er erhvervet før den 1. juli 1...\nStk. 6. Konvertible obligationer, der er erhvervet før den 1. juli 1981, og som ikke er omfattet af § 17, anses for anskaffet til obligationernes handelsværdi den 1. juli 1981 i stedet for den faktiske anskaffelsessum, medmindre denne er højere, jf. dog tillige stk. 1 og 4 og § 44.(311)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.748145",
+    "prompt_hash": "ac2ba869da19f6179c1912bf27d792b1",
+    "version": "1.0"
+  }
+}

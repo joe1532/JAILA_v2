@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "1-4, offentliggøres samlet for de sambeskattede selskaber m.v",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 2",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Indgår selskabet m.v. ien sambeskatning, kan oplysningerne e...",
+    "chunk_id": "a94778ef-f3f1-480b-828b-fec8e5973151",
+    "structure_id": "2.22.3",
+    "summary": "Fallback chunk for Stk. 4. Indgår selskabet m.v. ien sambeskatning, kan oplysningerne e...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Indgår selskabet m.v. ien sambeskatning, kan oplysningerne e...\nStk. 4. Indgår selskabet m.v. ien sambeskatning, kan oplysningerne efter stk. 2, nr. 1-4, offentliggøres samlet for de sambeskattede selskaber m.v. med angivelse af, hvilke selskaber m.v. der indgår i sambeskatningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:30.698131",
+    "prompt_hash": "ac4ab86eac12cb97d0198a06b11a12ca",
+    "version": "1.0"
+  }
+}

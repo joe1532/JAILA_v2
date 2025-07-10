@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 73",
+  "subsection": "",
+  "main_rule": "(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overf..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 73",
+    "§ 70",
+    "§ 67",
+    "§ 71"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 73. (355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overf...",
+    "chunk_id": "dc761e77-b4af-4168-b269-c4a50912572f",
+    "structure_id": "5.12",
+    "summary": "Fallback chunk for § 73. (355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overf...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 73. (355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overf...\nde ansatte om udkast til aftale efter § 70, jf. § 67, forhandlingernes forløb og udkast til beslutninger efter § 71, jf. § 67.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.477471",
+    "prompt_hash": "07a4afc3f936d2eb028bc08f0b006263",
+    "version": "1.0"
+  }
+}

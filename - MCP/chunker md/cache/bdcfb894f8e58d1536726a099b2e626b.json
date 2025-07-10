@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Henstandsbeløbet forrentes med en årlig rente på 6 pct",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Henstandsbeløbet forrentes med en årlig rente på 6 pct. Rent...",
+    "chunk_id": "a7b6e58d-2932-448b-ab0c-145444548e8f",
+    "structure_id": "10.14.3",
+    "summary": "Fallback chunk for Stk. 4. Henstandsbeløbet forrentes med en årlig rente på 6 pct. Rent...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Henstandsbeløbet forrentes med en årlig rente på 6 pct. Rent...\nStk. 4. Henstandsbeløbet forrentes med en årlig rente på 6 pct. Renten beregnes fra udløbet af det kalenderår, formueskatten vedrører, og tilskrives henstandsbeløbet ved udgangen af hvert kalenderår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.548642",
+    "prompt_hash": "bdcfb894f8e58d1536726a099b2e626b",
+    "version": "1.0"
+  }
+}

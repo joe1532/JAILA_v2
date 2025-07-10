@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 6",
+  "main_rule": "(331)Bestemmelsen i § 3 finder anvendelse ved udnævnelse af ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2005,
+    "title": "Stk. 6. (331)Bestemmelsen i § 3 finder anvendelse ved udnævnelse af ...",
+    "chunk_id": "06bde884-152c-4e47-af2e-4618d92c7075",
+    "structure_id": "5.1.5",
+    "summary": "Fallback chunk for Stk. 6. (331)Bestemmelsen i § 3 finder anvendelse ved udnævnelse af ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (331)Bestemmelsen i § 3 finder anvendelse ved udnævnelse af ...\nStk. 6. (331)Bestemmelsen i § 3 finder anvendelse ved udnævnelse af medlemmer af Skatterådet pr. 1. november 2005.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.917348",
+    "prompt_hash": "32767be49c41ee94a3958c57a38537a4",
+    "version": "1.0"
+  }
+}

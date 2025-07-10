@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 5",
+  "main_rule": "Ophører den skattepligtiges skattepligt efter kildeskattelov..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 1",
+    "stk. 5",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "skattepligtig",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Ophører den skattepligtiges skattepligt efter kildeskattelov...",
+    "chunk_id": "3d798675-63a9-4f7c-8bbf-6c388118b1cf",
+    "structure_id": "155.6",
+    "summary": "Fallback chunk for Stk. 5. Ophører den skattepligtiges skattepligt efter kildeskattelov...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Ophører den skattepligtiges skattepligt efter kildeskattelov...\nStk. 5. Ophører den skattepligtiges skattepligt efter kildeskattelovens § 2, stk. 1, nr. 1 eller 2, uden at den skattepligtige samtidig bliver skattepligtig efter kildeskattelovens § 1, skal vederlag som nævnt i stk. 1, 1. og 2. pkt., medregnes ved opgørelsen af den skattepligtige indkomst for det indkomstår, hvori skattepligten ophører. Beskatningen sker på grundlag af køberettens eller tegningsrettens værdi på tidspunktet for skattepligtens ophør.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.052666",
+    "prompt_hash": "b635ab32f681ad413e34506581a37954",
+    "version": "1.0"
+  }
+}

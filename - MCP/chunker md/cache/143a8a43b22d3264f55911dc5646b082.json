@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 63",
+  "subsection": "stk. 12",
+  "main_rule": "september i året efter indkomståret henholdsvis dødsåret med sidste rettidige betalingsdag den 20",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 63",
+    "stk. 12",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 12. Fristen for betaling af beløb omfattet af stk. 3-7, 9 og 11 ...",
+    "chunk_id": "c5f28d1e-3f37-442d-9b3f-ac155890165b",
+    "structure_id": "62.10",
+    "summary": "Fallback chunk for Stk. 12. Fristen for betaling af beløb omfattet af stk. 3-7, 9 og 11 ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 12. Fristen for betaling af beløb omfattet af stk. 3-7, 9 og 11 ...\nStk. 12. Fristen for betaling af beløb omfattet af stk. 3-7, 9 og 11 er den 1. september i året efter indkomståret henholdsvis dødsåret med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Falder den sidste rettidige indbetalingsdag på en helligdag eller en lørdag, forlænges fristen til den følgende hverdag. Betales beløbet ikke rettidigt, finder kildeskattelovens § 63, 1. pkt., anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.565105",
+    "prompt_hash": "143a8a43b22d3264f55911dc5646b082",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "2 skal der oplyses om, at sagens parter i øvrigt har ret til at udtale sig skriftligt eller mundtligt over for skatteankeforvaltningen og over for skatteankenævnet eller motorankenævnet, hvis sagen skal behandles af et ankenævn, og om muligheden for at anmode om at få lejlighed til at udtale sig mundtligt under et retsmøde i Landsskatteretten, hvis klagen skal behandles af Landsskatteretten",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (215) Ved høringen efter stk. 2 skal der oplyses om, at sage...",
+    "chunk_id": "1a420bbb-de36-447f-aa2c-dce421b4c3a8",
+    "structure_id": "4.4.2",
+    "summary": "Fallback chunk for Stk. 3. (215) Ved høringen efter stk. 2 skal der oplyses om, at sage...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (215) Ved høringen efter stk. 2 skal der oplyses om, at sage...\nStk. 3. (215) Ved høringen efter stk. 2 skal der oplyses om, at sagens parter i øvrigt har ret til at udtale sig skriftligt eller mundtligt over for skatteankeforvaltningen og over for skatteankenævnet eller motorankenævnet, hvis sagen skal behandles af et ankenævn, og om muligheden for at anmode om at få lejlighed til at udtale sig mundtligt under et retsmøde i Landsskatteretten, hvis klagen skal behandles af Landsskatteretten.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.728891",
+    "prompt_hash": "c37febf054d5900d02ddb2b15073a214",
+    "version": "1.0"
+  }
+}

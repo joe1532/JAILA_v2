@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Er der ikke tidligere foretaget en skatteansættelse eller fa..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "ansættelse",
+    "værdiansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse",
+      "værdiansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Er der ikke tidligere foretaget en skatteansættelse eller fa...",
+    "chunk_id": "52bbfe77-5b25-4b9a-94f0-8af79c9e3fb7",
+    "structure_id": "6.25.4",
+    "summary": "Fallback chunk for Stk. 5. Er der ikke tidligere foretaget en skatteansættelse eller fa...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Er der ikke tidligere foretaget en skatteansættelse eller fa...\nStk. 5. Er der ikke tidligere foretaget en skatteansættelse eller fastsat et grundlag for forskudsskatten for den skattepligtige, skal denne over for told- og skatteforvaltningen redegøre for sine forventede indkomstforhold m.v. Det beror på et skøn fra told- og skatteforvaltningen, i hvilket omfang oplysningerne i redegørelsen skal lægges til grund for fastsættelsen af forskudsskatten. Skatteministeren kan give nærmere regler om redegørelsens form og fastsætte en frist for dens indgivelse.(216) Indgives redegørelsen ikke rettidigt, kan den søges fremtvunget ved pålæg af daglige bøder, der fastsættes af told- og skatteforvaltningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.724025",
+    "prompt_hash": "95cbdc7a7e2dcda2dce8eb237c205b18",
+    "version": "1.0"
+  }
+}

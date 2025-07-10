@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Ved opgørelsen af den skattepligtige indkomst kan skatteplig..",
+  "conditions": [
+    "der foreligger et skriftligt tilsagn om driftstilskud fra stat eller kommune"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "markedsværdi",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "værdiansættelse": [
+      "markedsværdi"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ved opgørelsen af den skattepligtige indkomst kan skatteplig...",
+    "chunk_id": "4e5a2a1e-bc72-4f44-b58f-55ab10a4dadd",
+    "structure_id": "70.1",
+    "summary": "Fallback chunk for Stk. 2. Ved opgørelsen af den skattepligtige indkomst kan skatteplig...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved opgørelsen af den skattepligtige indkomst kan skatteplig...\nStk. 2. Ved opgørelsen af den skattepligtige indkomst kan skattepligtige personer, dødsboer, selskaber og fonde fradrage handelsværdien\naf gaver i form af kunstværker samt kultur- og naturhistoriske genstande,(347) som giveren har ydet til kulturinstitutioner, der i det foregående kalenderår har modtaget direkte driftstilskud fra stat eller kommune. Gavens handelsværdi fastsættes af en af Kulturministeriet udpeget skønsmand. Skønsmandens honorar betales af den kulturinstitution, der modtager gaven. Hvis gavegiveren selv frembringer eller forhandler kunstværker eller kultur- og naturhistoriske genstande, kan dog alene fradrages de omkostninger, der har været afholdt for at frembringe eller erhverve genstanden. I tilfælde af tvivl om, hvorvidt genstanden kan kvalificeres som et kunstværk, indhenter told- og skatteforvaltningen en vurdering af genstanden fra Akademiraadet. I tilfælde af tvivl om, hvorvidt genstanden kan kvalificeres som en kultur- og naturhistorisk genstand, indhenter told- og skatteforvaltningen en vurdering af genstanden gennem Kulturarvsstyrelsen. Hvis den modtagende institution er nyetableret, kan denne på tilsvarende vilkår modtage gaver, såfremt der foreligger et skriftligt tilsagn om driftstilskud fra stat eller kommune.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.893795",
+    "prompt_hash": "3ac12dee8fdc4faf7538ae791b482ec6",
+    "version": "1.0"
+  }
+}

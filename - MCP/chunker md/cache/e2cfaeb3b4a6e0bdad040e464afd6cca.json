@@ -1,0 +1,45 @@
+{
+  "law": "Told- og Skatteloven",
+  "section": "§ 35",
+  "subsection": "stk. 3",
+  "main_rule": "Told- og skatteforvaltningen kan tillade, at en anden opgørelsesmåde anvendes.",
+  "conditions": [
+    "tilladelse fra told- og skatteforvaltningen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4-9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "opgørelsesmåde",
+    "tilladelse"
+  ],
+  "metadata": {
+    "law_id": "told_og_skat",
+    "year": 2025,
+    "title": "Tilladelse til anden opgørelsesmåde",
+    "chunk_id": "d3b07384-d9a1-4f5b-8f5b-9c9f9f9f9f9f",
+    "structure_id": "35.2",
+    "summary": "Told- og skatteforvaltningen kan tillade brug af en alternativ opgørelsesmåde, som kun kan ændres med ny tilladelse."
+  },
+  "embedding_text": "Stk. 3. Told- og skatteforvaltningen kan tillade, at en anden opgørelsesmåde anvendes, jf. dog stk. 4-9. Er en sådan tilladelse givet, kan den herved godkendte opgørelsesmåde kun ændres efter tilladelse fra told- og skatteforvaltningen.",
+  "quality_score": 0.9,
+  "tags": [
+    "opgørelsesmåde",
+    "tilladelse fra told- og skatteforvaltningen"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "opgørelsesmåde",
+      "tilladelse fra told- og skatteforvaltningen"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:35:06.751130",
+    "prompt_hash": "e2cfaeb3b4a6e0bdad040e464afd6cca",
+    "version": "1.0"
+  }
+}

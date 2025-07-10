@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "1 kan fradrages, hvis ydelsen udredes i form af hel eller delvis fribolig for modtageren",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Udgifter til ydelser som nævnt i stk. 1 kan fradrages, hvis ...",
+    "chunk_id": "50cc7126-da39-415d-bfe8-ad79c11aa0c9",
+    "structure_id": "89.4",
+    "summary": "Fallback chunk for Stk. 5. Udgifter til ydelser som nævnt i stk. 1 kan fradrages, hvis ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Udgifter til ydelser som nævnt i stk. 1 kan fradrages, hvis ...\nStk. 5. Udgifter til ydelser som nævnt i stk. 1 kan fradrages, hvis ydelsen udredes i form af hel eller delvis fribolig for modtageren. Begrænsningen af fradragsretten i stk. 2 finder ikke anvendelse på sådanne ydelser.(514)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.920843",
+    "prompt_hash": "6ab2b24d339b50e8f0cac5a71647a42f",
+    "version": "1.0"
+  }
+}

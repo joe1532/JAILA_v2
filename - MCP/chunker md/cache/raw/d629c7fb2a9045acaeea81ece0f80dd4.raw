@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "79fb7fe0-a56d-4c11-95b4-72e5eafb4c11",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 42.\tLoven træder i kraft dagen efter bekendtgørelsen i Lovtidende og har virkning for afståelser, der finder sted den 1. januar 2006 eller senere.",
+      "Stk. 2. Lov om beskatning af fortjeneste ved afståelse af aktier m.v. (aktieavancebeskatningsloven), jf. lovbekendtgørelse nr. 835 af 29. august 2005, ophæves med virkning for afståelser, der finder sted den 1. januar 2006 eller senere."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      635,
+      638
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:38:51.910163"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 42.\tLoven træder i kraft dagen efter bekendtgørelsen i Lovtidende og har virkning for afståelser, der finder sted den 1. januar 2006 eller senere. → Stk. 2. Lov om beskatning af fortjeneste ved afståelse af aktier m.v. (aktieavancebeskatningsloven), jf. lovbekendtgørelse nr. 835 af 29. august 2005, ophæves med virkning ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 42.\tLoven træder i kraft dagen efter bekendtgørelsen i Lovtidende og har virkning for afståelser, der finder sted den 1. januar 2006 eller senere. → Stk. 2. Lov om beskatning af fortjeneste ved afståelse af aktier m.v. (aktieavancebeskatningsloven), jf. lovbekendtgørelse nr. 835 af 29. august 2005, ophæves med virkning for afståelser, der finder sted den 1. januar 2006 eller senere.: Stk. 2. Lov om beskatning af fortjeneste ved afståelse af aktier m.v. (aktieavancebeskatningsloven), jf. lovbekendtgørelse nr. 835 af 29. august 2005, ophæves med virkning for afståelser, der finder sted den 1. januar 2006 eller senere.\nOvergangsregler\nSelskaber m.v....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:38:51.910242",
+    "prompt_hash": "d629c7fb2a9045acaeea81ece0f80dd4",
+    "version": "1.0"
+  }
+}

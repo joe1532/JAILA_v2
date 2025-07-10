@@ -1,0 +1,57 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 14",
+  "subsection": "stk. 3",
+  "main_rule": "Der gælder følgende kompetencebegrænsninger for afgørelser om skat, ejendomsvurdering og køretøjsregistrering.",
+  "conditions": [
+    "Skatteministeren kan ikke træffe afgørelse om ansættelse af skat, vurdering af fast ejendom eller registrering af køretøj",
+    "Told- og skatteforvaltningen kan ikke træffe afgørelse, hvis Skatterådet, Landsskatteretten eller andre nævn har taget stilling",
+    "Skatteankenævn, vurderingsankenævn eller motorankenævn kan ikke træffe afgørelse, hvis Skatterådet eller Landsskatteretten har taget stilling",
+    "Skatterådet kan ikke træffe afgørelse, hvis skatteankeforvaltningen eller Landsskatteretten har taget stilling"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 27, stk. 3",
+    "§ 32, stk. 3",
+    "§ 32 a, stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "kompetencebegrænsning",
+    "ansættelse af skat",
+    "ejendomsvurdering",
+    "køretøjsregistrering"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2025,
+    "title": "Kompetencebegrænsninger",
+    "chunk_id": "d3f4e2b7-8c9f-4e5f-9f3b-2b5d2f9c6e3a",
+    "structure_id": "2.18",
+    "summary": "§ 14 beskriver kompetencebegrænsninger for afgørelser vedrørende skat, ejendomsvurdering og køretøjsregistrering, herunder hvilke instanser der ikke kan træffe afgørelse, hvis en anden instans allerede har taget stilling."
+  },
+  "embedding_text": "§ 14. Der gælder følgende kompetencebegrænsninger: Skatteministeren kan ikke træffe afgørelse om ansættelse af skat, vurdering af fast ejendom eller registrering af køretøj. Told- og skatteforvaltningen kan ikke træffe afgørelse, hvis Skatterådet, Landsskatteretten eller andre nævn har taget stilling, jf. § 27, stk. 3, og § 32, stk. 3, og § 32 a, stk. 3. Skatteankenævn, vurderingsankenævn eller motorankenævn kan ikke træffe afgørelse, hvis Skatterådet eller Landsskatteretten har taget stilling. Skatterådet kan ikke træffe afgørelse, hvis skatteankeforvaltningen eller Landsskatteretten har taget stilling.",
+  "quality_score": 0.9,
+  "practical_examples": [
+    "om de med sådanne ansættelser forbundne bevillinger eller dispensationer"
+  ],
+  "tags": [
+    "kompetencebegrænsning",
+    "skatteankenævn",
+    "landsskatteretten"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "kompetencebegrænsning",
+      "skatteankenævn",
+      "landsskatteretten"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:34.528524",
+    "prompt_hash": "4631e509f23b5cf47e617e17669b08e2",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(136)Skatterådet kan fastsætte nærmere regler for told- og s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (136)Skatterådet kan fastsætte nærmere regler for told- og s...",
+    "chunk_id": "a2415c1a-2cf5-4a21-be91-bf87baff0efd",
+    "structure_id": "3.16.1",
+    "summary": "Fallback chunk for Stk. 2. (136)Skatterådet kan fastsætte nærmere regler for told- og s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (136)Skatterådet kan fastsætte nærmere regler for told- og s...\nStk. 2. (136)Skatterådet kan fastsætte nærmere regler for told- og skatteforvaltningens udøvelse af kompetencen efter stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.038910",
+    "prompt_hash": "22d2db6a1771507a791c079c1e9cb4a8",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "law": "Personskatteloven",
+  "section": "§ 20",
+  "subsection": "stk. 3",
+  "main_rule": "For at få behandlet en anmodning om omgørelse skal der betales et gebyr.",
+  "conditions": [
+    "betaling af gebyr på 2.100 kr.",
+    "indgivelse af anmodning om omgørelse"
+  ],
+  "exceptions": [
+    "gebyret tilbagebetales, hvis anmodningen trækkes tilbage"
+  ],
+  "related_sections": [
+    "skattekontrollovens § 2"
+  ],
+  "cross_references": [
+    "Personskatteloven § 20"
+  ],
+  "legal_concepts": [
+    "omgørelse",
+    "gebyr",
+    "anmodning"
+  ],
+  "metadata": {
+    "law_id": "personskatteloven",
+    "year": 2010,
+    "title": "Gebyr for behandling af anmodning om omgørelse",
+    "chunk_id": "d3f9c5e8-7f4b-4c3b-9b5f-8f3e2c9a1b2d",
+    "structure_id": "3.16.2",
+    "summary": "Der skal betales et gebyr for at få behandlet en anmodning om omgørelse, som reguleres efter personskattelovens § 20. Gebyret tilbagebetales, hvis anmodningen trækkes tilbage."
+  },
+  "embedding_text": "Stk. 3. For at få behandlet en anmodning om omgørelse skal der betales et gebyr på 2.100 kr. (2010-niveau). Gebyret reguleres efter personskattelovens § 20. Gebyret tilbagebetales, hvis anmodningen trækkes tilbage. Omvalg af oplysninger afgivet til told- og skatteforvaltningen efter skattekontrollovens § 2.",
+  "quality_score": 0.95,
+  "tags": [
+    "omgørelse",
+    "gebyr",
+    "omvalg"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "omgørelse",
+      "gebyr",
+      "omvalg"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:57:17.699505",
+    "prompt_hash": "9b6ad1abf8ab5da04b438fc2ea355b77",
+    "version": "1.0"
+  }
+}

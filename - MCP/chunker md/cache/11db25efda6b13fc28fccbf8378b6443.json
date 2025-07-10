@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 30",
+  "subsection": "stk. 2",
+  "main_rule": "1 omfatter ydelser, som afholdes til behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning",
+  "conditions": [
+    "disse ydelser svarer til de ydelser, der for medarbejdernes vedkommende er omfattet af forsikringen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 30",
+    "§ 25",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Fradragsretten efter stk. 1 omfatter ydelser, som afholdes t...",
+    "chunk_id": "29894fe0-d888-4c94-8747-5ff047b7602d",
+    "structure_id": "161.1",
+    "summary": "Fallback chunk for Stk. 2. Fradragsretten efter stk. 1 omfatter ydelser, som afholdes t...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Fradragsretten efter stk. 1 omfatter ydelser, som afholdes t...\nStk. 2. Fradragsretten efter stk. 1 omfatter ydelser, som afholdes til behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning. Hvis den selvstændigt erhvervsdrivende har valgt at tegne en forsikring til dækning af udgifter i forbindelse med sådan behandling eller rygeafvænning og der for eventuelle medarbejdere i virksomheden er tegnet en tilsvarende forsikring efter § 30, stk. 1, 3. pkt., er forsikringspræmien fradragsberettiget. Hvis der for medarbejderne i en virksomhed er tegnet en forsikring som nævnt i § 30, stk. 1, 3. pkt., og den selvstændigt erhvervsdrivende eller en eventuel ægtefælle omfattet af kildeskattelovens § 25 A, stk. 3, af forsikringsmæssige grunde ikke kan blive omfattet af forsikringen, kan der fradrages ydelser som nævnt i 1. og2. pkt., forudsat at disse ydelser svarer til de ydelser, der for medarbejdernes vedkommende er omfattet af forsikringen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.049106",
+    "prompt_hash": "11db25efda6b13fc28fccbf8378b6443",
+    "version": "1.0"
+  }
+}

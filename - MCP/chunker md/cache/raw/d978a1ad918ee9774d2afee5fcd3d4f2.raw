@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c98f36d4-7a2a-4951-9ba1-5408a967e6f0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 4. I minimumsindkomsten indgår følgende indtægter:",
+      "2)\tVederlag for udlån af værdipapirer."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      1092,
+      1093
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:54:58.636625"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 4. I minimumsindkomsten indgår følgende indtægter: → 2)\tVederlag for udlån af værdipapirer.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 4. I minimumsindkomsten indgår følgende indtægter: → 2)\tVederlag for udlån af værdipapirer.: 2)\tVederlag for udlån af værdipapirer....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:58.695006",
+    "prompt_hash": "d978a1ad918ee9774d2afee5fcd3d4f2",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "law": "",
+  "section": "§ 33",
+  "subsection": "stk. 2",
+  "main_rule": "Fortjeneste ved overdragelsen beskattes ikke hos overdragere..",
+  "conditions": [
+    "ejendommen var blevet solgt på overdragelsesdagen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "§ 5",
+    "stk. 2",
+    "stk. 4",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "beskatning",
+    "indkomst"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Fortjeneste ved overdragelsen beskattes ikke hos overdragere...",
+    "chunk_id": "40d1fb17-782a-477c-a638-ada60887c845",
+    "structure_id": "4.21.1",
+    "summary": "Fallback chunk for Stk. 2. Fortjeneste ved overdragelsen beskattes ikke hos overdragere...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Fortjeneste ved overdragelsen beskattes ikke hos overdragere...\nStk. 2. Fortjeneste ved overdragelsen beskattes ikke hos overdrageren. Ved beskatning af erhververen skal virksomhedens aktiver med hensyn til skattemæssige af- og nedskrivninger samt til beskatning af fortjenester og fradrag af tab ved salg behandles, som om de var anskaffet af erhververen på de tidspunkter og til de beløb, hvortil de i sin tid var anskaffet af overdrageren.(128) Eventuelle skattemæssige af- og nedskrivninger, som er foretaget af overdrageren, skal anses for foretaget af erhververen. Hvis aktiverne er anskaffet af overdrageren som led i dennes næringsvej eller i spekulationsøjemed, skal fortjeneste eller tab, som fremkommer ved salg af aktiverne foretaget af erhververen, medregnes ved opgørelsen af dennes skattepligtige indkomst i det omfang, fortjenesten eller tabet skulle have været medregnet ved opgørelsen af overdragerens skattepligtige indkomst, hvis salget var foretaget af denne. Er der ved overdragelsen beregnet passivpost efter § 33 D vedrørende det pågældende aktiv, lægges de omstændigheder med hensyn til anskaffelsestid og anskaffelseshensigt, som blev lagt til grund ved beregningen af passivposten, til grund for beskatningen af aktivet hos erhververen. Er erhververen af en fast ejendom omfattet af ejendomsavancebeskatningsloven indtrådt i overdragerens skattemæssige stilling med hensyn til gevinst efter ejendomsavancebeskatningsloven, men ikke med hensyn til gevinst efter afskrivningslovens kapitel 3 for bygninger tilhørende den faste ejendom eller kun i en del af disse, skal erhververen ved opgørelsen af gevinst eller tab ved afståelse af ejendommen nedsætte anskaffelsessummen med beløb svarende til, hvad overdrageren skulle have nedsat ejendommens anskaffelsessum med efter ejendomsavancebeskatningslovens § 5, stk. 4, nr. 1-5, såfremt ejendommen var blevet solgt på overdragelsesdagen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.953862",
+    "prompt_hash": "95bd7b34b3149aa14e7736aab376c19d",
+    "version": "1.0"
+  }
+}

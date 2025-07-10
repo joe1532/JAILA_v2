@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 9",
+  "main_rule": "(334)Hvis en kommune indgår i en kommunesammenlægning og der..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2006,
+    "title": "Stk. 9. (334)Hvis en kommune indgår i en kommunesammenlægning og der...",
+    "chunk_id": "33f839f9-32f0-41b5-b710-480e63cc9df4",
+    "structure_id": "5.1.8",
+    "summary": "Fallback chunk for Stk. 9. (334)Hvis en kommune indgår i en kommunesammenlægning og der...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. (334)Hvis en kommune indgår i en kommunesammenlægning og der...\nStk. 9. (334)Hvis en kommune indgår i en kommunesammenlægning og der oprettes et sammenlægningsudvalg til at forberede etableringen af den nye kommune, foretages indstillingen af medlemmer og suppleanter til det skatteankenævn eller det vurderingsankenævn, der udnævnes pr. 1. juli 2006, af sammenlægningsudvalget.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.925611",
+    "prompt_hash": "79e78cc9d2d064c1cb2f9bfaf96ee7fa",
+    "version": "1.0"
+  }
+}

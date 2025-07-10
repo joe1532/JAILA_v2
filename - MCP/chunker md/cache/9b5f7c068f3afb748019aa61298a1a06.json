@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "22ccb22b-6979-4233-801a-9ba4d2aa333b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147)",
+      "Stk. 12. (158) Ved opgørelsen af gevinst på fordringer, der er erhvervet for lånte midler, jf. § 15, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009, før den 16. juni 1992, kan personer og dødsboer, der ikke er næringsskattepligtige, jf. § 13, ved anvendelsen af reglerne i § 26, stk. 2, i stedet for anskaffelsessummen benytte værdien den 16. juni 1992. Valget skal træffes samlet for samtlige fordringer under ét. I tilfælde, hvor sammenhængen mellem erhvervelse og lånoptagelse ikke klart fremgår af omstændighederne ved erhvervelsen, jf. § 15, stk. 2, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009, finder § 15 dog alene anvendelse for fordringer, der er erhvervet den 16. juni 1992 eller senere."
+    ],
+    "section_info": {
+      "stykke": "12"
+    },
+    "line_range": [
+      451,
+      452
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:29:11.578977"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 12. (158) Ved opgørelsen af gevinst på fordringer, der er erhvervet for lånte midler, jf. § 15, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009,",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "158",
+      "char_offset": 9,
+      "context": "Stk. 12. (158) Ved opgørelsen af g"
+    }
+  ],
+  "text_for_embedding": "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 12. (158) Ved opgørelsen af gevinst på fordringer, der er erhvervet for lånte midler, jf. § 15, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009, før den 16. juni 1992, kan personer og dødsboer, der ikke er næringsskattepligtige, jf. § 13, ved anvendelsen af reglerne i § 26, stk. 2, i stedet for anskaffelsessummen benytte værdien den 16. juni 1992. Valget skal træffes samlet for samtlige fordringer under ét. I tilfælde, hvor sammenhængen mellem erhvervelse og lånoptagelse ikke klart fremgår af omstændighederne ved erhvervelsen, jf. § 15, stk. 2, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009, finder § 15 dog alene anvendelse for fordringer, der er erhvervet den 16. juni 1992 eller senere.: Stk. 12. (158) Ved opgørelsen af gevinst på fordringer, der er erhvervet for lånte midler, jf. § 15, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009, før den 16. juni 1992, kan personer og dødsboer, der ikke er næringsskattepligtige, jf. § 13, ved anvendelsen af reglerne i § 26, stk. 2, i stedet for anskaffelsessummen benytte værdien den 16. juni 1992. Valget skal træffes samlet for samtlige fordringer under ét. I tilfælde, hvor sammenhængen mellem erhvervelse og lånoptagelse ikke klart fremg...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:11.579059",
+    "prompt_hash": "9b5f7c068f3afb748019aa61298a1a06",
+    "version": "1.0"
+  }
+}

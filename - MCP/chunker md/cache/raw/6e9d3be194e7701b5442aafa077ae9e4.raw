@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "fe96a549-0df0-4951-b826-3cdabbe0c8a1",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov.",
+      "5.\tLandsskatteretten."
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      1486,
+      1504
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:30:00.026515"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 5.\tLandsskatteretten.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "53",
+      "char_offset": 8629,
+      "context": "stilling til sagen.\n(53)\tEfter den tidligere"
+    }
+  ],
+  "text_for_embedding": "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 5.\tLandsskatteretten.: 5.\tLandsskatteretten.\nReguleringen af afgrænsningens omfang sker gennem fastsættelse af kompetencegrænser for de enkelte myndigheders kompetence set i relation til rangorden målt på den konkrete sag.\nEn underordnet myndigheds kompetence er afskåret \"i det omfang\" en overordnet myndighed har taget stilling til sagen. Dette betyder, at den underordnede myndigheds kompetence kun er afskåret, hvis den overordnede myndighed har taget stilling til det samme spørgsmål. Andre forhold i ansættelsen kan s...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:30:00.026766",
+    "prompt_hash": "6e9d3be194e7701b5442aafa077ae9e4",
+    "version": "1.0"
+  }
+}

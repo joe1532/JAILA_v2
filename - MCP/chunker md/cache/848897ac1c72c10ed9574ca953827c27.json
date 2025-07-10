@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Indeholdelse skal foretages ved udbetalingen af A-indkom- st..",
+  "conditions": [
+    "praktiske hensyn i særlig grad taler derfor, bestemme, at indeholdelse af skat i en vis art af A-indkomst skal foretages på et andet tidspunkt end fastsat foran"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Indeholdelse skal foretages ved udbetalingen af A-indkom- st...",
+    "chunk_id": "3ed52190-c00b-4284-90dc-11f7c96657d6",
+    "structure_id": "6.7.1",
+    "summary": "Fallback chunk for Stk. 2. Indeholdelse skal foretages ved udbetalingen af A-indkom- st...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Indeholdelse skal foretages ved udbetalingen af A-indkom- st...\nStk. 2. Indeholdelse skal foretages ved udbetalingen af A-indkom- sten, jf. dog stk. 6. Har udbetaling ikke fundet sted på et tidspunkt, der ligger 6 måneder efter, at indkomstmodtageren har erhvervet endelig ret til den pågældende indkomst, skal indeholdelse dog foretages på dette tidspunkt. For ydelser, der kommer til udbetaling efter indtjeningsperiodens udløb, såsom feriepenge og søgnehelligdagsbetaling, kan skatteministeren fastsætte særlige bestemmelser om tidspunktet for indeholdelsen og om, i hvilket indkomstår ydelserne skal beskattes. Skatteministeren kan endvidere, når praktiske hensyn i særlig grad taler derfor, bestemme, at indeholdelse af skat i en vis art af A-indkomst skal foretages på et andet tidspunkt end fastsat foran.(163)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:08.955317",
+    "prompt_hash": "848897ac1c72c10ed9574ca953827c27",
+    "version": "1.0"
+  }
+}

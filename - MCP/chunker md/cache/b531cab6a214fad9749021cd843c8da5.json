@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "1 og 2 kan undlades, i det omfang afgørelsen træffes efter anmodning fra sagens parter og told- og skatteforvaltningen fuldt ud kan imødekomme anmodningen eller told- og skatteforvaltningen og sagens parter i øvrigt er enige om afgørelsen",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (71)Underretning som nævnt i stk. 1 og 2 kan undlades, i det...",
+    "chunk_id": "db18d814-fd26-4ecc-b31c-3f1500a34828",
+    "structure_id": "3.2.2",
+    "summary": "Fallback chunk for Stk. 3. (71)Underretning som nævnt i stk. 1 og 2 kan undlades, i det...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (71)Underretning som nævnt i stk. 1 og 2 kan undlades, i det...\nStk. 3. (71)Underretning som nævnt i stk. 1 og 2 kan undlades, i det omfang afgørelsen træffes efter anmodning fra sagens parter og told- og skatteforvaltningen fuldt ud kan imødekomme anmodningen eller told- og skatteforvaltningen og sagens parter i øvrigt er enige om afgørelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.116113",
+    "prompt_hash": "b531cab6a214fad9749021cd843c8da5",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 32",
+  "subsection": "",
+  "main_rule": "(773)Skatteministeren fastsætter regler om:\n1)\tOptagelse af mandtal over skattepligtige personer og dødsboer",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 32",
+    "§ 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 32. D. (773)Skatteministeren fastsætter regler om:",
+    "chunk_id": "3b0749b2-c783-49d7-bf43-e89c80fc7b44",
+    "structure_id": "167",
+    "summary": "Fallback chunk for § 32. D. (773)Skatteministeren fastsætter regler om:",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 32. D. (773)Skatteministeren fastsætter regler om:\n1)\tOptagelse af mandtal over skattepligtige personer og dødsboer.\n2)\tI hvilken kommune en skattepligtig person eller et skattepligtigt dødsbo skal ansættes til statsskat.\n3)\tOplysninger, som skal afgives til told- og skatteforvaltningen efter skattekontrollovens § 2(774), og skatteligning samt opkrævning, inddrivelse og forrentning mv. af skat i følgende tilfælde:\na)\tHvor der for en person i årets løb er sket ændringer i skattepligtsforholdene.\nb)\tHvor en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst bliver hjemmehørende i en fremmed stat, Færøerne eller Grønland.\nc)\tVedr. dødsboer.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.267376",
+    "prompt_hash": "b241951cb1853cff3dcec5f2f2fec603",
+    "version": "1.0"
+  }
+}

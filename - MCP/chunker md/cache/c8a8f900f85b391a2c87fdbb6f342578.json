@@ -1,0 +1,48 @@
+{
+  "law": "Told- og Skatteloven",
+  "section": "§ 20",
+  "subsection": "d",
+  "main_rule": "Partsinddragelse og anden kommunikation, der sendes af told- og skatteforvaltningen, skal følge særlige procedurer.",
+  "conditions": [
+    "fastsættelse af afgiftspligtig værdi",
+    "ændring af køretøjers registrering"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "Kapitel 7 b"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgiftspligtig værdi",
+    "køretøjsregistrering"
+  ],
+  "metadata": {
+    "law_id": "told_og_skat_loven",
+    "year": 2023,
+    "title": "Partsinddragelse og anden kommunikation",
+    "chunk_id": "d3b07384-d9a0-4f8b-9f3f-2e0f5b9e8c3a",
+    "structure_id": "3.6",
+    "summary": "Regler for partsinddragelse og kommunikation fra told- og skatteforvaltningen vedrørende afgiftspligtig værdi og køretøjsregistrering."
+  },
+  "embedding_text": "§ 20. d. Partsinddragelse og anden kommunikation, der sendes af told- og skatteforvaltningen, skal følge særlige procedurer ved fastsættelse af afgiftspligtig værdi af køretøjer og ændring af køretøjers registrering.",
+  "quality_score": 0.9,
+  "tags": [
+    "afgiftspligtig værdi",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "afgiftspligtig værdi",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:07.012356",
+    "prompt_hash": "c8a8f900f85b391a2c87fdbb6f342578",
+    "version": "1.0"
+  }
+}

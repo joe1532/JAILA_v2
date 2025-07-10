@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "75b72d9f-fc79-407d-83b7-8ec66deddaa0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 7.\t(81)For en person, der erhverver bopæl her i landet uden samtidig at tage ophold her, indtræder skattepligt i henhold til bestemmelsen i § 1, nr. 1, først, når han tager ophold her i landet. Som sådant ophold anses ikke kortvarigt ophold her i landet på grund af ferie eller lignende. Personen kan dog vælge at blive omfattet af en midlertidig ordning, der medfører, at der ikke indtræder skattepligt efter § 1, stk. 1, nr. 1, ved uafbrudt ophold her i landet over 3 måneder eller ved samlede ophold her i landet over 180 dage inden for et tidsrum på 12 måneder, hvis overskridelsen skyldes ophold her i landet i perioden fra og med den 9. marts 2020 til og med den 30. juni 2020. Der kan udføres arbejde under opholdet heri landet i den angivne periode, uden at der indtræder skattepligt her til landet efter § 1, stk. 1, nr. 1. Tilvælges ordningen efter 3. pkt., er der fortsat pligt til at svare indkomstskat til staten af vederlag for personligt arbejde i tjenesteforhold og honorarer, der kan henføres til den angivne periode, i det omfang personen opholder sig her i landet. Valget skal træffes senest den 1. maj 2021 og kan omgøres til og med den 30. juni 2022(82)."
+    ],
+    "section_info": {
+      "paragraf": "7"
+    },
+    "line_range": [
+      195,
+      196
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:31:07.011281"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 7.\t(81)For en person, der erhverver bopæl her i landet uden samtidig at tage ophold her, indtræder skattepligt i henhold til bestemmelsen i § 1, nr. 1, først, når han tager ophold her i landet. Som sådant ophold anses ikke kortvarigt ophold her i landet på grund af ferie ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "81",
+      "char_offset": 5,
+      "context": "§ 7.\t(81)For en person, der e"
+    },
+    {
+      "note_number": "82",
+      "char_offset": 1172,
+      "context": "ed den 30. juni 2022(82)."
+    }
+  ],
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 7.\t(81)For en person, der erhverver bopæl her i landet uden samtidig at tage ophold her, indtræder skattepligt i henhold til bestemmelsen i § 1, nr. 1, først, når han tager ophold her i landet. Som sådant ophold anses ikke kortvarigt ophold her i landet på grund af ferie eller lignende. Personen kan dog vælge at blive omfattet af en midlertidig ordning, der medfører, at der ikke indtræder skattepligt efter § 1, stk. 1, nr. 1, ved uafbrudt ophold her i landet over 3 måneder eller ved samlede ophold her i landet over 180 dage inden for et tidsrum på 12 måneder, hvis overskridelsen skyldes ophold her i landet i perioden fra og med den 9. marts 2020 til og med den 30. juni 2020. Der kan udføres arbejde under opholdet heri landet i den angivne periode, uden at der indtræder skattepligt her til landet efter § 1, stk. 1, nr. 1. Tilvælges ordningen efter 3. pkt., er der fortsat pligt til at svare indkomstskat til staten af vederlag for personligt arbejde i tjenesteforhold og honorarer, der kan henføres til den angivne periode, i det omfang personen opholder sig her i landet. Valget skal træffes senest den 1. maj 2021 og kan omgøres til og med den 30. juni 2022(82).: § 7.\t(81)For en person, der erhverver bopæl her i landet uden samtidig at tage ophold her, indtræder skattepligt i henhold til bestemmelsen i § 1, nr. 1, først, når han tager ophold her i landet. Som sådant ophold anses ikke kortvarigt ophold her i landet på grund af ferie eller lignende. Personen kan dog vælge at blive omfattet af en midlertidig ordning, der medfører, at der ikke indtræder skattepligt efter § 1, stk. 1, nr. 1, ved uafbrudt ophold her i landet over 3 måneder eller ved samlede op...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:31:07.011395",
+    "prompt_hash": "5e9247af8af1f3d745e61f4b8bf82d2e",
+    "version": "1.0"
+  }
+}

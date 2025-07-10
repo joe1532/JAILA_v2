@@ -1,0 +1,51 @@
+{
+  "law": "Ankenævnsbekendtgørelsen",
+  "section": "§ 45",
+  "subsection": "stk. 3",
+  "main_rule": "Et ankenævn kan vælge at opdele sig i besluttende led bestående af mindst 3 medlemmer, hvoraf det ene skal være formanden eller en næstformand.",
+  "conditions": [
+    "mindst 3 medlemmer",
+    "formanden eller en næstformand skal deltage"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ankenævn",
+    "besluttende led",
+    "afgørelse"
+  ],
+  "metadata": {
+    "law_id": "ankenaevnsbekendtgoerelsen",
+    "year": 2023,
+    "title": "Stk. 3. Et ankenævn kan vælge at opdele sig i besluttende led",
+    "chunk_id": "d3b07384-d9a1-4f69-bb5f-89e87894bb5f",
+    "structure_id": "2.13.1",
+    "summary": "Ankenævn kan opdele sig i besluttende led med mindst 3 medlemmer, inklusiv formand eller næstformand, for at sikre alsidig sammensætning og beslutningstagning."
+  },
+  "embedding_text": "Stk. 3. Et ankenævn kan vælge at opdele sig i besluttende led bestående af mindst 3 medlemmer, hvoraf det ene skal være formanden eller en næstformand. For at et besluttende led kan træffe en afgørelse, skal mindst 3 medlemmer eller deres suppleanter deltage i afgørelsen.",
+  "quality_score": 0.9,
+  "tags": [
+    "ankenævn",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.925,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "ankenævn",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:45:36.441898",
+    "prompt_hash": "80b8487aa98d6d1c3b8cd92b5f0ad685",
+    "version": "1.0"
+  }
+}

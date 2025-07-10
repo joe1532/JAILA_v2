@@ -1,0 +1,60 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 4",
+  "main_rule": "1 er betinget af, at den erhvervede faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland",
+  "conditions": [
+    "den erhvervede faste ejendom er beliggende i en stat, der er medlem af EU/EØS, på Færøerne eller i Grønland",
+    "nedsættelse af anskaffelsessummen efter 2"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "skattepligt"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget a...",
+    "chunk_id": "a45e5635-3941-43ea-8d8e-7a8cffff5661",
+    "structure_id": "11.3",
+    "summary": "Fallback chunk for Stk. 4. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget a...\nStk. 4. Nedsættelse af anskaffelsessummen efter stk. 1 er betinget af, at den erhvervede faste ejendom ikke er beliggende i en fremmed stat, på Færøerne eller i Grønland. Hvis ejeren på nedsættelsestidspunktet er skattepligtig til Danmark efter kildeskattelovens § 1, selskabsskattelovens § 1 eller fondsbeskatningslovens § 1 uden at være hjemmehørende i en fremmed stat, på Færøerne eller i Grønland i henhold til bestemmelserne i en dobbeltbeskatningsoverenskomst, kan der dog ske nedsættelse af anskaffelsessummen, når den erhvervede faste ejendom er beliggende i en stat, der er medlem af EU/EØS, på Færøerne eller i Grønland.(53) Det er en betingelse for nedsættelse af anskaffelsessummen efter 2. pkt., at den fremmede stat, Færøerne eller Grønland udveksler oplysninger\nmed de danske myndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager.(54) Den fortjeneste, der stammer fra nedsættelse af anskaffelsessummen, er fortjeneste fra fast ejendom beliggende i den stat, hvor den afståede ejendom lå. En skatteyder, der ønsker at genanbringe en fortjeneste i en ejendom i en fremmed stat, på Færøerne eller i Grønland, kan inden ophør af den fulde skattepligt efter kildeskattelovens § 1 begære reglen i stk. 1 anvendt på en erhvervet udenlandsk ejendom. Begæringen skal være ledsaget af nødvendige oplysninger om de implicerede ejendomme, herunder et driftsbudget for den erhvervede ejendom.(55)",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "et driftsbudget for den erhvervede ejendom"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.819982",
+    "prompt_hash": "3b8351d32e862762edb04ba1b3238ad4",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 15",
+  "main_rule": "(643)Værdien af fri kost beskattes ikke, hvis pædagogisk spi..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 15"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 15. (643)Værdien af fri kost beskattes ikke, hvis pædagogisk spi...",
+    "chunk_id": "ce100754-71fa-4045-bd28-ac90fd0719b5",
+    "structure_id": "121.14",
+    "summary": "Fallback chunk for Stk. 15. (643)Værdien af fri kost beskattes ikke, hvis pædagogisk spi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 15. (643)Værdien af fri kost beskattes ikke, hvis pædagogisk spi...\nStk. 15. (643)Værdien af fri kost beskattes ikke, hvis pædagogisk spisetræning indgår som en del af den ansattes arbejde og den ansatte spiser sammen med og får samme mad som de personer, den ansatte spisetræner med.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.770677",
+    "prompt_hash": "b5e9b753a093e3469c26e7ee3eb36fe1",
+    "version": "1.0"
+  }
+}

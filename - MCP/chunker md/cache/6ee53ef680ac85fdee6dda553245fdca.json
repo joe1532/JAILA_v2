@@ -1,0 +1,47 @@
+{
+  "law": "kommunal indkomstskat og statens afregning af grundskyld og dækningsafgift til kommunerne",
+  "section": "§ 8",
+  "subsection": "stk. 2",
+  "main_rule": "For indkomståret 2024 og efterfølgende indkomstår udgør proc..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "indkomstskat",
+    "ejendomsskat"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat",
+      "ejendomsskat"
+    ]
+  },
+  "metadata": {
+    "law_id": "kommunal_indkomstskat_og_statens_afregning_af_grundskyld_og_dækningsafgift_til_kommunerne",
+    "year": 2024,
+    "title": "Stk. 2. For indkomståret 2024 og efterfølgende indkomstår udgør proc...",
+    "chunk_id": "c45c27be-ed8a-4b8f-8dc2-c2afd04985db",
+    "structure_id": "7.1",
+    "summary": "Fallback chunk for Stk. 2. For indkomståret 2024 og efterfølgende indkomstår udgør proc...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For indkomståret 2024 og efterfølgende indkomstår udgør proc...\nStk. 2. For indkomståret 2024 og efterfølgende indkomstår udgør procenten 12,01. For personer, der ikke har pligt til at betale indkomstskat efter § 8 c eller kommunal indkomstskat efter lov om kommunal indkomstskat og statens afregning af grundskyld og dækningsafgift til kommunerne, udgør procenten for indkomståret 2024 og efterfølgende indkomstår 4,01.(56)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:20.638428",
+    "prompt_hash": "6ee53ef680ac85fdee6dda553245fdca",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 35",
+  "subsection": "stk. 3",
+  "main_rule": "Klagen skal være skriftlig og begrundet.",
+  "conditions": [
+    "Klagen skal være modtaget i skatteankeforvaltningen senest 3 måneder efter modtagelsen af afgørelsen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage",
+    "skriftlighed",
+    "begrundelse",
+    "sagsfremstilling"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Klage over afgørelser",
+    "chunk_id": "d3f9c5b7-8f4e-4b2e-9f3d-2f7c9e8a6b1a",
+    "structure_id": "4.1.1",
+    "summary": "Klagen skal være skriftlig og begrundet, og afgørelsen samt eventuel sagsfremstilling skal følge med. Klagen skal indsendes inden 3 måneder."
+  },
+  "embedding_text": "Stk. 3. Klagen skal være skriftlig og begrundet, og den afgørelse, der påklages, skal følge med klagen. Er der udarbejdet en sagsfremstilling til brug for afgørelsen, skal også sagsfremstillingen følge med klagen. Klagen skal være modtaget i skatteankeforvaltningen senest 3 måneder efter modtagelsen af den afgørelse, der klages over.",
+  "quality_score": 0.95,
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:04:22.580624",
+    "prompt_hash": "51f096a5a448f50a4cdb402711b3f2d6",
+    "version": "1.0"
+  }
+}

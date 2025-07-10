@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Schema validation failed: 'uuid-her' does not match '^[a-f0-9-]+$'",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e7ab86e8-d400-4478-8486-661352e7c8b0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl"
+  },
+  "embedding_text": "\nChunk følgende juridiske markdown sektion til MCP-optimeret format med følgende krav:\n\n1. VIGTIG: BEVAR ALLE juridiske henvisninger præcist:\n   - § henvisninger (f.eks. \"§ 2, stk. 1, nr. 3\")  \n   - Lovforkortelser (f.eks. \"LL § 16, stk. 2\", \"KGL § 17\")\n   - Fodnoter og numre (f.eks. \"(1)\", \"(2)\", \"nr. 1-5\")\n   - Kombinerede henvisninger (f.eks. \"jf. § 6b\")\n\n2. MCP-OPTIMEREDE FELTER (NYT - MEGET VIGTIGT):\n   - law: Lovens navn (f.eks. \"Ligningsloven\", \"Kildeskatteloven\")\n   - section: § nummer (",
+  "quality_score": 0.1,
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "1, omfatter ikke konvertible obligationer og tegningsretter til konvertible obligationer.(26)\nDefinition af koncernselskabsaktier",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "datterselskabsaktier",
+    "konvertible obligationer",
+    "tegningsretter"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "datterselskabsaktier",
+      "konvertible obligationer",
+      "tegningsretter"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:26:48.502047",
+    "prompt_hash": "f0cb1929030d352a4f8d774622a6a9cb",
+    "version": "1.0"
+  }
+}

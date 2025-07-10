@@ -1,0 +1,46 @@
+{
+  "law": "merværdiafgift",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "De godtgørelsesberettigede udgifter reduceres med:\nStk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "moms",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "moms"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "merværdiafgift",
+    "year": 2025,
+    "title": "Stk. 2. De godtgørelsesberettigede udgifter reduceres med:",
+    "chunk_id": "89510a0c-571a-4956-b804-31e8e27a6852",
+    "structure_id": "4.31.1",
+    "summary": "Fallback chunk for Stk. 2. De godtgørelsesberettigede udgifter reduceres med:",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. De godtgørelsesberettigede udgifter reduceres med:\nStk. 2. De godtgørelsesberettigede udgifter reduceres med:\n1)\tTilkendte sagsomkostninger.\n2)\tOffentlig retshjælp.\n3)\tAfgiftstilsvar, der kan fradrages som indgående moms efter lov om merværdiafgift (momsloven).(295)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.794027",
+    "prompt_hash": "55752ed5288d76189b4f434dbca1217a",
+    "version": "1.0"
+  }
+}

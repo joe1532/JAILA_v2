@@ -1,0 +1,60 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Den skattepligtige nævnt i skattekontrollovens § 2 skal underrettes om, at afgørelsen vil blive truffet som varslet.",
+  "conditions": [
+    "begrundet skriftlig eller mundtlig udtalelse imod afgørelsen",
+    "frist på mindst 15 dage"
+  ],
+  "exceptions": [
+    "anden frist bestemt i lovgivningen"
+  ],
+  "related_sections": [
+    "§ 2",
+    "stk. 2"
+  ],
+  "cross_references": [
+    "skattekontrollovens § 2"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "underretning",
+    "afgørelse"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2025,
+    "title": "Stk. 2. (70)Den skattepligtige m.v. nævnt i skattekontrollovens § 2",
+    "chunk_id": "d3f9c3e8-7b8d-4f4e-9b8e-5f8c9b9e6a3f",
+    "structure_id": "3.2.1",
+    "summary": "Den skattepligtige skal underrettes om afgørelsen og har mulighed for at udtale sig inden en frist på mindst 15 dage."
+  },
+  "embedding_text": "Den skattepligtige nævnt i skattekontrollovens § 2 skal underrettes om, at afgørelsen vil blive truffet som varslet, medmindre der fremkommer en begrundet udtalelse imod afgørelsen inden en frist på mindst 15 dage.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattepligt",
+    "skattekontrollov",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "procedurer": [
+      "skattekontrollov"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:50:57.762705",
+    "prompt_hash": "c89a91db4c40320f65fd234ddac0595d",
+    "version": "1.0"
+  }
+}

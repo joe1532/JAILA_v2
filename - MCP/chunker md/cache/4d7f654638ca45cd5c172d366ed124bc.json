@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 25",
+  "subsection": "stk. 9",
+  "main_rule": "(155) Personer og dødsboer, som for indkomståret 1998 eller ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 25",
+    "stk. 9",
+    "stk. 11"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1998,
+    "title": "Stk. 9. (155) Personer og dødsboer, som for indkomståret 1998 eller ...",
+    "chunk_id": "991c9aed-2b48-49cd-ba7a-b99be554a717",
+    "structure_id": "48.8",
+    "summary": "Fallback chunk for Stk. 9. (155) Personer og dødsboer, som for indkomståret 1998 eller ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. (155) Personer og dødsboer, som for indkomståret 1998 eller ...\nStk. 9. (155) Personer og dødsboer, som for indkomståret 1998 eller senere skifter fra lagerprincippet til realisationsprincippet i henhold til § 25, skal anvende ultimoværdien for fordringer og gæld for det seneste indkomstår før ændring af opgørelsesmåden som henholdsvis anskaffelsessum for fordringen eller forpligtelsens værdi for gælden ved en senere opgørelse af gevinst og tab på de pågældende fordringer og gæld. Ved ændring fra realisationsprincippet til lagerprincippet anvendes fordringens anskaffelsessum eller forpligtelsens værdi ved stiftelsen, jf. dog stk. 11-15, som værdien primo for det første indkomstår, hvor ændringen har virkning fra.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.379701",
+    "prompt_hash": "4d7f654638ca45cd5c172d366ed124bc",
+    "version": "1.0"
+  }
+}

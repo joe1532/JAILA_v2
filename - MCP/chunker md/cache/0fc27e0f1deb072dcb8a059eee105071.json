@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 gælder tilsvarende for fondsaktier, der tildeles på grundlag af aktier omfattet af stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Skattefritagelsen efter stk. 1 gælder tilsvarende for fondsa...",
+    "chunk_id": "26fcff9b-a627-4a5a-bbed-27b5c81c2ab9",
+    "structure_id": "67.1",
+    "summary": "Fallback chunk for Stk. 2. Skattefritagelsen efter stk. 1 gælder tilsvarende for fondsa...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Skattefritagelsen efter stk. 1 gælder tilsvarende for fondsa...\nStk. 2. Skattefritagelsen efter stk. 1 gælder tilsvarende for fondsaktier, der tildeles på grundlag af aktier omfattet af stk. 1.(300) Stk. 3. (301)Skattefritagelsen efter stk. 1 gælder ikke for aktier, der senest på afståelsestidspunktet har ændret skattemæssig status, således at de ikke længere er optaget til handel på et reguleret marked. Ved opgørelsen af gevinst og tab ved afståelse af aktier som nævnt i 1. pkt. anses aktien for erhvervet for kursværdien på tidspunktet for ændring af den skattemæssige status.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "at de ikke længere er optaget til handel på et reguleret marked"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.688151",
+    "prompt_hash": "0fc27e0f1deb072dcb8a059eee105071",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 13",
+  "subsection": "stk. 2",
+  "main_rule": "(96) Opnår en person i et indkomstår en tvangsakkord i en rekonstruktion elle..",
+  "conditions": [
+    "en person i et indkomstår en tvangsakkord i en rekonstruktion elle"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 13",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "underskud",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 13. a. (96) Opnår en person i et indkomstår en tvangsakkord i en rekonstruktion elle...",
+    "chunk_id": "d51772b5-5c9c-4a00-b6f4-b779f30ac64a",
+    "structure_id": "20",
+    "summary": "Fallback chunk for § 13. a. (96) Opnår en person i et indkomstår en tvangsakkord i en rekonstruktion elle...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 13. a. (96) Opnår en person i et indkomstår en tvangsakkord i en rekonstruktion elle...\nhvori rekonstruktionsforslaget med tvangsakkorden stadfæstes eller kendelse om gældssanering afsiges, og for senere indkomstår.(98) Stk. 2. I det omfang det beløb, hvormed underskuddet skal nedsættes efter stk. 1, ikke er blevet anvendt til nedsættelse af underskud hos skyldneren, skal det bruges til at nedsætte underskud efter reglerne i stk. 1 vedrørende skyldnerens virksomhed hos den samlevende ægtefælle, hvis denne driver den pågældende virksomhed.(99) Stk. 3. Ved opgørelsen af virksomhedens underskud hos skyldnerens ægtefælle nedsættes ægtefællens indtægter, der ikke vedrører virksomheden, med ægtefællens udgifter, der ikke vedrører virksomheden.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.938717",
+    "prompt_hash": "1036554bd51ddcc0b7a8bb24dd0a1d9c",
+    "version": "1.0"
+  }
+}

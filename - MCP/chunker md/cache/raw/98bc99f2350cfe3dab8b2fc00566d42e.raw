@@ -1,0 +1,44 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 39b",
+  "subsection": "",
+  "main_rule": "Bestemmelsen er ophævet.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 39"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ophævelse"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "§ 39. b. (Ophævet)",
+    "chunk_id": "d1f8e5b2-3c5e-4f9b-9f3b-8f5f9a6e9b2d",
+    "structure_id": "4.14",
+    "summary": "§ 39b i Ligningsloven er ophævet og indeholder derfor ingen gældende regler."
+  },
+  "embedding_text": "§ 39b i Ligningsloven er ophævet. Kapitel 16 omhandler klage, hvor Landsskatteretten træffer afgørelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "klage",
+    "landsskatteretten"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "landsskatteretten"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:09:05.974023",
+    "prompt_hash": "98bc99f2350cfe3dab8b2fc00566d42e",
+    "version": "1.0"
+  }
+}

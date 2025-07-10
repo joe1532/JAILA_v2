@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Godtgørelser, der udbetales af hjemmeværnet til frivilligt u..",
+  "conditions": [
+    "godtgørelsen ikke overstiger satser, der fastsættes af Skatterådet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Godtgørelser, der udbetales af hjemmeværnet til frivilligt u...",
+    "chunk_id": "131778a3-d11b-4b5e-82d4-d6bab5ebb796",
+    "structure_id": "36.1",
+    "summary": "Fallback chunk for Stk. 2. Godtgørelser, der udbetales af hjemmeværnet til frivilligt u...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Godtgørelser, der udbetales af hjemmeværnet til frivilligt u...\nStk. 2. Godtgørelser, der udbetales af hjemmeværnet til frivilligt ulønnet personel, der deltager i hjemmeværnets virksomhed, er skattefrie for modtageren, når godtgørelsen ikke overstiger satser, der fastsættes af Skatterådet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.568120",
+    "prompt_hash": "574b0228e538aac3022717551fb91ce2",
+    "version": "1.0"
+  }
+}

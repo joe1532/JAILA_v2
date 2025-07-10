@@ -1,0 +1,53 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 33",
+  "subsection": "stk. 4",
+  "main_rule": "Adgangen til at opnå omkostningsgodtgørelse er betinget af, at skattemyndighedens afgørelse påklages eller indbringes for domstolene.",
+  "conditions": [
+    "skattemyndighedens afgørelse påklages",
+    "indbringes for domstolene"
+  ],
+  "exceptions": [
+    "sagen afvises fra realitetsbehandling som følge af oprindelige formelle mangler"
+  ],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "omkostningsgodtgørelse",
+    "klage",
+    "domstole"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2023,
+    "title": "Adgangen til omkostningsgodtgørelse",
+    "chunk_id": "d3f9c5b2-8f4e-4b9e-9f3e-2b8f6e9d7c3a",
+    "structure_id": "4.31.3",
+    "summary": "Adgangen til omkostningsgodtgørelse kræver, at afgørelsen påklages eller indbringes for domstolene, med undtagelse af sager afvist på grund af formelle mangler."
+  },
+  "embedding_text": "Stk. 4. Adgangen til at opnå omkostningsgodtgørelse efter stk. 3 er betinget af, at skattemyndighedens afgørelse påklages eller indbringes for domstolene. Der ydes kun omkostningsgodtgørelse, i det omfang sagen ikke afvises fra realitetsbehandling som følge af oprindelige formelle mangler i forbindelse med klagen eller stævningen.",
+  "quality_score": 0.95,
+  "tags": [
+    "omkostningsgodtgørelse",
+    "klage",
+    "realitetsbehandling"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "omkostningsgodtgørelse",
+      "realitetsbehandling"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:13:11.134618",
+    "prompt_hash": "773e92b88d7923ba78c1355b9ec0f881",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "36b0b941-9436-4149-80a4-9d66badfa328",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 2. Til udbytte henregnes:",
+      "1)\tAlt, hvad der af selskabet udloddes til aktuelle aktionærer eller andelshavere, jf. dog stk. 3, og afståelsessummer omfattet af § 16 B, stk. 1.(652)"
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      1023,
+      1024
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:44:07.742289"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 2. Til udbytte henregnes: → 1)\tAlt, hvad der af selskabet udloddes til aktuelle aktionærer eller andelshavere, jf. dog stk. 3, og afståelsessummer omfattet af § 16 B, stk. 1.(652)\n**",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "652",
+      "char_offset": 146,
+      "context": "t af § 16 B, stk. 1.(652)"
+    }
+  ],
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 2. Til udbytte henregnes: → 1)\tAlt, hvad der af selskabet udloddes til aktuelle aktionærer eller andelshavere, jf. dog stk. 3, og afståelsessummer omfattet af § 16 B, stk. 1.(652): 1)\tAlt, hvad der af selskabet udloddes til aktuelle aktionærer eller andelshavere, jf. dog stk. 3, og afståelsessummer omfattet af § 16 B, stk. 1.(652)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:44:07.742498",
+    "prompt_hash": "e233dcd85216083ac23429e08118dca7",
+    "version": "1.0"
+  }
+}

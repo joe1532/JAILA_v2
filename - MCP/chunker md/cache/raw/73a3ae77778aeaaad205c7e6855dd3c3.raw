@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "78930aea-0c54-4618-a188-e968cf64c644",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 15\tB. (Ophævet).",
+      "Stk. 2. Aktiverne omfattet af bundfradraget i stk. 1, 1. pkt., er:",
+      "4) P\tåhængskøretøjer, der er konstrueret og indrettet til ophold og beboelse.(593)"
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      965,
+      966
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:33:56.911480"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 15\tB. (Ophævet). → Stk. 2. Aktiverne omfattet af bundfradraget i stk. 1, 1. pkt., er: → 4) P\tåhængskøretøjer, der er konstrueret og indrettet til ophold og beboelse.(593)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_l",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "593",
+      "char_offset": 77,
+      "context": " ophold og beboelse.(593)"
+    }
+  ],
+  "text_for_embedding": "§ 15\tB. (Ophævet). → Stk. 2. Aktiverne omfattet af bundfradraget i stk. 1, 1. pkt., er: → 4) P\tåhængskøretøjer, der er konstrueret og indrettet til ophold og beboelse.(593): 4) P\tåhængskøretøjer, der er konstrueret og indrettet til ophold og beboelse.(593)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:33:56.913196",
+    "prompt_hash": "73a3ae77778aeaaad205c7e6855dd3c3",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Tilskud, der ydes af Vejdirektoratet eller af andre offentli..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Tilskud, der ydes af Vejdirektoratet eller af andre offentli...",
+    "chunk_id": "cc31bc17-e7ad-4f4a-97a4-cb0e98a98234",
+    "structure_id": "42.1",
+    "summary": "Fallback chunk for Stk. 2. Tilskud, der ydes af Vejdirektoratet eller af andre offentli...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Tilskud, der ydes af Vejdirektoratet eller af andre offentli...\nStk. 2. Tilskud, der ydes af Vejdirektoratet eller af andre offentlige myndigheder til foranstaltninger til begrænsning af støj fra veje, medregnes ikke til den skattepligtige indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.333815",
+    "prompt_hash": "c0659cc36c1f35871f217a8cfb2825f9",
+    "version": "1.0"
+  }
+}

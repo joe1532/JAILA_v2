@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 45",
+  "subsection": "",
+  "main_rule": "(259) Landsskatteretten kan uanset klagens formulering foretage afledte ændringe..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 45"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 45. (259) Landsskatteretten kan uanset klagens formulering foretage afledte ændringe...",
+    "chunk_id": "0c5c7155-85c1-45a6-b1e8-336ec260f9aa",
+    "structure_id": "4.22",
+    "summary": "Fallback chunk for § 45. (259) Landsskatteretten kan uanset klagens formulering foretage afledte ændringe...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 45. (259) Landsskatteretten kan uanset klagens formulering foretage afledte ændringe...\nLandsskatteretten uanset klagens formulering tillige foretage ændringer i andre ansættelser og dele af ejendomsvurderingen, hvis ændringerne eren følge af faktiske eller retlige forhold, der indgår i prøvelsen af det påklagede.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.662027",
+    "prompt_hash": "fe154e04961ba882e2223b8ce5c91808",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 26",
+  "subsection": "stk. 5",
+  "main_rule": "Fristerne i §§ 26, 27, 31, 32 og 34 a finder anvendelse på s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 26",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Fristerne i §§ 26, 27, 31, 32 og 34 a finder anvendelse på s...",
+    "chunk_id": "78a4d4bd-f869-4b0a-8d56-61f310376a7e",
+    "structure_id": "3.26.4",
+    "summary": "Fallback chunk for Stk. 5. Fristerne i §§ 26, 27, 31, 32 og 34 a finder anvendelse på s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Fristerne i §§ 26, 27, 31, 32 og 34 a finder anvendelse på s...\nStk. 5. Fristerne i §§ 26, 27, 31, 32 og 34 a finder anvendelse på stk. 1 og 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.561743",
+    "prompt_hash": "74756c5da93b377eafe9bd4dfb9e4982",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 33A",
+  "subsection": "stk. 2",
+  "main_rule": "Klageren kan vælge at indbringe afgørelsen for domstolene indtil modtagelse af oplysninger om afgørelsens indhold.",
+  "conditions": [
+    "afgørelse påklaget til administrativ klageinstans",
+    "modtagelse af oplysninger om afgørelsens indhold"
+  ],
+  "exceptions": [
+    "almindelige vurderinger og omvurderinger fra og med 2013",
+    "vurderinger efter ejendomsvurderingsloven"
+  ],
+  "related_sections": [
+    "§ 1",
+    "stk. 2",
+    "nr. 1067",
+    "nr. 1635",
+    "nr. 1535",
+    "nr. 61"
+  ],
+  "cross_references": [
+    "lovbekendtgørelse nr. 1067 af 30. august 2013",
+    "lov nr. 1635 af 26. december 2013",
+    "lov nr. 1535 af 27. december 2014",
+    "lov nr. 61 af 16. januar 2017"
+  ],
+  "legal_concepts": [
+    "administrativ klageinstans",
+    "domstolsprøvelse",
+    "retstab"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2013,
+    "title": "Klageadgang og domstolsprøvelse",
+    "chunk_id": "b7f3c9d4-8f4e-4e2b-9f3b-5f1e5a6c9d3e",
+    "structure_id": "4.25.1",
+    "summary": "Klageren kan indbringe en afgørelse for domstolene, hvis den er påklaget til en administrativ klageinstans, med visse undtagelser for vurderinger."
+  },
+  "embedding_text": "Stk. 2. Er en afgørelse påklaget til en administrativ klageinstans, kan klageren i stedet vælge at indbringe afgørelsen for domstolene indtil det tidspunkt, hvor klageren i forbindelse med en høring har modtaget oplysninger om indholdet af den afgørelse, som sagens oplysninger efter skatteankeforvaltningens vurdering vil føre til. Indbringes en afgørelse, der først har været påklaget til en administrativ klageinstans, for domstolene, kan retten tillade, at et nyt spørgsmål inddrages under retssagen, hvis det har en klar sammenhæng med det spørgsmål, som har givet grundlag for retssagen, og det må anses for undskyldeligt, at spørgsmålet ikke har været inddraget tidligere, eller der er grund til at antage, at en nægtelse af tilladelse vil medføre et uforholdsmæssigt retstab for parten. 1. pkt. finder dog ikke anvendelse på almindelige vurderinger og omvurderinger, der er foretaget fra og med 2013 efter reglerne i den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 30. august 2013, som ændret ved § 1 i lov nr. 1635 af 26. december 2013, lov nr. 1535 af 27. december 2014 og § 1 i lov nr. 61 af 16. januar 2017, vurderinger og afgørelser efter ejendomsvurderingsloven og afgørelser om vurderinger efter reglerne i denne lovs kapitel 12.",
+  "quality_score": 0.95,
+  "tags": [
+    "administrativ klageinstans",
+    "retssag",
+    "klage",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.96,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "administrativ klageinstans",
+      "klage"
+    ],
+    "øvrige": [
+      "retssag",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:10:49.461068",
+    "prompt_hash": "5659140529f1f50dde111136ca150010",
+    "version": "1.0"
+  }
+}

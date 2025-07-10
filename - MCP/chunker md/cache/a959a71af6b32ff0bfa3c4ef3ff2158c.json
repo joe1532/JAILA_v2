@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 25",
+  "subsection": "stk. 4",
+  "main_rule": "Tegningsretter til aktier, der ikke er omfattet af § 25, bet..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 25",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Tegningsretter til aktier, der ikke er omfattet af § 25, bet...",
+    "chunk_id": "9790a282-842a-4975-9e88-6cf405b46177",
+    "structure_id": "39.3",
+    "summary": "Fallback chunk for Stk. 4. Tegningsretter til aktier, der ikke er omfattet af § 25, bet...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Tegningsretter til aktier, der ikke er omfattet af § 25, bet...\nStk. 4. Tegningsretter til aktier, der ikke er omfattet af § 25, betragtes som aktier. Tegningsretter anses for erhvervet for et beløb opgjort som summen af købesummen for tegningsretten og det beløb, der skal betales ved tegningen. Tegningsretter anses for afstået for et beløb opgjort som summen af salgssummen for tegningsretten og det beløb, der skal betales ved tegningen.(145)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.547723",
+    "prompt_hash": "a959a71af6b32ff0bfa3c4ef3ff2158c",
+    "version": "1.0"
+  }
+}

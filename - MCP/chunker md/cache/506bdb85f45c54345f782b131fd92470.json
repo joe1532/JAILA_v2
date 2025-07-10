@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "stk. 4",
+  "main_rule": "For fordringer, som i den skattepligtiges ejertid optages ti..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10",
+    "§ 13",
+    "§ 18",
+    "stk. 4",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "selvangivelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "selvangivelse",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. For fordringer, som i den skattepligtiges ejertid optages ti...",
+    "chunk_id": "0479180d-3853-49a5-ba65-3266b64fc08f",
+    "structure_id": "15.3",
+    "summary": "Fallback chunk for Stk. 4. For fordringer, som i den skattepligtiges ejertid optages ti...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. For fordringer, som i den skattepligtiges ejertid optages ti...\nStk. 4. For fordringer, som i den skattepligtiges ejertid optages til handel på et reguleret marked uden i forvejen at være optaget til handel, anses betingelserne i stk. 1 for opfyldt, hvis told- og skatteforvaltningen har modtaget oplysninger om erhvervelsen af fordringen inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, for det indkomstår, hvor fordringen optages til handel på et reguleret marked. Betingelserne i 1. pkt. anses for opfyldt, hvis told- og skatteforvaltningen uanset tidsfristen i 1. pkt. har modtaget oplysninger om besiddelsen ved indberetning efter skatteindberetningslovens § 18. Stk. 2, 2. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.464898",
+    "prompt_hash": "506bdb85f45c54345f782b131fd92470",
+    "version": "1.0"
+  }
+}

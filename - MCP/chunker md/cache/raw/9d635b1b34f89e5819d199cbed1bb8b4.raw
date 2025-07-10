@@ -1,0 +1,44 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 33A",
+  "subsection": "stk. 5",
+  "main_rule": "Der kan i henstandsbevillingen tages forbehold for modregning i henstandsbeløbet for krav, som klageren måtte få mod det offentlige.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "henstandsbevilling",
+    "modregning",
+    "offentlige krav"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Henstandsbevilling og modregning",
+    "chunk_id": "d3f5b6e2-8c4f-4a3b-9b7e-2f8c3e6d9f1a",
+    "structure_id": "4.27.3",
+    "summary": "Stk. 5 omhandler muligheden for at tage forbehold for modregning i henstandsbeløbet for krav mod det offentlige."
+  },
+  "embedding_text": "Stk. 5. Der kan i henstandsbevillingen tages forbehold for modregning i henstandsbeløbet for krav, som klageren måtte få mod det offentlige.",
+  "quality_score": 0.9,
+  "tags": [
+    "henstandsbevilling",
+    "modregning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "henstandsbevilling",
+      "modregning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:11:29.942673",
+    "prompt_hash": "9d635b1b34f89e5819d199cbed1bb8b4",
+    "version": "1.0"
+  }
+}

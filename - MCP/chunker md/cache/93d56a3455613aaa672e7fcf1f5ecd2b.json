@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e1020786-e8f0-41a8-bb82-acbd35f66964",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser.",
+      "Stk. 6. Den skattepligtige værdi af en lystbåd, der er stillet til rådighed af en arbejdsgiver som nævnt i stk. 1, sættes til 2% pr. uge af bådens anskaffelsessum inkl. moms og levering.(622) Såfremt en lystbåd som led i et ansættelsesforhold er stillet til rådighed for en ansat direktør eller anden medarbejder med væsentlig indflydelse på egen aflønningsform, anses den pågældende at have lystbåden til rådighed hele året.(623) Hvis lystbåden er stillet til rådighed for flere direktører eller andre medarbejdere med væsentlig indflydelse på egen aflønningsform, fordeles den skattepligtige værdi ligeligt. Den skattepligtige værdi nedsættes i forhold til antallet af dage, lystbåden stilles til rådighed for eller udlejes til andre personer, som ikke er omfattet af 3. pkt., eller som ikke er nærtstående. 2.-4. pkt. finder dog ikke anvendelse, såfremt lystbåden som led i et ansættelsesforhold stilles til rådighed for andre ansatte, som er uden væsentlig indflydelse på egen aflønningsform, eller som ikke er nærtstående, i 13 uger eller mere pr. år, heraf mindst 8 uger i perioden uge 22-34. Som nærtstående anses den skattepligtiges ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer. Stedbarns- og adoptivforhold sidestilles med ægte slægtskabsforhold. 2.-4. pkt. finder heller ikke anvendelse, såfremt den arbejdsgiver, der som led i et ansættelsesforhold stiller en lystbåd til rådighed, har det som hovederhverv at producere lystbåde eller dele af lystbåde, og hvor det er et nødvendigt led i produktionen heraf at testsejle virksomhedens lystbåde og den ansatte direktør eller medarbejderen med væsentlig indflydelse på egen aflønningsform har det som overvejende beskæftigelse at producere og afsætte lystbåde eller dele af lystbåde.(624) Den skattepligtige værdi efter 1. og 2. pkt. nedsættes med den skattepligtiges betaling i indkomståret til arbejdsgiveren mv. for råderetten."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      994,
+      995
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:38:58.404125"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når til",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "622",
+      "char_offset": 186,
+      "context": "l. moms og levering.(622) Såfremt en lystbåd "
+    },
+    {
+      "note_number": "623",
+      "char_offset": 425,
+      "context": " rådighed hele året.(623) Hvis lystbåden er s"
+    },
+    {
+      "note_number": "624",
+      "char_offset": 1818,
+      "context": "er dele af lystbåde.(624) Den skattepligtige "
+    }
+  ],
+  "text_for_embedding": "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser. → Stk. 6. Den skattepligtige værdi af en lystbåd, der er stillet til rådighed af en arbejdsgiver som nævnt i stk. 1, sættes til 2% pr. uge af bådens anskaffelsessum inkl. moms og levering.(622) Såfremt en lystbåd som led i et ansættelsesforhold er stillet til rådighed for en ansat direktør eller anden medarbejder med væsentlig indflydelse på egen aflønningsform, anses den pågældende at have lystbåden til rådighed hele året.(623) Hvis lystbåden er stillet til rådighed for flere direktører eller andre medarbejdere med væsentlig indflydelse på egen aflønningsform, fordeles den skattepligtige værdi ligeligt. Den skattepligtige værdi nedsættes i forhold til antallet af dage, lystbåden stilles til rådighed for eller udlejes til andre personer, som ikke er omfattet af 3. pkt., eller som ikke er nærtstående. 2.-4. pkt. finder dog ikke anvendelse, såfremt lystbåden som led i et ansættelsesforhold stilles til rådighed for andre ansatte, som er uden væsentlig indflydelse på egen aflønningsform, eller som ikke er nærtstående, i 13 uger eller mere pr. år, heraf mindst 8 uger i perioden uge 22-34. Som nærtstående anses den skattepligtiges ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer. Stedbarns- og adoptivforhold sidestilles med ægte slægtskabsforhold. 2.-4. pkt. finder heller ikke anvendelse, såfremt den arbejdsgiver, der som led i et ansættelsesforhold stiller en lystbåd til rådighed, har det som hovederhverv at producere lystbåde eller dele af lystbåde, og hvor det er et nødvendigt led i produktionen heraf at testsejle virksomhedens lystbåde og den ansatte direktør eller medarbejderen med væsentlig indflydelse på egen aflønningsform har det som overvejende beskæftigelse at producere og afsætte lystbåde eller dele af lystbåde.(624) Den skattepligtige værdi efter 1. og 2. pkt. nedsættes med den skattepligtiges betaling i indkomståret til arbejdsgiveren mv. for råderetten.: Stk. 6. Den skattepligtige værdi af en lystbåd, der er stillet til rådighed af en arbejdsgiver som nævnt i stk. 1, sættes til 2% pr. uge af bådens anskaffelsessum inkl. moms og levering.(622) Såfremt en lystbåd som led i et ansættelsesforhold er stillet til rådighed for en ansat direktør eller anden medarbejder med væsentlig indflydelse på egen aflønningsform, anses den pågældende at have lystbåden til rådighed hele året.(623) Hvis lystbåden er stillet til rådighed for flere direktører eller and...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:38:58.405711",
+    "prompt_hash": "93d56a3455613aaa672e7fcf1f5ecd2b",
+    "version": "1.0"
+  }
+}

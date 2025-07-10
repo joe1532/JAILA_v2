@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 15",
+  "subsection": "stk. 4",
+  "main_rule": "(583)Ønsker ejere, andelshavere og lejere i et indkomstår at..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 15",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (583)Ønsker ejere, andelshavere og lejere i et indkomstår at...",
+    "chunk_id": "abfc1c97-da08-4043-a66c-8b3b46ee84b2",
+    "structure_id": "119.2",
+    "summary": "Fallback chunk for Stk. 4. (583)Ønsker ejere, andelshavere og lejere i et indkomstår at...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (583)Ønsker ejere, andelshavere og lejere i et indkomstår at...\nStk. 4. (583)Ønsker ejere, andelshavere og lejere i et indkomstår at anvende både stk. 1 og 2 og § 15 P, stk. 1 og 2, på samme bolig, skal der foretages en forholdsmæssig opgørelse af bundfradragene i forhold til indkomståret. Det samlede bundfradrag opgjort efter\n1. p\tkt. kan ikke overstige det højeste bundfradrag opgjort efter enten stk. 1 og 2 eller § 15 P, stk. 1 og 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.380600",
+    "prompt_hash": "a521cde23877b72b84f7c6c8eaae4e60",
+    "version": "1.0"
+  }
+}

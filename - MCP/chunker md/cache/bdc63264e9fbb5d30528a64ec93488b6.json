@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "§ 5",
+  "subsection": "stk. 5",
+  "main_rule": "(130) § 5 har virkning for tab, der vedrører tiden efter den..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1994,
+    "title": "Stk. 5. (130) § 5 har virkning for tab, der vedrører tiden efter den...",
+    "chunk_id": "eb0bb606-b29c-4fb5-a88b-c2e48c63d259",
+    "structure_id": "47.4",
+    "summary": "Fallback chunk for Stk. 5. (130) § 5 har virkning for tab, der vedrører tiden efter den...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (130) § 5 har virkning for tab, der vedrører tiden efter den...\nStk. 5. (130) § 5 har virkning for tab, der vedrører tiden efter den 30. november 1994.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.104850",
+    "prompt_hash": "bdc63264e9fbb5d30528a64ec93488b6",
+    "version": "1.0"
+  }
+}

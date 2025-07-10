@@ -1,0 +1,67 @@
+{
+  "law": "Registreringsafgiftsloven",
+  "section": "§ 7",
+  "subsection": "stk. 4",
+  "main_rule": "Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser.",
+  "conditions": [
+    "afgiftspligtig værdi af nye køretøjer",
+    "afgiftspligtig værdi af brugte køretøjer",
+    "godtgørelse fastsættelse",
+    "afslag på genoptagelse",
+    "bindende svar"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9, stk. 4",
+    "§ 4, stk. 6",
+    "§ 5, stk. 7",
+    "§ 10",
+    "§ 7 b"
+  ],
+  "cross_references": [
+    "Registreringsafgiftslovens § 9, stk. 4",
+    "Registreringsafgiftslovens § 4, stk. 6",
+    "Registreringsafgiftslovens § 5, stk. 7",
+    "Registreringsafgiftslovens § 10",
+    "Registreringsafgiftslovens § 7 b"
+  ],
+  "legal_concepts": [
+    "afgiftspligtig værdi",
+    "godtgørelse",
+    "genoptagelse",
+    "bindende svar"
+  ],
+  "metadata": {
+    "law_id": "registreringsafgiftsloven",
+    "year": 2023,
+    "title": "Motorankenævnene afgør klager",
+    "chunk_id": "d3b5f8a2-9c4b-4f3e-8f7d-1e2b6c9a7f4e",
+    "structure_id": "2.10",
+    "summary": "Motorankenævnene behandler klager over afgørelser vedrørende afgiftspligtig værdi og godtgørelse for køretøjer."
+  },
+  "embedding_text": "§ 7. Motorankenævnene afgør klager over told- og skatteforvaltningens afgørelser vedrørende afgiftspligtig værdi af nye og brugte køretøjer samt godtgørelse efter registreringsafgiftsloven.",
+  "quality_score": 0.9,
+  "tags": [
+    "registreringsafgift",
+    "bindende svar",
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9750000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "registreringsafgift",
+      "bindende svar",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:43:54.081394",
+    "prompt_hash": "23d20918d05919e8be49369a17465719",
+    "version": "1.0"
+  }
+}

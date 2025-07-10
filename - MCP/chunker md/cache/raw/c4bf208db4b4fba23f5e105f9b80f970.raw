@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "27e014ab-c15e-4cb1-9163-368ac035a20a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 21.\t(42)Gevinst ved eftergivelse, forældelse, konfusion eller præklusion af gæld medregnes i det omfang, gælden nedskrives til et lavere beløb end fordringens værdi for kreditor på tidspunktet for gældseftergivelsen mv., jf. tillige § 24 om gevinst som følge af gældseftergivelse ved akkord mv."
+    ],
+    "section_info": {
+      "paragraf": "21"
+    },
+    "line_range": [
+      123,
+      124
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:31:07.500878"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 21.\t(42)Gevinst ved eftergivelse, forældelse, konfusion eller præklusion af gæld medregnes i det omfang, gælden nedskrives til et lavere beløb end fordringens værdi for kreditor på tidspunktet for gældseftergivelsen mv., jf. tillige § 24 om gevinst som følge af gældseftergivelse ved akkord mv.\n**CHUNK TYPE:** paragraf\n**HEADER NI",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "42",
+      "char_offset": 6,
+      "context": "§ 21.\t(42)Gevinst ved eftergiv"
+    }
+  ],
+  "text_for_embedding": "§ 21.\t(42)Gevinst ved eftergivelse, forældelse, konfusion eller præklusion af gæld medregnes i det omfang, gælden nedskrives til et lavere beløb end fordringens værdi for kreditor på tidspunktet for gældseftergivelsen mv., jf. tillige § 24 om gevinst som følge af gældseftergivelse ved akkord mv.: § 21.\t(42)Gevinst ved eftergivelse, forældelse, konfusion eller præklusion af gæld medregnes i det omfang, gælden nedskrives til et lavere beløb end fordringens værdi for kreditor på tidspunktet for gældseftergivelsen mv., jf. tillige § 24 om gevinst som følge af gældseftergivelse ved akkord mv....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:31:07.500922",
+    "prompt_hash": "c4bf208db4b4fba23f5e105f9b80f970",
+    "version": "1.0"
+  }
+}

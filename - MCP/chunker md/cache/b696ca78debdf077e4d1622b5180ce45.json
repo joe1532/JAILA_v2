@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "Fortjeneste eller tab ved afståelse af en ejendom medregnes ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Fortjeneste eller tab ved afståelse af en ejendom medregnes ...",
+    "chunk_id": "89a0157c-dcae-4556-82ad-1fcb740a89e4",
+    "structure_id": "16.5",
+    "summary": "Fallback chunk for Stk. 6. Fortjeneste eller tab ved afståelse af en ejendom medregnes ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Fortjeneste eller tab ved afståelse af en ejendom medregnes ...\nStk. 6. Fortjeneste eller tab ved afståelse af en ejendom medregnes ikke til den skattepligtige indkomst, hvis(83)\n1)\tder på ejendommen har været opført et hus, der er blevet væsentligt beskadiget,\n2)\tbeskadigelsen ikke skyldes forsæt eller grov uagtsomhed fra ejeren eller personer i ejerens husstand og\n3)\tejendommen på tidspunktet umiddelbart forud for beskadigelsen kunne været afstået skattefrit efter stk. 1-3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:55.580795",
+    "prompt_hash": "b696ca78debdf077e4d1622b5180ce45",
+    "version": "1.0"
+  }
+}

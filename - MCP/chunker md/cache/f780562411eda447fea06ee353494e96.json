@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ded62228-ec29-4b74-b8fa-d91c1a4327c4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 5. Ved nedskrivning af henstandssaldoen efter stk. 3 og 4 kan saldoen ikke nedskrives til mindre end 0 kr."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      361,
+      362
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:12:28.827692"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 5. Ved nedskrivning af henstandssaldoen efter stk. 3 og 4 kan saldoen ikke nedskrives til mindre end 0 kr.\n**CHUNK TYP",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 5. Ved nedskrivning af henstandssaldoen efter stk. 3 og 4 kan saldoen ikke nedskrives til mindre end 0 kr.: Stk. 5. Ved nedskrivning af henstandssaldoen efter stk. 3 og 4 kan saldoen ikke nedskrives til mindre end 0 kr....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:12:28.827822",
+    "prompt_hash": "f780562411eda447fea06ee353494e96",
+    "version": "1.0"
+  }
+}

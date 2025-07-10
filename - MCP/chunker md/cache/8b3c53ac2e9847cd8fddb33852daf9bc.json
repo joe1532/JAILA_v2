@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "38f31780-13d0-411b-b0ef-43c9f710afff",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "5)\t(19) Ejer fast ejendom her i landet eller har indtægter af"
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      37,
+      40
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:03:12.332975"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 5)\t(19) Ejer fast ejendom her i landet eller har indtægter af\n**CHUNK ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "19",
+      "char_offset": 3,
+      "context": "5)\t(19) Ejer fast ejendom h"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 5)\t(19) Ejer fast ejendom her i landet eller har indtægter af: 5)\t(19) Ejer fast ejendom her i landet eller har indtægter af\nsamme eller af her i landet oprettet familiefideikommis, jf. lov nr. 139 af 1. maj 1954 § 2, stk. 1, herunder kapital\nbåndlagt i overensstemmelse med reglerne i § 4 i lov nr. 563 af 4. oktober 1919 eller i § 6 i lov nr. 139 af 1. maj 1954. Skattepligten omfatter endvidere fortjeneste ved afståelse af fast ejendom omfattet af ejendomsavancebeskatningsloven eller afskrivningslovens § 21....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:03:12.333062",
+    "prompt_hash": "8b3c53ac2e9847cd8fddb33852daf9bc",
+    "version": "1.0"
+  }
+}

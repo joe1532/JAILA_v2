@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 kan den ledende retsformand efter indstilling fra skatteankeforvaltningen bestemme, at en kontorchef eller en anden ansat i skatteankeforvaltningen skal deltage i afgørelsen af en klage",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (49)Uanset stk. 1 kan den ledende retsformand efter indstill...",
+    "chunk_id": "35dfb22f-49a2-493c-b23a-5cdaf007b919",
+    "structure_id": "2.17.1",
+    "summary": "Fallback chunk for Stk. 2. (49)Uanset stk. 1 kan den ledende retsformand efter indstill...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (49)Uanset stk. 1 kan den ledende retsformand efter indstill...\nStk. 2. (49)Uanset stk. 1 kan den ledende retsformand efter indstilling fra skatteankeforvaltningen bestemme, at en kontorchef eller en anden ansat i skatteankeforvaltningen skal deltage i afgørelsen af en klage. I sådanne tilfælde har den pågældende samme beføjelser som en retsformand. Er voteringen ikke enstemmig, overgår klagen dog til behandling efter reglerne i stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.400078",
+    "prompt_hash": "f1f04b56c7da9c0affd66e2f2d15c032",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 2",
+  "main_rule": "1 nævnte indkomster, der overstiger et grundbeløb på 25.000 kr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 2. Af den del af summen af de i stk. 1 nævnte indkomster, der o...",
+    "chunk_id": "9ff373dd-aec1-4816-9216-9b9ca14ef0e8",
+    "structure_id": "38.1",
+    "summary": "Fallback chunk for Stk. 2. Af den del af summen af de i stk. 1 nævnte indkomster, der o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Af den del af summen af de i stk. 1 nævnte indkomster, der o...\nStk. 2. Af den del af summen af de i stk. 1 nævnte indkomster, der overstiger et grundbeløb på 25.000 kr. (2010-niveau), medregnes 85% til den skattepligtige indkomst. Grundbeløbet reguleres efter personskattelovens § 20.(177)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.731074",
+    "prompt_hash": "0a6ec54743c43721cb6eba72b81aa7d3",
+    "version": "1.0"
+  }
+}

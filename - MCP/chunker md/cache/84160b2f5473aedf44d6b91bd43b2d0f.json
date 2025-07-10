@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Ved den skattepligtiges indkomstopgørelse medregnes den del ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "CFC-regler",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "CFC-regler",
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Ved den skattepligtiges indkomstopgørelse medregnes den del ...",
+    "chunk_id": "e6a6397c-abf0-4358-b49b-d96cf078607a",
+    "structure_id": "128.6",
+    "summary": "Fallback chunk for Stk. 7. Ved den skattepligtiges indkomstopgørelse medregnes den del ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Ved den skattepligtiges indkomstopgørelse medregnes den del ...\nStk. 7. Ved den skattepligtiges indkomstopgørelse medregnes den del af selskabets CFC-indkomst, der svarer til den gennemsnitlige andel af selskabets samlede aktiekapital, som den skattepligtige har ejet i indkomståret. Der medregnes dog kun indkomst optjent af selskabet i den del af den skattepligtiges indkomstår, hvor den skattepligtige har kontrol over datterselskabet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.363733",
+    "prompt_hash": "84160b2f5473aedf44d6b91bd43b2d0f",
+    "version": "1.0"
+  }
+}

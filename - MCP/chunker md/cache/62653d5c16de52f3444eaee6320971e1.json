@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 14",
+  "subsection": "stk. 5",
+  "main_rule": "(618)Den skattepligtige værdi af en sommerbolig, der er stil..",
+  "conditions": [
+    "en sommerbolig som led i et ansættelsesforhold er stillet til rådighed for en ansat direktør eller en anden medarbejder med væsentlig indflydelse på egen aflønningsform, anses den pågældende at have sommerboligen til rådighed hele året",
+    "sommerboligen som ledi et ansættelsesforhold stilles til rådighed for andre ansatte, som er uden væsentlig indflydelse på egen aflønningsform, eller som ikke er nærtstående, i 13 uger eller mere pr"
+  ],
+  "exceptions": [
+    "anvendelse, såfremt sommerboligen som ledi et ansættelsesforhold stilles til rådighed for andre ansatte, som er uden væsentlig indflydelse på egen aflønningsform, eller som ikke er nærtstående, i 13 uger eller mere pr"
+  ],
+  "related_sections": [
+    "§ 14",
+    "stk. 5",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (618)Den skattepligtige værdi af en sommerbolig, der er stil...",
+    "chunk_id": "09d2599a-6ee1-4a21-be04-bc4973eadb08",
+    "structure_id": "121.4",
+    "summary": "Fallback chunk for Stk. 5. (618)Den skattepligtige værdi af en sommerbolig, der er stil...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (618)Den skattepligtige værdi af en sommerbolig, der er stil...\nStk. 5. (618)Den skattepligtige værdi af en sommerbolig, der er stillet til rådighed(619) af en arbejdsgiver som nævnt i stk. 1, sættes til 1/2 pct. pr. uge af dansk ejendomsværdi eller hermed sammenlignelig udenlandsk ejendomsværdi(620) pr. 1. januar året før rådighedsåret eller i tilfælde, hvor der ikke er ansat en ejendomsværdi, handelsværdien som nævnt i ejendomsskattelovens § 14, stk. 2, pr. 1. januar året før rådighedsåret for hver af ugerne 22-34 og 1/4 pct. for hver af årets øvrige uger. Såfremt en sommerbolig som led i et ansættelsesforhold er stillet til rådighed for en ansat direktør eller en anden medarbejder med væsentlig indflydelse på egen aflønningsform, anses den pågældende at have sommerboligen til rådighed hele året.(621) Hvis sommerboligen er stillet til rådighed for flere direktører eller andre medarbejdere med væsentlig indflydelse\npå egen aflønningsform, fordeles den skattepligtige værdi ligeligt. Den skattepligtige værdi nedsættes i forhold til antallet af dage, sommerboligen stilles til rådighed for eller udlejes til andre personer, som ikke er omfattet af 3. pkt., eller som ikke er nærtstående. 2.-4. pkt. finder dog ikke anvendelse, såfremt sommerboligen som ledi et ansættelsesforhold stilles til rådighed for andre ansatte, som er uden væsentlig indflydelse på egen aflønningsform, eller som ikke er nærtstående, i 13 uger eller mere pr. år, heraf mindst 8 uger i perioden uge 22-34. Som nærtstående anses den skattepligtiges ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer. Stedbarns- og adoptivforhold sidestilles med ægte slægtskabsforhold. Den skattepligtige værdi efter 1. og 2. pkt. nedsættes med den skattepligtiges betaling i indkomståret til arbejdsgiveren mv. for råderetten.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.694428",
+    "prompt_hash": "62653d5c16de52f3444eaee6320971e1",
+    "version": "1.0"
+  }
+}

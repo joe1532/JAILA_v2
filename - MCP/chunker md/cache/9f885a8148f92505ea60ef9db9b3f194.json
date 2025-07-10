@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 38",
+  "subsection": "",
+  "main_rule": "I tilfælde, hvor der af stat eller kommune er givet henstand med skattens betali..",
+  "conditions": [
+    "der sker udpantning for skatten, ved indsigelse for fogeden unddrage sig fra forpligtelsen til i rette tid at indbetale den alt forfaldne del af skatten, medmindre der forinden foreligger en af kompetent myndighed truffen afgørelse for, enten at en ændring bør finde sted, eller at ansættelsen er sket med urette eller er ugyldig",
+    "på godtgørelse af for meget erlagt skat, tilkommer der ham renter 5 pct"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 38"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "klage"
+  ],
+  "tags": [
+    "fradrag",
+    "klage",
+    "renter"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "procedurer": [
+      "klage"
+    ],
+    "sanktioner": [
+      "renter"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 38. I tilfælde, hvor der af stat eller kommune er givet henstand med skattens betali...",
+    "chunk_id": "a350d80f-bf6a-4f7b-93ff-363da9300efa",
+    "structure_id": "38",
+    "summary": "Fallback chunk for § 38. I tilfælde, hvor der af stat eller kommune er givet henstand med skattens betali...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 38. I tilfælde, hvor der af stat eller kommune er givet henstand med skattens betali...\nIngen kommune eller skatteansat kan ved at klage over skatteansættelsen eller, såfremt der sker udpantning for skatten, ved indsigelse for fogeden unddrage sig fra forpligtelsen til i rette tid at indbetale den alt forfaldne del af skatten, medmindre der forinden foreligger en af kompetent myndighed truffen afgørelse for, enten at en ændring bør finde sted, eller at ansættelsen er sket med urette eller er ugyldig. I de tilfælde, hvor skatteansættelsen senere forandres, berigtiges det beløb, som kommunen og den enkelte skatteyder skal betale, ved tillæg eller fradrag i den følgende skattetermin, om fornødent også ved tilbagebetaling af det indbetalte eller en del deraf. Har en skatteyder i disse tilfælde krav på godtgørelse af for meget erlagt skat, tilkommer der ham renter 5 pct. p a fra indbetalingsdagen at regne af det for meget erlagte skattebeløb.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:53.379816",
+    "prompt_hash": "9f885a8148f92505ea60ef9db9b3f194",
+    "version": "1.0"
+  }
+}

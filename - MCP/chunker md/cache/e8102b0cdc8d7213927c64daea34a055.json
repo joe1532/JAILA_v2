@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "3 og 4 tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget, hvis dette accepteres af alle klageberettigede, som ændringen skal vedrøre med skattemæssig virkning fra dette tidspunkt",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "genoptagelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. (170)Ændring af en vurdering efter stk. 3 og 4 tillægges ska...",
+    "chunk_id": "78102db6-c46d-4cb5-a3ed-767467910022",
+    "structure_id": "3.21.6",
+    "summary": "Fallback chunk for Stk. 7. (170)Ændring af en vurdering efter stk. 3 og 4 tillægges ska...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (170)Ændring af en vurdering efter stk. 3 og 4 tillægges ska...\nStk. 7. (170)Ændring af en vurdering efter stk. 3 og 4 tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget, hvis dette accepteres af alle klageberettigede, som ændringen skal vedrøre med skattemæssig virkning fra dette tidspunkt. Ændring af en vurdering efter stk. 3 og 4 tillægges skattemæssig virkning fra det tidspunkt, hvor ændringen foretages, hvis ikke alle de klageberettigede, som skal acceptere en skattemæssig virkning som nævnt i 1. pkt., accepterer.\nAfskæring af genoptagelse og revision af visse vurderinger",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:35.988802",
+    "prompt_hash": "e8102b0cdc8d7213927c64daea34a055",
+    "version": "1.0"
+  }
+}

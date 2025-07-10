@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 5",
+  "subsection": "stk. 5",
+  "main_rule": "1 er beløb, som er skattepligtige for foreninger og selskaber efter selskabsskattelovens § 5 B, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "§ 12",
+    "stk. 5",
+    "stk. 1",
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Uanset stk. 1 er beløb, som er skattepligtige for foreninger...",
+    "chunk_id": "59c0f0d9-090f-4666-99e1-1892701d3dc0",
+    "structure_id": "122.6",
+    "summary": "Fallback chunk for Stk. 5. Uanset stk. 1 er beløb, som er skattepligtige for foreninger...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Uanset stk. 1 er beløb, som er skattepligtige for foreninger...\nStk. 5. Uanset stk. 1 er beløb, som er skattepligtige for foreninger og selskaber efter selskabsskattelovens § 5 B, stk. 4, og fusionsskattelovens § 12, stk. 3, skattefrie for modtageren.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.969179",
+    "prompt_hash": "49c728b9068db43b9e49227d5ce0a9da",
+    "version": "1.0"
+  }
+}

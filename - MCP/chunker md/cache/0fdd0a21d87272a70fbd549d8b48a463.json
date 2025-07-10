@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 2",
+  "main_rule": "Til udbytte henregnes:\n1)\tAlt, hvad der af selskabet udloddes til aktuelle aktionærer eller andelshavere, jf",
+  "conditions": [
+    "gaven ydes i aktionærens eller andelshaverens ideelle interesse(654)"
+  ],
+  "exceptions": [
+    "en kontoførende investeringsforening, og som ikke tilfalder selskabet, instituttet eller inve- steringsforeningen"
+  ],
+  "related_sections": [
+    "§ 16",
+    "§ 21",
+    "stk. 2",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Til udbytte henregnes:",
+    "chunk_id": "5ea80d83-d85b-4fcc-8e3f-1f06c852d545",
+    "structure_id": "122.1",
+    "summary": "Fallback chunk for Stk. 2. Til udbytte henregnes:",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Til udbytte henregnes:\nStk. 2. Til udbytte henregnes:\n1)\tAlt, hvad der af selskabet udloddes til aktuelle aktionærer eller andelshavere, jf. dog stk. 3, og afståelsessummer omfattet af § 16 B, stk. 1.(652)\n2)\tUdlodning af likvidationsprovenu for tiden fra begyndelsen af det indkomstår, i hvilket ophør sker, til ophørstidspunktet fra et investeringsinstitut med minimumsbeskatning, der er omfattet af aktieavancebeskatningslovens § 21, i det omfang udlodningen ikke overstiger minimumsindkomsten, jf. § 16 C, stk. 3.\n3)\tDen del af minimumsindkomsten efter § 16 C, stk. 3, der ikke udloddes.\n4)\tUdbytteskat, der tilbagebetales fra en fremmed stat, Færøerne eller Grønland vedrørende aktier, der tilhører et selskab, et investeringsinstitut med minimumsbeskatning eller en investeringsforening bortset fra en kontoførende investeringsforening, og som ikke tilfalder selskabet, instituttet eller inve- steringsforeningen.(653)\n5)\tVærdien af en gave ved helt eller delvis vederlagsfri overdragelse af aktier m.v. i et selskab, når gaven ydes i aktionærens eller andelshaverens ideelle interesse(654).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.006888",
+    "prompt_hash": "0fdd0a21d87272a70fbd549d8b48a463",
+    "version": "1.0"
+  }
+}

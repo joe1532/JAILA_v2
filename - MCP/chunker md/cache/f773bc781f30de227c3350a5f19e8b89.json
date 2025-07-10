@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "Omregning af fremmed valuta i forbindelse med indeholdelse a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "indkomstskat",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. Omregning af fremmed valuta i forbindelse med indeholdelse a...",
+    "chunk_id": "61ca336f-3e82-4626-bdbf-6c4eba424c55",
+    "structure_id": "37.7",
+    "summary": "Fallback chunk for Stk. 8. Omregning af fremmed valuta i forbindelse med indeholdelse a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Omregning af fremmed valuta i forbindelse med indeholdelse a...\nStk. 8. Omregning af fremmed valuta i forbindelse med indeholdelse af indkomstskat af udbytter m.v. sker til Nationalbankens middelkurs på indeholdelsestidspunktet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.056202",
+    "prompt_hash": "f773bc781f30de227c3350a5f19e8b89",
+    "version": "1.0"
+  }
+}

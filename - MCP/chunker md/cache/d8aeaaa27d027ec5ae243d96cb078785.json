@@ -1,0 +1,55 @@
+{
+  "law": "et skibsfinansieringsinstitut",
+  "section": "§ 9",
+  "subsection": "stk. 4",
+  "main_rule": "(164) Skattepligtige, som efter de hidtil gældende regler ha..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9",
+    "§ 38",
+    "§ 14",
+    "§ 41",
+    "stk. 4",
+    "stk. 11"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "et_skibsfinansieringsinstitut",
+    "year": 1998,
+    "title": "Stk. 4. (164) Skattepligtige, som efter de hidtil gældende regler ha...",
+    "chunk_id": "c298f62c-fb91-42d7-b59c-f16dfeb3b25c",
+    "structure_id": "49.1",
+    "summary": "Fallback chunk for Stk. 4. (164) Skattepligtige, som efter de hidtil gældende regler ha...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (164) Skattepligtige, som efter de hidtil gældende regler ha...\nStk. 4. (164) Skattepligtige, som efter de hidtil gældende regler har fået tilladelse til at anvende realisationsprincippet i stedet for lagerprincippet ved opgørelsen af gevinst og tab på kontrakter, bevarer denne tilladelse. 1. pkt. gælder ikke for de i § 9 nævnte institutter, idet aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, dog kan vælge at bevare fondens hidtidige tilladelse til at anvende realisationsprincippet på swapaftaler, der er indgået i tilknytning til lån i fremmed valuta og de obligationer i danske kroner med en pålydende rente, som er lig med eller højere end mindste- renten efter § 38, jf. § 14, der er udstedt til finansiering heraf. Adgangen til at vælge realisationsprincippet er betinget af, at lånet er ydet i henhold til den statslige rentestøtteordning vedrørende skibsbygning på danske værfter på baggrund af en kontrakt, der er indgået inden den 1. januar 1998, og at aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, også anvender realisationsprincippet på de tilknyttede lån og obligationer, jf. § 41, stk. 11.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.498961",
+    "prompt_hash": "d8aeaaa27d027ec5ae243d96cb078785",
+    "version": "1.0"
+  }
+}

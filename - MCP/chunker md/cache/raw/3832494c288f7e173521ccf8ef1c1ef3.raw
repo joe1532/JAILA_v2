@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "82dd1ad7-8b9c-44f8-a2c1-e604113c7059",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147)",
+      "Stk. 11. (157) Ved opgørelsen af gevinst og tab på fordringer og gæld vedrørende fast ejendom, der er erhvervet henholdsvis påtaget før indkomståret 1998, kan personer og dødsboer, der er skattepligtige efter henholdsvis kildeskattelovens § 2, stk. 1, nr. 5, og dødsboskattelovens § 1, stk. 3, jf. kildeskattelovens § 2, stk. 1, nr. 5, ved anvendelse af reglerne i § 26, stk. 2 og 3, i stedet for anskaffelsessummen henholdsvis værdien ved forpligtelsens påtagelse benytte værdien ved begyndelsen af indkomståret 1998 eller værdien pr. 31. december 1997."
+    ],
+    "section_info": {
+      "stykke": "11"
+    },
+    "line_range": [
+      449,
+      450
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:28:22.390698"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 11. (157) Ved opgørelsen af gevinst og tab på fordringer og gæld vedrørende fast ejendom, der er erhvervet henholdsvis påtaget før indkomståret 199",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "157",
+      "char_offset": 9,
+      "context": "Stk. 11. (157) Ved opgørelsen af g"
+    }
+  ],
+  "text_for_embedding": "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 11. (157) Ved opgørelsen af gevinst og tab på fordringer og gæld vedrørende fast ejendom, der er erhvervet henholdsvis påtaget før indkomståret 1998, kan personer og dødsboer, der er skattepligtige efter henholdsvis kildeskattelovens § 2, stk. 1, nr. 5, og dødsboskattelovens § 1, stk. 3, jf. kildeskattelovens § 2, stk. 1, nr. 5, ved anvendelse af reglerne i § 26, stk. 2 og 3, i stedet for anskaffelsessummen henholdsvis værdien ved forpligtelsens påtagelse benytte værdien ved begyndelsen af indkomståret 1998 eller værdien pr. 31. december 1997.: Stk. 11. (157) Ved opgørelsen af gevinst og tab på fordringer og gæld vedrørende fast ejendom, der er erhvervet henholdsvis påtaget før indkomståret 1998, kan personer og dødsboer, der er skattepligtige efter henholdsvis kildeskattelovens § 2, stk. 1, nr. 5, og dødsboskattelovens § 1, stk. 3, jf. kildeskattelovens § 2, stk. 1, nr. 5, ved anvendelse af reglerne i § 26, stk. 2 og 3, i stedet for anskaffelsessummen henholdsvis værdien ved forpligtelsens påtagelse benytte værdien ved begyndelsen af ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:22.390817",
+    "prompt_hash": "3832494c288f7e173521ccf8ef1c1ef3",
+    "version": "1.0"
+  }
+}

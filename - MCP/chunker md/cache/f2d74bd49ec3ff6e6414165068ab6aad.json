@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "90244815-b02f-4f75-87ae-449ba53c314f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37."
+    ],
+    "section_info": {
+      "paragraf": "25"
+    },
+    "line_range": [
+      160,
+      161
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:38:04.088691"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "61",
+      "char_offset": 6,
+      "context": "§ 25.\t(61)Gevinst og tab på fo"
+    }
+  ],
+  "text_for_embedding": "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37.: § 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:38:04.089250",
+    "prompt_hash": "f2d74bd49ec3ff6e6414165068ab6aad",
+    "version": "1.0"
+  }
+}

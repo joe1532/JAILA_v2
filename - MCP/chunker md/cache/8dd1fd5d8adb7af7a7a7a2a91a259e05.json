@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b52f8021-b22e-47fc-ad96-1a22f826d8f3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til danske aktie- eller anpartsselskaber, men som er hjemmehørende i lande uden for EU.(236) Som fusionsdato anses i denne sammenhæng datoen for aktieombytningen. Anvendelse af reglerne i 1. pkt. er betinget af, at der er opnået tilladelse hertil fra told- og skatteforvaltningen. Told- og skatteforvaltningen kan fastsætte særlige vilkår for tilladelsen.(237) 1.-4. pkt. finder ikke anvendelse, når det erhvervede eller det erhvervende selskab ved beskatningen her i landet anses for at være en transparent enhed."
+    ],
+    "section_info": {
+      "paragraf": "36"
+    },
+    "line_range": [
+      548,
+      549
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:24:04.505868"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til da",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "235",
+      "char_offset": 6,
+      "context": "§ 36.\t(235)Ved ombytning af akt"
+    },
+    {
+      "note_number": "236",
+      "char_offset": 404,
+      "context": "i lande uden for EU.(236) Som fusionsdato ans"
+    },
+    {
+      "note_number": "237",
+      "char_offset": 672,
+      "context": "kår for tilladelsen.(237) 1.-4. pkt. finder i"
+    }
+  ],
+  "text_for_embedding": "§ 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til danske aktie- eller anpartsselskaber, men som er hjemmehørende i lande uden for EU.(236) Som fusionsdato anses i denne sammenhæng datoen for aktieombytningen. Anvendelse af reglerne i 1. pkt. er betinget af, at der er opnået tilladelse hertil fra told- og skatteforvaltningen. Told- og skatteforvaltningen kan fastsætte særlige vilkår for tilladelsen.(237) 1.-4. pkt. finder ikke anvendelse, når det erhvervede eller det erhvervende selskab ved beskatningen her i landet anses for at være en transparent enhed.: § 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til danske aktie- eller anpartsselskaber, men som er hjemmehørende i lande uden for EU.(236) Som fusionsdato anses i denne sammenhæng datoen for aktieombytningen. Anvendelse af regler...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:24:04.506039",
+    "prompt_hash": "8dd1fd5d8adb7af7a7a7a2a91a259e05",
+    "version": "1.0"
+  }
+}

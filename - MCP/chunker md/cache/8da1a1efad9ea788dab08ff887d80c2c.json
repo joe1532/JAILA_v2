@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "2 kan den ledende retsformand efter inddragelse af skatteankeforvaltningen fastsætte regler om, at klager over visse nærmere angivne typer af afgørelser bortset fra afgørelser truffet af Skatterådet skal afgøres af skatteankeforvaltningen",
+  "conditions": [],
+  "exceptions": [
+    "afgørelser truffet af Skatterådet skal afgøres af skatteankeforvaltningen"
+  ],
+  "related_sections": [
+    "stk. 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (205)Uanset stk. 2 kan den ledende retsformand efter inddrag...",
+    "chunk_id": "0d32910a-7383-47d4-ada7-ef10799cd477",
+    "structure_id": "4.2.2",
+    "summary": "Fallback chunk for Stk. 3. (205)Uanset stk. 2 kan den ledende retsformand efter inddrag...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (205)Uanset stk. 2 kan den ledende retsformand efter inddrag...\nStk. 3. (205)Uanset stk. 2 kan den ledende retsformand efter inddragelse af skatteankeforvaltningen fastsætte regler om, at klager over visse nærmere angivne typer af afgørelser bortset fra afgørelser truffet af Skatterådet skal afgøres af skatteankeforvaltningen. Stk. 1, 2. og 3. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.670441",
+    "prompt_hash": "8da1a1efad9ea788dab08ff887d80c2c",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 73",
+  "subsection": "stk. 4",
+  "main_rule": "Bliver en person, der har fået henstand efter § 73 B, efterf..",
+  "conditions": [
+    "aktiverne ikke befinder sig eller kommer til at befinde sig i et land, der er medlem af EU/EØS"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 73",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Bliver en person, der har fået henstand efter § 73 B, efterf...",
+    "chunk_id": "6226e355-44b4-452c-a956-ec91d28a0d3f",
+    "structure_id": "8.12.3",
+    "summary": "Fallback chunk for Stk. 4. Bliver en person, der har fået henstand efter § 73 B, efterf...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Bliver en person, der har fået henstand efter § 73 B, efterf...\nStk. 4. Bliver en person, der har fået henstand efter § 73 B, efterfølgende skattemæssigt hjemmehørende i et land, der ikke er medlem af EU/EØS, herunder efter en eventuel dobbeltbeskatningsoverenskomst, sidestilles dette med en afståelse til handelsværdien af de aktiver, der er omfattet af henstanden efter § 73 B, forudsat at aktiverne ikke befinder sig eller kommer til at befinde sig i et land, der er medlem af EU/EØS. Bliver aktiver, der er omfattet af henstanden efter § 73 B, overført til et land, der ikke er medlem af EU/EØS, sidestilles dette med en afståelse til handelsværdien på overførselstidspunktet.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "efter en eventuel dobbeltbeskatningsoverenskomst, sidestilles dette med en afståelse til handelsværdien af de aktiver, der er omfattet af henstanden efter § 73 B, forudsat at aktiverne ikke befinder sig eller kommer til at befinde sig i et land, der er medlem af EU/EØS"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.689592",
+    "prompt_hash": "6d73ff1738a89b2c88f540e33f3c1a02",
+    "version": "1.0"
+  }
+}

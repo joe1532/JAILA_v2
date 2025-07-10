@@ -1,0 +1,183 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MCP-Optimized Legal Chunk Schema",
+  "description": "Schema for validating MCP-optimized legal document chunks",
+  "type": "object",
+  "required": [
+    "law",
+    "embedding_text",
+    "metadata",
+    "legal_concepts"
+  ],
+  "properties": {
+    "law": {
+      "type": "string",
+      "description": "Name of the law (e.g., 'Ligningsloven', 'Kildeskatteloven')",
+      "minLength": 1
+    },
+    "section": {
+      "type": "string",
+      "description": "Section number (e.g., '§ 33A', '§ 2')",
+      "pattern": "^§\\s*\\d+[A-Za-z]?$"
+    },
+    "subsection": {
+      "type": "string",
+      "description": "Subsection number (e.g., 'stk. 1', 'stk. 2')",
+      "pattern": "^stk\\.\\s*\\d+$"
+    },
+    "main_rule": {
+      "type": "string",
+      "description": "Main rule without exceptions",
+      "minLength": 10
+    },
+    "conditions": {
+      "type": "array",
+      "description": "List of conditions/requirements",
+      "items": {
+        "type": "string",
+        "minLength": 5
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "description": "List of exceptions to the main rule",
+      "items": {
+        "type": "string",
+        "minLength": 5
+      }
+    },
+    "related_sections": {
+      "type": "array",
+      "description": "Related sections within the same law",
+      "items": {
+        "type": "string",
+        "pattern": "^(§\\s*\\d+[A-Za-z]?|stk\\.\\s*\\d+|nr\\.\\s*\\d+)"
+      }
+    },
+    "cross_references": {
+      "type": "array",
+      "description": "References to other laws",
+      "items": {
+        "type": "string",
+        "minLength": 5
+      }
+    },
+    "legal_concepts": {
+      "type": "array",
+      "description": "Legal concepts and keywords",
+      "items": {
+        "type": "string",
+        "minLength": 3
+      },
+      "minItems": 1
+    },
+    "practical_examples": {
+      "type": "array",
+      "description": "Practical examples from the text",
+      "items": {
+        "type": "string",
+        "minLength": 10
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "law_id",
+        "year", 
+        "title",
+        "chunk_id",
+        "structure_id"
+      ],
+      "properties": {
+        "law_id": {
+          "type": "string",
+          "description": "Identifier for the law"
+        },
+        "year": {
+          "type": "integer",
+          "description": "Year of the law",
+          "minimum": 1900,
+          "maximum": 2100
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the section",
+          "minLength": 1
+        },
+        "chunk_id": {
+          "type": "string",
+          "description": "Unique chunk identifier",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "structure_id": {
+          "type": "string",
+          "description": "Hierarchical structure identifier"
+        },
+        "summary": {
+          "type": "string",
+          "description": "Summary of the section content"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["processed", "fallback", "error"],
+          "description": "Processing status"
+        }
+      }
+    },
+    "embedding_text": {
+      "type": "string",
+      "description": "Clean text for embeddings",
+      "minLength": 50
+    },
+    "quality_score": {
+      "type": "number",
+      "description": "Quality score between 0 and 1",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "dom_references": {
+      "type": "array",
+      "description": "Court case references",
+      "items": {
+        "type": "string"
+      }
+    },
+    "jv_references": {
+      "type": "array",
+      "description": "Legal guidance references",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "text": {"type": "string"},
+          "link": {"type": "string"}
+        }
+      }
+    },
+    "note_references": {
+      "type": "array",
+      "description": "Note references",
+      "items": {
+        "type": "object",
+        "properties": {
+          "note_number": {"type": "string"},
+          "note_id": {"type": "string"},
+          "char_offset": {"type": "integer"},
+          "context": {"type": "string"}
+        }
+      }
+    },
+    "quality_report": {
+      "type": "object",
+      "description": "Quality validation report",
+      "properties": {
+        "overall_score": {"type": "number"},
+        "checks": {"type": "object"},
+        "recommendations": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    }
+  }
+} 

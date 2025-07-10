@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 28",
+  "subsection": "stk. 5",
+  "main_rule": "(321)For køberetter til aktier og tegningsretter til aktier,..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 28",
+    "stk. 5",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (321)For køberetter til aktier og tegningsretter til aktier,...",
+    "chunk_id": "cdbfbc4b-e07e-45fb-bb14-af1f7dae31ec",
+    "structure_id": "65.4",
+    "summary": "Fallback chunk for Stk. 5. (321)For køberetter til aktier og tegningsretter til aktier,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (321)For køberetter til aktier og tegningsretter til aktier,...\nStk. 5. (321)For køberetter til aktier og tegningsretter til aktier, der er omfattet af stk. 1 og 2, og hvor udgiften for det selskab, der har ydet køberetterne eller tegningsretterne, fradraget efter § 28, stk.\n3\t, finder stk. 3 anvendelse for værdien af køberetten eller tegningsretten på udnyttelsestidspunktet, og værdien tillægges de udgifter, der er omfattet af stk. 3, for den person, som køberetten eller tegningsretten oprindelig er udstedt til.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.641490",
+    "prompt_hash": "7caaf7b19cffab3c56da0ef12b857674",
+    "version": "1.0"
+  }
+}

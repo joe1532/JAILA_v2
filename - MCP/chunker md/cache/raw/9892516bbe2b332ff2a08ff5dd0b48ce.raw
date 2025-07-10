@@ -1,0 +1,46 @@
+{
+  "law": "Told- og Skatteforvaltningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Told- og skatteforvaltningen træffer afgørelse på grundlag af de oplysninger, der foreligger ved afgørelsesperiodens indtræden.",
+  "conditions": [
+    "oplysninger ved afgørelsesperiodens indtræden"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgørelse",
+    "oplysninger",
+    "afgørelsesperiode"
+  ],
+  "metadata": {
+    "law_id": "told_og_skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Afgørelse i afgørelsesperioden",
+    "chunk_id": "b3f5c9e2-4d6b-4f8b-9a3d-2f7e5c9a8f3d",
+    "structure_id": "3.4.1",
+    "summary": "Told- og skatteforvaltningen træffer afgørelse baseret på de tilgængelige oplysninger ved afgørelsesperiodens start."
+  },
+  "embedding_text": "Stk. 2. (78)Told- og skatteforvaltningen træffer i afgørelsesperioden, jf. stk. 1, afgørelse på grundlag af de oplysninger, der foreligger ved afgørelsesperiodens indtræden.",
+  "quality_score": 0.9,
+  "tags": [
+    "afgørelsesperiode",
+    "told- og skatteforvaltningen"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "afgørelsesperiode",
+      "told- og skatteforvaltningen"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:58.321652",
+    "prompt_hash": "9892516bbe2b332ff2a08ff5dd0b48ce",
+    "version": "1.0"
+  }
+}

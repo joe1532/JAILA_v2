@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f5afbe7b-f158-401e-9a55-431191ca0430",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288)",
+      "1)\tUdgifter til sagkyndig bistand, medmindre den sagkyndige er ansat hos den godtgørelsesberettigede.(289)"
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      816,
+      817
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:43:00.175886"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288) → 1)\tUdgifter til sagkyndig bistand, medmindre den sagkyndige er ansat hos den godtgørelsesberettigede.(289)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - c",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "289",
+      "char_offset": 101,
+      "context": "gørelsesberettigede.(289)"
+    }
+  ],
+  "text_for_embedding": "§\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288) → 1)\tUdgifter til sagkyndig bistand, medmindre den sagkyndige er ansat hos den godtgørelsesberettigede.(289): 1)\tUdgifter til sagkyndig bistand, medmindre den sagkyndige er ansat hos den godtgørelsesberettigede.(289)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:43:00.176114",
+    "prompt_hash": "fa0338b36aaefc2c6e4bc76f5b854ac0",
+    "version": "1.0"
+  }
+}

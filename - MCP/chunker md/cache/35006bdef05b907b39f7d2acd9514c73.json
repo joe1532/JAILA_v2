@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 5",
+  "main_rule": "De fradragsberettigede udgifter til serviceydelser kan årlig..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 5. De fradragsberettigede udgifter til serviceydelser kan årlig...",
+    "chunk_id": "83d793c4-e83e-41de-8acc-544251b84aa1",
+    "structure_id": "73.4",
+    "summary": "Fallback chunk for Stk. 5. De fradragsberettigede udgifter til serviceydelser kan årlig...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. De fradragsberettigede udgifter til serviceydelser kan årlig...\nStk. 5. De fradragsberettigede udgifter til serviceydelser kan årligt højst udgøre et grundbeløb på 13.300 kr. (2010-niveau) pr. person. De fradragsberettigede udgifter til grøn istandsættelse kan højst udgøre et grundbeløb på 6.500 kr. (2010-niveau) pr. person. Grundbeløbene reguleres efter personskattelovens § 20.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.987932",
+    "prompt_hash": "35006bdef05b907b39f7d2acd9514c73",
+    "version": "1.0"
+  }
+}

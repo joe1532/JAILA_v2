@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "aeac447c-582a-4ef1-abfb-55f47cadc084",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "Stk. 5. Fast driftssted efter stk. 1, nr. 4, foreligger, når en fysisk eller juridisk person her i landet handler på vegne af personen eller dødsboet og i forbindelse hermed sædvanligvis indgår aftaler eller sædvanligvis spiller en afgørende rolle ved indgåelsen af aftaler, som rutinemæssigt indgås uden væsentligt at blive ændret af personen eller dødsboet.(37) Det er en betingelse, at den virksomhed, som den fysiske eller juridiske person udøver her i landet, ikke",
+      "3)\tvedrører levering af tjenesteydelser fra personen eller dødsboet."
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      101,
+      102
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:14:27.791546"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 5. Fast driftssted efter stk. 1, nr. 4, foreligger, når en fysisk",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 5. Fast driftssted efter stk. 1, nr. 4, foreligger, når en fysisk eller juridisk person her i landet handler på vegne af personen eller dødsboet og i forbindelse hermed sædvanligvis indgår aftaler eller sædvanligvis spiller en afgørende rolle ved indgåelsen af aftaler, som rutinemæssigt indgås uden væsentligt at blive ændret af personen eller dødsboet.(37) Det er en betingelse, at den virksomhed, som den fysiske eller juridiske person udøver her i landet, ikke → 3)\tvedrører levering af tjenesteydelser fra personen eller dødsboet.: 3)\tvedrører levering af tjenesteydelser fra personen eller dødsboet....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:14:27.794382",
+    "prompt_hash": "ac231936bf306768fd4f810e5ba3bded",
+    "version": "1.0"
+  }
+}

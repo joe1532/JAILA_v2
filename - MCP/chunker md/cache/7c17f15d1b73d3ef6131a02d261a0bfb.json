@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 3",
+  "main_rule": "til et land, der ikke er omfattet af overenskomst af 7",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 63",
+    "stk. 3",
+    "stk. 1",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1989,
+    "title": "Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omf...",
+    "chunk_id": "35f5df30-b9e4-4c79-b48d-916ef8d7f6eb",
+    "structure_id": "43.2",
+    "summary": "Fallback chunk for Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omf...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omf...\nStk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed. Er personens fraflytning sket til et land, der er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der ikke er omfattet af den nævnte overenskomst eller det nævnte direktiv, er fortsat henstand betinget af, at der stilles betryggende sikkerhed, jf. 2. pkt. Er personens fraflytning sket til et land, der ikke er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning. Stk. 4. Afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 og beholdningsoversigt, jf. stk. 2, ikke rettidigt, bortfalder retten til henstand, og skatten anses for forfalden på det tidspunkt, hvor skatten ville være forfalden, hvis der ikke var givet henstand. Skatten forrentes efter kildeskattelovens § 63, 1. pkt., fra dette tidspunkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.950387",
+    "prompt_hash": "7c17f15d1b73d3ef6131a02d261a0bfb",
+    "version": "1.0"
+  }
+}

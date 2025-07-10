@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 30",
+  "subsection": "stk. 1",
+  "main_rule": "(81) § 29 anvendes ikke på\n1)\taftaler vedrørende fast ejendom, medmindre aftalens løbetid\nkan overskride 12 måneder og aftalens parter er personer som nævnt i boafgiftslovens § 22,(82)\n2)\ttegningsretter til aktier mv., der omfattes af aktieavancebe- skatningsloven,(83)\n3)\tkurssikring ved optagelse, refinansiering, rentetilpasning eller indfrielse af lån med sikkerhed som nævnt i § 22, stk",
+  "conditions": [
+    "valutakontraktens løbetid svarer til sædvanlig afviklingstid for handel med de værdipapirer, som valutakontrakten vedrører,(87)\n7)\tsædvanlige aftaler om levering af varer og andre aktiver samt tjenesteydelser til privat brug eller til brug i modtagerens virksomhed eller som produkt af egen virksomhed,(88) samt valutakontrakter indgået i forbindelse hermed, når kontrakterne ikke er optaget til handel på et reguleret marked,(89) og\n8)\taftaler om hel eller delvis afståelse af virksomhed og andele af en virksomhed"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 30",
+    "§ 29",
+    "§ 22",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 30. (81) § 29 anvendes ikke på",
+    "chunk_id": "b3d404b1-50db-40ad-bf81-46afa714f2e0",
+    "structure_id": "33",
+    "summary": "Fallback chunk for § 30. (81) § 29 anvendes ikke på",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 30. (81) § 29 anvendes ikke på\n1)\taftaler vedrørende fast ejendom, medmindre aftalens løbetid\nkan overskride 12 måneder og aftalens parter er personer som nævnt i boafgiftslovens § 22,(82)\n2)\ttegningsretter til aktier mv., der omfattes af aktieavancebe- skatningsloven,(83)\n3)\tkurssikring ved optagelse, refinansiering, rentetilpasning eller indfrielse af lån med sikkerhed som nævnt i § 22, stk. 1, 5. pkt., ydet af et selskab eller af en person eller et dødsbo, der driver næringsvirksomhed ved finansiering(84)\n4)\tkonverteringsretter knyttet til obligationer, pantebreve, gældsbreve og andre pengefordringer,(85)\n5)\taftaler om køb og salg af aktier,(86)\n6)\tvalutakontrakter i forbindelse med køb og salg af værdipapirer, når valutakontraktens løbetid svarer til sædvanlig afviklingstid for handel med de værdipapirer, som valutakontrakten vedrører,(87)\n7)\tsædvanlige aftaler om levering af varer og andre aktiver samt tjenesteydelser til privat brug eller til brug i modtagerens virksomhed eller som produkt af egen virksomhed,(88) samt valutakontrakter indgået i forbindelse hermed, når kontrakterne ikke er optaget til handel på et reguleret marked,(89) og\n8)\taftaler om hel eller delvis afståelse af virksomhed og andele af en virksomhed.(90)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.400125",
+    "prompt_hash": "e60d80bec53b03d2d49964536b3f5f98",
+    "version": "1.0"
+  }
+}

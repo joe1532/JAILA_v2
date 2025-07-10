@@ -1,0 +1,50 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§ 213",
+  "subsection": "stk. 2",
+  "main_rule": "Skatteankeforvaltningen kan ved klage over en afgørelse kun ændre ejendomsværdien eller grundværdien, hvis ændringen er større end 20 pct.",
+  "conditions": [
+    "ændring større end 20 pct."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ejendomsværdi",
+    "grundværdi",
+    "klage"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 2023,
+    "title": "Skatteankeforvaltningens ændringskompetence",
+    "chunk_id": "d3f8e2b5-4c8b-4f6b-9b8e-2f5e9c8d7e3a",
+    "structure_id": "4.8.1",
+    "summary": "Skatteankeforvaltningen kan kun ændre ejendomsværdien eller grundværdien ved klage, hvis ændringen overstiger 20 pct."
+  },
+  "embedding_text": "Stk. 2. Skatteankeforvaltningen kan ved klage over en afgørelse efter ejendomsvurderingsloven kun ændre ejendomsværdien eller grundværdien, hvis det resulterer i en ændring af ejendomsværdien eller grundværdien, der er større end 20 pct.",
+  "quality_score": 0.9,
+  "tags": [
+    "ejendomsvurdering",
+    "klage",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "ejendomsvurdering",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:07:08.414824",
+    "prompt_hash": "000c7aba392ec5cedce6dd068ba275f1",
+    "version": "1.0"
+  }
+}

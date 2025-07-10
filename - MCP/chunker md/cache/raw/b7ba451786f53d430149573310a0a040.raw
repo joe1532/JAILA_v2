@@ -1,0 +1,48 @@
+{
+  "law": "Skattelovgivningen",
+  "section": "§ 6",
+  "subsection": "stk. 6",
+  "main_rule": "Afgørelse efter stk. 5 kan træffes af bestemte myndigheder.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgørelse",
+    "sekretariat",
+    "Skatterådet",
+    "Landsskatteretten",
+    "skatteankenævn"
+  ],
+  "metadata": {
+    "law_id": "skattelovgivningen",
+    "year": 2023,
+    "title": "Afgørelse efter stk. 5",
+    "chunk_id": "d3b5f9e1-8c3b-4f7e-9f3e-2f5b6c9d8a7e",
+    "structure_id": "4.28.5",
+    "summary": "Afgørelse efter stk. 5 kan træffes af Told- og skatteforvaltningen som sekretariat for Skatterådet eller Skatteankeforvaltningen som sekretariat for Landsskatteretten eller et skatteankenævn."
+  },
+  "embedding_text": "Stk. 6. Afgørelse efter stk. 5 kan træffes af: 1) Told- og skatteforvaltningen som sekretariat for Skatterådet. 2) Skatteankeforvaltningen som sekretariat for Landsskatteretten eller et skatteankenævn.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatterådet",
+    "landsskatteretten",
+    "skatteankenævn"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatterådet",
+      "landsskatteretten",
+      "skatteankenævn"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:12:16.771235",
+    "prompt_hash": "b7ba451786f53d430149573310a0a040",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "af medarbejderdeltagerens kontante løn minus arbejdsmarkedsbidrag fra den pågældende arbejdsgiver i indkomståret, dog maksimalt 30.000 kr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (170)Beløbet som nævnt i stk. 1 kan højst udgøre 7,5 pct. af...",
+    "chunk_id": "6e19fdcd-9e7c-4fd8-aa49-e5fa145e38f0",
+    "structure_id": "37.1",
+    "summary": "Fallback chunk for Stk. 2. (170)Beløbet som nævnt i stk. 1 kan højst udgøre 7,5 pct. af...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (170)Beløbet som nævnt i stk. 1 kan højst udgøre 7,5 pct. af...\nStk. 2. (170)Beløbet som nævnt i stk. 1 kan højst udgøre 7,5 pct. af medarbejderdeltagerens kontante løn minus arbejdsmarkedsbidrag fra den pågældende arbejdsgiver i indkomståret, dog maksimalt 30.000 kr. årligt. Ved deltagelse i flere medarbejderinvesteringsselskaber gælder grænsen for at bortse fra arbejdsgivernes indskud på 30.000 kr. årligt for den enkelte person.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.603408",
+    "prompt_hash": "86f4622e3444850c98cefb80044af311",
+    "version": "1.0"
+  }
+}

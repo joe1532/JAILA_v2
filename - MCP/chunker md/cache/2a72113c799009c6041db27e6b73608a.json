@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "(236)Klageren kan anmode om at få lejlighed til at udtale si..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (236)Klageren kan anmode om at få lejlighed til at udtale si...",
+    "chunk_id": "475c18c0-da8a-461d-b131-a86af9f2e36c",
+    "structure_id": "4.11.3",
+    "summary": "Fallback chunk for Stk. 4. (236)Klageren kan anmode om at få lejlighed til at udtale si...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (236)Klageren kan anmode om at få lejlighed til at udtale si...\nStk. 4. (236)Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for vurderingsankenævnet ved et vurderingsankenævnsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om et vurderingsankenævnsmøde.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.833358",
+    "prompt_hash": "2a72113c799009c6041db27e6b73608a",
+    "version": "1.0"
+  }
+}

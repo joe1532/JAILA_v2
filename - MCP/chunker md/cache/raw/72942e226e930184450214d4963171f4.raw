@@ -1,0 +1,49 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Vurderingsankenævnet kan foretage ændringer i ansættelser og dele af ejendomsvurderingen.",
+  "conditions": [
+    "ændringer er en følge af faktiske eller retlige forhold",
+    "forhold indgår i prøvelsen af det påklagede"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ejendomsvurdering",
+    "vurderingsankenævn",
+    "prøvelse"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 2023,
+    "title": "Vurderingsankenævnets kompetence",
+    "chunk_id": "d3f4e5b6-7c8d-4a9f-9b2e-1f2d3e4f5a6b",
+    "structure_id": "4.11.1",
+    "summary": "Vurderingsankenævnet kan ændre ansættelser og ejendomsvurderinger, hvis ændringerne skyldes forhold, der indgår i prøvelsen af klagen."
+  },
+  "embedding_text": "Stk. 2. Vurderingsankenævnet kan uanset klagens udformning foretage ændringer i andre ansættelser og dele af ejendomsvurderingen, hvis ændringerne er en følge af faktiske eller retlige forhold, der indgår i prøvelsen af det påklagede.",
+  "quality_score": 0.95,
+  "tags": [
+    "ejendomsvurdering",
+    "ansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ],
+    "øvrige": [
+      "ejendomsvurdering"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:07:54.478639",
+    "prompt_hash": "72942e226e930184450214d4963171f4",
+    "version": "1.0"
+  }
+}

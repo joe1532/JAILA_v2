@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2eeb35c1-b3b9-4a9f-a8a1-f7c60d0814f0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler:",
+      "Stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat, Grønland eller Færøerne efter bestemmelserne i en dobbeltbeskatningsoverenskomst, kan kun fratrække udgifter, der vedrører indtægter, som Danmark efter overenskomsten kan beskatte, jf. dog afsnit I A og pensionsbeskatningslovens § 49.(7)"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      22,
+      23
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:00:53.313216"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → Stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat, Grønland eller Færøerne efter bestemmelserne i en dobbeltbeskatningsoverenskomst, kan kun fratrække udgifter, der vedrører indtægt",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "6",
+      "char_offset": 8,
+      "context": "Stk. 2. (6) En person, der anse"
+    },
+    {
+      "note_number": "7",
+      "char_offset": 304,
+      "context": "katningslovens § 49.(7)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → Stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat, Grønland eller Færøerne efter bestemmelserne i en dobbeltbeskatningsoverenskomst, kan kun fratrække udgifter, der vedrører indtægter, som Danmark efter overenskomsten kan beskatte, jf. dog afsnit I A og pensionsbeskatningslovens § 49.(7): Stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat, Grønland eller Færøerne efter bestemmelserne i en dobbeltbeskatningsoverenskomst, kan kun fratrække udgifter, der vedrører indtægter, som Danmark efter overenskomsten kan beskatte, jf. dog afsnit I A og pensionsbeskatningslovens § 49.(7)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:00:53.314681",
+    "prompt_hash": "dcc06a86d0fd7e5b3b055bffb7696652",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 2",
+  "main_rule": "Udgifter til telefonabonnement uden for arbejdsstedet kan ik..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "§ 9",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Udgifter til telefonabonnement uden for arbejdsstedet kan ik...",
+    "chunk_id": "084f166c-2e57-407f-9ea4-f339e31ddac0",
+    "structure_id": "121.1",
+    "summary": "Fallback chunk for Stk. 2. Udgifter til telefonabonnement uden for arbejdsstedet kan ik...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Udgifter til telefonabonnement uden for arbejdsstedet kan ik...\nStk. 2. Udgifter til telefonabonnement uden for arbejdsstedet kan ikke fradrages ved opgørelsen af den skattepligtige indkomst. Tilskud til telefonudgifter anses fortrinsvis at dække abonnementsudgiften. Erhvervsmæssige samtaleudgifter vedr. telefon uden for arbejdsstedet kan for erhvervsdrivende fradrages efter reglen om driftsomkostninger i statsskattelovens § 6, litra a, og for lønmodtagere fradrages efter ligningslovens § 9, stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.486107",
+    "prompt_hash": "6ee754c3e2f469807d1e0a840c9f5fe3",
+    "version": "1.0"
+  }
+}

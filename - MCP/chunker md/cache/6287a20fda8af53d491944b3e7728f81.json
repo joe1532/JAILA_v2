@@ -1,0 +1,60 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "stk. 12",
+  "main_rule": "11 ikke indsendes rettidigt, beskattes deltagerne af gevinst og tab på beviser i investeringsinstituttet, der hidrører fra det kalenderår, der ligger forud for det kalenderår, hvor der ikke er sket rettidig indsendelse af oplysninger, efter reglerne i aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "§ 18",
+    "stk. 12",
+    "stk. 11",
+    "stk. 5",
+    "stk. 13",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "selvangivelse",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "selvangivelse",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 12. Hvis oplysninger efter stk. 11 ikke indsendes rettidigt, bes...",
+    "chunk_id": "1001bd82-c12d-42d1-9c7c-385392c0c370",
+    "structure_id": "123.11",
+    "summary": "Fallback chunk for Stk. 12. Hvis oplysninger efter stk. 11 ikke indsendes rettidigt, bes...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 12. Hvis oplysninger efter stk. 11 ikke indsendes rettidigt, bes...\nStk. 12. Hvis oplysninger efter stk. 11 ikke indsendes rettidigt, beskattes deltagerne af gevinst og tab på beviser i investeringsinstituttet, der hidrører fra det kalenderår, der ligger forud for det kalenderår, hvor der ikke er sket rettidig indsendelse af oplysninger, efter reglerne i aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. 1. pkt. gælder tilsvarende, hvis der ikke gives rettidige og korrekte oplysninger om minimumsindkomst m.v. og sammensætningen heraf til deltagernes værdipapircentral eller pengeinstitut m.v. her i landet efter regler udstedt i medfør af skatteindberetningslovens § 18, stk. 5, og depositarer eller kontoførere i udlandet, således at disse kan indsende rettidig indberetning. Hvis der fra investeringsinstituttet mangler rettidige og korrekte oplysninger for flere på\nhinanden følgende år, fastholdes beskatningen efter aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C fra og med det første år, der mangler rettidige og korrekte oplysninger for, til og med det seneste år, der mangler rettidige og korrekte oplysninger for(686). Stk. 13. Hvis et investeringsinstitut med minimumsbeskatning, jf. stk. 1, efterfølgende fravælger skattemæssig status som investeringsinstitut med minimumsbeskatning, skal instituttet indsende en meddelelse herom til told- og skatteforvaltningen(687). Valget har virkning fra den 1. januar i året efter det kalenderår, hvori meddelelsen om statusskift er indsendt til told- og skatteforvaltningen.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "at disse kan indsende rettidig indberetning"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.192304",
+    "prompt_hash": "6287a20fda8af53d491944b3e7728f81",
+    "version": "1.0"
+  }
+}

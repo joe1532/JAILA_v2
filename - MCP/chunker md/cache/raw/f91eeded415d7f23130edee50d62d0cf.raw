@@ -1,0 +1,81 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 34 a",
+  "subsection": "stk. 1",
+  "main_rule": "Skattekrav forældes efter tre år fra kravets forfaldstidspunkt.",
+  "conditions": [
+    "kravets forfaldstidspunkt",
+    "lovbestemte løbedage"
+  ],
+  "exceptions": [
+    "Transfer Pricing krav",
+    "krav afledt af aktieombytning, spaltning eller tilførsel af aktiver"
+  ],
+  "related_sections": [
+    "SFL § 26, stk. 5",
+    "SFL § 26, stk. 8"
+  ],
+  "cross_references": [
+    "forældelseslovens § 3, stk. 1",
+    "forældelseslovens § 2"
+  ],
+  "legal_concepts": [
+    "forældelse",
+    "skattekrav",
+    "Transfer Pricing"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Forældelse af skattekrav",
+    "chunk_id": "b3d1f5e2-9c4b-4f7e-9b8e-5f3e9f8b7a1d",
+    "structure_id": "5.22",
+    "summary": "Skattekrav forældes normalt efter tre år fra forfaldstidspunktet, men der er undtagelser for Transfer Pricing og visse omstruktureringer, hvor forældelsen kan forlænges til fem år."
+  },
+  "embedding_text": "Skattekrav forældes efter tre år fra kravets forfaldstidspunkt, jf. forældelseslovens § 3, stk. 1, og SFL § 34 a, stk. 1. Lovbestemte løbedage kan udsætte forældelsens begyndelsestidspunkt, jf. forældelseslovens § 2. For Transfer Pricing krav og krav afledt af aktieombytning, spaltning eller tilførsel af aktiver, er hovedreglen om 3-år forlænget til 5-års forældelse, jf. SFL § 34 a, stk. 3 og SFL § 26, stk. 5 og 8.",
+  "quality_score": 0.95,
+  "practical_examples": [
+    "på anvendelse af reglen kan nævnes SKM 2011 575 LSR, hvor betingelserne for en ansættelsesforhøjelse efter reglen i SFL § 34 b, 2",
+    "på nettobeløb: Hvis der træffes afgørelse om, at der ikke skulle have været opkrævet moms af en given ydelse, vil ydelsen i stedet kunne være lønsumsafgiftspligtig, og nettobeløbet bliver her afgørende for, om virksomheden er under eller over beløbsgrænsen",
+    "at indbringelsen skal følges op inden 1 år efter afgørelsen, medmindre den almindelige frist først udløber på et senere tidspunkt",
+    "at reglen om forældelse ikke kun læner sig op ad SFL § 33, men, at SFL § 34 a, stk",
+    "at henvisningen går til skattekontrollovens § 89",
+    "at overgangsreglen om forlængelse af tidligere gældende forældelsesregler frem til 1",
+    "at der kan ske\nafkortning med beløb, der måtte være overvæltet til næste omsætningsled",
+    "bkg 2019 1197 med §§ 1-7",
+    "fastsætte regler om obligatorisk digital kommunikation til og fra It-tilsynet",
+    "at disse regler også skal finde anvendelse i forhold til meddelelser til og fra disse myndigheder",
+    "kan formkrav i lovgivningen også fraviges, hvis de er til hinder for digital kommunikation",
+    "anvendelse af digital signatur",
+    "kan ministeren fravige formkrav i lovgivningen, som er til hinder for digital kommunikation",
+    "om afgiftsbetaling og afgiftsfritagelse\n8)\tafgørelser om nummerplader, herunder om betaling for samt udlevering og inddragelse af nummerplader",
+    "om anvendelse af digital signatur"
+  ],
+  "tags": [
+    "forældelse",
+    "grundskyld",
+    "dækningsafgift",
+    "kildeskatteloven",
+    "forfaldstidspunkt"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "forældelse"
+    ],
+    "lovområder": [
+      "kildeskatteloven"
+    ],
+    "øvrige": [
+      "grundskyld",
+      "dækningsafgift",
+      "forfaldstidspunkt"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:23:04.309800",
+    "prompt_hash": "f91eeded415d7f23130edee50d62d0cf",
+    "version": "1.0"
+  }
+}

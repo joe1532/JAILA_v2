@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 2",
+  "main_rule": "Ved bestemmende indflydelse(7) forstås ejerskab eller rådigh..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 2",
+    "stk. 3",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ved bestemmende indflydelse(7) forstås ejerskab eller rådigh...",
+    "chunk_id": "2cdc576c-38d2-4713-97d6-f9ee118d8e0b",
+    "structure_id": "2.1",
+    "summary": "Fallback chunk for Stk. 2. Ved bestemmende indflydelse(7) forstås ejerskab eller rådigh...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved bestemmende indflydelse(7) forstås ejerskab eller rådigh...\nStk. 2. Ved bestemmende indflydelse(7) forstås ejerskab eller rådighed over stemmerettigheder, således at der direkte eller indirekte ejes mere end 50 pct. af aktiekapitalen eller rådes over mere end 50 pct. af stemmerne. Ved bedømmelsen af, om den skattepligtige anses for at have bestemmende indflydelse på en juridisk person, eller om der udøves en bestemmende indflydelse over den skattepligtige af en juridisk eller fysisk person, medregnes aktier og stemmerettigheder, som indehaves af koncernforbundne selskaber, jf. stk. 3, af personlige aktionærer og deres nærtstående, jf. ligningslovens § 16 H, stk. 6(8), eller af en fond eller trust stiftet af moderselskabet selv eller af de nævnte koncernforbundne selskaber, nærtstående m.v. eller af fonde eller truster stiftet af disse. Tilsvarende medregnes ejerandele og stemmerettigheder, som indehaves af andre selskabsdeltagere, med hvem selskabsdeltageren har en aftale om udøvelse af fælles bestemmende indflydelse.(9) Tilsvarende medregnes ejerandele og stemmerettigheder, som indehaves af en person eller et dødsbo(10), i fællesskab med nærtstående eller i fællesskab med en fond eller trust stiftet af den skattepligtige eller dennes nærtstående eller fonde eller truster stiftet af disse. Som\nnærtstående anses den skattepligtiges ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer. Stedbarns- og adoptivforhold sidestilles med oprindeligt slægtskabsforhold.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "at der direkte eller indirekte ejes mere end 50 pct"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.160830",
+    "prompt_hash": "eb463a62e28cc9f38f54f8c0d68aded0",
+    "version": "1.0"
+  }
+}

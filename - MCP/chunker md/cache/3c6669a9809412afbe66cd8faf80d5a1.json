@@ -1,0 +1,61 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "stk. 3",
+  "main_rule": "1 skal en eventuel resterende udskudt fortjeneste medregnes ved opgørelsen af den skattepligtige indkomst i følgende tilfælde:\n1)\tVed hel eller delvis afståelse af ejendommen eller ved ændret anvendelse af ejendommen, hvorved den helt eller delvis ikke anvendes erhvervsmæssigt, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10",
+    "§ 5",
+    "stk. 3",
+    "stk. 1",
+    "stk. 4",
+    "stk. 7",
+    "stk. 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "markedsværdi",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "værdiansættelse": [
+      "markedsværdi"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjenest...",
+    "chunk_id": "c5adb1dc-d11c-4a97-bf08-52cf3a5c6f44",
+    "structure_id": "14.2",
+    "summary": "Fallback chunk for Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjenest...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjenest...\nStk. 3. Uanset stk. 1 skal en eventuel resterende udskudt fortjeneste medregnes ved opgørelsen af den skattepligtige indkomst i følgende tilfælde:\n1)\tVed hel eller delvis afståelse af ejendommen eller ved ændret anvendelse af ejendommen, hvorved den helt eller delvis ikke anvendes erhvervsmæssigt, jf. dog stk. 4. Beløbet opgøres som den andel af den resterende fortjeneste, der forholdsmæssigt svarer til forholdet mellem handelsværdien af den del af ejendommen, der er afstået eller ikke længere anvendes erhvervsmæssigt, og hele ejendommens handelsværdi umiddelbart før henholdsvis overdragelsen og den ændrede anvendelse.\n2)\tVed hel eller delvis afståelse eller indfrielse af sælgerpantebrevet, jf. dog stk. 4. Beløbet opgøres som den andel af den resterende fortjeneste, der svarer til den forholdsmæssige del af restgælden, der er afstået, eller den forholdsmæssige del af restgælden, der er indfriet.\n3)\tVed sælgerens død, jf. dog stk. 4(65).\n4)\tVed ophør af sælgerens skattepligt, jf. kildeskattelovens § 10 eller selskabsskattelovens § 5, stk. 7. Den skattepligtige kan få henstand med betaling af skatten efter reglerne i stk. 10-14(66).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:02.695828",
+    "prompt_hash": "3c6669a9809412afbe66cd8faf80d5a1",
+    "version": "1.0"
+  }
+}

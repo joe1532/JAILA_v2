@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "Såvel den samlede kontantomregnede afståelsessum som den for..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Såvel den samlede kontantomregnede afståelsessum som den for...",
+    "chunk_id": "282fc357-a59d-40de-a8b5-83226c73966c",
+    "structure_id": "6.3",
+    "summary": "Fallback chunk for Stk. 6. Såvel den samlede kontantomregnede afståelsessum som den for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Såvel den samlede kontantomregnede afståelsessum som den for...\nStk. 6. Såvel den samlede kontantomregnede afståelsessum som den fordeling på aktiver efter stk. 5, som parterne har aftalt, er undergivet told- og skatteforvaltningens prøvelse. Afgørelsen er bindende for både sælger og køber.(17)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:53.953505",
+    "prompt_hash": "ab89f4cb4e0deb261b1fe94126524c60",
+    "version": "1.0"
+  }
+}

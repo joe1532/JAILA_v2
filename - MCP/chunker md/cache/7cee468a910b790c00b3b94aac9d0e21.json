@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 49",
+  "subsection": "stk. 2",
+  "main_rule": "1 og 4, foretages den opgørelse, som er nævnt i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 49",
+    "stk. 2",
+    "stk. 3",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. For indbetalinger omfattet af § 49 A, stk. 3, nr. 1 og 4, fo...",
+    "chunk_id": "bf6af631-e844-4cf6-a056-e5b7f825b77c",
+    "structure_id": "6.20.1",
+    "summary": "Fallback chunk for Stk. 2. For indbetalinger omfattet af § 49 A, stk. 3, nr. 1 og 4, fo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For indbetalinger omfattet af § 49 A, stk. 3, nr. 1 og 4, fo...\nStk. 2. For indbetalinger omfattet af § 49 A, stk. 3, nr. 1 og 4, foretages den opgørelse, som er nævnt i stk. 1, på grundlag af arbejdsgiverens, den tidligere arbejdsgivers eller den offentlige myndigheds oplysninger om bidragspligtige beløb.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.640609",
+    "prompt_hash": "7cee468a910b790c00b3b94aac9d0e21",
+    "version": "1.0"
+  }
+}

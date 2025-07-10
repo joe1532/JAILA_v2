@@ -1,0 +1,49 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 3",
+  "subsection": "stk. 3",
+  "main_rule": "Told- og skatteforvaltningen træffer en ny afgørelse på grundlag af de oplysninger, der foreligger ved høringsfristens udløb.",
+  "conditions": [
+    "parten har bemærkninger til afgørelse",
+    "afgørelse truffet efter stk. 1"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgørelse",
+    "høringsfrist",
+    "told- og skatteforvaltningen"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Partens bemærkninger til afgørelse",
+    "chunk_id": "d3f4e2b7-8c9f-4b2e-9f3a-7e6d9f8b2c4a",
+    "structure_id": "3.7.2",
+    "summary": "Hvis parten har bemærkninger til en afgørelse truffet efter stk. 1, skal told- og skatteforvaltningen træffe en ny afgørelse baseret på de foreliggende oplysninger ved høringsfristens udløb."
+  },
+  "embedding_text": "Stk. 3. Har parten bemærkninger til en afgørelse truffet efter stk. 1, træffer told- og skatteforvaltningen en ny afgørelse på grundlag af de oplysninger, der foreligger ved høringsfristens udløb.",
+  "quality_score": 0.9,
+  "tags": [
+    "høringsfrist",
+    "afgørelse",
+    "told- og skatteforvaltningen"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "høringsfrist",
+      "afgørelse",
+      "told- og skatteforvaltningen"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:37.238743",
+    "prompt_hash": "b177a3edb4b92f03df4add9db125c1df",
+    "version": "1.0"
+  }
+}

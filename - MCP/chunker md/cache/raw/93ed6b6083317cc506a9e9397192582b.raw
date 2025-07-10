@@ -1,0 +1,52 @@
+{
+  "law": "Skatteloven",
+  "section": "§ 62",
+  "subsection": "stk. 2",
+  "main_rule": "Bestemmelserne i stk. 1 finder ikke anvendelse vedrørende fast ejendom.",
+  "conditions": [
+    "fast ejendom knyttet til kommunal skatteopgave"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 62, stk. 1",
+    "§ 62, stk. 3"
+  ],
+  "cross_references": [
+    "§ 62, stk. 10"
+  ],
+  "legal_concepts": [
+    "fast ejendom",
+    "kommunal skatteopgave"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Bestemmelser om fast ejendom og kommunal skatteopgave",
+    "chunk_id": "d3f5b6a7-8c9b-4e2b-9f3d-2a6f5e8c9d2a",
+    "structure_id": "5.5.1",
+    "summary": "Stk. 2 fastslår, at bestemmelserne i stk. 1 ikke gælder for fast ejendom knyttet til kommunal skatteopgave, og beskriver muligheder for leje eller overtagelse af ejendom af Skatteministeriet."
+  },
+  "embedding_text": "Stk. 2. Bestemmelserne i stk. 1 finder ikke anvendelse vedrørende fast ejendom. Skatteministeriet har ret til af den pågældende kommune at leje fast ejendom eller dele heraf, som udelukkende er knyttet til den kommunale varetagelse af skatteopgaven. Skatteministeriet og den enkelte kommune kan indgå aftale om, at Skatteministeriet umiddelbart overtager en fast ejendom, der helt eller delvis er knyttet til den kommunale varetagelse af skatteopgaven.",
+  "quality_score": 0.95,
+  "tags": [
+    "fast ejendom",
+    "skatteopgaver",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "fast ejendom",
+      "skatteopgaver",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:17:42.261282",
+    "prompt_hash": "93ed6b6083317cc506a9e9397192582b",
+    "version": "1.0"
+  }
+}

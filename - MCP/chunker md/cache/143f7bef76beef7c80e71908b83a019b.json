@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 6",
+  "main_rule": "Er en gift persons aktieindkomst negativ, modregnes beløbet ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "stk. 6",
+    "stk. 5",
+    "stk. 7",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "aktieindkomst",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "aktieindkomst"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Er en gift persons aktieindkomst negativ, modregnes beløbet ...",
+    "chunk_id": "aab7e086-9cb3-4dd4-8fd8-77fff067e197",
+    "structure_id": "12.1",
+    "summary": "Fallback chunk for Stk. 6. Er en gift persons aktieindkomst negativ, modregnes beløbet ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Er en gift persons aktieindkomst negativ, modregnes beløbet ...\nStk. 6. Er en gift persons aktieindkomst negativ, modregnes beløbet i den anden ægtefælles positive aktieindkomst. Det er en forudsætning, at ægtefællerne er samlevende ved indkomstårets udløb. Af et eventuelt resterende negativt beløb beregnes negativ skat efter stk. 5 med anvendelse af dobbelt grundbeløb. Har begge ægtefæller negativ aktieindkomst, fordeles det dobbelte grundbeløb forholdsmæssigt mellem ægtefællerne. Negativ skat, der ikke kan modregnes i den skattepligtiges slutskat, modregnes i ægtefællens slutskat. Stk. 7. Grundbeløb i stk. 1-2 reguleres efter § 20.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.783355",
+    "prompt_hash": "143f7bef76beef7c80e71908b83a019b",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 67",
+  "subsection": "stk. 3",
+  "main_rule": "Det forhold, at udbyttet ikke hæves, giver ikke selskabet re..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 67",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Det forhold, at udbyttet ikke hæves, giver ikke selskabet re...",
+    "chunk_id": "6bdabeea-5be0-4ab5-a1a6-f9febcea30dd",
+    "structure_id": "7.5.2",
+    "summary": "Fallback chunk for Stk. 3. Det forhold, at udbyttet ikke hæves, giver ikke selskabet re...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Det forhold, at udbyttet ikke hæves, giver ikke selskabet re...\nStk. 3. Det forhold, at udbyttet ikke hæves, giver ikke selskabet ret til tilbagebetaling af udbytteskatten og giver ikke aktionæren eller andelshaveren ret til at få udbytteskatten udbetalt i videre omfang end fastsat i § 67.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.498571",
+    "prompt_hash": "dba7632fddd81ddd20c18c2c53c2acf3",
+    "version": "1.0"
+  }
+}

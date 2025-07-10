@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Den del af rentebetalingerne på kontantlånspantebreve ydet i..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Den del af rentebetalingerne på kontantlånspantebreve ydet i...",
+    "chunk_id": "0ab25386-896f-4da8-ba3f-ca12c10e8bdf",
+    "structure_id": "10.1",
+    "summary": "Fallback chunk for Stk. 2. Den del af rentebetalingerne på kontantlånspantebreve ydet i...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Den del af rentebetalingerne på kontantlånspantebreve ydet i...\nStk. 2. Den del af rentebetalingerne på kontantlånspantebreve ydet i overensstemmelse med stk. 1, nr. 2, 3, 4 og 6, som svarer til beløb, Copyright © Karnov Group Denmark A/S\nder udgiftsføres på den amortisationskonto, der er oprettet for hvert pantebrev, medregnes ikke.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.166626",
+    "prompt_hash": "556e01536c70fdb734ba8ce9aee7fb51",
+    "version": "1.0"
+  }
+}

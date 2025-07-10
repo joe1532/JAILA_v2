@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d5b8f133-9f67-404e-b831-75bda7ee4aaf",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 5. (121) Hvis personen på fraflytningstidspunktet ejede fordringer og kontrakter, hvorpå der samlet blev opgjort et nettotab, kan der ske en forhøjelse af handelsværdien for de fordringer og kontrakter, som personen fortsat ejer på tilflytningstidspunktet. Forhøjelsen sker med den andel af nettotabet, der svarer til fordringens eller kontraktens forholdsmæssige andel af den samlede værdi på tilflytningstidspunktet af de fordringer og kontrakter, som indgik ved opgørelsen af nettotabet, og som fortsat er i personens besiddelse ved tilbageflytningen til Danmark. Har en kontrakt negativ værdi på tilflytningstidspunktet, sker der ingen regulering af værdien, og ved fastsættelse af den samlede værdi på tilflytningstidspunktet, jf. 2. pkt., sættes kontraktens værdi til 0. Er den samlede værdi på tilflytningstidspunktet af de i 2. pkt. nævnte fordringer og kontrakter negativ, sker der ingen regulering af handelsværdien."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      382,
+      383
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:16:25.215071"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 5. (121) Hvis personen på fraflytningstidspunktet ejede fordringer og kontrakter, hvorpå der samlet blev opgjort et ne",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "121",
+      "char_offset": 8,
+      "context": "Stk. 5. (121) Hvis personen på fr"
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 5. (121) Hvis personen på fraflytningstidspunktet ejede fordringer og kontrakter, hvorpå der samlet blev opgjort et nettotab, kan der ske en forhøjelse af handelsværdien for de fordringer og kontrakter, som personen fortsat ejer på tilflytningstidspunktet. Forhøjelsen sker med den andel af nettotabet, der svarer til fordringens eller kontraktens forholdsmæssige andel af den samlede værdi på tilflytningstidspunktet af de fordringer og kontrakter, som indgik ved opgørelsen af nettotabet, og som fortsat er i personens besiddelse ved tilbageflytningen til Danmark. Har en kontrakt negativ værdi på tilflytningstidspunktet, sker der ingen regulering af værdien, og ved fastsættelse af den samlede værdi på tilflytningstidspunktet, jf. 2. pkt., sættes kontraktens værdi til 0. Er den samlede værdi på tilflytningstidspunktet af de i 2. pkt. nævnte fordringer og kontrakter negativ, sker der ingen regulering af handelsværdien.: Stk. 5. (121) Hvis personen på fraflytningstidspunktet ejede fordringer og kontrakter, hvorpå der samlet blev opgjort et nettotab, kan der ske en forhøjelse af handelsværdien for de fordringer og kontrakter, som personen fortsat ejer på tilflytningstidspunktet. Forhøjelsen sker med den andel af nettotabet, der svarer til fordringens eller kontraktens forholdsmæssige andel af den samlede værdi på tilflytningstidspunktet af de fordringer og kontrakter, som indgik ved opgørelsen af nettotabet, og s...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:25.218420",
+    "prompt_hash": "a4e5e30a8d99c32c1f108f30bda10a8b",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 64",
+  "subsection": "stk. 2",
+  "main_rule": "Indenrigsministeren kan bestemme, at der helt eller delvis k..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 64",
+    "stk. 2",
+    "stk. 4",
+    "stk. 10",
+    "nr. 728"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "kildeskat"
+  ],
+  "tags": [
+    "kildeskat",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "kildeskat",
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1990,
+    "title": "Stk. 2. Indenrigsministeren kan bestemme, at der helt eller delvis k...",
+    "chunk_id": "c55103cf-399c-4464-a3cc-5ce56f44350b",
+    "structure_id": "6.52.1",
+    "summary": "Fallback chunk for Stk. 2. Indenrigsministeren kan bestemme, at der helt eller delvis k...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Indenrigsministeren kan bestemme, at der helt eller delvis k...\nStk. 2. Indenrigsministeren kan bestemme, at der helt eller delvis kan ske en udsættelse af eventuel afregning afde forskelsbeløb for amtskommuner og Københavns og Frederiksberg Kommuner, der er nævnt i § 64, stk. 4, jf. stk. 10, og som vedrører kalenderåret 1990, jf. lovbekendtgørelse nr. 728 af 5. august 1994 om opkrævning af indkomst- og formueskat for personer m.v. (kildeskat).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.188157",
+    "prompt_hash": "f1e5a7cf8fecb812c60ea124c4b741c5",
+    "version": "1.0"
+  }
+}

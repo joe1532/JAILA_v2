@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 47",
+  "subsection": "stk. 3",
+  "main_rule": "Skatterådet kan i en sag, der forelægges for rådet til afgør..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 47",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "værdiansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "værdiansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Skatterådet kan i en sag, der forelægges for rådet til afgør...",
+    "chunk_id": "023470d1-6a6b-46cc-b6f7-3a603116bcf4",
+    "structure_id": "2.4.2",
+    "summary": "Fallback chunk for Stk. 3. Skatterådet kan i en sag, der forelægges for rådet til afgør...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Skatterådet kan i en sag, der forelægges for rådet til afgør...\nStk. 3. Skatterådet kan i en sag, der forelægges for rådet til afgørelse, tillade, at der afholdes syn og skøn efter reglerne i § 47.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.769647",
+    "prompt_hash": "457ef5aea216df1ef6314945f84f344b",
+    "version": "1.0"
+  }
+}

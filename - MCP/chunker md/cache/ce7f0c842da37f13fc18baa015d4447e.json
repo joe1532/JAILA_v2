@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "1 skal foretages inden udløbet af oplysningsfristen for det indkomstår, valget vedrører(335)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2020,
+    "title": "Stk. 3. Bindende valg om medregning af beløb efter stk. 1 skal foret...",
+    "chunk_id": "47e4e4c6-1e53-463d-b3be-4004b53738b3",
+    "structure_id": "68.2",
+    "summary": "Fallback chunk for Stk. 3. Bindende valg om medregning af beløb efter stk. 1 skal foret...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Bindende valg om medregning af beløb efter stk. 1 skal foret...\nStk. 3. Bindende valg om medregning af beløb efter stk. 1 skal foretages inden udløbet af oplysningsfristen for det indkomstår, valget vedrører(335). For beløb modtaget i indkomståret 2020 kan den skattepligtige dog ændre sit valg efter 1. pkt. vedrørende indkomståret 2020 inden udløbet af oplysningsfristen for indkomståret 2021(336). Omvalg efter 2. pkt. kan altid foretages til og med den 30. juni 2022 og kan inden for denne frist også omfatte valg vedrø-\nrende indkomståret 2021(337). Et omvalg efter 2. og 3. pkt. er bindende(338).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.827657",
+    "prompt_hash": "ce7f0c842da37f13fc18baa015d4447e",
+    "version": "1.0"
+  }
+}

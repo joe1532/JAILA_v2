@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "80c9a6b3-38ee-4693-bde9-6129f6e0f23a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 26.\t(Ophævet)(108)."
+    ],
+    "section_info": {
+      "paragraf": "26"
+    },
+    "line_range": [
+      274,
+      275
+    ],
+    "source_file": "Personskatteloven (2025-01-01 nr. 1284)_empty_headers.md",
+    "processed_at": "2025-07-10T14:07:02.318733"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Personskatteloven (2025-01-01 nr. 1284)_empty_headers.md\n**HIERARKI:** § 26.\t(Ophævet)(108).\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 26.\\t(Ophævet)(108).']\n   - section_info: {'paragraf': '26'}\n   - law_title: Kildeskatteloven\n   - law_num",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "108",
+      "char_offset": 15,
+      "context": "§ 26.\t(Ophævet)(108)."
+    }
+  ],
+  "text_for_embedding": "§ 26.\t(Ophævet)(108).: § 26.\t(Ophævet)(108)....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:07:02.318860",
+    "prompt_hash": "aa115c5302fe0d9285be786af6c04145",
+    "version": "1.0"
+  }
+}

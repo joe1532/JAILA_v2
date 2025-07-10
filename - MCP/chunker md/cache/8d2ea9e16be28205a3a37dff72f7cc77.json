@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Politiet yder om fornødent told- og skatteforvaltningen bist..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Politiet yder om fornødent told- og skatteforvaltningen bist...",
+    "chunk_id": "f52b6882-a1f3-4999-b3ae-d3523d8dac67",
+    "structure_id": "4.36.3",
+    "summary": "Fallback chunk for Stk. 5. Politiet yder om fornødent told- og skatteforvaltningen bist...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Politiet yder om fornødent told- og skatteforvaltningen bist...\nStk. 5. Politiet yder om fornødent told- og skatteforvaltningen bistand til gennemførelse af kontrollen efter stk. 4.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.880176",
+    "prompt_hash": "8d2ea9e16be28205a3a37dff72f7cc77",
+    "version": "1.0"
+  }
+}

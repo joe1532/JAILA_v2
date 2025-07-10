@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(91) Enhver kan hos told- og skatteforvaltningen få et binde..",
+  "conditions": [
+    "told- og skatteforvaltningen i øvrigt har kompetence til at afgøre spørgsmålet, jf"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (91) Enhver kan hos told- og skatteforvaltningen få et binde...",
+    "chunk_id": "aebbd747-8ea7-4e37-826a-d091b57b0a64",
+    "structure_id": "3.8.1",
+    "summary": "Fallback chunk for Stk. 2. (91) Enhver kan hos told- og skatteforvaltningen få et binde...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (91) Enhver kan hos told- og skatteforvaltningen få et binde...\nStk. 2. (91) Enhver kan hos told- og skatteforvaltningen få et bindende svar på spørgsmål om den skattemæssige virkning for andre end spørgeren af en disposition, som spørgeren påtænker at foretage,\nnår told- og skatteforvaltningen i øvrigt har kompetence til at afgøre spørgsmålet, jf. dog stk. 3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.678104",
+    "prompt_hash": "b7efe8ac6679a112bfbcb8857f6f0486",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "06e1b2fa-42a6-4bdb-8b76-6e8446b46bcc",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST",
+      "§ 22.\tDen skattepligtige indkomst opgøres på grundlag af indkomsten i indkomståret. Indkomståret er kalenderåret. Består skattepligten kun i en del af et år, er indkomståret det nævnte tidsrum. En selvstændigt erhvervsdrivende kan efter stk. 2 vælge et andet indkomstår end kalenderåret (forskudt indkomstår). Har den selvstændigt erhvervsdrivende et andet indkomstår end kalenderåret, opgøres den skattepligtige indkomst efter de regler, der gælder for det kalenderår, som det forskudte indkomstår træder i stedet for.(91) Et bagudforskudt indkomstår kan tidligst begynde den 1. marts i kalenderåret forud for det kalenderår, som det bagudforskudte indkomstår træder i stedet for. Et fremadforskudt indkomstår kan senest begynde den 1. februar i det kalenderår, som det fremadforskudte indkomstår træder i stedet for.",
+      "Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægning af et tidligere benyttet indkomstår begrundet i andre forhold end dem, som er nævnt i stk. 2, hos den skattepligtige. Ansøgning herom skal indsendes inden udløbet af det indkomstår, der ønskes omlagt. Det således valgte indkomstår kan ikke senere fraviges uden tilladelse fra told- og skatteforvaltningen. Det er en betingelse for godkendelse af et indkomstår, der afviger fra kalenderåret, at det begynder den første i en måned.(93)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      250,
+      251
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:58:38.840530"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 22.\tDen skattepligtige indkomst opgøres på grundlag af indkomsten i indkomståret. Indkomståret er kalenderåret. Består skattepligten kun i en del af et år, er indkomståret det nævnte tidsrum. En selvstændigt erhvervsdrivende kan efter stk. 2 vælge et andet indkomstår end kalenderåret (fors",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "93",
+      "char_offset": 500,
+      "context": "n første i en måned.(93)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 22.\tDen skattepligtige indkomst opgøres på grundlag af indkomsten i indkomståret. Indkomståret er kalenderåret. Består skattepligten kun i en del af et år, er indkomståret det nævnte tidsrum. En selvstændigt erhvervsdrivende kan efter stk. 2 vælge et andet indkomstår end kalenderåret (forskudt indkomstår). Har den selvstændigt erhvervsdrivende et andet indkomstår end kalenderåret, opgøres den skattepligtige indkomst efter de regler, der gælder for det kalenderår, som det forskudte indkomstår træder i stedet for.(91) Et bagudforskudt indkomstår kan tidligst begynde den 1. marts i kalenderåret forud for det kalenderår, som det bagudforskudte indkomstår træder i stedet for. Et fremadforskudt indkomstår kan senest begynde den 1. februar i det kalenderår, som det fremadforskudte indkomstår træder i stedet for. → Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægning af et tidligere benyttet indkomstår begrundet i andre forhold end dem, som er nævnt i stk. 2, hos den skattepligtige. Ansøgning herom skal indsendes inden udløbet af det indkomstår, der ønskes omlagt. Det således valgte indkomstår kan ikke senere fraviges uden tilladelse fra told- og skatteforvaltningen. Det er en betingelse for godkendelse af et indkomstår, der afviger fra kalenderåret, at det begynder den første i en måned.(93): Stk. 3. Told- og skatteforvaltningen kan give tilladelse til omlægning af et tidligere benyttet indkomstår begrundet i andre forhold end dem, som er nævnt i stk. 2, hos den skattepligtige. Ansøgning herom skal indsendes inden udløbet af det indkomstår, der ønskes omlagt. Det således valgte indkomstår kan ikke senere fraviges uden tilladelse fra told- og skatteforvaltningen. Det er en betingelse for godkendelse af et indkomstår, der afviger fra kalenderåret, at det begynder den første i en måned....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:58:38.841165",
+    "prompt_hash": "2d148ec105d4b9f7718a9e40128f23b8",
+    "version": "1.0"
+  }
+}

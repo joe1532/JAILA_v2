@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "",
+  "main_rule": "Følgende afgørelser truffet af Skatteankestyrelsen kan påklages til Skatteminist..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 2. Følgende afgørelser truffet af Skatteankestyrelsen kan påklages til Skatteminist...",
+    "chunk_id": "82165cbc-9690-4079-aad9-bdca5b85f508",
+    "structure_id": "5.15",
+    "summary": "Fallback chunk for § 2. Følgende afgørelser truffet af Skatteankestyrelsen kan påklages til Skatteminist...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 2. Følgende afgørelser truffet af Skatteankestyrelsen kan påklages til Skatteminist...\n1.\tAfgørelser i disciplinærsager.\n2.\tAfgørelser om uansøgt afsked.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:03.955236",
+    "prompt_hash": "9f5e7eb817caa50d4c20bfb25914db8f",
+    "version": "1.0"
+  }
+}

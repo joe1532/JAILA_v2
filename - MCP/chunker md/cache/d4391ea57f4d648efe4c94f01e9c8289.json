@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Udgifter, som dækkes af et indkomstskattefrit legat som nævn..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Udgifter, som dækkes af et indkomstskattefrit legat som nævn...",
+    "chunk_id": "6442894b-3140-44f7-93e3-d68ae11da600",
+    "structure_id": "34.5",
+    "summary": "Fallback chunk for Stk. 7. Udgifter, som dækkes af et indkomstskattefrit legat som nævn...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Udgifter, som dækkes af et indkomstskattefrit legat som nævn...\nStk. 7. Udgifter, som dækkes af et indkomstskattefrit legat som nævnt i stk. 1, 3, 4 og 5, kan ikke fradrages eller afskrives i den skattepligtige indkomst. Skattefriheden for ellers skattefri godtgørelser bortfalder, i det omfang udgifterne kan dækkes af den skattefri del af legater.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.558804",
+    "prompt_hash": "d4391ea57f4d648efe4c94f01e9c8289",
+    "version": "1.0"
+  }
+}

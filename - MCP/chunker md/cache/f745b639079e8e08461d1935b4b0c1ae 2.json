@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Enhver, der er indeholdelsespligtig efter afsnit V og VI, sk...",
+    "chunk_id": "18a052d2-5c93-43ab-8dbe-c94e1629c42a",
+    "structure_id": "11.12.2",
+    "summary": "Fallback chunk for Stk. 2. Enhver, der er indeholdelsespligtig efter afsnit V og VI, sk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Enhver, der er indeholdelsespligtig efter afsnit V og VI, sk...\nStk. 2. Enhver, der er indeholdelsespligtig efter afsnit V og VI, skal inden 8 dage give told- og skatteforvaltningen meddelelse om a) indtræden af indeholdelsespligt, b) ændringer, herunder ophør af indeholdelsespligt, og c) tilgang og afgang af modtagere af A-indkomst samt arbejdsmarkedsbidragspligtig indkomst.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.426607",
+    "prompt_hash": "f745b639079e8e08461d1935b4b0c1ae",
+    "version": "1.0"
+  }
+}

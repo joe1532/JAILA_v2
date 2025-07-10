@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "(306)Anskaffelsessummer og afståelsessummer for træer mv",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (306)Anskaffelsessummer og afståelsessummer for træer mv. om...",
+    "chunk_id": "2272776d-a5a4-4755-b3e8-3e4ec92beaee",
+    "structure_id": "62.3",
+    "summary": "Fallback chunk for Stk. 5. (306)Anskaffelsessummer og afståelsessummer for træer mv. om...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (306)Anskaffelsessummer og afståelsessummer for træer mv. om...\nStk. 5. (306)Anskaffelsessummer og afståelsessummer for træer mv. omfattet af stk. 1-4 omregnes til kontantværdi.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.642393",
+    "prompt_hash": "d17d752d1cc4daf28889839404b4ff6d",
+    "version": "1.0"
+  }
+}

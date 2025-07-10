@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "86fc2333-dcd2-4af8-8f3c-26051a43b6d3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 42.\t(Ophævet).(251)"
+    ],
+    "section_info": {
+      "paragraf": "42"
+    },
+    "line_range": [
+      714,
+      717
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:25:08.307505"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 42.\t(Ophævet).(251)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 42.\\t(Ophævet).(251)']\n   - section_info: {'paragraf': '42'}\n   - law_title: Kildeskatteloven\n   - l",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "251",
+      "char_offset": 16,
+      "context": "§ 42.\t(Ophævet).(251)\n§ 42\ta. (Ophævet).("
+    },
+    {
+      "note_number": "252",
+      "char_offset": 40,
+      "context": ")\n§ 42\ta. (Ophævet).(252)\n§ 42\tb. (Ophævet).("
+    },
+    {
+      "note_number": "253",
+      "char_offset": 64,
+      "context": ")\n§ 42\tb. (Ophævet).(253)"
+    }
+  ],
+  "text_for_embedding": "§ 42.\t(Ophævet).(251): § 42.\t(Ophævet).(251)\n§ 42\ta. (Ophævet).(252)\n§ 42\tb. (Ophævet).(253)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:25:08.307572",
+    "prompt_hash": "7d8822f1fe357524c08db39340ec6e1d",
+    "version": "1.0"
+  }
+}

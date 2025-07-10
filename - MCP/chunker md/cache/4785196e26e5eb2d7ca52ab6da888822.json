@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(72) Gevinst eller tab på gæld opgøres som forskellen mellem..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (72) Gevinst eller tab på gæld opgøres som forskellen mellem...",
+    "chunk_id": "21f809a2-092f-48fd-81d1-73432ac2a243",
+    "structure_id": "28.2",
+    "summary": "Fallback chunk for Stk. 3. (72) Gevinst eller tab på gæld opgøres som forskellen mellem...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (72) Gevinst eller tab på gæld opgøres som forskellen mellem...\nStk. 3. (72) Gevinst eller tab på gæld opgøres som forskellen mellem gældens værdi ved påtagelsen af gælden og værdien ved frigørelsen eller indfrielsen. Sker indfrielsen gennem afdrag, medregnes en så stor del, som svarer til forholdet mellem på den ene side indfrielsessummen med fradrag af anskaffelsessummen og på den anden side indfrielsessummen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.110604",
+    "prompt_hash": "4785196e26e5eb2d7ca52ab6da888822",
+    "version": "1.0"
+  }
+}

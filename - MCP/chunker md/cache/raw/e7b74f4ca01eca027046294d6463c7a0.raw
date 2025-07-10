@@ -1,0 +1,48 @@
+{
+  "law": "Pensionsbeskatningsloven",
+  "section": "§ 6",
+  "subsection": "stk. 6",
+  "main_rule": "Stk(351). 2-5 finder tilsvarende anvendelse for ansatte med en pensionsordning, der i det væsentlige giver samme rettigheder som tjenestemændenes pensionsordninger.",
+  "conditions": [
+    "ansatte med pensionsordning",
+    "rettigheder som tjenestemændenes pensionsordninger"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "Stk(351). 2-5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "pensionsordning",
+    "tjenestemænd"
+  ],
+  "metadata": {
+    "law_id": "pensionsbeskatningsloven",
+    "year": 2023,
+    "title": "Stk. 6. Stk(351). 2-5 finder tilsvarende anvendelse for ansatte med ...",
+    "chunk_id": "d3f4e8b2-9c5a-4f3b-8a1e-2b7f9c8d6e7f",
+    "structure_id": "5.8.4",
+    "summary": "Stk(351). 2-5 anvendes også for ansatte med pensionsordninger, der ligner tjenestemændenes."
+  },
+  "embedding_text": "Stk. 6. Stk(351). 2-5 finder tilsvarende anvendelse for ansatte med en pensionsordning, der i det væsentlige giver samme rettigheder som tjenestemændenes pensionsordninger.",
+  "quality_score": 0.9,
+  "tags": [
+    "pensionsordning",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "pensionsordning",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:18:27.978636",
+    "prompt_hash": "e7b74f4ca01eca027046294d6463c7a0",
+    "version": "1.0"
+  }
+}

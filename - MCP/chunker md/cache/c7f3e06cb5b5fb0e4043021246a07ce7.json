@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "976f0d22-830b-4552-88c9-f9c9b12d93d0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288)",
+      "6)\tUdgifter til en sagkyndigs udtalelse om, hvorvidt en afgørelse i en klage- eller retssag bør prøves ved domstolene.(294)"
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      827,
+      828
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:44:59.782183"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288) → 6)\tUdgifter til en sagkyndigs udtalelse om, hvorvidt en afgørelse i en klage- eller retssag bør prøves ved domstolene.(294)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "294",
+      "char_offset": 118,
+      "context": "øves ved domstolene.(294)"
+    }
+  ],
+  "text_for_embedding": "§\t54. Godtgørelsesberettigede er følgende udgifter, når de ifølge regning skal betales eller er betalt:(288) → 6)\tUdgifter til en sagkyndigs udtalelse om, hvorvidt en afgørelse i en klage- eller retssag bør prøves ved domstolene.(294): 6)\tUdgifter til en sagkyndigs udtalelse om, hvorvidt en afgørelse i en klage- eller retssag bør prøves ved domstolene.(294)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:44:59.783167",
+    "prompt_hash": "c7f3e06cb5b5fb0e4043021246a07ce7",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3a363375-bed3-4f29-82ef-7c01339a8517",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 12\tA. (518)I tilfælde, hvor en bolig, som ville være omfattet af reglerne om ejendomsværdiskat i ejendomsskatteloven, såfremt ejeren selv benyttede boligen, stilles til rådighed for ejerens eller dennes ægtefælles forældre, stedforældre eller bedsteforældre, betales der ejendomsværdiskat svarende til, hvad der skulle være betalt i ejendomsværdiskat, såfremt ejeren selv beboede boligen. Til den skattepligtige indkomst medregnes kun den del af en eventuel lejebetaling, der overstiger 250 pct. af ejendomsværdiskatten(519). Det er en betingelse, at boligen, der stilles til rådighed, findes i til- knytning(520) til en bolig, som den skattepligtige eller dennes ægtefælle bebor. Det er endvidere en betingelse, at en af forældrene, stedforældrene eller bedsteforældrene er førtidspensionist, senior- pensionist(521), tidlig pensionist, efterlønsmodtager, fleksydelses- modtager eller har nået folkepensionsalderen, jf. § 1 a i lov om social pension.",
+      "Stk. 2. Den skattepligtiges samlever gennem de sidste to år, inden friboligen stilles til rådighed, sidestilles med en ægtefælle."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      843,
+      844
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:13:08.329447"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12\tA. (518)I tilfælde, hvor en bolig, som ville være omfattet af reglerne om ejendomsværdiskat i ejendomsskatteloven, såfremt ejeren selv benyttede boligen, stilles til rådighed for ejerens eller dennes ægtefælles forældre, stedforældre eller bedsteforældre, betales der ejendomsværdiskat svarende til, hvad der skulle være betalt i eje",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 12\tA. (518)I tilfælde, hvor en bolig, som ville være omfattet af reglerne om ejendomsværdiskat i ejendomsskatteloven, såfremt ejeren selv benyttede boligen, stilles til rådighed for ejerens eller dennes ægtefælles forældre, stedforældre eller bedsteforældre, betales der ejendomsværdiskat svarende til, hvad der skulle være betalt i ejendomsværdiskat, såfremt ejeren selv beboede boligen. Til den skattepligtige indkomst medregnes kun den del af en eventuel lejebetaling, der overstiger 250 pct. af ejendomsværdiskatten(519). Det er en betingelse, at boligen, der stilles til rådighed, findes i til- knytning(520) til en bolig, som den skattepligtige eller dennes ægtefælle bebor. Det er endvidere en betingelse, at en af forældrene, stedforældrene eller bedsteforældrene er førtidspensionist, senior- pensionist(521), tidlig pensionist, efterlønsmodtager, fleksydelses- modtager eller har nået folkepensionsalderen, jf. § 1 a i lov om social pension. → Stk. 2. Den skattepligtiges samlever gennem de sidste to år, inden friboligen stilles til rådighed, sidestilles med en ægtefælle.: Stk. 2. Den skattepligtiges samlever gennem de sidste to år, inden friboligen stilles til rådighed, sidestilles med en ægtefælle....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:13:08.329589",
+    "prompt_hash": "af4888939652cc123a67edbaea7692b6",
+    "version": "1.0"
+  }
+}

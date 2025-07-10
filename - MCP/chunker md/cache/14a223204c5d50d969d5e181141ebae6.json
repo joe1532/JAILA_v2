@@ -1,0 +1,55 @@
+{
+  "law": "Registreringsafgiftsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Ændring af en afgørelse om registrering af et køretøj skal varsles af told- og skatteforvaltningen inden 6 måneder efter kundskab om forholdet.",
+  "conditions": [
+    "varsling inden 6 måneder",
+    "ændring inden 3 måneder efter varsling"
+  ],
+  "exceptions": [
+    "rimelig fristforlængelse ved ejerens anmodning",
+    "dispensation ved særlige omstændigheder"
+  ],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "registrering",
+    "told- og skatteforvaltningen",
+    "fristforlængelse",
+    "dispensation"
+  ],
+  "metadata": {
+    "law_id": "registreringsafgiftsloven",
+    "year": 2025,
+    "title": "Ændring af afgørelse om registrering af køretøj",
+    "chunk_id": "b7f3c8d2-9f4b-4e3f-9c8a-1f2d3e4b5a6c",
+    "structure_id": "3.19.3",
+    "summary": "Regler for varsling og ændring af registreringsafgørelser samt muligheder for fristforlængelse og dispensation."
+  },
+  "embedding_text": "Stk. 2. Ændring af en afgørelse om registrering af et køretøj efter stk. 1 skal varsles af told- og skatteforvaltningen, inden 6 måneder efter at told- og skatteforvaltningen eller den, der har anmodet om registrering, har fået kundskab om det forhold, der begrunder fravigelsen af fristen i stk. 1, 1. pkt. En ændring, der er varslet af told- og skatteforvaltningen, skal foretages senest 3 måneder efter den dag, hvor varslingen er afsendt. Har det betydning for ejerens muligheder for at varetage sine interesser, at fristen efter 2. pkt. forlænges, skal en anmodning om en rimelig fristforlængelse imødekommes. Told- og skatteforvaltningen kan efter anmodning fra den registrerede ejer af et køretøj dispensere fra fristen, hvis særlige omstændigheder taler derfor.",
+  "quality_score": 0.9,
+  "tags": [
+    "fristforlængelse",
+    "told- og skatteforvaltning",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "fristforlængelse",
+      "told- og skatteforvaltning",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:58:14.839193",
+    "prompt_hash": "14a223204c5d50d969d5e181141ebae6",
+    "version": "1.0"
+  }
+}

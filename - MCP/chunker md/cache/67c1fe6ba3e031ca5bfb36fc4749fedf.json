@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Ingen kan samtidig være medlem af eller stedfortræder i et s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ingen kan samtidig være medlem af eller stedfortræder i et s...",
+    "chunk_id": "78ee8555-0033-4288-86a6-fc64df5d190f",
+    "structure_id": "2.19.1",
+    "summary": "Fallback chunk for Stk. 2. Ingen kan samtidig være medlem af eller stedfortræder i et s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ingen kan samtidig være medlem af eller stedfortræder i et s...\nStk. 2. Ingen kan samtidig være medlem af eller stedfortræder i et skatteankenævn, et vurderingsankenævn, et motorankenævn, Skatterådet eller Landsskatteretten.\nDigital indhentelse af sagsoplysninger",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:30.544201",
+    "prompt_hash": "67c1fe6ba3e031ca5bfb36fc4749fedf",
+    "version": "1.0"
+  }
+}

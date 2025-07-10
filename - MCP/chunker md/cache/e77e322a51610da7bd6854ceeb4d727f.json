@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 5",
+  "main_rule": "1, udbetales udbytteskat, der ikke kan modregnes i slutskatten, og som ikke er endelig efter personskattelovens § 8 a, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 8",
+    "§ 62",
+    "§ 65",
+    "stk. 5",
+    "stk. 1",
+    "stk. 6",
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "renter",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. For skattepligtige omfattet af § 1, stk. 1, udbetales udbytt...",
+    "chunk_id": "f1f2f9bc-65f3-4c0d-a98b-b20744fe83e2",
+    "structure_id": "7.8.3",
+    "summary": "Fallback chunk for Stk. 5. For skattepligtige omfattet af § 1, stk. 1, udbetales udbytt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. For skattepligtige omfattet af § 1, stk. 1, udbetales udbytt...\nStk. 5. For skattepligtige omfattet af § 1, stk. 1, udbetales udbytteskat, der ikke kan modregnes i slutskatten, og som ikke er endelig efter personskattelovens § 8 a, stk. 1, som overskydende skat efter reglerne i § 62 C. Er udbyttemodtageren ikke omfattet af § 1, stk. 1, udbetales beløbet kun kontant, hvis det udgør 25 kr. eller derover. Stk. 6. For skattepligtige omfattet af stk. 2, som er fritaget for indeholdelse af udbytteskat efter § 65, stk. 3, kan skatteministeren fastsætte regler for tilbagesøgning og udbetaling af det indeholdte beløb. Der udbetales ikke godtgørelse eller renter ved udbetalin- gen.(310)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.553995",
+    "prompt_hash": "e77e322a51610da7bd6854ceeb4d727f",
+    "version": "1.0"
+  }
+}

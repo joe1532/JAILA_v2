@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "78600f6d-9002-452b-88b8-77c83e01485c",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 29.\t(79) Skattepligtige omfattet af § 2, eller § 12 skal medregne gevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter ved opgørelsen af den skattepligtige indkomst. Gevinst og tab medregnes efter de regler, der er angivet i dette kapitel og i kapitel 7.",
+      "Stk. 2. Terminskontrakter omfatter ikke aftaler, hvor afviklingstidspunktet ligger senere end aftaletidspunktet, når afvikling finder sted inden for den afviklingsfrist, der på området anses for at være sædvanlig."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      244,
+      245
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:52:07.797290"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 29.\t(79) Skattepligtige omfattet af § 2, eller § 12 skal medregne gevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter ved opgørelsen af den skattepligtige indkomst. Gevinst og tab medregnes efter de regler, der er angivet i dette kapitel og i kapitel 7. → Stk. 2. Terminskontrakter omfatter ikke aftaler, hv",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 29.\t(79) Skattepligtige omfattet af § 2, eller § 12 skal medregne gevinst og tab på terminskontrakter og aftaler om køberetter og salgsretter ved opgørelsen af den skattepligtige indkomst. Gevinst og tab medregnes efter de regler, der er angivet i dette kapitel og i kapitel 7. → Stk. 2. Terminskontrakter omfatter ikke aftaler, hvor afviklingstidspunktet ligger senere end aftaletidspunktet, når afvikling finder sted inden for den afviklingsfrist, der på området anses for at være sædvanlig.: Stk. 2. Terminskontrakter omfatter ikke aftaler, hvor afviklingstidspunktet ligger senere end aftaletidspunktet, når afvikling finder sted inden for den afviklingsfrist, der på området anses for at være sædvanlig....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:07.797361",
+    "prompt_hash": "95adb32636a356aca67673eb0889a15a",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 33",
+  "subsection": "stk. 5",
+  "main_rule": "Investeringsinstituttet skal indsende oplysninger til told- og skatteforvaltningen til vurdering af, om anbringelsesgrænsen i stk. 2 er overholdt.",
+  "conditions": [
+    "oplysninger indsendes senest samtidig med bedømmelse af minimumsbeskatning"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33, stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "anbringelsesgrænse",
+    "minimumsbeskatning",
+    "investeringsinstitut"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Investeringsinstituttets oplysningspligt",
+    "chunk_id": "d3f5c3b2-8f4e-4b9a-9c3e-2f5b7a9d6e1f",
+    "structure_id": "33.4",
+    "summary": "Investeringsinstituttet skal indsende oplysninger til vurdering af anbringelsesgrænsen og offentliggøre manglende overholdelse."
+  },
+  "embedding_text": "Stk. 5. Investeringsinstituttet skal indsende oplysninger til told- og skatteforvaltningen til vurdering af, om anbringelsesgrænsen i stk. 2 er overholdt. Oplysningerne skal indsendes senest samtidig med oplysninger til bedømmelse af, om investeringsinstituttet overholder betingelserne for at være et investeringsinstitut med minimumsbeskatning. Hvis anbringelsesgrænsen ikke er overholdt, skal investeringsinstituttet offentliggøre dette.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsinstitut",
+    "minimumsbeskatning",
+    "anbringelsesgrænse"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "investeringsinstitut",
+      "minimumsbeskatning",
+      "anbringelsesgrænse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:34:18.093698",
+    "prompt_hash": "7a5e64d05f37a941fb065edecc6717cc",
+    "version": "1.0"
+  }
+}

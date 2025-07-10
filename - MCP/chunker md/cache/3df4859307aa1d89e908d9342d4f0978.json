@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ef66a55e-d8bb-4706-b767-358dce063012",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "Stk. 13. Skattepligten i medfør af stk. 1, nr. 7, omfatter kun personer, der har været skattepligtige efter § 1, stk. 1, nr. 1. Det er en betingelse, at personen har eller på noget tidspunkt inden for de seneste 5 år forud for ophøret af den fulde skattepligt har haft direkte eller indirekte del i ledelsen af, kontrollen med eller kapitalen i den virksomhed, der udreder vederlaget. Ved afgørelsen heraf henses, når den udbetalende virksomhed er et selskab m.v., til, om personen ejer eller har ejet 25 pct. eller mere af aktiekapitalen eller råder eller har rådet over mere end 50 pct. af stemmeværdien i selskabet. Bestemmelserne i aktieavancebeskatningslovens § 4, stk. 2, finder tilsvarende anvendelse. Er den udbetalende virksomhed personligt ejet, henses til, om den pågældende person ejer eller har ejet 25 pct. eller mere af egenkapitalen eller har eller har haft afgørende indflydelse i virksomheden. De kriterier, der gælder for aktionærer, finder tilsvarende anvendelse."
+    ],
+    "section_info": {
+      "stykke": "13"
+    },
+    "line_range": [
+      116,
+      117
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:17:27.684386"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 13. Skattepligten i medfør af stk. 1, nr. 7, omfatter kun persone",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 13. Skattepligten i medfør af stk. 1, nr. 7, omfatter kun personer, der har været skattepligtige efter § 1, stk. 1, nr. 1. Det er en betingelse, at personen har eller på noget tidspunkt inden for de seneste 5 år forud for ophøret af den fulde skattepligt har haft direkte eller indirekte del i ledelsen af, kontrollen med eller kapitalen i den virksomhed, der udreder vederlaget. Ved afgørelsen heraf henses, når den udbetalende virksomhed er et selskab m.v., til, om personen ejer eller har ejet 25 pct. eller mere af aktiekapitalen eller råder eller har rådet over mere end 50 pct. af stemmeværdien i selskabet. Bestemmelserne i aktieavancebeskatningslovens § 4, stk. 2, finder tilsvarende anvendelse. Er den udbetalende virksomhed personligt ejet, henses til, om den pågældende person ejer eller har ejet 25 pct. eller mere af egenkapitalen eller har eller har haft afgørende indflydelse i virksomheden. De kriterier, der gælder for aktionærer, finder tilsvarende anvendelse.: Stk. 13. Skattepligten i medfør af stk. 1, nr. 7, omfatter kun personer, der har været skattepligtige efter § 1, stk. 1, nr. 1. Det er en betingelse, at personen har eller på noget tidspunkt inden for de seneste 5 år forud for ophøret af den fulde skattepligt har haft direkte eller indirekte del i ledelsen af, kontrollen med eller kapitalen i den virksomhed, der udreder vederlaget. Ved afgørelsen heraf henses, når den udbetalende virksomhed er et selskab m.v., til, om personen ejer eller har eje...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:17:27.684792",
+    "prompt_hash": "3df4859307aa1d89e908d9342d4f0978",
+    "version": "1.0"
+  }
+}

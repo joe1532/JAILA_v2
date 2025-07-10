@@ -1,0 +1,55 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 23",
+  "subsection": "stk. 2",
+  "main_rule": "Tab på aktier omfattet af stk. 1, hvor den skattepligtige anvender lagerprincippet, fradrages ved opgørelsen af den skattepligtige indkomst.",
+  "conditions": [
+    "anvendelse af lagerprincippet"
+  ],
+  "exceptions": [
+    "stk. 7",
+    "§ 10"
+  ],
+  "related_sections": [
+    "§ 23, stk. 5"
+  ],
+  "cross_references": [
+    "§ 10"
+  ],
+  "legal_concepts": [
+    "tab på aktier",
+    "lagerprincippet",
+    "skattepligtig indkomst"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Tab på aktier omfattet af stk. 1",
+    "chunk_id": "d3f5c6a7-8b9e-4f3e-9b1a-2f7c9e5b8e4f",
+    "structure_id": "13.1",
+    "summary": "Regler for fradrag af tab på aktier under lagerprincippet med undtagelser."
+  },
+  "embedding_text": "Stk. 2. Tab på aktier omfattet af stk. 1, hvor den skattepligtige anvender lagerprincippet, jf. § 23, stk. 5, fradrages ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 7 og § 10.",
+  "quality_score": 0.9,
+  "tags": [
+    "lagerprincippet",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "lagerprincippet",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:39.404440",
+    "prompt_hash": "79301687f6c30507abfa14e5fb73e597",
+    "version": "1.0"
+  }
+}

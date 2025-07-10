@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 17A",
+  "subsection": "",
+  "main_rule": "(Ophævet).(66)\nAndele i andelsforeninger\nSelskaber m.v",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 17A"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 17A. (Ophævet).(66)",
+    "chunk_id": "05224b22-00f8-4c1a-a771-4a59d8513463",
+    "structure_id": "24",
+    "summary": "Fallback chunk for § 17A. (Ophævet).(66)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 17A. (Ophævet).(66)\nAndele i andelsforeninger\nSelskaber m.v. og personer",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.515910",
+    "prompt_hash": "e7c82e320157d5173c5190852d65265e",
+    "version": "1.0"
+  }
+}

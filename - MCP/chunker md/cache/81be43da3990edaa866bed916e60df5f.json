@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "72cc05c9-34f3-4485-8e8e-97d1d83a4e07",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10.",
+      "Stk. 10. Når alle de aktier, der indgår på beholdningsoversigten, er afstået, bortfalder den eventuelt resterende henstandssaldo. Henstandssaldoen bortfalder dog ikke, hvis personen har uudnyttede realiserede tab, som kan fremføres til fradrag i senere indkomstår. Stk. 11. Der skal til told- og skatteforvaltningen afgives oplysninger efter skattekontrollovens § 2 for hvert indkomstår, hvor der er en positiv henstandssaldo. Samtidig med afgivelsen af disse oplysninger skal der gives oplysning om adressen på indsendelsestidspunktet. Oplysningsfristen efter skattekontrollovens § 10, stk. 2, og § 11, jf. § 13, er den 1. juli i året efter indkomstårets udløb. Udløber oplysningsfristen dagen før eller på en lørdag, søndag eller helligdag, anses oplysningerne til told- og skatteforvaltningen for rettidigt afgivet, hvis den skattepligtige giver told- og skatteforvaltningen oplysningerne senest den førstkommende hverdag kl. 9.00, jf. skattekontrollovens § 13. Afgives oplysningerne ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan give udsættelse med oplysningsfristen efter skattekontrollovens § 10, stk. 2, og§ 11, jf. § 14, stk. 1.(284)"
+    ],
+    "section_info": {
+      "stykke": "10"
+    },
+    "line_range": [
+      608,
+      609
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:34:04.193704"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "284",
+      "char_offset": 1230,
+      "context": "1, jf. § 14, stk. 1.(284)"
+    }
+  ],
+  "text_for_embedding": "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10. → Stk. 10. Når alle de aktier, der indgår på beholdningsoversigten, er afstået, bortfalder den eventuelt resterende henstandssaldo. Henstandssaldoen bortfalder dog ikke, hvis personen har uudnyttede realiserede tab, som kan fremføres til fradrag i senere indkomstår. Stk. 11. Der skal til told- og skatteforvaltningen afgives oplysninger efter skattekontrollovens § 2 for hvert indkomstår, hvor der er en positiv henstandssaldo. Samtidig med afgivelsen af disse oplysninger skal der gives oplysning om adressen på indsendelsestidspunktet. Oplysningsfristen efter skattekontrollovens § 10, stk. 2, og § 11, jf. § 13, er den 1. juli i året efter indkomstårets udløb. Udløber oplysningsfristen dagen før eller på en lørdag, søndag eller helligdag, anses oplysningerne til told- og skatteforvaltningen for rettidigt afgivet, hvis den skattepligtige giver told- og skatteforvaltningen oplysningerne senest den førstkommende hverdag kl. 9.00, jf. skattekontrollovens § 13. Afgives oplysningerne ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan give udsættelse med oplysningsfristen efter skattekontrollovens § 10, stk. 2, og§ 11, jf. § 14, stk. 1.(284): Stk. 10. Når alle de aktier, der indgår på beholdningsoversigten, er afstået, bortfalder den eventuelt resterende henstandssaldo. Henstandssaldoen bortfalder dog ikke, hvis personen har uudnyttede realiserede tab, som kan fremføres til fradrag i senere indkomstår. Stk. 11. Der skal til told- og skatteforvaltningen afgives oplysninger efter skattekontrollovens § 2 for hvert indkomstår, hvor der er en positiv henstandssaldo. Samtidig med afgivelsen af disse oplysninger skal der gives oplysning om ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:34:04.193925",
+    "prompt_hash": "81be43da3990edaa866bed916e60df5f",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 4A",
+  "subsection": "stk. 2",
+  "main_rule": "Koncernselskabsaktier anses for ejet direkte af de af det ejende koncernselskabs aktionærer.",
+  "conditions": [
+    "aktionærer omfattet af selskabsskattelovens § 1",
+    "aktionærer omfattet af § 2, stk. 1, litra a",
+    "aktionærer omfattet af §§ 31 A eller 32",
+    "aktionærer omfattet af fondsbeskatningslovens § 1",
+    "aktionærer omfattet af ligningslovens § 16 H",
+    "ejer mindst 10 pct. af aktiekapitalen",
+    "betingelser i § 4 A, stk. 3, nr. 1-5, er opfyldt"
+  ],
+  "exceptions": [
+    "konvertible obligationer",
+    "tegningsretter til konvertible obligationer"
+  ],
+  "related_sections": [
+    "§ 4 A, stk. 4-6"
+  ],
+  "cross_references": [
+    "Selskabsskatteloven § 1",
+    "Selskabsskatteloven § 2, stk. 1, litra a",
+    "Selskabsskatteloven §§ 31 A eller 32",
+    "Fondsbeskatningsloven § 1",
+    "Ligningsloven § 16 H"
+  ],
+  "legal_concepts": [
+    "koncernselskabsaktier",
+    "aktionærer",
+    "aktiekapital"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2025,
+    "title": "Koncernselskabsaktier",
+    "chunk_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "structure_id": "6.1",
+    "summary": "Koncernselskabsaktier anses for ejet direkte af aktionærer, der opfylder visse betingelser, og undtager konvertible obligationer og tegningsretter."
+  },
+  "embedding_text": "Stk. 2. Koncernselskabsaktier anses for ejet direkte af de af det ejende koncernselskabs aktionærer, som er omfattet af selskabsskattelovens § 1, § 2, stk. 1, litra a, eller §§ 31 A eller 32, fondsbeskatningslovens § 1 eller ligningslovens § 16 H, og som ejer mindst 10 pct. af aktiekapitalen i det underliggende selskab i ethvert led mellem aktionæren og mellemholdingselskabet. Det gælder dog kun, hvis alle betingelserne i § 4 A, stk. 3, nr. 1-5, er opfyldt. § 4 A, stk. 4-6, finder tilsvarende anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "koncernselskabsaktier",
+    "selskabsskattelov",
+    "skattefri porteføljeaktier"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskattelov"
+    ],
+    "øvrige": [
+      "koncernselskabsaktier",
+      "skattefri porteføljeaktier"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:27:19.917510",
+    "prompt_hash": "46c4f46119343ca9be071d5e06851767",
+    "version": "1.0"
+  }
+}

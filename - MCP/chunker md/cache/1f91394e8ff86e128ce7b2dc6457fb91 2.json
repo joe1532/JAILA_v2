@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "i. godtgørelse i henhold til lov om godtgør...",
+    "chunk_id": "6db6e40e-d40c-44ea-b2da-5e02eea577d8",
+    "structure_id": "7.34.4.2.8",
+    "summary": "Fallback chunk for i. godtgørelse i henhold til lov om godtgør...",
+    "status": "fallback"
+  },
+  "embedding_text": "i. godtgørelse i henhold til lov om godtgør...\n\ni)\tgodtgørelse i henhold til lov om godtgørelse ved deltagelse i erhvervsrettet voksen- og efteruddannelse og j) efterløn i henhold til lov om arbejdsløshedsforsikring\nm.v.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.397254",
+    "prompt_hash": "1f91394e8ff86e128ce7b2dc6457fb91",
+    "version": "1.0"
+  }
+}

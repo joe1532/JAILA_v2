@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "8574f5c5-d483-42c0-adfd-2de677db4fec",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018.",
+      "Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves.",
+      "8.\tDen udvidede ansættelsesfrist for skattefrie omstruktureringer blev indført ved § 9 i L 2007 343 (skattefri omstrukturering af selskaber og justering af sambeskatningsreglerne m.v.). Fristen blev udvidet for at kunne håndhæve en beskatning, hvis det efterfølgende bliver konstateret, at betingelserne for at gennemføre en skattefri omstrukturering - uden skattemyndighedens forudgående tilladelse - viste sig ikke at være opfyldt."
+    ],
+    "section_info": {
+      "nummer": "8"
+    },
+    "line_range": [
+      2852,
+      2937
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:58:49.009816"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 8.\tDen udvidede ansættelsesfrist for skattefrie omstruktureringer blev indført ved § 9 i L 2",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "183",
+      "char_offset": 4929,
+      "context": "slovens § 5, nr. 2.\n(183)\tVed L 2023 1796 er "
+    },
+    {
+      "note_number": "184",
+      "char_offset": 7854,
+      "context": "ion før 2023-10-03.\n(184)\tUanset om den formu"
+    },
+    {
+      "note_number": "185",
+      "char_offset": 13472,
+      "context": "øjesterets flertal.\n(185)\tSager om tilbagebet"
+    },
+    {
+      "note_number": "186",
+      "char_offset": 15624,
+      "context": "over beløbsgrænsen.\n(186)\tVed L 2010 545 blev"
+    },
+    {
+      "note_number": "187",
+      "char_offset": 20641,
+      "context": " afgiftsbetalingen.\n(187)\tSager om tilbagebet"
+    },
+    {
+      "note_number": "188",
+      "char_offset": 24301,
+      "context": "v over 500.000 DKK.\n(188)\tHvis en afgørelse o"
+    },
+    {
+      "note_number": "189",
+      "char_offset": 24757,
+      "context": "SFL § 34 c, stk. 4.\n(189)\tHvis virksomheden a"
+    },
+    {
+      "note_number": "190",
+      "char_offset": 26700,
+      "context": "en prøvelsesadgang.\n(190)\tBestemmelsen giver "
+    },
+    {
+      "note_number": "191",
+      "char_offset": 32487,
+      "context": " 7 i bkg 2019 1197.\n(191)\tDer henvises til bk"
+    },
+    {
+      "note_number": "192",
+      "char_offset": 34708,
+      "context": "ed almindelig post.\n(192)\tBkg 2013 908 om uds"
+    }
+  ],
+  "text_for_embedding": "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 8.\tDen udvidede ansættelsesfrist for skattefrie omstruktureringer blev indført ved § 9 i L 2007 343 (skattefri omstrukturering af selskaber og justering af sambeskatningsreglerne m.v.). Fristen blev udvidet for at kunne håndhæve en beskatning, hvis det efterfølgende bliver konstateret, at betingelserne for at gennemføre en skattefri omstrukturering - uden skattemyndighedens forudgående tilladelse - viste sig ikke at være opfyldt.: 8.\tDen udvidede ansættelsesfrist for skattefrie omstruktureringer blev indført ved § 9 i L 2007 343 (skattefri omstrukturering af selskaber og justering af sambeskatningsreglerne m.v.). Fristen blev udvidet for at kunne håndhæve en beskatning, hvis det efterfølgende bliver konstateret, at betingelserne for at gennemføre en skattefri omstrukturering - uden skattemyndighedens forudgående tilladelse - viste sig ikke at være opfyldt.\nEkstraordinære ansættelser\nKrav afledt af en ekstraordinær skattea...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:58:49.010677",
+    "prompt_hash": "f7c8fb93f24a7539485db75dd2a1c1f9",
+    "version": "1.0"
+  }
+}

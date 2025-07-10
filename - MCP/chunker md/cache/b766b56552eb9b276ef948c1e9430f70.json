@@ -1,0 +1,50 @@
+{
+  "law": "leje",
+  "section": "§ 63",
+  "subsection": "stk. 7",
+  "main_rule": "Skatteministeren kan fastsætte bestemmelser om, at Grundejer..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 63",
+    "§ 212",
+    "§ 120",
+    "stk. 7",
+    "nr. 963"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "leje",
+    "year": 2010,
+    "title": "Stk. 7. Skatteministeren kan fastsætte bestemmelser om, at Grundejer...",
+    "chunk_id": "4283b289-33b0-407a-8330-7bf79d3e4f8b",
+    "structure_id": "101.6",
+    "summary": "Fallback chunk for Stk. 7. Skatteministeren kan fastsætte bestemmelser om, at Grundejer...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Skatteministeren kan fastsætte bestemmelser om, at Grundejer...\nStk. 7. Skatteministeren kan fastsætte bestemmelser om, at Grundejernes Investeringsfond skal give skattemyndighederne underretning om ind- og udbetalinger af beløb på ejendommens konto efter § 63 a i lov om leje, jf. lovbekendtgørelse nr. 963 af 11. august 2010 med senere ændringer, jf. § 212 i lov om leje, og § 120 i lov om leje samt om kontoens indestående.(552) I denne forbindelse kan skatteministeren fastsætte bestemmelser om, at kontohaverne skal give Grundejernes Investeringsfond oplysninger om personnummer (CPR-nr.) eller arbejdsgivernummer efter kildeskatteordningen (SE- eller cvr-nr.).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.190173",
+    "prompt_hash": "b766b56552eb9b276ef948c1e9430f70",
+    "version": "1.0"
+  }
+}

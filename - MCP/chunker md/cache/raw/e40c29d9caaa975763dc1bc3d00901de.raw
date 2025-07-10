@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "fdc9568f-df10-40af-af4b-4f94b35996ff",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 32. (98)Skattepligtige omfattet af § 12 kan fradrage tab på kontrakter, i det omfang det angives i stk. 2-5. Uanset 1. pkt. kan tab fradrages, hvis kontrakten indeholder ret eller pligt til at afstå eller erhverve aktier og den skattepligtige er omfattet af aktieavancebeskatningslovens § 17 eller kontrakten har tilknytning til erhvervsmæssig virksomhed. 2. pkt. gælder ikke tab på aftaler vedrørende fast ejendom, jf. stk. 5.",
+      "Stk. 5. (102)Stk. 2 og 4 finder anvendelse på aftaler vedrørende fast ejendom, men tabene kan alene fradrages i gevinster på aftaler vedrørende fast ejendom. Yderligere tab, der ikke er fradraget, fradrages i sælgerens afståelsessum henholdsvis tillægges køberens anskaffelsessum på den faste ejendom, som aftalen vedrører. Tab kan ikke fremføres, hvis det er fradraget henholdsvis tillagt efter"
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      308,
+      309
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:04:12.579408"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 32. (98)Skattepligtige omfattet af § 12 kan fradrage tab på kontrakter, i det omfang det angives i stk. 2-5. Uanset 1. pkt. kan tab fradrages, hvis kontrakten indeholder ret eller pligt til at afstå eller erhverve aktier og den skattepligtige er omfattet af aktieavancebeskatningslovens § 17 eller kontrakten har tilknytning til er",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "102",
+      "char_offset": 8,
+      "context": "Stk. 5. (102)Stk. 2 og 4 finder a"
+    }
+  ],
+  "text_for_embedding": "§ 32. (98)Skattepligtige omfattet af § 12 kan fradrage tab på kontrakter, i det omfang det angives i stk. 2-5. Uanset 1. pkt. kan tab fradrages, hvis kontrakten indeholder ret eller pligt til at afstå eller erhverve aktier og den skattepligtige er omfattet af aktieavancebeskatningslovens § 17 eller kontrakten har tilknytning til erhvervsmæssig virksomhed. 2. pkt. gælder ikke tab på aftaler vedrørende fast ejendom, jf. stk. 5. → Stk. 5. (102)Stk. 2 og 4 finder anvendelse på aftaler vedrørende fast ejendom, men tabene kan alene fradrages i gevinster på aftaler vedrørende fast ejendom. Yderligere tab, der ikke er fradraget, fradrages i sælgerens afståelsessum henholdsvis tillægges køberens anskaffelsessum på den faste ejendom, som aftalen vedrører. Tab kan ikke fremføres, hvis det er fradraget henholdsvis tillagt efter: Stk. 5. (102)Stk. 2 og 4 finder anvendelse på aftaler vedrørende fast ejendom, men tabene kan alene fradrages i gevinster på aftaler vedrørende fast ejendom. Yderligere tab, der ikke er fradraget, fradrages i sælgerens afståelsessum henholdsvis tillægges køberens anskaffelsessum på den faste ejendom, som aftalen vedrører. Tab kan ikke fremføres, hvis det er fradraget henholdsvis tillagt efter...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:04:12.579550",
+    "prompt_hash": "e40c29d9caaa975763dc1bc3d00901de",
+    "version": "1.0"
+  }
+}

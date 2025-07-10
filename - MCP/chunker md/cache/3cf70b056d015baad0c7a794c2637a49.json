@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 6",
+  "main_rule": "(480)For indkomstårene 2026-2028 udgør procenten 1,4, og gru..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2026,
+    "title": "Stk. 6. (480)For indkomstårene 2026-2028 udgør procenten 1,4, og gru...",
+    "chunk_id": "07d84184-4d50-4146-bf60-4f76eb1c77f3",
+    "structure_id": "85.5",
+    "summary": "Fallback chunk for Stk. 6. (480)For indkomstårene 2026-2028 udgør procenten 1,4, og gru...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (480)For indkomstårene 2026-2028 udgør procenten 1,4, og gru...\nStk. 6. (480)For indkomstårene 2026-2028 udgør procenten 1,4, og grundbeløbet 4.400 kr. (2010-niveau). For indkomståret 2029 udgør procenten 3,8, og grundbeløbet 12.100 kr. (2010-niveau). For indkomståret 2030 og efterfølgende indkomstår udgør procenten 3,9, og grundbeløbet 12.400 kr. (2010-niveau). Grundbeløbene reguleres efter personskattelovens § 20.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.732921",
+    "prompt_hash": "3cf70b056d015baad0c7a794c2637a49",
+    "version": "1.0"
+  }
+}

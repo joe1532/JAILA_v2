@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 12",
+  "main_rule": "7 er lige store, anses den af ægtefællerne, som har de største udgifter af den art, der fradrages ved opgørelsen af den skattepligtige indkomst, men ikke ved opgørelsen af personlig indkomst og kapitalindkomst, for at have det højeste beregningsgrundlag efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 12",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "indkomstskat",
+    "kapitalindkomst"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "indtægtstyper": [
+      "kapitalindkomst"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 12. Hvis ægtefællernes beregningsgrundlag efter stk. 7 er lige s...",
+    "chunk_id": "ab2d898d-798d-4899-b74f-9c2d83401bd1",
+    "structure_id": "9.10",
+    "summary": "Fallback chunk for Stk. 12. Hvis ægtefællernes beregningsgrundlag efter stk. 7 er lige s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 12. Hvis ægtefællernes beregningsgrundlag efter stk. 7 er lige s...\nStk. 12. Hvis ægtefællernes beregningsgrundlag efter stk. 7 er lige store, anses den af ægtefællerne, som har de største udgifter af den art, der fradrages ved opgørelsen af den skattepligtige indkomst, men ikke ved opgørelsen af personlig indkomst og kapitalindkomst, for at have det højeste beregningsgrundlag efter stk. 7.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:20.974613",
+    "prompt_hash": "ab886afd60280af393d7abe6960a44bb",
+    "version": "1.0"
+  }
+}

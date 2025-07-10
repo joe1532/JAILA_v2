@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b66d3ea6-fff1-4f2e-ad96-b61b2667021c",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 10.\tOphører en person med at være skattepligtig efter § 1, uden at der er tale om dødsfald, eller bliver en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, på Færøerne eller i Grønland, anses aktiver, som ikke fortsat er omfattet af dansk beskatning, for afhændet på fraflytningstidspunktet. Aktiverne anses for afhændet til handelsværdien på fraflytningstidspunktet.(88)",
+      "Stk. 2. Overfører en person, der er skattepligtig efter § 2, aktiver til en fremmed stat, Færøerne eller Grønland, således at aktiverne efter overførslen ikke længere er omfattet af dansk beskatning, anses aktiverne for afhændet på overførselstidspunktet. Aktiverne anses for afhændet til handelsværdien på overførselstidspunktet.(89) Stk. 3. Stk. 1 og2 finder ikke anvendelse på aktiver, der er omfattet af aktieavancebeskatningslovens § 38, kursgevinstlovens § 37 eller ligningslovens § 28."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      220,
+      221
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:35:23.680293"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 10.\tOphører en person med at være skattepligtig efter § 1, uden at der er tale om dødsfald, eller bliver en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, på Færøerne eller i Grønland, anses aktiver, som ikke fortsat er om",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "89",
+      "char_offset": 330,
+      "context": "rførselstidspunktet.(89) Stk. 3. Stk. 1 og2 "
+    }
+  ],
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 10.\tOphører en person med at være skattepligtig efter § 1, uden at der er tale om dødsfald, eller bliver en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, på Færøerne eller i Grønland, anses aktiver, som ikke fortsat er omfattet af dansk beskatning, for afhændet på fraflytningstidspunktet. Aktiverne anses for afhændet til handelsværdien på fraflytningstidspunktet.(88) → Stk. 2. Overfører en person, der er skattepligtig efter § 2, aktiver til en fremmed stat, Færøerne eller Grønland, således at aktiverne efter overførslen ikke længere er omfattet af dansk beskatning, anses aktiverne for afhændet på overførselstidspunktet. Aktiverne anses for afhændet til handelsværdien på overførselstidspunktet.(89) Stk. 3. Stk. 1 og2 finder ikke anvendelse på aktiver, der er omfattet af aktieavancebeskatningslovens § 38, kursgevinstlovens § 37 eller ligningslovens § 28.: Stk. 2. Overfører en person, der er skattepligtig efter § 2, aktiver til en fremmed stat, Færøerne eller Grønland, således at aktiverne efter overførslen ikke længere er omfattet af dansk beskatning, anses aktiverne for afhændet på overførselstidspunktet. Aktiverne anses for afhændet til handelsværdien på overførselstidspunktet.(89) Stk. 3. Stk. 1 og2 finder ikke anvendelse på aktiver, der er omfattet af aktieavancebeskatningslovens § 38, kursgevinstlovens § 37 eller ligningslovens § 28....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:35:23.680397",
+    "prompt_hash": "61d9ff793be90f804533c20da7230019",
+    "version": "1.0"
+  }
+}

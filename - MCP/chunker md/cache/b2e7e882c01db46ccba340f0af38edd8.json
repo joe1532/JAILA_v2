@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 70",
+  "subsection": "stk. 4",
+  "main_rule": "(358)Den myndighed, hvorfra der overføres ansatte, og den my..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 70",
+    "§ 71",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (358)Den myndighed, hvorfra der overføres ansatte, og den my...",
+    "chunk_id": "f16682e0-8ca7-48f8-8128-5e1c759ab032",
+    "structure_id": "5.12.3",
+    "summary": "Fallback chunk for Stk. 4. (358)Den myndighed, hvorfra der overføres ansatte, og den my...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (358)Den myndighed, hvorfra der overføres ansatte, og den my...\nStk. 4. (358)Den myndighed, hvorfra der overføres ansatte, og den myndighed eller de myndigheder, hvis ansatte berøres af overførslerne, skal så hurtigt som muligt orientere repræsentanter for de ansatte om aftalen, jf. § 70, eller beslutningen, jf. § 71.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.503462",
+    "prompt_hash": "b2e7e882c01db46ccba340f0af38edd8",
+    "version": "1.0"
+  }
+}

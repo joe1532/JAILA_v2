@@ -1,0 +1,53 @@
+{
+  "law": "Ukendt lov",
+  "section": "§ 48",
+  "subsection": "stk. 5",
+  "main_rule": "Beløbet tilbagebetales ikke, uanset at klagen indbringes for domstolene eller tilbagekaldes.",
+  "conditions": [
+    "klagen indbringes for domstolene",
+    "klagen tilbagekaldes"
+  ],
+  "exceptions": [
+    "tilbagekaldelse sker i forbindelse med genoptagelse af sagen"
+  ],
+  "related_sections": [
+    "§ 48",
+    "stk. 5",
+    "stk. 2"
+  ],
+  "cross_references": [
+    "§ 48, stk. 2"
+  ],
+  "legal_concepts": [
+    "tilbagebetaling",
+    "klage",
+    "genoptagelse"
+  ],
+  "metadata": {
+    "law_id": "ukendt_lov",
+    "year": 2023,
+    "title": "Stk. 5. (211)Beløbet tilbagebetales ikke",
+    "chunk_id": "d3f5c9b4-8f2b-4a3e-9f3e-5d8f9c6e7b2a",
+    "structure_id": "4.3.4",
+    "summary": "Beløbet tilbagebetales ikke, selvom klagen indbringes for domstolene eller tilbagekaldes, medmindre tilbagekaldelsen sker i forbindelse med genoptagelse af sagen."
+  },
+  "embedding_text": "Stk. 5. (211) Beløbet tilbagebetales ikke, uanset at klagen indbringes for domstolene efter § 48, stk. 2, eller at klagen tilbagekaldes, medmindre tilbagekaldelsen sker, i forbindelse med at den myndighed, der har truffet den påklagede afgørelse, genoptager sagen.",
+  "quality_score": 0.9,
+  "tags": [
+    "klage",
+    "genoptagelse"
+  ],
+  "tag_confidence": 0.6500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage",
+      "genoptagelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:05:51.993500",
+    "prompt_hash": "d6e201d303ad0c744dbe8e65d28c7cd1",
+    "version": "1.0"
+  }
+}

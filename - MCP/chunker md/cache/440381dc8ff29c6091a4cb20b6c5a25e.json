@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Den del af udgifterne, som svarer til tilskud mv., der er sk..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "tab",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Den del af udgifterne, som svarer til tilskud mv., der er sk...",
+    "chunk_id": "d030bb15-0e3e-4fdd-9ebb-2f9012b4bdea",
+    "structure_id": "30.1",
+    "summary": "Fallback chunk for Stk. 2. Den del af udgifterne, som svarer til tilskud mv., der er sk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Den del af udgifterne, som svarer til tilskud mv., der er sk...\nStk. 2. Den del af udgifterne, som svarer til tilskud mv., der er skattefri efter stk. 1, kan ikke fradrages ved indkomstopgørelsen eller medregnes ved opgørelsen af grundlaget for skattemæssige afskrivninger og medregnes ikke til anskaffelsessummen ved opgørelse af skattepligtig fortjeneste eller tab ved afståelse af fast ejendom.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.880096",
+    "prompt_hash": "440381dc8ff29c6091a4cb20b6c5a25e",
+    "version": "1.0"
+  }
+}

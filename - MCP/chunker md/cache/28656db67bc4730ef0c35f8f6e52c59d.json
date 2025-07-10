@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "06578bd7-976c-420f-b1f1-73c857c9bf06",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 43.\t§ 29 har virkning for kontrakter, der erhverves den 1. juli 1991 eller senere. § 29, stk. 3, gælder dog ikke fordringer, hvor den første kreditor i henhold til fordringen har erhvervet den efter udstedelsen og denne erhvervelse er sket inden den 4. maj 2005. Stk. 2. (162) For finansielle kontrakter, der var omfattet af § 8 C, som affattet ved lovbekendtgørelse nr. 660 af 4. juli 1996, men som med virkning fra 1. januar 1997 omfattes af reglerne i § 30, foretages en opgørelse af gevinst og tab pr. 31. december 1996, idet værdien den 31. december 1996 træder i stedet for værdien ved indkomstårets udløb. For aktiver, der ligger til grund for finansielle kontrakter omfattet af 1. pkt., anvendes aktivets værdi den 31. december 1996 eller den aftalte pris, såfremt denne er højere (erhvervelse) eller lavere (afståelse), som anskaffelsessum henholdsvis afståelsessum ved en senere opgørelse af gevinst eller tab på det pågældende aktiv efter skattelovgivningens almindelige regler. Stk. 3. (163) Tab på finansielle kontrakter, der er konstateret før 1. januar 1997, og som fremføres til indkomståret 1997 eller senere, behandles efter de regler, der er angivet i denne lov.",
+      "Stk. 4. (164) Skattepligtige, som efter de hidtil gældende regler har fået tilladelse til at anvende realisationsprincippet i stedet for lagerprincippet ved opgørelsen af gevinst og tab på kontrakter, bevarer denne tilladelse. 1. pkt. gælder ikke for de i § 9 nævnte institutter, idet aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, dog kan vælge at bevare fondens hidtidige tilladelse til at anvende realisationsprincippet på swapaftaler, der er indgået i tilknytning til lån i fremmed valuta og de obligationer i danske kroner med en pålydende rente, som er lig med eller højere end mindste- renten efter § 38, jf. § 14, der er udstedt til finansiering heraf. Adgangen til at vælge realisationsprincippet er betinget af, at lånet er ydet i henhold til den statslige rentestøtteordning vedrørende skibsbygning på danske værfter på baggrund af en kontrakt, der er indgået inden den 1. januar 1998, og at aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, også anvender realisationsprincippet på de tilknyttede lån og obligationer, jf. § 41, stk. 11."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      462,
+      463
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:31:53.912743"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 43.\t§ 29 har virkning for kontrakter, der erhverves den 1. juli 1991 eller senere. § 29, stk. 3, gælder dog ikke fordringer, hvor den første kreditor i henhold til fordringen har erhvervet den efter udstedelsen og denne erhvervelse er sket inden den 4. maj 2005. Stk. 2. (162) For finansielle kontrakter, der var omfattet af § 8 C,",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "164",
+      "char_offset": 8,
+      "context": "Stk. 4. (164) Skattepligtige, som"
+    }
+  ],
+  "text_for_embedding": "§ 43.\t§ 29 har virkning for kontrakter, der erhverves den 1. juli 1991 eller senere. § 29, stk. 3, gælder dog ikke fordringer, hvor den første kreditor i henhold til fordringen har erhvervet den efter udstedelsen og denne erhvervelse er sket inden den 4. maj 2005. Stk. 2. (162) For finansielle kontrakter, der var omfattet af § 8 C, som affattet ved lovbekendtgørelse nr. 660 af 4. juli 1996, men som med virkning fra 1. januar 1997 omfattes af reglerne i § 30, foretages en opgørelse af gevinst og tab pr. 31. december 1996, idet værdien den 31. december 1996 træder i stedet for værdien ved indkomstårets udløb. For aktiver, der ligger til grund for finansielle kontrakter omfattet af 1. pkt., anvendes aktivets værdi den 31. december 1996 eller den aftalte pris, såfremt denne er højere (erhvervelse) eller lavere (afståelse), som anskaffelsessum henholdsvis afståelsessum ved en senere opgørelse af gevinst eller tab på det pågældende aktiv efter skattelovgivningens almindelige regler. Stk. 3. (163) Tab på finansielle kontrakter, der er konstateret før 1. januar 1997, og som fremføres til indkomståret 1997 eller senere, behandles efter de regler, der er angivet i denne lov. → Stk. 4. (164) Skattepligtige, som efter de hidtil gældende regler har fået tilladelse til at anvende realisationsprincippet i stedet for lagerprincippet ved opgørelsen af gevinst og tab på kontrakter, bevarer denne tilladelse. 1. pkt. gælder ikke for de i § 9 nævnte institutter, idet aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, dog kan vælge at bevare fondens hidtidige tilladelse til at anvende realisationsprincippet på swapaftaler, der er indgået i tilknytning til lån i fremmed valuta og de obligationer i danske kroner med en pålydende rente, som er lig med eller højere end mindste- renten efter § 38, jf. § 14, der er udstedt til finansiering heraf. Adgangen til at vælge realisationsprincippet er betinget af, at lånet er ydet i henhold til den statslige rentestøtteordning vedrørende skibsbygning på danske værfter på baggrund af en kontrakt, der er indgået inden den 1. januar 1998, og at aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, også anvender realisationsprincippet på de tilknyttede lån og obligationer, jf. § 41, stk. 11.: Stk. 4. (164) Skattepligtige, som efter de hidtil gældende regler har fået tilladelse til at anvende realisationsprincippet i stedet for lagerprincippet ved opgørelsen af gevinst og tab på kontrakter, bevarer denne tilladelse. 1. pkt. gælder ikke for de i § 9 nævnte institutter, idet aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, dog kan vælge at bevare fondens hidtidige tilladelse til at anvende realisationsprincippet på swapaftaler, der er indgået i tilknytning til lå...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:31:53.912826",
+    "prompt_hash": "28656db67bc4730ef0c35f8f6e52c59d",
+    "version": "1.0"
+  }
+}

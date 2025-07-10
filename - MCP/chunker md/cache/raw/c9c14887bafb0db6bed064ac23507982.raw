@@ -1,0 +1,46 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 21",
+  "subsection": "stk. 3",
+  "main_rule": "Bindende svar gives ikke på spørgsmål om den skattemæssige virkning af toldlovgivningen.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bindende svar",
+    "skattemæssig virkning",
+    "toldlovgivning"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Bindende svar og skattemæssige virkninger",
+    "chunk_id": "d3f9c8a2-4b6e-4f2b-9b8e-8f3b9c9d7e4f",
+    "structure_id": "3.8.2",
+    "summary": "Bindende svar kan ikke gives vedrørende skattemæssige virkninger af toldlovgivningen eller vedrørende bevillinger og dispensationer."
+  },
+  "embedding_text": "Stk. 3. Bindende svar gives ikke på spørgsmål om den skattemæssige virkning af toldlovgivningen. Bindende svar gives heller ikke på spørgsmål om bevillinger eller dispensationer vedrørende påtænkte dispositioner.",
+  "quality_score": 0.9,
+  "tags": [
+    "bindende svar",
+    "toldlovgivning",
+    "dispensationer"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "bindende svar",
+      "toldlovgivning",
+      "dispensationer"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:05.929429",
+    "prompt_hash": "c9c14887bafb0db6bed064ac23507982",
+    "version": "1.0"
+  }
+}

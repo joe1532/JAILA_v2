@@ -1,0 +1,130 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "stk. 2",
+  "main_rule": "Reglerne om terminskontrakter samt aftaler om købe- og salgsretter anvendes på andre aftale- og kontrakttyper end de nævnte, hvis de er sammensat af terminskontrakter samt købe- og salgsretter",
+  "conditions": [
+    "nogle påtænkte vedtægtsændringer er omfattet af § 8 C (nu § 29)",
+    "barnet overtog ejerlejligheden, ville anskaffelsessummen være den aftalte køberet, og når barnet senere afstod ejerlejligheden, ville fortjenesten være skattefri pga",
+    "kurskontrakten er udstedt som led i de pågældende institutters næringsvirksomhed ved finansiering, jf",
+    "kontrakten afvikles ved levering, er værdipapirernes skattemæssige anskaffelsessum eller afståelsessum den aftalte kontraktspris",
+    "valutaterminskontrakten behandles som en selvstændig kontrakt i forhold til den kontrakt, som den vedrører",
+    "køberetten ikke udnyttes, vil der ikke vil blive tale om personalegodebeskatning eller aktieavancebeskatning",
+    "lånet har sikkerhed som nævnt i kursgevinstlovens § 22, stk",
+    "der sker skift i debitor i forbindelse med overdragelse af fast ejendom",
+    "kontrakten opsiges på de vilkår, der fremgår af § 22, stk",
+    "opsigelsen sker efter krav fra kreditor eller i forbindelse med en efterlevende ægtefælles overtagelse af en fast ejendom, jf",
+    "der er tale om køberetter til aktier, der er omfattet af ligningslovens §§ 7 P eller 28, hvor § 29 kun finder anvendelse for de modgående kontrakter, der ikke er omfattet af disse bestemmelser",
+    "betingelserne herfor er opfyldt",
+    "modtageren afstår køberetten eller udnytter denne ved differenceafregning, indtræder der alene beskatning efter ligningslovens § 28, dvs",
+    "der er indgået modgående kontrakter eller forretninger, og modtageren afstår køberetten eller udnytter denne ved erhvervelse af aktien eller ved differenceafregning, vil der alene indtræde beskatning efter ligningslovens § 7 P eller § 28, dvs",
+    "valutakursaftalen er indgået i samme valuta som lånevalutaen",
+    "at fritage disse fra beskatning efter kursgevinstlovens regler om finansielle kontrakter, at der ikke er indgået modgående kontrakter",
+    "fra Familieretshuset, idet børnene var mindreårige, og deres risiko ved gældspåtagelsen skulle derfor begrænses mest muligt",
+    "parterne imellem",
+    "fra kreditor eller i forbindelse med en efterlevende ægtefælles overtagelse af en fast ejendom, jf"
+  ],
+  "exceptions": [
+    "fra kursgevinstlovens beskatningsregler om finansielle kontrakter",
+    "fra de skattemæssige regler for finansielle kontrakter efter § 30, stk",
+    "fra beskatning som finansiel kontrakt, og skal i stedet beskattes efter aktieavancebeskatningsloven",
+    "beskatning som en finansiel kontrakt",
+    "fra kursgevinstlovens regler om finansielle kontrakter",
+    "for realkreditinstitutter, pengeinstitutter og andre kreditinstitutter, når kurskontrakten er udstedt som led i de pågældende institutters næringsvirksomhed ved finansiering, jf",
+    "for køberetter til aktier, der er omfattet af ligningslovens §§ 7 P eller 28"
+  ],
+  "related_sections": [
+    "§ 29",
+    "§ 8",
+    "§ 30",
+    "§ 22",
+    "§ 7",
+    "§ 28",
+    "§ 31",
+    "§ 4",
+    "stk. 2",
+    "stk. 3",
+    "stk. 6",
+    "stk. 1",
+    "stk. 4",
+    "stk. 5",
+    "nr. 1",
+    "nr. 3",
+    "nr. 7",
+    "nr. 169",
+    "nr. 5"
+  ],
+  "cross_references": [
+    "egne aktier eller skattefrie porteføljeaktier omfattet af aktieavancebeskatningsloven § 4"
+  ],
+  "legal_concepts": [
+    "skattepligtig",
+    "skattepligt",
+    "fradrag",
+    "fradragsret",
+    "beskatning",
+    "indkomstår"
+  ],
+  "tags": [
+    "indkomstskat",
+    "fradrag",
+    "tab",
+    "skattepligt",
+    "værdiansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "procedurer": [
+      "værdiansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2007,
+    "title": "§ 29. kan også anvendes på aftaler om bytteret. En bytteret indebærer en ret til at af...",
+    "chunk_id": "0f5cb453-5c48-4010-bb45-1f1ce681548f",
+    "structure_id": "53",
+    "summary": "Fallback chunk for § 29. kan også anvendes på aftaler om bytteret. En bytteret indebærer en ret til at af...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 29. kan også anvendes på aftaler om bytteret. En bytteret indebærer en ret til at af...\nReglerne om terminskontrakter samt aftaler om købe- og salgsretter anvendes på andre aftale- og kontrakttyper end de nævnte, hvis de er sammensat af terminskontrakter samt købe- og salgsretter. Det gælder f.eks. en aftale om en køberet til en terminskontrakt. Indeholder en kontrakt derimod ikke de ovenfor nævnte elementer, beskattes den efter skattelovgivningens almindelige regler.\nMan skal være opmærksom på, at finansielle kontrakter kan indgå i såkaldte puljeordninger. Der kan bl.a. være tale om valutapuljer, hvor f.eks. et pengeinstitut for en række investorer samlet foretager investering i fremmed valuta ved anvendelse af finansielle kontrakter. Sådanne, f.eks. i form af valutaterminsforretninger, kan også indgå som et element i en puljeordning, hvor der ud over i finansielle kontrakter investeres i andre formuegoder, der beskattes efter andre regler, eksempelvis obligationer, aktier eller råvarer.\nDet er således ikke aftalens betegnelse, der er afgørende for, om aftalen er omfattet af de særlige regler om finansielle kontrakter.\nSom et eksempel på en kontraktart, der kan være omfattet af kursgevinstlovens regler, kan nævnes swap. En swapaftale er en ubetinget gensidig forpligtelse indgået på aftaledagen mellem normalt to parter om bytte af rente- og eventuelt afdragsbetalinger på to (reelle eller fiktive) lån eller fordringer. Swap- markedet er præget af individuelle aftaler med særdeles forskellige kontraktbestemmelser. Består swapaftalen af et antal elementer, sker beskatningen af de enkelte elementer og ikke af instrumentet som sådant. Indgår der i en swap elementer i form af terminskontrakter og aftaler om købe- og salgsretter, sker beskatningen efter §§ 29-33 for disse elementers vedkommende. Det gælder f.eks., hvis swappen består af en række terminsforretninger.\nFor swaps gælder derfor, at det ved en konkret vurdering af aftalen må afgøres, hvorvidt reglerne for fina...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "en aftale om en køberet til en terminskontrakt",
+    "et pengeinstitut for en række investorer samlet foretager investering i fremmed valuta ved anvendelse af finansielle kontrakter",
+    "i form af valutaterminsforretninger, kan også indgå som et element i en puljeordning, hvor der ud over i finansielle kontrakter investeres i andre formuegoder, der beskattes efter andre regler, eksempelvis obligationer, aktier eller råvarer",
+    "egen eller en medaktionærs fratræden) giver den enkelte kontraktspart ret til enten at købe eller sælge",
+    "på en kontraktart, der kan være omfattet af kursgevinstlovens regler, kan nævnes swap",
+    "på en konverteringsret kan nævnes den ret, som en skyldner typisk har til at indfri et sælgerpantebrev til kurs 100",
+    "ikke aftalens betegnelse, der er afgørende for, om aftalen er omfattet af de særlige regler om finansielle kontrakter",
+    "en forskydning mellem aftale- og afviklingstidspunktet",
+    "ikke udelukkes, at lånet blev indfriet til under kurs 100",
+    "blive indregnet i lånet gennem rentefastsættelsen, og ved kurssikring i forbindelse med indfrielse vil gevinst/tab på kontrakten indgå i opgørelsen af gevinst/tab på det lån, der indfries",
+    "ikke begrænsninger i karakteren af den finansielle kontrakt",
+    "i avanceopgørelsen for værdipapirerne",
+    "opgøres som det beløb, som skal betales for den valuta, som anvendes til betalingen, og indtægten skal opgøres som det beløb, som opnås for den valuta, som modtages",
+    "en afvigelse i forhold til den generelle symmetriske beskatning af finansielle kontrakter",
+    "lagerprincippet for finansielle kontrakter i kursgevinstloven på normale købsaftaler",
+    "kurskontrakter ved rentetilpasning af kontrakter og aftaler vedrørende lån med sikkerhed som nævnt i § 22, stk",
+    "den periode hvori det skulle være gældende, i forbindelse med låneoptagelsen eller op til en rentetilpasning, ligesom låntager kunne deaktivere det igen",
+    "andele af en virksomhed og interessentskabsandele, der kun kan afvikles ved en overdragelse af virksomheden, fritages for beskatning efter reglerne om finansielle kontrakter, og behandles i stedet som det underliggende aktiv"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:57.526802",
+    "prompt_hash": "051fd0575fa827a98fa096b2e282cccf",
+    "version": "1.0"
+  }
+}

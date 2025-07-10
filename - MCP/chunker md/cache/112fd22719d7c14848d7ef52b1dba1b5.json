@@ -1,0 +1,53 @@
+{
+  "law": "Landsskatteretsloven",
+  "section": "§ 13",
+  "subsection": "stk. 3",
+  "main_rule": "Det skal fremgå af Landsskatterettens afgørelse, hvorvidt afgørelsen er truffet med deltagelse af læge retsmedlemmer.",
+  "conditions": [
+    "deltagelse af læge retsmedlemmer"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 13",
+    "stk. 3"
+  ],
+  "cross_references": [
+    "§ 13"
+  ],
+  "legal_concepts": [
+    "afgørelse",
+    "læge retsmedlemmer",
+    "dissens"
+  ],
+  "metadata": {
+    "law_id": "landsskatteretsloven",
+    "year": 2023,
+    "title": "Deltagelse af læge retsmedlemmer i afgørelser",
+    "chunk_id": "d3b07384-d9a0-4f7b-8f4b-9f8e8f8e8f8e",
+    "structure_id": "4.22.2",
+    "summary": "Afgørelsen fra Landsskatteretten skal angive deltagelse af læge retsmedlemmer og indeholde oplysninger om meninger og stemmetal."
+  },
+  "embedding_text": "Stk. 3. Det skal fremgå af Landsskatterettens afgørelse, hvorvidt afgørelsen er truffet med deltagelse af læge retsmedlemmer, jf. § 13. Har læge retsmedlemmer deltaget, skal afgørelsen indeholde oplysninger om forskellige meninger under afstemningen både vedrørende resultatet og begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse, og det skal fremgå, om retsformanden har afgivet dissens. Afgørelsen skal angive navn på den eller de personer, der har truffet afgørelsen.",
+  "quality_score": 0.95,
+  "tags": [
+    "landsskatteretten",
+    "dissens",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "landsskatteretten",
+      "dissens",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:09:58.249029",
+    "prompt_hash": "112fd22719d7c14848d7ef52b1dba1b5",
+    "version": "1.0"
+  }
+}

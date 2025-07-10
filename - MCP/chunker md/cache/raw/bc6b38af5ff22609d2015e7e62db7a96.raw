@@ -1,0 +1,51 @@
+{
+  "law": "Skattelovgivningen",
+  "section": "§ 67",
+  "subsection": "stk. 6",
+  "main_rule": "Den myndighed, hvorfra der overføres ansatte, skal så hurtigt som muligt skriftligt orientere de ansatte om overførslen.",
+  "conditions": [
+    "overførsel af ansatte",
+    "skriftlig orientering"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 70",
+    "§ 71"
+  ],
+  "cross_references": [
+    "Skatteministeriet"
+  ],
+  "legal_concepts": [
+    "overførsel",
+    "orientering"
+  ],
+  "metadata": {
+    "law_id": "skattelovgivningen",
+    "year": 2023,
+    "title": "Overførsel af ansatte",
+    "chunk_id": "b7f3c9d2-8f4e-4a5b-9f3e-2d9f4c8e7a1b",
+    "structure_id": "5.12.5",
+    "summary": "Myndigheden skal skriftligt orientere ansatte om overførsel til Skatteministeriet efter § 67."
+  },
+  "embedding_text": "Stk. 6. Den myndighed, hvorfra der overføres ansatte, skal så hurtigt som muligt skriftligt orientere de ansatte, der overføres efter § 67, om indgåelse af aftale efter § 70 eller nævnsbeslutning efter § 71 om overførslen til Skatteministeriet.",
+  "quality_score": 0.95,
+  "tags": [
+    "skatteministeriet",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteministeriet",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:19:27.706653",
+    "prompt_hash": "bc6b38af5ff22609d2015e7e62db7a96",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 6",
+  "main_rule": "Har den skattepligtige i et indkomstår konstateret en skatte..",
+  "conditions": [
+    "den faste ejendom, hvorpå der er konstateret et fradragsberettiget tab, er udstykket fra den faste ejendom, hvorpå den skattepligtige inden for de to senest forudgående indkomstår har konstateret en skattepligtig fortjeneste"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "§ 6",
+    "stk. 6",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Har den skattepligtige i et indkomstår konstateret en skatte...",
+    "chunk_id": "c32e2b7e-5560-45e6-b161-fd3dcb1d2c46",
+    "structure_id": "10.5",
+    "summary": "Fallback chunk for Stk. 6. Har den skattepligtige i et indkomstår konstateret en skatte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Har den skattepligtige i et indkomstår konstateret en skatte...\nStk. 6. Har den skattepligtige i et indkomstår konstateret en skattepligtig fortjeneste ved afståelse af en del af en fast ejendom, jf. § 3 A, og konstaterer den skattepligtige i det første eller andet indkomstår efter afståelsen et fradragsberettiget tab ved et eller flere yderligere delsalg, jf. § 3 A, af den oprindelig samme ejendom eller ved afståelse af den resterende del af den oprindelig samme ejendom, kan den skattepligtige modregne tabet i denne fortjeneste, i det omfang fortjenesten ikke allerede er udnyttet ved modregning efter stk. 3 eller ved nedsættelse af anskaffelsessummen efter reglerne i § 6 A eller § 6 C.(47) Tabet skal modregnes i en skattepligtig fortjeneste som nævnt i 1. pkt. for det tidligst mulige forudgående indkomstår. Reglerne i 1. og 2. pkt. finder tilsvarende anvendelse, når den faste ejendom, hvorpå der er konstateret et fradragsberettiget tab, er udstykket fra den faste ejendom, hvorpå den skattepligtige inden for de to senest forudgående indkomstår har konstateret en skattepligtig fortjeneste.(48) Reglerne i 1.-3. pkt. finder ikke anvendelse for fast ejendom, der udstykkes i ejerlejligheder.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:02.474021",
+    "prompt_hash": "a2ccb21cc50a98de786ea65b13031941",
+    "version": "1.0"
+  }
+}

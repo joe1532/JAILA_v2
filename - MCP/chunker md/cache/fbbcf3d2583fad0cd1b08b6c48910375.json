@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "",
+  "main_rule": "(80)Partsinddragelse og anden kommunikation, der sendes af told- og skattefor..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 20. d. (80)Partsinddragelse og anden kommunikation, der sendes af told- og skattefor...",
+    "chunk_id": "183f3e27-ac89-4965-b3e1-85ab059cfc26",
+    "structure_id": "3.6",
+    "summary": "Fallback chunk for § 20. d. (80)Partsinddragelse og anden kommunikation, der sendes af told- og skattefor...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 20. d. (80)Partsinddragelse og anden kommunikation, der sendes af told- og skattefor...\nKapitel 7 b(83)\nSærlig procedure ved fastsættelse af afgiftspligtig værdi af køretøjer, ændring af køretøjers registrering og beregning af visse afgifter\n(84)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.228405",
+    "prompt_hash": "fbbcf3d2583fad0cd1b08b6c48910375",
+    "version": "1.0"
+  }
+}

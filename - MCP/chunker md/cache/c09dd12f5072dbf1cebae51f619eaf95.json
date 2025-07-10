@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5df30e26-496e-4b04-81b6-a349c38bf1f9",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)",
+      "Stk. 2. Gevinst ved overdragelsen beskattes ikke hos overdrageren. Erhververen indtræder i overdragerens skattemæssige stilling ved overdragelsen. Det gælder, uanset hvornår erhververen afstår aktierne. Ved opgørelsen af erhververens gevinst eller tab ved afståelse af aktierne behandles aktierne som anskaffet for den anskaffelsessum ogpå det tidspunkt, som de blev anskaffet til af overdrage- ren.(181)"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      471,
+      472
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:09:33.489228"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → Stk. 2. Gevinst ved overdragelsen beskattes ikke hos overdrageren. Erhververen indtræder i overdragerens skattemæssige stilling ved overdragelsen. Det",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "181",
+      "char_offset": 399,
+      "context": "l af overdrage- ren.(181)"
+    }
+  ],
+  "text_for_embedding": "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → Stk. 2. Gevinst ved overdragelsen beskattes ikke hos overdrageren. Erhververen indtræder i overdragerens skattemæssige stilling ved overdragelsen. Det gælder, uanset hvornår erhververen afstår aktierne. Ved opgørelsen af erhververens gevinst eller tab ved afståelse af aktierne behandles aktierne som anskaffet for den anskaffelsessum ogpå det tidspunkt, som de blev anskaffet til af overdrage- ren.(181): Stk. 2. Gevinst ved overdragelsen beskattes ikke hos overdrageren. Erhververen indtræder i overdragerens skattemæssige stilling ved overdragelsen. Det gælder, uanset hvornår erhververen afstår aktierne. Ved opgørelsen af erhververens gevinst eller tab ved afståelse af aktierne behandles aktierne som anskaffet for den anskaffelsessum ogpå det tidspunkt, som de blev anskaffet til af overdrage- ren.(181)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:09:33.489565",
+    "prompt_hash": "c09dd12f5072dbf1cebae51f619eaf95",
+    "version": "1.0"
+  }
+}

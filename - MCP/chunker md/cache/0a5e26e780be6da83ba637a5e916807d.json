@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b1f88357-05b0-4e34-afe1-a4afaddd148c",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 30.\t(81) § 29 anvendes ikke på",
+      "8)\taftaler om hel eller delvis afståelse af virksomhed og andele af en virksomhed.(90)"
+    ],
+    "section_info": {
+      "nummer": "8"
+    },
+    "line_range": [
+      265,
+      266
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:56:09.570079"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 30.\t(81) § 29 anvendes ikke på → 8)\taftaler om hel eller delvis afståelse af virksomhed og andele af en virksomhed.(90)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 30.\\t(81) § 2",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "90",
+      "char_offset": 82,
+      "context": "le af en virksomhed.(90)"
+    }
+  ],
+  "text_for_embedding": "§ 30.\t(81) § 29 anvendes ikke på → 8)\taftaler om hel eller delvis afståelse af virksomhed og andele af en virksomhed.(90): 8)\taftaler om hel eller delvis afståelse af virksomhed og andele af en virksomhed.(90)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:09.571394",
+    "prompt_hash": "0a5e26e780be6da83ba637a5e916807d",
+    "version": "1.0"
+  }
+}

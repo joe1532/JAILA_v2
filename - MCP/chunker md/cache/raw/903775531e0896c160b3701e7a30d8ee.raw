@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ed150da9-d08e-49be-bb74-017c323b1ae9",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37.",
+      "Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at",
+      "5)\tværdipapirer."
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      206,
+      214
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:46:06.901698"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at → 5)\tværdi",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at → 5)\tværdipapirer.: 5)\tværdipapirer.\ng)\tMedvirken ved emission af værdipapirer og tjenesteydelser i forbindelse hermed.\nh)\tRådgivning til virksomheder vedrørende kapitalstruktur, industristrategi og dermed beslægtede spørgsmål og rådgivning samt tjenesteydelser vedrørende sammenslutning og opkøb af virksomheder.\ni)\tPengeformidling (money broking).\nj)\tPorteføljeadministration og -rådgivning.\nk)\tOpbevaring og forvaltning af værdipapirer.\nl)\tKreditoplysninger.\nm)\tBoksudlejning....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:46:06.901764",
+    "prompt_hash": "903775531e0896c160b3701e7a30d8ee",
+    "version": "1.0"
+  }
+}

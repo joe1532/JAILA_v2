@@ -1,0 +1,50 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 7",
+  "subsection": "",
+  "main_rule": "Personer og dødsboer, der er skattepligtige efter kildeskatteloven, omfattes af bestemmelserne i kapitel 3.",
+  "conditions": [
+    "skattepligt efter kildeskatteloven"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "dødsboer",
+    "almindelige aktier"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2023,
+    "title": "Personer og dødsboers skattepligt",
+    "chunk_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "structure_id": "11",
+    "summary": "§ 7 fastslår, at personer og dødsboer, der er skattepligtige efter kildeskatteloven, er omfattet af bestemmelserne i kapitel 3."
+  },
+  "embedding_text": "§ 7. Personer, der er skattepligtige efter kildeskatteloven, og dødsboer, der er skattepligtige, omfattes af bestemmelserne i kapitel 3 om almindelige aktier, datterselskabsaktier, koncernselskabsaktier og skattefri porteføljeaktier.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattepligt",
+    "datterselskabsaktier",
+    "skattefri porteføljeaktier"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "datterselskabsaktier",
+      "skattefri porteføljeaktier"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:29:38.396256",
+    "prompt_hash": "547d139087dd401b6d3ef42cc885ffe0",
+    "version": "1.0"
+  }
+}

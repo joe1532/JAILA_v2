@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "0fa10e98-487f-4984-9f64-f15d35b030c4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 69.\t(346) Tjenestemænd, der overføres efter § 67, overgår til ansættelse i staten på vilkår, der i øvrigt svarer til de hidtidige vilkår. Stk. 2. (347)Tjenestemænd omfattet af stk. 1 får ved pensionering fra denne ansættelse udbetalt den samlede tjenestemandspension af staten.",
+      "Stk. 5. (350)Finansministeren træffer afgørelse om tvivlsspørgsmål i henhold til stk. 3 og 4."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      960,
+      961
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:10:53.138105"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 69.\t(346) Tjenestemænd, der overføres efter § 67, overgår til ansættelse i staten på vilkår, der i øvrigt svarer til de hidtidige vilkår. Stk. 2. (347)Tjenestemænd omfattet af stk. 1 får ved pensionering fra denne ansættelse udbetalt den samlede tjenestemandspension af staten. → Stk. 5. (350)Finansministeren træffer afgøre",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "350",
+      "char_offset": 8,
+      "context": "Stk. 5. (350)Finansministeren træ"
+    }
+  ],
+  "text_for_embedding": "§ 69.\t(346) Tjenestemænd, der overføres efter § 67, overgår til ansættelse i staten på vilkår, der i øvrigt svarer til de hidtidige vilkår. Stk. 2. (347)Tjenestemænd omfattet af stk. 1 får ved pensionering fra denne ansættelse udbetalt den samlede tjenestemandspension af staten. → Stk. 5. (350)Finansministeren træffer afgørelse om tvivlsspørgsmål i henhold til stk. 3 og 4.: Stk. 5. (350)Finansministeren træffer afgørelse om tvivlsspørgsmål i henhold til stk. 3 og 4....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:10:53.143179",
+    "prompt_hash": "fe1b2043cbd14bd5c0cd6a9f7bec0cd4",
+    "version": "1.0"
+  }
+}

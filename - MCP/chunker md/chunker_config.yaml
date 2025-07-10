@@ -5,22 +5,22 @@ cache_dir: "cache"
 raw_cache_dir: "cache/raw"
 schema_dir: "schemas"
 
-# AI Model Configuration
-model_name: "gemini-pro"
+# OpenAI GPT-4o API Settings
+model_name: "gpt-4o"  # Skiftet fra gemini-1.5-pro-latest til gpt-4o
 max_retries: 3
-retry_delay: 1.0
+retry_delay: 1.0  # Kortere delay for OpenAI
 
-# Rate Limiting
-rate_limit_requests_per_minute: 30
-rate_limit_tokens_per_minute: 50000
+# Rate Limiting - OpenAI GPT-4o Limits
+rate_limit_requests_per_minute: 60
+rate_limit_tokens_per_minute: 100000
 
-# Chunk Quality Settings
+# Chunk Size Limits
 chunk_size_min: 100
 chunk_size_max: 2000
 
 # Logging
 log_level: "INFO"
 
-# Performance Settings
+# Async Processing
 enable_async: true
 max_workers: 4 

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 47",
+  "subsection": "stk. 3",
+  "main_rule": "(282)Udgifter, der er eller vil blive afholdt til syn og skø..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 47",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "værdiansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "værdiansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (282)Udgifter, der er eller vil blive afholdt til syn og skø...",
+    "chunk_id": "137e3284-9817-4b71-8da0-a4cf1c654b9c",
+    "structure_id": "4.28.2",
+    "summary": "Fallback chunk for Stk. 3. (282)Udgifter, der er eller vil blive afholdt til syn og skø...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (282)Udgifter, der er eller vil blive afholdt til syn og skø...\nStk. 3. (282)Udgifter, der er eller vil blive afholdt til syn og skøn efter § 47 i forbindelse med en sag for et skatteankenævn, Landsskatteretten, Skatterådet eller skatteankeforvaltningen, kan godtgøres fuldt ud.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.758119",
+    "prompt_hash": "ebfbd4f1c98cef3f6ad4c3d7f8150f5a",
+    "version": "1.0"
+  }
+}

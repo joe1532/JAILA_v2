@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b23750db-b5c2-469b-9cd3-a4883a017401",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 22.\t(45)Hvis en fordring stiftes på sådanne vilkår, at fordringens værdi på tidspunktet for debitors påtagelse af gælden overstiger det beløb, som debitor skal indfri, skal debitor medregne denne gevinst. § 25 og § 26, stk. 5, anvendes ikke. En debitors overtagelse af en gæld, der er stiftet på de vilkår, som er nævnt i 1. pkt., eller en refinansiering af et lån betragtes som stiftelse af en ny gæld. I disse tilfælde opgøres den skattepligtige gevinst efter 1. pkt. som forskellen mellem fordringens værdi på refinansierings- eller overtagelsestidspunktet og det beløb, som debitor skal indfri.(46) Reglen i 1. pkt. gælder ikke lån ydet af et selskab, en person eller et dødsbo, der driver næringsvirksomhed ved finansiering, med sikkerhed i fast ejendom eller skibe eller med direkte hæftelse eller garanti fra centralregeringer, centralbanker, offentlige enheder eller regionale eller lokale myndigheder i et land inden for EU eller EØS, hvis lånet enten er baseret på obligationer, der ikke oversteg pari på tidspunktet for lånets udbetaling, eller er ydet på grundlag af et lånetilbud afgivet mindre end6 måneder før lånets udbetaling og lånet er baseret på obligationer, der ikke oversteg pari på tilbudstidspunktet.",
+      "Stk. 3. Gevinst, som en debitor opnår ved ekstraordinær hel eller delvis indfrielse af et kontantlån i danske kroner, medregnes, hvis lånet er ydet med sikkerhed som nævnt i stk. 1, 5. pkt., afet selskab eller en person eller et dødsbo, der driver næringsvirksomhed ved finansiering.(48) Det gælder dog ikke indfrielse, som foretages af sælger, og indfrielse, som foretages af køber i forbindelse med overdragelse af fast ejendom, såfremt gælden indfries eller opsiges til indfrielse i perioden fra 6 måneder før til 6 måneder efter afståelsestidspunktet henholdsvis anskaffelsestidspunktet og der for sælger henholdsvis køber er tale om første indfrielse inden for det pågældende tidsrum. 2. pkt. finder ikke anvendelse ved ejerskifte mellem ægtefæller, medmindre indfrielsen sker ved ejerskifte som ledi separation eller skilsmisse. 2. pkt. finder heller ikke anvendelse ved en persons afståelse af en ejendom til et selskab mv. som nævnt i selskabsskattelovens §§ 1 og 2 eller fondsbeskatningslovens § 1, hvor personen og dennes ægtefælle på grund af aktiebesiddelse, vedtægtsbestemmelse eller aftale har bestemmende indflydelse på selskabets handlemåde. Bestemmende indflydelse på grund af aktiebesiddelse foreligger altid ved ejerskab eller rådighed over stemmerettigheder, således at der direkte eller indirekte ejes mere end 50 pct. af aktiekapitalen eller rådes over mere end 50 pct. af stemmerne."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      131,
+      132
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:33:01.648022"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 22.\t(45)Hvis en fordring stiftes på sådanne vilkår, at fordringens værdi på tidspunktet for debitors påtagelse af gælden overstiger det beløb, som debitor skal indfri, skal debitor medregne denne gevinst. § 25 og § 26, stk. 5, anvendes ikke. En debitors overtagelse af en gæld, der er stiftet på de vilkår, som er nævnt i 1. pkt., ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "48",
+      "char_offset": 283,
+      "context": "ed ved finansiering.(48) Det gælder dog ikke"
+    }
+  ],
+  "text_for_embedding": "§ 22.\t(45)Hvis en fordring stiftes på sådanne vilkår, at fordringens værdi på tidspunktet for debitors påtagelse af gælden overstiger det beløb, som debitor skal indfri, skal debitor medregne denne gevinst. § 25 og § 26, stk. 5, anvendes ikke. En debitors overtagelse af en gæld, der er stiftet på de vilkår, som er nævnt i 1. pkt., eller en refinansiering af et lån betragtes som stiftelse af en ny gæld. I disse tilfælde opgøres den skattepligtige gevinst efter 1. pkt. som forskellen mellem fordringens værdi på refinansierings- eller overtagelsestidspunktet og det beløb, som debitor skal indfri.(46) Reglen i 1. pkt. gælder ikke lån ydet af et selskab, en person eller et dødsbo, der driver næringsvirksomhed ved finansiering, med sikkerhed i fast ejendom eller skibe eller med direkte hæftelse eller garanti fra centralregeringer, centralbanker, offentlige enheder eller regionale eller lokale myndigheder i et land inden for EU eller EØS, hvis lånet enten er baseret på obligationer, der ikke oversteg pari på tidspunktet for lånets udbetaling, eller er ydet på grundlag af et lånetilbud afgivet mindre end6 måneder før lånets udbetaling og lånet er baseret på obligationer, der ikke oversteg pari på tilbudstidspunktet. → Stk. 3. Gevinst, som en debitor opnår ved ekstraordinær hel eller delvis indfrielse af et kontantlån i danske kroner, medregnes, hvis lånet er ydet med sikkerhed som nævnt i stk. 1, 5. pkt., afet selskab eller en person eller et dødsbo, der driver næringsvirksomhed ved finansiering.(48) Det gælder dog ikke indfrielse, som foretages af sælger, og indfrielse, som foretages af køber i forbindelse med overdragelse af fast ejendom, såfremt gælden indfries eller opsiges til indfrielse i perioden fra 6 måneder før til 6 måneder efter afståelsestidspunktet henholdsvis anskaffelsestidspunktet og der for sælger henholdsvis køber er tale om første indfrielse inden for det pågældende tidsrum. 2. pkt. finder ikke anvendelse ved ejerskifte mellem ægtefæller, medmindre indfrielsen sker ved ejerskifte som ledi separation eller skilsmisse. 2. pkt. finder heller ikke anvendelse ved en persons afståelse af en ejendom til et selskab mv. som nævnt i selskabsskattelovens §§ 1 og 2 eller fondsbeskatningslovens § 1, hvor personen og dennes ægtefælle på grund af aktiebesiddelse, vedtægtsbestemmelse eller aftale har bestemmende indflydelse på selskabets handlemåde. Bestemmende indflydelse på grund af aktiebesiddelse foreligger altid ved ejerskab eller rådighed over stemmerettigheder, således at der direkte eller indirekte ejes mere end 50 pct. af aktiekapitalen eller rådes over mere end 50 pct. af stemmerne.: Stk. 3. Gevinst, som en debitor opnår ved ekstraordinær hel eller delvis indfrielse af et kontantlån i danske kroner, medregnes, hvis lånet er ydet med sikkerhed som nævnt i stk. 1, 5. pkt., afet selskab eller en person eller et dødsbo, der driver næringsvirksomhed ved finansiering.(48) Det gælder dog ikke indfrielse, som foretages af sælger, og indfrielse, som foretages af køber i forbindelse med overdragelse af fast ejendom, såfremt gælden indfries eller opsiges til indfrielse i perioden fra 6...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:33:01.648255",
+    "prompt_hash": "c1657ef9ceb0e814a1709ddbe55550c1",
+    "version": "1.0"
+  }
+}

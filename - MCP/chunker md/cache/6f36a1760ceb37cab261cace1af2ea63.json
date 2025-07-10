@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 59",
+  "subsection": "stk. 3",
+  "main_rule": "(145)Falder sidste rettidige indbetalingsdag for skattebeløb..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 59",
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (145)Falder sidste rettidige indbetalingsdag for skattebeløb...",
+    "chunk_id": "2bf116d7-365f-4f2f-ac8a-1328667dc8d4",
+    "structure_id": "6.2.2",
+    "summary": "Fallback chunk for Stk. 3. (145)Falder sidste rettidige indbetalingsdag for skattebeløb...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (145)Falder sidste rettidige indbetalingsdag for skattebeløb...\nStk. 3. (145)Falder sidste rettidige indbetalingsdag for skattebeløb efter denne lov på en helligdag eller en lørdag, forlænges fristen til den følgende hverdag, jf. dog § 59, stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:08.823833",
+    "prompt_hash": "6f36a1760ceb37cab261cace1af2ea63",
+    "version": "1.0"
+  }
+}

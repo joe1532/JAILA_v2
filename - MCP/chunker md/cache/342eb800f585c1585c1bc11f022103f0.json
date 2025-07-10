@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "",
+  "main_rule": "J finder anvendelse, uanset hvor stor en andel af aktiekapitalen, der erhverves ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1991,
+    "title": "§ 8. J finder anvendelse, uanset hvor stor en andel af aktiekapitalen, der erhverves ...",
+    "chunk_id": "05e274bc-3433-493c-8f32-2bc4e606b371",
+    "structure_id": "183",
+    "summary": "Fallback chunk for § 8. J finder anvendelse, uanset hvor stor en andel af aktiekapitalen, der erhverves ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 8. J finder anvendelse, uanset hvor stor en andel af aktiekapitalen, der erhverves ...\nBestemmelsen erstatter den tidligere § 8 J, der blev indsat ved L 1991 887 med senere ændringer, hvorefter der var fradrag for visse udgifter til rådgivning. Se hertil SKM 2012 13 HR om den tidligere retstilstand vedrørende formueforvaltning.\nFradragsbegrænsningen gælder kun eksterne rådgivere mv., idet der kan være fradrag for udgifter til ansatte rådgivere efter § 8 N.\n(299)\tSe hertil cirk 1996 72 pkt. 14.11.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:47.260017",
+    "prompt_hash": "342eb800f585c1585c1bc11f022103f0",
+    "version": "1.0"
+  }
+}

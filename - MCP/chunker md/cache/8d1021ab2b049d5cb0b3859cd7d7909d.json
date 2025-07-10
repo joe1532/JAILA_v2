@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 2",
+  "main_rule": "1 finder tilsvarende anvendelse på skattepligtige, der ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 2",
+    "stk. 1",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1 finder tilsvarende anvendelse på skattepligtige, der ...",
+    "chunk_id": "cd9d70c4-16a0-4d11-8d95-29c7bfd87b05",
+    "structure_id": "131.1",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1 finder tilsvarende anvendelse på skattepligtige, der ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1 finder tilsvarende anvendelse på skattepligtige, der ...\nStk. 2. Stk. 1 finder tilsvarende anvendelse på skattepligtige, der bliver omfattet af bestemmelser, som er nævnt i stk. 1, selv om de ikke var fuldt skattepligtige på henholdsvis stiftelsestidspunktet og indskudstidspunktet, hvis de tidligere har været fuldt skattepligtige, og hvis stiftelsen eller indskuddet af aktiver er foretaget inden for de sidste 10 år forud for den fulde skattepligts genindtræden. 1. pkt. finder tilsvarende anvendelse, hvis stiftelsen eller indskuddet foretages af en nærtstående til den skattepligtige, jf. § 16 H, stk. 6,\n3.\tog 4. pkt(707).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.623319",
+    "prompt_hash": "8d1021ab2b049d5cb0b3859cd7d7909d",
+    "version": "1.0"
+  }
+}

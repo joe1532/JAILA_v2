@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b4279595-d9ec-4ff3-8c19-db3806f4bfa8",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland."
+    ],
+    "section_info": {
+      "paragraf": "48"
+    },
+    "line_range": [
+      700,
+      794
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:49:01.878707"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 48.\\tLoven gælder ikke for Færøerne og Grønland.']\n   - section_info:",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "1",
+      "char_offset": 50,
+      "context": "røerne og Grønland.\n(1)\tSe om beskatning ve"
+    },
+    {
+      "note_number": "2",
+      "char_offset": 368,
+      "context": " omfattet af loven.\n(2)\tLovens regler finde"
+    },
+    {
+      "note_number": "3",
+      "char_offset": 4397,
+      "context": "ndkomst for ejeren.\n(3)\tAfgørende for om de"
+    },
+    {
+      "note_number": "4",
+      "char_offset": 5888,
+      "context": "skattelovens § 4 f.\n(4)\tI forhold til aktie"
+    },
+    {
+      "note_number": "5",
+      "char_offset": 6722,
+      "context": "igningslovens § 28.\n(5)\tEt selskab anses fo"
+    },
+    {
+      "note_number": "6",
+      "char_offset": 8489,
+      "context": "ningslovens regler.\n(6)\tDa udlodningen besk"
+    },
+    {
+      "note_number": "7",
+      "char_offset": 8615,
+      "context": "6 A, stk. 4, nr. 2.\n(7)\tAvancebeskatning in"
+    },
+    {
+      "note_number": "8",
+      "char_offset": 9470,
+      "context": "rænset skattepligt.\n(8)\tEn nedsættelse af a"
+    },
+    {
+      "note_number": "9",
+      "char_offset": 11790,
+      "context": " at være tilfældet.\n(9)\tBestemmelsen blev æ"
+    },
+    {
+      "note_number": "10",
+      "char_offset": 12045,
+      "context": "07-01 eller senere.\n(10)\tIndsat ved L 2023 1"
+    },
+    {
+      "note_number": "11",
+      "char_offset": 12528,
+      "context": "l handelsfacilitet.\n(11)\tBestemmelsen har ti"
+    },
+    {
+      "note_number": "12",
+      "char_offset": 12951,
+      "context": "e om næringsaktier.\n(12)\tOmsættelige investe"
+    },
+    {
+      "note_number": "13",
+      "char_offset": 13394,
+      "context": "t reguleret marked.\n(13)\tAlene fysiske perso"
+    },
+    {
+      "note_number": "14",
+      "char_offset": 14782,
+      "context": "l have indflydelse.\n(14)\tIndsat ved L 2009 5"
+    },
+    {
+      "note_number": "15",
+      "char_offset": 15186,
+      "context": " en aktieafståelse.\n(15)\tKravet om en aktieb"
+    },
+    {
+      "note_number": "16",
+      "char_offset": 16607,
+      "context": "ktier JV C.B.2.3.4.\n(16)\tBestemmelsen blev æ"
+    },
+    {
+      "note_number": "17",
+      "char_offset": 19416,
+      "context": "herom JV C.B.2.3.4.\n(17)\tFormålet med værnsr"
+    },
+    {
+      "note_number": "18",
+      "char_offset": 21931,
+      "context": "ceret til udbytter.\n(18)\tVed L 2011 254 blev"
+    },
+    {
+      "note_number": "19",
+      "char_offset": 22671,
+      "context": "et af CFC-reglerne.\n(19)\tÆndret ved L 2011 2"
+    },
+    {
+      "note_number": "20",
+      "char_offset": 23151,
+      "context": "emholdingselskabet.\n(20)\tDet er således bl.a"
+    },
+    {
+      "note_number": "21",
+      "char_offset": 23671,
+      "context": "n finde anvendelse.\n(21)\tVærnsreglen aktuali"
+    },
+    {
+      "note_number": "22",
+      "char_offset": 24949,
+      "context": "d ledelsen i disse.\n(22)\tÆndret ved L 2011 2"
+    },
+    {
+      "note_number": "23",
+      "char_offset": 26556,
+      "context": "de SKM 2020.284 SR.\n(23)\tIndsat ved L 2011 2"
+    },
+    {
+      "note_number": "24",
+      "char_offset": 27234,
+      "context": "tierne i D direkte.\n(24)\tIndsat ved L 2011 2"
+    },
+    {
+      "note_number": "25",
+      "char_offset": 29480,
+      "context": "t. driftsselskabet.\n(25)\tAf kildeskatteloven"
+    },
+    {
+      "note_number": "26",
+      "char_offset": 31002,
+      "context": "es af aktionærerne.\n(26)\tTegningsretter til "
+    },
+    {
+      "note_number": "27",
+      "char_offset": 31100,
+      "context": "cernselskabsaktier.\n(27)\tIndsat ved L 2009 5"
+    },
+    {
+      "note_number": "28",
+      "char_offset": 31504,
+      "context": " en aktieafståelse.\n(28)\tSelskaber undergive"
+    },
+    {
+      "note_number": "29",
+      "char_offset": 33816,
+      "context": "temmerettighederne.\n(29)\tTegningsretter til "
+    },
+    {
+      "note_number": "30",
+      "char_offset": 33914,
+      "context": "cernselskabsaktier.\n(30)\tIndsat ved L 2012 1"
+    },
+    {
+      "note_number": "31",
+      "char_offset": 34504,
+      "context": "ovens § 13, stk. 2.\n(31)\tBaggrunden herfor s"
+    },
+    {
+      "note_number": "32",
+      "char_offset": 34713,
+      "context": "sskattelovens § 13.\n(32)\tDer skal således væ"
+    },
+    {
+      "note_number": "33",
+      "char_offset": 36573,
+      "context": "e finde anvendelse.\n(33)\tFormålet hermed er "
+    },
+    {
+      "note_number": "34",
+      "char_offset": 40294,
+      "context": " omfattet af § 4 C.\n(34)\tBestemmelsen fastsl"
+    },
+    {
+      "note_number": "35",
+      "char_offset": 40838,
+      "context": "nde holdingselskab.\n(35)\tDatter- eller konce"
+    },
+    {
+      "note_number": "36",
+      "char_offset": 41032,
+      "context": "i porteføljeaktier.\n(36)\tOphævet vedL 2023 1"
+    },
+    {
+      "note_number": "37",
+      "char_offset": 41126,
+      "context": "dsmæssig betydning.\n(37)\tIndsat ved L 2011 2"
+    },
+    {
+      "note_number": "38",
+      "char_offset": 41330,
+      "context": "å fysiske personer.\n(38)\tVed udbytter, der k"
+    },
+    {
+      "note_number": "39",
+      "char_offset": 42084,
+      "context": "ættelsen modsvarer.\n(39)\tBestemmelsen aktual"
+    },
+    {
+      "note_number": "40",
+      "char_offset": 43008,
+      "context": "abet på B-aktierne.\n(40)\tDermed sidestilles "
+    },
+    {
+      "note_number": "41",
+      "char_offset": 43607,
+      "context": " i datterselskabet.\n(41)\tDen generelle skatt"
+    },
+    {
+      "note_number": "42",
+      "char_offset": 44404,
+      "context": "bsskattelovens § 2.\n(42)\tÆndret ved L 2020 9"
+    },
+    {
+      "note_number": "43",
+      "char_offset": 45115,
+      "context": "l JV C.B.2.1.3.2.3.\n(43)\tPersoner og dødsboe"
+    },
+    {
+      "note_number": "44",
+      "char_offset": 45387,
+      "context": "§ 2, stk. 1, nr. 4.\n(44)\tBestemmelsen blev s"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland.: § 48.\tLoven gælder ikke for Færøerne og Grønland.\n(1)\tSe om beskatning ved købe- og salgsrettigheder: SR-Skat 2011 199: Ole Bjørn: »Købe- og salgsrettigheder til aktier. Hvornår er aktien købt resp. solgt«. I SKM 2012 108 Ø fandtes en erstatning for misligholdelse af en aktiekøbsaftale vedrørende et selskab, som drev hotelvirksomhed i Rusland for omfattet af loven.\n(2)\tLovens regler finder anvendelse på aktier, anparter i anpartsselskaber, andelsbeviser, andele i medarbejderinvesteringsselskaber...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:01.879250",
+    "prompt_hash": "73595672b43243c5ff1259f9590af706",
+    "version": "1.0"
+  }
+}

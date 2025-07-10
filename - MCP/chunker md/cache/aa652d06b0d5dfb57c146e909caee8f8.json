@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 21",
+  "subsection": "stk. 2",
+  "main_rule": "Et investeringsinstitut med minimumsbeskatning er obligation..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 21",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Et investeringsinstitut med minimumsbeskatning er obligation...",
+    "chunk_id": "d5c52cb8-1cae-48ea-b3be-4865079810a4",
+    "structure_id": "34.1",
+    "summary": "Fallback chunk for Stk. 2. Et investeringsinstitut med minimumsbeskatning er obligation...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Et investeringsinstitut med minimumsbeskatning er obligation...\nStk. 2. Et investeringsinstitut med minimumsbeskatning er obligationsbaseret, medmindre investeringsinstituttet opfylder betingelserne i § 21, stk. 2.(111)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.796624",
+    "prompt_hash": "aa652d06b0d5dfb57c146e909caee8f8",
+    "version": "1.0"
+  }
+}

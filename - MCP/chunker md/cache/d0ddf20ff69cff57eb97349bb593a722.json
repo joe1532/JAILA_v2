@@ -1,0 +1,61 @@
+{
+  "law": "",
+  "section": "§ 6A",
+  "subsection": "stk. 2",
+  "main_rule": "1 gælder ikke for fortjeneste ved afståelse af en erhve..",
+  "conditions": [
+    "omstændighederne, herunder navnlig hensynet til videreførelsen af en erhvervsvirksomhed, taler derfor"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6A",
+    "§ 6",
+    "§ 12",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "erhvervsindkomst",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1 gælder ikke for fortjeneste ved afståelse af en erhve...",
+    "chunk_id": "9861c1f4-9a81-4e38-9325-3d50b91cdcc7",
+    "structure_id": "19.1",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1 gælder ikke for fortjeneste ved afståelse af en erhve...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1 gælder ikke for fortjeneste ved afståelse af en erhve...\nStk. 2. Stk. 1 gælder ikke for fortjeneste ved afståelse af en erhvervsejendom, der efter §§ 6A, 6 C eller 10 er genanbragt i en ejendom omfattet af stk. 1. Fortjenesten ved afståelsen af erhvervsejendommen beskattes i det indkomstår, hvor den ejendom, som fortjenesten er genanbragt i, afstås. Den skattepligtige fortjeneste opgøres med de tillæg og nedslag efter denne lov, som erhvervsejendommen ville have været berettiget til, hvis fortjenesten var blevet beskattet på tidspunktet for afståelsen af erhvervsejendommen. Hvis afståelsen er omfattet af 1. pkt., bortfalder ved beregning af den skattepligtige indkomst af fortjeneste ved afståelse af den ejendom, hvori fortjenesten oprindelig har været anbragt, nedslag i denne ejendoms anskaffelsessum efter §§ 6 A, 6 C eller 10. I stedet for at medregne fortjenesten ved opgørelsen af den skattepligtige indkomst efter 2. og3. pkt. kan den skattepligtige dog vælge at udskyde beskatningen ved at genanbringe fortjenesten i en ny ejendom eller en ombygning, tilbygning eller nybygning efter reglerne i §§ 6 A eller 6 C.(94) § 12. Told- og skatteforvaltningen kan tillade, at der ydes henstand med betalingen af skatten af fortjenesten, når omstændighederne, herunder navnlig hensynet til videreførelsen af en erhvervsvirksomhed, taler derfor.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "navnlig hensynet til videreførelsen af en erhvervsvirksomhed, taler derfor"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:56.699285",
+    "prompt_hash": "d0ddf20ff69cff57eb97349bb593a722",
+    "version": "1.0"
+  }
+}

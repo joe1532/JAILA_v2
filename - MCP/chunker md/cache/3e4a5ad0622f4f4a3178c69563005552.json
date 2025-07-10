@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9a9df855-a5e3-4e90-9f6a-592d9daaee7c",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved at arbejdsgiveren yder denne et lån til dækning af udgifterne ved behandling for misbrug af medicin, alkohol eller andre rusmidler eller ved rygeafvænning. Såfremt arbejdsgiveren har valgt at tegne en forsikring til dækning af udgifter i forbindelse med de nævnte behandlinger, eller såfremt medarbejderen har tegnet en sådan forsikring og arbejdsgiveren dækker medarbejderens udgifter hertil, medregnes tilsvarende ikke forsikringspræmien eller det fra arbejdsgiveren modtagne beløb ved opgørelsen af medarbejderens skattepligtige indkomst.",
+      "Stk. 6. Stk. 1-5 gælder tilsvarende for ydelser til behandling for misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning, der gives til personer som led i en aftale om ydelse af personligt arbejde i tilfælde, hvor virksomhedens medarbejdere omfattes af en ordning som nævnt i stk. 1. Stk. 1-5 gælder også tilsvarende for ydelser til behandling for misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning, der gives til personer, som er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser. Stk. 15 gælder endvidere tilsvarende for ydelser til behandling for misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning, der gives til medlemmer af en fagforening, pensionskasse el.lign."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      1360,
+      1361
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:58:42.529003"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 30. (747)Ved opgørelsen af den skattepligtige indkomst medregnes ikke ydelser, som afholdes af arbejdsgiveren til behandling(748) af medarbejderens misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning. Ved opgørelsen af den skattepligtige indkomst medregnes heller ikke den rentefordel, som medarbejderen opnår, ved at arbejdsgiveren yder denne et lån til dækning af udgifterne ved behandling for misbrug af medicin, alkohol eller andre rusmidler eller ved rygeafvænning. Såfremt arbejdsgiveren har valgt at tegne en forsikring til dækning af udgifter i forbindelse med de nævnte behandlinger, eller såfremt medarbejderen har tegnet en sådan forsikring og arbejdsgiveren dækker medarbejderens udgifter hertil, medregnes tilsvarende ikke forsikringspræmien eller det fra arbejdsgiveren modtagne beløb ved opgørelsen af medarbejderens skattepligtige indkomst. → Stk. 6. Stk. 1-5 gælder tilsvarende for ydelser til behandling for misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning, der gives til personer som led i en aftale om ydelse af personligt arbejde i tilfælde, hvor virksomhedens medarbejdere omfattes af en ordning som nævnt i stk. 1. Stk. 1-5 gælder også tilsvarende for ydelser til behandling for misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning, der gives til personer, som er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser. Stk. 15 gælder endvidere tilsvarende for ydelser til behandling for misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning, der gives til medlemmer af en fagforening, pensionskasse el.lign.: Stk. 6. Stk. 1-5 gælder tilsvarende for ydelser til behandling for misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning, der gives til personer som led i en aftale om ydelse af personligt arbejde i tilfælde, hvor virksomhedens medarbejdere omfattes af en ordning som nævnt i stk. 1. Stk. 1-5 gælder også tilsvarende for ydelser til behandling for misbrug af medicin, alkohol eller andre rusmidler eller til rygeafvænning, der gives til personer, som er valgt til medlem af eller ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:58:42.529377",
+    "prompt_hash": "3e4a5ad0622f4f4a3178c69563005552",
+    "version": "1.0"
+  }
+}

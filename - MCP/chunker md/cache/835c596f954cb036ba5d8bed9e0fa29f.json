@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Kurstabet ved indfrielse af kontantlånet fordeles over det n..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Kurstabet ved indfrielse af kontantlånet fordeles over det n...",
+    "chunk_id": "a3d4a6b1-fd48-4ee7-8afe-b75298862e4e",
+    "structure_id": "21.1",
+    "summary": "Fallback chunk for Stk. 2. Kurstabet ved indfrielse af kontantlånet fordeles over det n...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Kurstabet ved indfrielse af kontantlånet fordeles over det n...\nStk. 2. Kurstabet ved indfrielse af kontantlånet fordeles over det nye låns samlede antal terminer med lige store beløb pr. termin. Det årlige fradrag udgør summen af kurstabsbeløb pr. forfalden termin. Udgør det til det nye lån knyttede årlige fradrag under 100 kr., bortfalder fradraget dog.(82) Ved kurstabet ved indfrielse af kontantlånet forstås saldoen på indfrielsestidspunktet på den til det indfriede kontantlån knyttede amortisationskonto.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.182121",
+    "prompt_hash": "835c596f954cb036ba5d8bed9e0fa29f",
+    "version": "1.0"
+  }
+}

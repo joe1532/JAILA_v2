@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. Henstandsbeløbet skal afdrages, i takt med at der af de akti...",
+    "chunk_id": "31618289-cb15-4a68-a749-0f03b0a7b0b1",
+    "structure_id": "9.24.2",
+    "summary": "Fallback chunk for Stk. 2. Henstandsbeløbet skal afdrages, i takt med at der af de akti...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Henstandsbeløbet skal afdrages, i takt med at der af de akti...\nStk. 2. Henstandsbeløbet skal afdrages, i takt med at der af de aktiver, som henstandssaldoen vedrører, oppebæres indtægt, herunder realiserede gevinster ved en afståelse m.v., som skulle have været medregnet ved opgørelsen af den skattepligtige indkomst, hvis aktivet fortsat havde været omfattet af dansk beskatning. Overførsler, der ville have været omfattet af § 73 B, stk. 1, hvis der var tale om en overførsel fra Danmark, medfører ikke, at aktiverne anses for afstået. Afdrag efter 1. pkt. opgøres som skatteværdien af den opgjorte indtægt beregnet efter reglerne for begrænset skattepligtige med fast driftssted i Danmark. Der skal dog pr. indkomstår mindst betales et afdrag opgjort som 1/7 af det henstandsbeløb, der udgjorde saldoen ved henstandssaldoens etablering. Henstandssaldoen nedskrives med afdragsbeløbet, når det er betalt, idet saldoen dog ikke kan afdrages til et mindre beløb end 0 kr. Ved afståelse af et eller flere identiske aktiver, hvoraf ikke alle er omfattet af henstandsordningen, anses de aktiver, som er omfattet af henstandsordningen, for afstået først.(328)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.421391",
+    "prompt_hash": "dfe01b0d89dc049181056492db767f2e",
+    "version": "1.0"
+  }
+}

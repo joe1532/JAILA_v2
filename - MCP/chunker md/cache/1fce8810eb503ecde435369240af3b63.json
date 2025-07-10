@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "stk. 6",
+  "main_rule": "5, og dermed ellers skal behandles efter skattelovgivningens almindelige regler, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29",
+    "§ 30",
+    "§ 28",
+    "stk. 6",
+    "stk. 1",
+    "stk. 4",
+    "nr. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Reglerne i stk. 1-5, jf. § 29, finder tilsvarende anvendelse...",
+    "chunk_id": "13f2d671-eb77-4ccc-b391-52ff4681b8dc",
+    "structure_id": "42.5",
+    "summary": "Fallback chunk for Stk. 6. Reglerne i stk. 1-5, jf. § 29, finder tilsvarende anvendelse...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Reglerne i stk. 1-5, jf. § 29, finder tilsvarende anvendelse...\nStk. 6. Reglerne i stk. 1-5, jf. § 29, finder tilsvarende anvendelse for aftaler om køb og salg af aktier, uanset at de pågældende aftaler er omfattet af § 30, stk. 1, nr. 5, og dermed ellers skal behandles efter skattelovgivningens almindelige regler, jf. § 30, stk. 6. Dog finder 1. pkt. ikke anvendelse for køberetter til aktier omfattet af ligningslovens § 28, stk. 4 eller 5.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.918155",
+    "prompt_hash": "1fce8810eb503ecde435369240af3b63",
+    "version": "1.0"
+  }
+}

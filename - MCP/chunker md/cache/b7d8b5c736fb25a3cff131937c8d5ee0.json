@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 39",
+  "subsection": "",
+  "main_rule": "(Ophævet).(246)\nKapitel 16\nKlage, hvor Landsskatteretten træffer afgørelse(247)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 39"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 39. b. (Ophævet).(246)",
+    "chunk_id": "e9cd5304-4d80-40dd-817b-e3b2d1919b96",
+    "structure_id": "4.14",
+    "summary": "Fallback chunk for § 39. b. (Ophævet).(246)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 39. b. (Ophævet).(246)\nKapitel 16\nKlage, hvor Landsskatteretten træffer afgørelse(247)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.887784",
+    "prompt_hash": "b7d8b5c736fb25a3cff131937c8d5ee0",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "5 ved vurderingen af, om en skattepligtig er udelukket fra fordelen i en dobbeltbeskatningsoverenskomst med et land, der er medlem af EU",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 1",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Stk. 1-4 har forrang i forhold til stk. 5 ved vurderingen af...",
+    "chunk_id": "0d9a573e-9fe6-41b3-b6f9-5655c219e3db",
+    "structure_id": "6.5",
+    "summary": "Fallback chunk for Stk. 6. Stk. 1-4 har forrang i forhold til stk. 5 ved vurderingen af...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Stk. 1-4 har forrang i forhold til stk. 5 ved vurderingen af...\nStk. 6. Stk. 1-4 har forrang i forhold til stk. 5 ved vurderingen af, om en skattepligtig er udelukket fra fordelen i en dobbeltbeskatningsoverenskomst med et land, der er medlem af EU.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:22.985928",
+    "prompt_hash": "deafe49a4eedf9b2a91ae19ea9b71079",
+    "version": "1.0"
+  }
+}

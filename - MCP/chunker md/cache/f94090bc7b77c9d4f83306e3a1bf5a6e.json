@@ -1,0 +1,47 @@
+{
+  "law": "Told- og Skatteloven",
+  "section": "§ 291",
+  "subsection": "stk. 5",
+  "main_rule": "Politiet yder om fornødent told- og skatteforvaltningen bistand til gennemførelse af kontrollen.",
+  "conditions": [
+    "bistand er nødvendig"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bistand",
+    "kontrol"
+  ],
+  "metadata": {
+    "law_id": "told_og_skat_loven",
+    "year": 2023,
+    "title": "Politiets bistand til told- og skatteforvaltningen",
+    "chunk_id": "d3b07384-d9a1-4c3b-8f5b-9f9b9f9b9f9b",
+    "structure_id": "4.36.3",
+    "summary": "Politiet kan yde bistand til told- og skatteforvaltningen for at gennemføre kontrol, hvis det er nødvendigt."
+  },
+  "embedding_text": "Stk. 5. Politiet yder om fornødent told- og skatteforvaltningen bistand til gennemførelse af kontrollen efter stk. 4.",
+  "quality_score": 0.95,
+  "tags": [
+    "kontrol",
+    "bistand"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "kontrol"
+    ],
+    "øvrige": [
+      "bistand"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:08.181696",
+    "prompt_hash": "f94090bc7b77c9d4f83306e3a1bf5a6e",
+    "version": "1.0"
+  }
+}

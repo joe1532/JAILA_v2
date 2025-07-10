@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1, nævnte tilkendegivelse finder bestemmelsen i retsplejeloven om indholdet af anklageskrift i politisager tilsvarende anvendelse",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Med hensyn til den i stk. 1, nævnte tilkendegivelse finder b...",
+    "chunk_id": "91450e96-1628-41ab-90ff-1c16dd08a161",
+    "structure_id": "9.8.1",
+    "summary": "Fallback chunk for Stk. 2. Med hensyn til den i stk. 1, nævnte tilkendegivelse finder b...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Med hensyn til den i stk. 1, nævnte tilkendegivelse finder b...\nStk. 2. Med hensyn til den i stk. 1, nævnte tilkendegivelse finder bestemmelsen i retsplejeloven om indholdet af anklageskrift i politisager tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.837971",
+    "prompt_hash": "9f078b853c1250f126501f4fffe2bc79",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 2",
+  "main_rule": "For skattepligtige omfattet af § 7 medregnes gevinst og tab ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "§ 1",
+    "§ 12",
+    "stk. 2",
+    "stk. 1",
+    "nr. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. For skattepligtige omfattet af § 7 medregnes gevinst og tab ...",
+    "chunk_id": "ccf3a993-f81f-4244-9b6c-c1cd84d7e908",
+    "structure_id": "31.1",
+    "summary": "Fallback chunk for Stk. 2. For skattepligtige omfattet af § 7 medregnes gevinst og tab ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For skattepligtige omfattet af § 7 medregnes gevinst og tab ...\nStk. 2. For skattepligtige omfattet af § 7 medregnes gevinst og tab ved afståelse af omsættelige beviser for indskud i akkumulerende investeringsforeninger, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, ved opgørelsen af den skattepligtige indkomst efter de regler, der er angivet i kapitel 1 og 2, §§ 12, 13 A, 14 og 17 og kapitel 69.(100)\nInvesteringsbeviser i investeringsinstitutter med minimumsbeskatning\nSelskaber m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.223746",
+    "prompt_hash": "f25f3542a7f6925f9b988d5dc78dc399",
+    "version": "1.0"
+  }
+}

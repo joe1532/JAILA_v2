@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "836cce8b-4d90-4411-8c4c-bd738ebb8c9f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 10.\t(498) Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af den anden ægtefælle, kan fradrages i bidragsyderens skattepligtige indkomst. Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af børn, der ikke opholder sig hos bidragyderen,(499) kan fradrages i bidragyderens skattepligtige indkomst efter reglerne i stk. 2.(500) Bidragene til underhold af den anden ægtefælle medregnes til denne ægtefælles skattepligtige indkomst. Bidragene til underhold af et barn medregnes til barnets skattepligtige indkomst for den del af bidragene, der overstiger det af socialministeren fastsatte normalbidrag. Særlige bidrag til barnets dåb og bidrag i anledning af, at barnet når konfirmationsalderen, medregnes dog ikke til barnets skattepligtige indkomst, i det omfang bidragene ikke overstiger for dåb 1 gang det månedlige normalbidrags grundbeløb og for bidrag i anledning af, at barnet når konfirmationsalderen, 3 gange det månedlige normalbidrags grundbeløb.",
+      "Stk. 2. Fradragsretten for bidrag til underhold af børn er betinget af, at bidragyderen har forsørgerpligt over for det offentlige for barnet. Bidrag for tiden efter barnets fyldte 18. år kan ikke fradra-"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      812,
+      814
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:07:06.628017"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 10.\t(498) Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af den anden ægtefælle, kan fradrages i bidragsyderens skattepligtige indkomst. Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af børn, der ikke opholder sig hos bid",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 10.\t(498) Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af den anden ægtefælle, kan fradrages i bidragsyderens skattepligtige indkomst. Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af børn, der ikke opholder sig hos bidragyderen,(499) kan fradrages i bidragyderens skattepligtige indkomst efter reglerne i stk. 2.(500) Bidragene til underhold af den anden ægtefælle medregnes til denne ægtefælles skattepligtige indkomst. Bidragene til underhold af et barn medregnes til barnets skattepligtige indkomst for den del af bidragene, der overstiger det af socialministeren fastsatte normalbidrag. Særlige bidrag til barnets dåb og bidrag i anledning af, at barnet når konfirmationsalderen, medregnes dog ikke til barnets skattepligtige indkomst, i det omfang bidragene ikke overstiger for dåb 1 gang det månedlige normalbidrags grundbeløb og for bidrag i anledning af, at barnet når konfirmationsalderen, 3 gange det månedlige normalbidrags grundbeløb. → Stk. 2. Fradragsretten for bidrag til underhold af børn er betinget af, at bidragyderen har forsørgerpligt over for det offentlige for barnet. Bidrag for tiden efter barnets fyldte 18. år kan ikke fradra-: Stk. 2. Fradragsretten for bidrag til underhold af børn er betinget af, at bidragyderen har forsørgerpligt over for det offentlige for barnet. Bidrag for tiden efter barnets fyldte 18. år kan ikke fradra-\nges. Bidrag for tiden indtil barnets fyldte 18. år kan fradrages, i det omfang de overstiger et beløb svarende til det tillæg, der er fastsat i § 4, stk. 5, i lov om børnetilskud og forskudsvis udbetaling af børnebidrag. Betaler en bidragsskyldig til det offentlige et beløb til dækning af forsk...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:07:06.628300",
+    "prompt_hash": "08404db3b7971ccb629a46e391e21a4d",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 1",
+  "subsection": "stk. 1",
+  "main_rule": "Aktier er omfattet af stk. 1, hvis porteføljeselskabet er et aktie- eller anpartsselskab.",
+  "conditions": [
+    "porteføljeselskabet er skattepligtigt efter selskabsskattelovens § 1, stk. 1, nr. 1",
+    "eller et tilsvarende udenlandsk selskab"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 3",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [
+    "selskabsskattelovens § 1"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "aktieselskab",
+    "anpartsselskab"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2023,
+    "title": "Betingelser for aktier i porteføljeselskaber",
+    "chunk_id": "b3f5c9e2-8f4b-4e3b-9f2f-7d3e2a1c4d5e",
+    "structure_id": "7.2",
+    "summary": "Aktier er omfattet af stk. 1, hvis porteføljeselskabet er et aktie- eller anpartsselskab, som er skattepligtigt efter selskabsskattelovens § 1, stk. 1, nr. 1, eller et tilsvarende udenlandsk selskab."
+  },
+  "embedding_text": "Stk. 3. Det er en betingelse for, at aktier er omfattet af stk. 1, at porteføljeselskabet er et aktie- eller anpartsselskab, som er skattepligtigt efter selskabsskattelovens § 1, stk. 1, nr. 1, eller et tilsvarende udenlandsk selskab.",
+  "quality_score": 0.95,
+  "tags": [
+    "selskabsskat",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskat"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:27:47.393793",
+    "prompt_hash": "272c5a1db295cafff9e0ae28f528adac",
+    "version": "1.0"
+  }
+}

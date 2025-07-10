@@ -1,0 +1,62 @@
+{
+  "law": "",
+  "section": "§ 73",
+  "subsection": "stk. 8",
+  "main_rule": "februar 2015 havde henstand efter kildeskattelovens § 73 E, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 73",
+    "§ 5",
+    "§ 11",
+    "§ 6",
+    "§ 51",
+    "§ 40",
+    "stk. 8",
+    "stk. 1",
+    "stk. 2",
+    "stk. 3",
+    "stk. 26",
+    "nr. 1403",
+    "nr. 2",
+    "nr. 254",
+    "nr. 118",
+    "nr. 1200",
+    "nr. 1106"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2015,
+    "title": "Stk. 8. For personer, som den 28. februar 2015 havde henstand efter ...",
+    "chunk_id": "b4c31aa7-dd4d-493d-9a3d-150e869f5dc9",
+    "structure_id": "8.14.2",
+    "summary": "Fallback chunk for Stk. 8. For personer, som den 28. februar 2015 havde henstand efter ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. For personer, som den 28. februar 2015 havde henstand efter ...\nStk. 8. For personer, som den 28. februar 2015 havde henstand efter kildeskattelovens § 73 E, stk. 1, jf. lovbekendtgørelse nr. 1403 af 7. december 2010 som ændret ved § 5, nr. 2 og 3, i lov nr. 254 af 30. marts 2011 og § 11, nr. 2, i lov nr. 118 af 7. februar 2012, vedrørende betaling af en skat beregnet efter ejendomsavancebeskatningslovens § 6 B, jf. lovbekendtgørelse nr. 1200 af 30. september 2013, finder stk. 2-6, dødsboskattelovens §§ 51 og 65 og ejendomsavancebeskatningslovens § 6 B, stk. 3 og 4, jf. lovbekendtgørelse nr. 1200 af 30. september 2013, anvendelse på henstanden. For personer, som den 28. februar 2015 havde henstand efter kildeskattelovens § 73 E, stk. 1, jf. lovbekendtgørelse nr. 1403 af 7. december 2010 som ændret ved § 5, nr. 2 og 3, i lov nr. 254 af 30. marts 2011 og § 11, nr. 2, i lov nr. 118 af 7. februar 2012, vedrørende betaling af en skat beregnet efter afskrivningslovens § 40 D, jf. lovbekendtgørelse nr. 1106 af 9. september 2014, finder stk. 26 tilsvarende anvendelse på henstanden.(333)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.013899",
+    "prompt_hash": "bc8652147106050b6dc986278d077877",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "Ved indskud i selskaber med hjemsted i et andet land inden f..",
+  "conditions": [
+    "bort- seelse efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "hjemsted",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "hjemsted"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Ved indskud i selskaber med hjemsted i et andet land inden f...",
+    "chunk_id": "8b0f16f2-c064-44ab-87a2-d2cd8342db43",
+    "structure_id": "37.5",
+    "summary": "Fallback chunk for Stk. 6. Ved indskud i selskaber med hjemsted i et andet land inden f...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Ved indskud i selskaber med hjemsted i et andet land inden f...\nStk. 6. Ved indskud i selskaber med hjemsted i et andet land inden for EU/EØS end Danmark er det endvidere en betingelse for bort- seelse efter stk. 1, at vedtægtsændringer godkendes af told- og skatteforvaltningen, ligesom selskabet kun med told- og skatteforvaltningens godkendelse kan foretage eller medvirke til ekstraordinære dispositioner, som kan medføre risiko for, at vedtægten ikke kan overholdes, eller at selskabet ikke fortsat vil kunne eksistere. Godkendelser kan kun ske, efter at told- og skatteforvaltningen har indhentet udtalelse fra Erhvervsstyrelsen om, hvorvidt vedtægtsændringerne og dispositionerne ville være blevet godkendt, hvis selskabet havde haft hjemsted i Danmark.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.041971",
+    "prompt_hash": "43d4e1adb1242aa675c93537ee2a124e",
+    "version": "1.0"
+  }
+}

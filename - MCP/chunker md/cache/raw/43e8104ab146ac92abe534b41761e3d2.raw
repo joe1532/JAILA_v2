@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "cd7da86b-c052-441b-a93e-5c472d5fd0fc",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 43.\t(290) Ved opgørelse af gevinst og tab på aktier efter § 26 ses der bort fra aktier, der er erhvervet den 18. november 1990 eller tidligere. Reglen i 1. pkt. gælder dog ikke, såfremt selskabet m.v. den 18. november 1993 eller senere tegner nye aktier til overkurs i forhold til aktiernes handelsværdi. Endvidere gælder reglen i 1. pkt. ikke for aktier, der er erhvervet fra et dødsbo ved udlodning med succession den 18. november 1993 eller senere. Har selskabet m.v. tegnet nye aktier til overkurs, jf. 2. pkt., kan selskabet m.v. for aktier erhvervet den 18. november 1990 eller tidligere anvende aktiernes handelsværdi den 19. maj 1993 eller den 18. november 1993 i stedet for anskaffelsessummen ved opgørelsen af den gennemsnitlige anskaffelsessum.(291)",
+      "Stk. 2. Tab, der realiseres som følge af, at et selskab m.v. i indkomståret 2009 skifter status, således at det omfattes af § 19, kan ikke fradrages efter § 8, stk. 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, selv om tabet ellers er omfattet af denne bestemmelse. Tabet indgår i stedet i opgørelsen efter § 19 som et tillæg til værdien af aktien eller investeringsforeningsbeviset ved opgørelsen efter § 23, stk. 7."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      641,
+      642
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:39:07.730911"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 43.\t(290) Ved opgørelse af gevinst og tab på aktier efter § 26 ses der bort fra aktier, der er erhvervet den 18. november 1990 eller tidligere. Reglen i 1. pkt. gælder dog ikke, såfremt selskabet m.v. den 18. november 1993 eller senere tegner nye aktier til overkurs i forhold til aktiernes handelsværdi. Endvidere gælder",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 43.\t(290) Ved opgørelse af gevinst og tab på aktier efter § 26 ses der bort fra aktier, der er erhvervet den 18. november 1990 eller tidligere. Reglen i 1. pkt. gælder dog ikke, såfremt selskabet m.v. den 18. november 1993 eller senere tegner nye aktier til overkurs i forhold til aktiernes handelsværdi. Endvidere gælder reglen i 1. pkt. ikke for aktier, der er erhvervet fra et dødsbo ved udlodning med succession den 18. november 1993 eller senere. Har selskabet m.v. tegnet nye aktier til overkurs, jf. 2. pkt., kan selskabet m.v. for aktier erhvervet den 18. november 1990 eller tidligere anvende aktiernes handelsværdi den 19. maj 1993 eller den 18. november 1993 i stedet for anskaffelsessummen ved opgørelsen af den gennemsnitlige anskaffelsessum.(291) → Stk. 2. Tab, der realiseres som følge af, at et selskab m.v. i indkomståret 2009 skifter status, således at det omfattes af § 19, kan ikke fradrages efter § 8, stk. 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, selv om tabet ellers er omfattet af denne bestemmelse. Tabet indgår i stedet i opgørelsen efter § 19 som et tillæg til værdien af aktien eller investeringsforeningsbeviset ved opgørelsen efter § 23, stk. 7.: Stk. 2. Tab, der realiseres som følge af, at et selskab m.v. i indkomståret 2009 skifter status, således at det omfattes af § 19, kan ikke fradrages efter § 8, stk. 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, selv om tabet ellers er omfattet af denne bestemmelse. Tabet indgår i stedet i opgørelsen efter § 19 som et tillæg til værdien af aktien eller investeringsforeningsbeviset ved opgørelsen efter § 23, stk. 7....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:39:07.734536",
+    "prompt_hash": "43e8104ab146ac92abe534b41761e3d2",
+    "version": "1.0"
+  }
+}

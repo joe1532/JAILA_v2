@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Den skattepligtige bestemmer selv, hvor stor en del af veder..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Den skattepligtige bestemmer selv, hvor stor en del af veder...",
+    "chunk_id": "d644989b-0db5-41ec-b3e7-4c2440460f49",
+    "structure_id": "155.1",
+    "summary": "Fallback chunk for Stk. 2. Den skattepligtige bestemmer selv, hvor stor en del af veder...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Den skattepligtige bestemmer selv, hvor stor en del af veder...\nStk. 2. Den skattepligtige bestemmer selv, hvor stor en del af vederlaget der skal medregnes i indkomsten for det enkelte år inden for 10-års-perioden, jf. dog stk. 3 og 4. Beløb, der er medregnet i indkomsten for ét år, kan ikke senere overføres til et andet år. Ved afgivelsen af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 skal der gives oplysning om den del af vederlaget, der endnu ikke er medregnet i den skattepligtige indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.755938",
+    "prompt_hash": "11d153e94bc15ee86a87d6de71de9059",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Henstand kan kun gives, såfremt den skattepligtige genanskaf..",
+  "conditions": [
+    "den skattepligtige genanskaf",
+    "den skattepligtige genanskaffer en eller flere faste ejendomme for et beløb, som svarer til vederlaget for den afståede ejendom"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "erhvervsindkomst",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Henstand kan kun gives, såfremt den skattepligtige genanskaf...",
+    "chunk_id": "7522df3d-9adf-45ea-9192-d8f7ca15b98d",
+    "structure_id": "19.2",
+    "summary": "Fallback chunk for Stk. 2. Henstand kan kun gives, såfremt den skattepligtige genanskaf...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Henstand kan kun gives, såfremt den skattepligtige genanskaf...\nStk. 2. Henstand kan kun gives, såfremt den skattepligtige genanskaffer en eller flere faste ejendomme for et beløb, som svarer til vederlaget for den afståede ejendom. Det er en betingelse, at både den afståede og den genanskaffede ejendom eller en ikke uvæsentlig del af begge ejendomme indgår i driften af en erhvervsvirksomhed.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.510870",
+    "prompt_hash": "d7f28d86b80894ff434fbf2f69f8b847",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 3",
+  "main_rule": "1, er 5 år for krav afledt af en ansættelse vedrørende kontrollerede transaktioner, jf",
+  "conditions": [
+    "afledt af en ansættelse vedrørende kontrollerede transaktioner, jf",
+    "afledt af en ansættelse vedrørende overdragelse af aktier, aktiver og passiver som led i en aktieombytning, spaltning eller tilførsel af aktiver, jf"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "§ 26",
+    "stk. 3",
+    "stk. 1",
+    "stk. 5",
+    "stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse"
+  ],
+  "tags": [
+    "ansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Fristen efter forældelseslovens § 3, stk. 1, er 5 år for kra...",
+    "chunk_id": "46431cd8-5680-4f6a-bfa6-08412d0961f8",
+    "structure_id": "3.24.2",
+    "summary": "Fallback chunk for Stk. 3. Fristen efter forældelseslovens § 3, stk. 1, er 5 år for kra...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Fristen efter forældelseslovens § 3, stk. 1, er 5 år for kra...\nStk. 3. Fristen efter forældelseslovens § 3, stk. 1, er 5 år for krav afledt af en ansættelse vedrørende kontrollerede transaktioner, jf. § 26, stk. 5, og for krav afledt af en ansættelse vedrørende overdragelse af aktier, aktiver og passiver som led i en aktieombytning, spaltning eller tilførsel af aktiver, jf. § 26, stk. 8.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.201820",
+    "prompt_hash": "c67b260b14c55a176fd933ee23b12270",
+    "version": "1.0"
+  }
+}

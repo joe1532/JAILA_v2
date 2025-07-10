@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "ved opgørelsen af skattepligtig indkomst foretaget fradrag for underskud i et fast driftssted i en fremmed stat, skal der i efterfølgende indkomstår, hvor der er overskud heraf, eller hvor det faste driftssted eller en del heraf afhændes eller ophører, ske genbeskatning af et beløb svarende til det tidligere fradragne underskud",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "fradrag",
+    "beskatning",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "underskud",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "underskud"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Har en person eller et selskab mv. ved opgørelsen af skattep...",
+    "chunk_id": "393b9b75-f518-4738-a20d-ba6191ff0228",
+    "structure_id": "174.1",
+    "summary": "Fallback chunk for Stk. 2. Har en person eller et selskab mv. ved opgørelsen af skattep...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Har en person eller et selskab mv. ved opgørelsen af skattep...\nStk. 2. Har en person eller et selskab mv. ved opgørelsen af skattepligtig indkomst foretaget fradrag for underskud i et fast driftssted i en fremmed stat, skal der i efterfølgende indkomstår, hvor der er overskud heraf, eller hvor det faste driftssted eller en del heraf afhændes eller ophører, ske genbeskatning af et beløb svarende til det tidligere fradragne underskud. I efterfølgende indkomstår skal der ved opgørelsen af skattepligtig indkomst medregnes et beløb svarende til det fradragne underskud, indtil der er sket beskatning af et beløb svarende til det fradragne underskud. Der skal dog højst medregnes et beløb svarende til overskud eller fortjeneste i det faste driftssted, som medregnes ved indkomstopgørelsen eller skatteberegningen for samme indkomstår.(816)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.585461",
+    "prompt_hash": "5ae28480abf3f9658af2dc67069e6c36",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "law": "erhvervsdrive",
+  "section": "§ 35",
+  "subsection": "stk. 1",
+  "main_rule": "(200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrive..",
+  "conditions": [
+    "overdrageren godtgør, at denne ikke på overdragelsestidspunktet råder over mere end 50 pct",
+    "en eller flere personer i den i 3"
+  ],
+  "exceptions": [
+    "hverv som medlem af bestyrelsen",
+    "aktier, som fonden indirekte bliver ejer eller medejer af som følge af overdragelsen, ejes af selskaber, som fonden direkte eller indirekte har bestemmende indflydelse over(204)",
+    "udbytte af aktier i selskaber, som ikke skal indgå ved opgørelsen efter nr"
+  ],
+  "related_sections": [
+    "§ 35",
+    "§ 34",
+    "stk. 1",
+    "nr. 3",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "erhvervsdrive",
+    "year": 2025,
+    "title": "§ 35. B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrive...",
+    "chunk_id": "a1b66b05-fbe8-4cde-9a6f-f82497b168d3",
+    "structure_id": "52",
+    "summary": "Fallback chunk for § 35. B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrive...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 35. B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrive...\n1)\tFondens formål er at eje og drive den virksomhed, som direkte eller indirekte ejes af det selskab, hvis aktier overdra- ges(201).\n2)\tAktierne opfylder betingelserne i § 34, stk. 1, nr. 3(202).\n3)\tFonden ejer efter overdragelsen mindst 25 pct. af aktiekapitalen og mere end 50 pct. af stemmerettighederne i selska- bet(203).\n4)\tMindst 50 pct. af værdien af de aktiver bortset fra aktier, som fonden indirekte bliver ejer eller medejer af som følge af overdragelsen, ejes af selskaber, som fonden direkte eller indirekte har bestemmende indflydelse over(204). Ved opgørelsen efter 1. pkt. medregnes ikke aktiverne i et selskab, som fonden indirekte bliver medejer af, når overdrageren godtgør, at denne ikke på overdragelsestidspunktet råder over mere end 50 pct. af stemmerettighederne i selska- bet(205). Ved afgørelsen af, om overdrageren råder over mere end 50 pct. af stemmerettighederne i selskabet, medregnes aktier, der tilhører overdragerens ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer. Stedbarns- og adoptivforhold sidestilles med naturligt slægtskabsforhold. Endvidere medregnes aktier, som tilhører selskaber m.v., hvorover den nævnte personkreds på grund af aktiebesiddelse, vedtægtsbestemmelse, aftale eller fælles ledelse har en bestemmende indflydelse. Bestemmende indflydelse på grund af aktiebesiddelse foreligger, når en eller flere personer i den i 3. pkt. nævnte personkreds på grund af ejerskab eller rådighed over stemmerettigheder direkte eller indirekte ejer mere end 50 pct. af aktiekapitalen eller råder over mere end 50 pct. af stemmerne i selskabet(206).\n5)\tUdbytte af aktierne i selskabet skal tilfalde fonden med mindst samme andel som fondens andel af kapitalen(207). Udbytte af aktier i selskaber, som fonden bliver indirekte ejer eller medejer af som følge af overdragelsen, skal indirekte tilfald...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "i form af arbejdsvederlag, at oppebære økonomiske ydelser fra fonden eller fra en virksomhed, hvorover fonden har en bestemmende indflydelse(211)"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.350982",
+    "prompt_hash": "9bc7c10c7ae8f47005bb27ceda3865ae",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f4b117ef-e724-4e80-b4b8-625995416021",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation.",
+      "Stk. 4. (198)Før en klage afgøres, kan skatteankeforvaltningen eller den myndighed, der skal træffe afgørelse i klagesagen efter § 4 a, stk. 1, jf. §§ 6 og 6b, § 4 a, stk. 2, § 11, stk. 2, jf. § 6 a, stk. 1, og § 4 a, stk. 3, eller § 35 b, indhente en udtalelse om klagen fra den myndighed, der har truffet afgørelsen. Skatteankeforvaltningen eller den myndighed, der skal træffe afgørelse i sagen, fastsætter en frist for afgivelse af udtalelsen."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      599,
+      600
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:06:38.736030"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektr",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "198",
+      "char_offset": 8,
+      "context": "Stk. 4. (198)Før en klage afgøres"
+    }
+  ],
+  "text_for_embedding": "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation. → Stk. 4. (198)Før en klage afgøres, kan skatteankeforvaltningen eller den myndighed, der skal træffe afgørelse i klagesagen efter § 4 a, stk. 1, jf. §§ 6 og 6b, § 4 a, stk. 2, § 11, stk. 2, jf. § 6 a, stk. 1, og § 4 a, stk. 3, eller § 35 b, indhente en udtalelse om klagen fra den myndighed, der har truffet afgørelsen. Skatteankeforvaltningen eller den myndighed, der skal træffe afgørelse i sagen, fastsætter en frist for afgivelse af udtalelsen.: Stk. 4. (198)Før en klage afgøres, kan skatteankeforvaltningen eller den myndighed, der skal træffe afgørelse i klagesagen efter § 4 a, stk. 1, jf. §§ 6 og 6b, § 4 a, stk. 2, § 11, stk. 2, jf. § 6 a, stk. 1, og § 4 a, stk. 3, eller § 35 b, indhente en udtalelse om klagen fra den myndighed, der har truffet afgørelsen. Skatteankeforvaltningen eller den myndighed, der skal træffe afgørelse i sagen, fastsætter en frist for afgivelse af udtalelsen....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:06:38.736585",
+    "prompt_hash": "cfa47e914663b8606ae3a39a7ea34d60",
+    "version": "1.0"
+  }
+}

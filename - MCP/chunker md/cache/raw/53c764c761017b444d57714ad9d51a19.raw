@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b872d2d4-52f2-4294-95d3-d3f405d4b02f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser.",
+      "Stk. 11. Værdien af sparet hjemmeforbrug til kost, når lønmodtageren af en arbejdsgiver som nævnt i stk. 1 modtager fri kost eller får kosten dækket efter regning i forbindelse med arbejde på et midlertidigt arbejdssted, beskattes ikke.(638)"
+    ],
+    "section_info": {
+      "stykke": "11"
+    },
+    "line_range": [
+      1004,
+      1005
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:41:01.752179"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når til",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "638",
+      "char_offset": 236,
+      "context": "ted, beskattes ikke.(638)"
+    }
+  ],
+  "text_for_embedding": "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser. → Stk. 11. Værdien af sparet hjemmeforbrug til kost, når lønmodtageren af en arbejdsgiver som nævnt i stk. 1 modtager fri kost eller får kosten dækket efter regning i forbindelse med arbejde på et midlertidigt arbejdssted, beskattes ikke.(638): Stk. 11. Værdien af sparet hjemmeforbrug til kost, når lønmodtageren af en arbejdsgiver som nævnt i stk. 1 modtager fri kost eller får kosten dækket efter regning i forbindelse med arbejde på et midlertidigt arbejdssted, beskattes ikke.(638)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:41:01.752323",
+    "prompt_hash": "53c764c761017b444d57714ad9d51a19",
+    "version": "1.0"
+  }
+}

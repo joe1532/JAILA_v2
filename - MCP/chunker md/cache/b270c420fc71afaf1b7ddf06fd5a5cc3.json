@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 37",
+  "subsection": "stk. 5",
+  "main_rule": "Hvis aktien er erhvervet før skattepligtens indtræden, finde..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 37",
+    "§ 38",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt"
+  ],
+  "tags": [
+    "tab",
+    "hjemsted",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "hjemsted",
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Hvis aktien er erhvervet før skattepligtens indtræden, finde...",
+    "chunk_id": "95a6b1ec-7bcd-4f8a-b2c6-b30dac8a7a87",
+    "structure_id": "37.4",
+    "summary": "Fallback chunk for Stk. 5. Hvis aktien er erhvervet før skattepligtens indtræden, finde...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Hvis aktien er erhvervet før skattepligtens indtræden, finde...\nStk. 5. Hvis aktien er erhvervet før skattepligtens indtræden, finder reglerne i § 37 om anskaffelsestidspunktet og anskaffelsessummen anvendelse. Ved ophør af skattepligt eller skattemæssigt hjemsted finder reglerne i § 38 anvendelse i forbindelse med opgørelsen af gevinst og tab efter stk. 1 og 2.(138)\nAktieretter og tegningsretter til aktier optaget til handel på et reguleret marked eller en multilateral handelsfacilitet\nSelskaber m.v. og personer",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.995347",
+    "prompt_hash": "b270c420fc71afaf1b7ddf06fd5a5cc3",
+    "version": "1.0"
+  }
+}

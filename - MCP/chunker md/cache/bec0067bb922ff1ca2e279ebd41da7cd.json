@@ -1,0 +1,47 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 21",
+  "subsection": "stk. 2",
+  "main_rule": "Told- og skatteforvaltningen respektive Skatterådet kan i særlige tilfælde afvise at give et bindende svar.",
+  "conditions": [
+    "spørgsmålet er af en sådan karakter, at det ikke kan besvares med fornøden sikkerhed"
+  ],
+  "exceptions": [
+    "andre hensyn taler afgørende imod en besvarelse"
+  ],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bindende svar",
+    "særlige tilfælde"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Bindende svar i særlige tilfælde",
+    "chunk_id": "b7f3c5e2-8d4f-4c3b-9a6e-1f2d3e4f5a6b",
+    "structure_id": "3.11.1",
+    "summary": "Told- og skatteforvaltningen eller Skatterådet kan afvise at give bindende svar i særlige tilfælde, hvor spørgsmålet ikke kan besvares med sikkerhed eller andre hensyn taler imod."
+  },
+  "embedding_text": "Stk. 2. (96) Told- og skatteforvaltningen respektive Skatterådet kan i øvrigt i særlige tilfælde afvise at give et bindende svar, hvis spørgsmålet er af en sådan karakter, at det ikke kan besvares med fornøden sikkerhed eller andre hensyn taler afgørende imod en besvarelse.",
+  "quality_score": 0.95,
+  "tags": [
+    "bindende svar",
+    "skatterådet"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "bindende svar",
+      "skatterådet"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:45.626348",
+    "prompt_hash": "bec0067bb922ff1ca2e279ebd41da7cd",
+    "version": "1.0"
+  }
+}

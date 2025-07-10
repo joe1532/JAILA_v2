@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Formanden og en eventuel næstformand for Skatterådet udpeges..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Formanden og en eventuel næstformand for Skatterådet udpeges...",
+    "chunk_id": "9d1b62d9-c3f0-489d-a2b0-f3e6b0fba1e7",
+    "structure_id": "2.3.3",
+    "summary": "Fallback chunk for Stk. 4. Formanden og en eventuel næstformand for Skatterådet udpeges...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Formanden og en eventuel næstformand for Skatterådet udpeges...\nStk. 4. Formanden og en eventuel næstformand for Skatterådet udpeges af skatteministeren blandt rådets medlemmer.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.713637",
+    "prompt_hash": "dfa5264c060d05d0089860f93b2d8866",
+    "version": "1.0"
+  }
+}

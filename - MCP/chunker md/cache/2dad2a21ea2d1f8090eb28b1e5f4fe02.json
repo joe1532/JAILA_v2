@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "88ee7251-4d6a-40a6-a6f4-a20ac60e018f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed. Er personens fraflytning sket til et land, der er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der ikke er omfattet af den nævnte overenskomst eller det nævnte direktiv, er fortsat henstand betinget af, at der stilles betryggende sikkerhed, jf. 2. pkt. Er personens fraflytning sket til et land, der ikke er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning. Stk. 4. Afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 og beholdningsoversigt, jf. stk. 2, ikke rettidigt, bortfalder retten til henstand, og skatten anses for forfalden på det tidspunkt, hvor skatten ville være forfalden, hvis der ikke var givet henstand. Skatten forrentes efter kildeskattelovens § 63, 1. pkt., fra dette tidspunkt."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      349,
+      350
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:10:28.694494"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nor",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed. Er personens fraflytning sket til et land, der er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der ikke er omfattet af den nævnte overenskomst eller det nævnte direktiv, er fortsat henstand betinget af, at der stilles betryggende sikkerhed, jf. 2. pkt. Er personens fraflytning sket til et land, der ikke er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning. Stk. 4. Afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 og beholdningsoversigt, jf. stk. 2, ikke rettidigt, bortfalder retten til henstand, og skatten anses for forfalden på det tidspunkt, hvor skatten ville være forfalden, hvis der ikke var givet henstand. Skatten forrentes efter kildeskattelovens § 63, 1. pkt., fra dette tidspunkt.: Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhe...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:10:28.695574",
+    "prompt_hash": "2dad2a21ea2d1f8090eb28b1e5f4fe02",
+    "version": "1.0"
+  }
+}

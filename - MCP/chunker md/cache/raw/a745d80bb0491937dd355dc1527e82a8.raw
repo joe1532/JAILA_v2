@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f9094e73-abb5-4db1-acf5-ee6d98910597",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 51.\t(273)Told- og skatteforvaltningen kan efter ansøgning give henstand med betaling af en skat, hvis afgørelsen er indbragt for domstolene eller påklaget. Det gælder dog ikke afgørelser efter toldlovgivningen, jf. artikel 244 i Rådets forordning (EØF) nr. 2913/92 af 12. oktober 1992 om indførelse af en EF-toldkodeks."
+    ],
+    "section_info": {
+      "paragraf": "51"
+    },
+    "line_range": [
+      766,
+      767
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:34:07.964753"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 51.\t(273)Told- og skatteforvaltningen kan efter ansøgning give henstand med betaling af en skat, hvis afgørelsen er indbragt for domstolene eller påklaget. Det gælder dog ikke afgørelser efter toldlovgivningen, jf. artikel 244 i Rådets forordning (EØF) nr. 2913/92 af 12. oktober 1992 om indførelse af en EF-toldkodeks.\n**CH",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "273",
+      "char_offset": 6,
+      "context": "§ 51.\t(273)Told- og skatteforva"
+    }
+  ],
+  "text_for_embedding": "§ 51.\t(273)Told- og skatteforvaltningen kan efter ansøgning give henstand med betaling af en skat, hvis afgørelsen er indbragt for domstolene eller påklaget. Det gælder dog ikke afgørelser efter toldlovgivningen, jf. artikel 244 i Rådets forordning (EØF) nr. 2913/92 af 12. oktober 1992 om indførelse af en EF-toldkodeks.: § 51.\t(273)Told- og skatteforvaltningen kan efter ansøgning give henstand med betaling af en skat, hvis afgørelsen er indbragt for domstolene eller påklaget. Det gælder dog ikke afgørelser efter toldlovgivningen, jf. artikel 244 i Rådets forordning (EØF) nr. 2913/92 af 12. oktober 1992 om indførelse af en EF-toldkodeks....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:34:07.964905",
+    "prompt_hash": "a745d80bb0491937dd355dc1527e82a8",
+    "version": "1.0"
+  }
+}

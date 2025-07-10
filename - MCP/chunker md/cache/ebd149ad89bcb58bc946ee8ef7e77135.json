@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "stk. 5",
+  "main_rule": "Told- og skatteforvaltningen kan se bort fra overskridelse a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10",
+    "§ 11",
+    "§ 13",
+    "stk. 5",
+    "stk. 2",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Told- og skatteforvaltningen kan se bort fra overskridelse a...",
+    "chunk_id": "d53bbb79-743e-49c1-a767-2fa016522508",
+    "structure_id": "61.4",
+    "summary": "Fallback chunk for Stk. 5. Told- og skatteforvaltningen kan se bort fra overskridelse a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Told- og skatteforvaltningen kan se bort fra overskridelse a...\nStk. 5. Told- og skatteforvaltningen kan se bort fra overskridelse af oplysningsfristen efter skattekontrollovens § 10, stk. 2, og § 11, jf. § 13, og fristen for afgivelse af beholdningsoversigt som nævnt i stk. 2, jf. stk. 4.(264)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:18.617499",
+    "prompt_hash": "ebd149ad89bcb58bc946ee8ef7e77135",
+    "version": "1.0"
+  }
+}

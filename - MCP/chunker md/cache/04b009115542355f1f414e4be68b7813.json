@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "1, omfatter ikke konvertible obligationer og tegningsretter til konvertible obligationer.(26)\nDefinition af koncernselskabsaktier",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Datterselskabsaktier, jf. stk. 1, omfatter ikke konvertible ...",
+    "chunk_id": "b3870d08-7af3-41aa-afcf-b0887763f349",
+    "structure_id": "5.6",
+    "summary": "Fallback chunk for Stk. 7. Datterselskabsaktier, jf. stk. 1, omfatter ikke konvertible ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Datterselskabsaktier, jf. stk. 1, omfatter ikke konvertible ...\nStk. 7. Datterselskabsaktier, jf. stk. 1, omfatter ikke konvertible obligationer og tegningsretter til konvertible obligationer.(26)\nDefinition af koncernselskabsaktier",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:15.886998",
+    "prompt_hash": "04b009115542355f1f414e4be68b7813",
+    "version": "1.0"
+  }
+}

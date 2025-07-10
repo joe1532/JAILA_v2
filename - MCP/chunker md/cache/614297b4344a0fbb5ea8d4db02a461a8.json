@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Overdragelse af fast ejendom som gave eller arveforskud side..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Overdragelse af fast ejendom som gave eller arveforskud side...",
+    "chunk_id": "84159b45-7989-49ab-a506-a2602c398da2",
+    "structure_id": "3.1",
+    "summary": "Fallback chunk for Stk. 2. Overdragelse af fast ejendom som gave eller arveforskud side...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Overdragelse af fast ejendom som gave eller arveforskud side...\nStk. 2. Overdragelse af fast ejendom som gave eller arveforskud sidestilles med salg. Erhvervelse af fast ejendom ved gave eller arveforskud sidestilles med køb.(5)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:01.670043",
+    "prompt_hash": "614297b4344a0fbb5ea8d4db02a461a8",
+    "version": "1.0"
+  }
+}

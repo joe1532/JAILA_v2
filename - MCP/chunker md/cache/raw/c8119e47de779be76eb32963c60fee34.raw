@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "be5df7ad-cf26-4aeb-a591-ff161321b00b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt:",
+      "Stk. 2. Beslutning om, at parterne ønsker at anvende reglerne i §§ 35 C-35 F, skal meddeles told- og skatteforvaltningen inden for fristen for rettidig indgivelse af overdragerens oplysninger efter skattekontrollovens § 2 for det indkomstår, hvori overdragelsen er sket. Meddelelsen skal være vedlagt en beholdningsoversigt og saldo for stifterskat, jf. § 35 D(212). Udelades ved opgørelsen efter stk. 1, nr. 4, 1. pkt., aktiverne i et selskab, som fonden indirekte bliver medejer af, jf. stk. 1, nr. 4, 2. pkt., skal meddelelsen endvidere være vedlagt dokumentation for, at betingelserne herfor er opfyldt(213)."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      518,
+      519
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:19:05.603717"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → Stk. 2. Beslutning om, at parterne ønsker at anvende reglerne i §§ 35 C-35 F, skal meddeles told- og skatteforvaltningen inden ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "212",
+      "char_offset": 360,
+      "context": "fterskat, jf. § 35 D(212). Udelades ved opgør"
+    },
+    {
+      "note_number": "213",
+      "char_offset": 606,
+      "context": "ne herfor er opfyldt(213)."
+    }
+  ],
+  "text_for_embedding": "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → Stk. 2. Beslutning om, at parterne ønsker at anvende reglerne i §§ 35 C-35 F, skal meddeles told- og skatteforvaltningen inden for fristen for rettidig indgivelse af overdragerens oplysninger efter skattekontrollovens § 2 for det indkomstår, hvori overdragelsen er sket. Meddelelsen skal være vedlagt en beholdningsoversigt og saldo for stifterskat, jf. § 35 D(212). Udelades ved opgørelsen efter stk. 1, nr. 4, 1. pkt., aktiverne i et selskab, som fonden indirekte bliver medejer af, jf. stk. 1, nr. 4, 2. pkt., skal meddelelsen endvidere være vedlagt dokumentation for, at betingelserne herfor er opfyldt(213).: Stk. 2. Beslutning om, at parterne ønsker at anvende reglerne i §§ 35 C-35 F, skal meddeles told- og skatteforvaltningen inden for fristen for rettidig indgivelse af overdragerens oplysninger efter skattekontrollovens § 2 for det indkomstår, hvori overdragelsen er sket. Meddelelsen skal være vedlagt en beholdningsoversigt og saldo for stifterskat, jf. § 35 D(212). Udelades ved opgørelsen efter stk. 1, nr. 4, 1. pkt., aktiverne i et selskab, som fonden indirekte bliver medejer af, jf. stk. 1, nr....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:19:05.615927",
+    "prompt_hash": "c8119e47de779be76eb32963c60fee34",
+    "version": "1.0"
+  }
+}

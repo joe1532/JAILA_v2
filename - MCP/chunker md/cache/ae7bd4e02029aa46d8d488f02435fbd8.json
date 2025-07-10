@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f10965e3-dec6-48eb-9fa0-05b89f9f976d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 7. Når alle de fordringer og kontrakter, der indgår på beholdningsoversigten, er afstået eller indfriet m.v., bortfalder den eventuelt resterende henstandssaldo. Henstandssaldoen bortfalder dog ikke, hvis personen har uudnyttede realiserede tab, som kan fremføres til fradrag i senere indkomstår."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      365,
+      366
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:13:25.176564"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 7. Når alle de fordringer og kontrakter, der indgår på beholdningsoversigten, er afstået eller indfriet m.v., bortfald",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 7. Når alle de fordringer og kontrakter, der indgår på beholdningsoversigten, er afstået eller indfriet m.v., bortfalder den eventuelt resterende henstandssaldo. Henstandssaldoen bortfalder dog ikke, hvis personen har uudnyttede realiserede tab, som kan fremføres til fradrag i senere indkomstår.: Stk. 7. Når alle de fordringer og kontrakter, der indgår på beholdningsoversigten, er afstået eller indfriet m.v., bortfalder den eventuelt resterende henstandssaldo. Henstandssaldoen bortfalder dog ikke, hvis personen har uudnyttede realiserede tab, som kan fremføres til fradrag i senere indkomstår....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:13:25.176764",
+    "prompt_hash": "ae7bd4e02029aa46d8d488f02435fbd8",
+    "version": "1.0"
+  }
+}

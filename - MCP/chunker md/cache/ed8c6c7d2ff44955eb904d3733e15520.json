@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 8",
+  "main_rule": "(737)Såfremt købe- eller tegningsretter udløber uudnyttet, e..",
+  "conditions": [
+    "købe- eller tegningsretter udløber uudnyttet, e",
+    "købe- eller tegningsretter udløber uudnyttet, efter at der er indtrådt skattepligt efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 10",
+    "§ 13",
+    "stk. 8",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. (737)Såfremt købe- eller tegningsretter udløber uudnyttet, e...",
+    "chunk_id": "66f52d77-1c4f-43bb-9e42-1d7de86e0bc2",
+    "structure_id": "155.9",
+    "summary": "Fallback chunk for Stk. 8. (737)Såfremt købe- eller tegningsretter udløber uudnyttet, e...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (737)Såfremt købe- eller tegningsretter udløber uudnyttet, e...\nStk. 8. (737)Såfremt købe- eller tegningsretter udløber uudnyttet, efter at der er indtrådt skattepligt efter stk. 4 eller 5, bortfalder pligten til betale skat og arbejdsmarkedsbidrag af disse købe- og tegningsretter. Bortfald af skatten og arbejdsmarkedsbidrag efter 1. pkt. er betinget af, at der ved fraflytningen m.v. er afgivet oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13 og at der ved det senere udløb indgives meddelelse herom til told- og skatteforvaltningen inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.903830",
+    "prompt_hash": "ed8c6c7d2ff44955eb904d3733e15520",
+    "version": "1.0"
+  }
+}

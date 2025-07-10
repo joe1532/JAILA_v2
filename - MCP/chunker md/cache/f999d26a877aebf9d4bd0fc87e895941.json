@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Lovens almindelige regler finder dog anvendelse på gevinst o..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Lovens almindelige regler finder dog anvendelse på gevinst o...",
+    "chunk_id": "0ce640b7-a569-4255-84b3-3525f9f7a923",
+    "structure_id": "10.3",
+    "summary": "Fallback chunk for Stk. 5. Lovens almindelige regler finder dog anvendelse på gevinst o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Lovens almindelige regler finder dog anvendelse på gevinst o...\nStk. 5. Lovens almindelige regler finder dog anvendelse på gevinst og tab på lån som nævnt i stk. 1, der skyldes debitors misligholdelse. Gevinst og tab opgøres på tidspunktet for engagementets afslutning. Ved engagementets afslutning forstås det tidspunkt, hvor det overtagne pant afstås eller overflyttes fra engagementskontoen til ejendomskontoen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.297552",
+    "prompt_hash": "f999d26a877aebf9d4bd0fc87e895941",
+    "version": "1.0"
+  }
+}

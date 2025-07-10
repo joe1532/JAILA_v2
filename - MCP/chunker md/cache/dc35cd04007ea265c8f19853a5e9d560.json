@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 15",
+  "subsection": "stk. 12",
+  "main_rule": "(158) Ved opgørelsen af gevinst på fordringer, der er erhver..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 15",
+    "§ 13",
+    "§ 26",
+    "stk. 12",
+    "stk. 2",
+    "nr. 1002"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1002,
+    "title": "Stk. 12. (158) Ved opgørelsen af gevinst på fordringer, der er erhver...",
+    "chunk_id": "af53096b-c150-4ffc-9ab7-5057ce44a762",
+    "structure_id": "48.11",
+    "summary": "Fallback chunk for Stk. 12. (158) Ved opgørelsen af gevinst på fordringer, der er erhver...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 12. (158) Ved opgørelsen af gevinst på fordringer, der er erhver...\nStk. 12. (158) Ved opgørelsen af gevinst på fordringer, der er erhvervet for lånte midler, jf. § 15, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009, før den 16. juni 1992, kan personer og dødsboer, der ikke er næringsskattepligtige, jf. § 13, ved anvendelsen af reglerne i § 26, stk. 2, i stedet for anskaffelsessummen benytte værdien den 16. juni 1992. Valget skal træffes samlet for samtlige fordringer under ét. I tilfælde, hvor sammenhængen mellem erhvervelse og lånoptagelse ikke klart fremgår af omstændighederne ved erhvervelsen, jf. § 15, stk. 2, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009, finder § 15 dog alene anvendelse for fordringer, der er erhvervet den 16. juni 1992 eller senere.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.432370",
+    "prompt_hash": "dc35cd04007ea265c8f19853a5e9d560",
+    "version": "1.0"
+  }
+}

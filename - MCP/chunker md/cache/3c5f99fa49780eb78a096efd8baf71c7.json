@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Den skattepligtiges samlever gennem de sidste to år, inden f..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Den skattepligtiges samlever gennem de sidste to år, inden f...",
+    "chunk_id": "3079716c-33ea-4e23-a94e-9734d2e92c73",
+    "structure_id": "90.1",
+    "summary": "Fallback chunk for Stk. 2. Den skattepligtiges samlever gennem de sidste to år, inden f...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Den skattepligtiges samlever gennem de sidste to år, inden f...\nStk. 2. Den skattepligtiges samlever gennem de sidste to år, inden friboligen stilles til rådighed, sidestilles med en ægtefælle.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.963075",
+    "prompt_hash": "3c5f99fa49780eb78a096efd8baf71c7",
+    "version": "1.0"
+  }
+}

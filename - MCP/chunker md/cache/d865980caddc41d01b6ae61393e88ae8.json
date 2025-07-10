@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "(111)Er den skattepligtiges indkomstår ikke sammenfaldende m..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (111)Er den skattepligtiges indkomstår ikke sammenfaldende m...",
+    "chunk_id": "daada341-d81a-4090-bf7a-953acd88e64d",
+    "structure_id": "3.13.5",
+    "summary": "Fallback chunk for Stk. 6. (111)Er den skattepligtiges indkomstår ikke sammenfaldende m...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (111)Er den skattepligtiges indkomstår ikke sammenfaldende m...\nStk. 6. (111)Er den skattepligtiges indkomstår ikke sammenfaldende med kalenderåret, regnes fristerne fra udløbet af det år, som indkomståret træder i stedet for.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.763250",
+    "prompt_hash": "d865980caddc41d01b6ae61393e88ae8",
+    "version": "1.0"
+  }
+}

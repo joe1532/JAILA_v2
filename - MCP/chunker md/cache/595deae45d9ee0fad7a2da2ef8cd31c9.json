@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "6 kan der indrømmes fradrag for ydelser som nævnt i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 6",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Uanset begrænsningen i stk. 6 kan der indrømmes fradrag for ...",
+    "chunk_id": "8bec7e66-0a82-47e9-8eb5-fd0120841b51",
+    "structure_id": "89.6",
+    "summary": "Fallback chunk for Stk. 7. Uanset begrænsningen i stk. 6 kan der indrømmes fradrag for ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Uanset begrænsningen i stk. 6 kan der indrømmes fradrag for ...\nStk. 7. Uanset begrænsningen i stk. 6 kan der indrømmes fradrag for ydelser som nævnt i stk. 5, hvis ydelsen tilfalder den skattepligtiges barnebarn. Fradrag indrømmes endvidere for ydelser, der tilfalder et barnebarn af den med den skattepligtige samlevende ægtefælle. Udgifter til sådanne ydelser kan fradrages med i alt højst 3.000 kr. årligt pr. barnebarn. Fradragsretten er betinget af, at en af barnebarnets forældre er afgået ved døden før indkomstårets begyndelse. Fradrag indrømmes ikke for ydelser, der forfalder til betaling efter udgangen af det kalenderår, hvori barnebarnet fylder 18 år.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.822743",
+    "prompt_hash": "595deae45d9ee0fad7a2da2ef8cd31c9",
+    "version": "1.0"
+  }
+}

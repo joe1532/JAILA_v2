@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ebe28bbe-d496-46b1-abc9-8fb66db292b7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(249)Gevinst og tab på aktier omfattet af reglerne i denne lov betragtes som realiseret, hvis gevinsten eller tabet vedrører en aktie, der er omfattet af dansk beskatning, og den danske beskatningsret ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3.(250) Gevinst og tab på aktier, som ved en afståelse 3 år eller mere efter erhvervelsen omfattes af § 44, men som på tidspunktet for skattepligtens ophør har været ejet i mindre end 3 år, betragtes dog ikke som realiseret efter 1. pkt. Når en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst indgået mellem Danmark og en fremmed stat, Færøerne eller Grønland bliver hjemmehørende uden for Danmark, sidestilles dette ved anvendelse af reglerne i 1. pkt., stk. 2-5, og §§ 39-39 B med ophør af skattepligt.",
+      "Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter stk. 4, der anses for realiseret efter stk. 1. Der gives henstand med betaling af den beregnede skat efter reglerne i § 39 og § 39 A, i det omfang gevinst eller tab ved skattepligtsophøret skal opgøres efter realisationsprincippet.(258)"
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      576,
+      577
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:28:09.835512"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 38.\t(249)Gevinst og tab på aktier omfattet af reglerne i denne lov betragtes som realiseret, hvis gevinsten eller tabet vedrører en aktie, der er omfattet af dansk beskatning, og den danske beskatningsret ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3.(250) Gevinst og tab på aktier, som ved en a",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "258",
+      "char_offset": 299,
+      "context": "lisationsprincippet.(258)"
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(249)Gevinst og tab på aktier omfattet af reglerne i denne lov betragtes som realiseret, hvis gevinsten eller tabet vedrører en aktie, der er omfattet af dansk beskatning, og den danske beskatningsret ophører af anden grund end den skattepligtiges død, jf. dog stk. 2 og 3.(250) Gevinst og tab på aktier, som ved en afståelse 3 år eller mere efter erhvervelsen omfattes af § 44, men som på tidspunktet for skattepligtens ophør har været ejet i mindre end 3 år, betragtes dog ikke som realiseret efter 1. pkt. Når en person efter bestemmelserne i en dobbeltbeskatningsoverenskomst indgået mellem Danmark og en fremmed stat, Færøerne eller Grønland bliver hjemmehørende uden for Danmark, sidestilles dette ved anvendelse af reglerne i 1. pkt., stk. 2-5, og §§ 39-39 B med ophør af skattepligt. → Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter stk. 4, der anses for realiseret efter stk. 1. Der gives henstand med betaling af den beregnede skat efter reglerne i § 39 og § 39 A, i det omfang gevinst eller tab ved skattepligtsophøret skal opgøres efter realisationsprincippet.(258): Stk. 5. Der beregnes skat af den samlede nettogevinst opgjort efter stk. 4, der anses for realiseret efter stk. 1. Der gives henstand med betaling af den beregnede skat efter reglerne i § 39 og § 39 A, i det omfang gevinst eller tab ved skattepligtsophøret skal opgøres efter realisationsprincippet.(258)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:28:09.835898",
+    "prompt_hash": "b3e1b249e40761877dd6ccd20db96a19",
+    "version": "1.0"
+  }
+}

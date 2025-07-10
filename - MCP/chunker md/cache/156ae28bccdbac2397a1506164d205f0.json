@@ -1,0 +1,47 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 5",
+  "subsection": "stk. 5",
+  "main_rule": "Told- og skatteforvaltningen kan anmode om at udtale sig mundtligt for vurderingsankenævnet.",
+  "conditions": [
+    "anmodning fra Told- og skatteforvaltningen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "vurderingsankenævn",
+    "mundtlig udtalelse"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2023,
+    "title": "Told- og skatteforvaltningens mundtlige udtalelse",
+    "chunk_id": "b3e1f5c2-8f4b-4a2e-9e3d-9f5c7e8d2a1b",
+    "structure_id": "4.11.4",
+    "summary": "Told- og skatteforvaltningen kan anmode om at udtale sig mundtligt for vurderingsankenævnet under et møde."
+  },
+  "embedding_text": "Stk. 5. (237) Told- og skatteforvaltningen kan i den enkelte sag anmode om at få lejlighed til at udtale sig mundtligt for vurderingsankenævnet under et vurderingsankenævnsmøde. Klageren tilsiges til dette vurderingsankenævnsmøde.",
+  "quality_score": 0.9,
+  "tags": [
+    "vurderingsankenævn",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "vurderingsankenævn",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:08:15.641775",
+    "prompt_hash": "156ae28bccdbac2397a1506164d205f0",
+    "version": "1.0"
+  }
+}

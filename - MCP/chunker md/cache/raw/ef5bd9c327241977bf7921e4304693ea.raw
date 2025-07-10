@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "fbb67597-b494-4630-8d61-b4bb78f89ef2",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 14. (688)Told- og skatteforvaltningen kan fastsætte nærmere regler om de meddelelser, der skal indsendes efter stk. 10 og 13, og de oplysninger, der skal indsendes efter stk. 11."
+    ],
+    "section_info": {
+      "stykke": "14"
+    },
+    "line_range": [
+      1153,
+      1154
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:06:06.081578"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 14. (688)Told- og skatteforvaltningen kan fastsætte nærmere regler om de meddelelser, der skal indsendes efter stk. 10 og 13, og de oplysninger, der skal indsendes efter stk. 11.\n**C",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "688",
+      "char_offset": 9,
+      "context": "Stk. 14. (688)Told- og skatteforva"
+    }
+  ],
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 14. (688)Told- og skatteforvaltningen kan fastsætte nærmere regler om de meddelelser, der skal indsendes efter stk. 10 og 13, og de oplysninger, der skal indsendes efter stk. 11.: Stk. 14. (688)Told- og skatteforvaltningen kan fastsætte nærmere regler om de meddelelser, der skal indsendes efter stk. 10 og 13, og de oplysninger, der skal indsendes efter stk. 11....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:06.082112",
+    "prompt_hash": "ef5bd9c327241977bf7921e4304693ea",
+    "version": "1.0"
+  }
+}

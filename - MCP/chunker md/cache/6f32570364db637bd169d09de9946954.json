@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 18",
+  "subsection": "stk. 9",
+  "main_rule": "(314) Ved opgørelsen af gevinst og tab på andelsbeviser m.v...",
+  "conditions": [],
+  "exceptions": [
+    "overstige forskellen mellem afståelsessummen og andelsbevisernes m"
+  ],
+  "related_sections": [
+    "§ 18",
+    "§ 6",
+    "stk. 9",
+    "stk. 4",
+    "stk. 6",
+    "nr. 865",
+    "nr. 1030"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "fradrag",
+    "tab",
+    "markedsværdi"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "værdiansættelse": [
+      "markedsværdi"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1993,
+    "title": "Stk. 9. (314) Ved opgørelsen af gevinst og tab på andelsbeviser m.v....",
+    "chunk_id": "210da3c4-93e9-4b09-9714-6d134b558368",
+    "structure_id": "70.7",
+    "summary": "Fallback chunk for Stk. 9. (314) Ved opgørelsen af gevinst og tab på andelsbeviser m.v....",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. (314) Ved opgørelsen af gevinst og tab på andelsbeviser m.v....\nStk. 9. (314) Ved opgørelsen af gevinst og tab på andelsbeviser m.v. omfattet af § 18, stk. 4, der er erhvervet før den 19. maj 1993, kan personer, der ved en eventuel afståelse den 18. maj 1993 ikke skulle have opgjort gevinst efter § 6 i lovbekendtgørelse nr. 865 af 22. oktober 1992, som ændret ved lov nr. 1030 af 19. december 1992, eller som alene skulle have gjort det i kraft af § 6, stk. 6, i lovbekendtgørelse nr. 865 af 22. oktober 1992, dvs. personer, der ikke var omfattet af hovedaktionærbegrebet, anvende andelsbevisets m.v. handelsværdi den 19. maj 1993 i stedet for anskaffelsessummen. Valget skal træffes samlet for alle andelsbeviser m.v. i hver\nandelsforening. Ved en senere afståelse kan et fradragsberettiget eller modregningsberettiget tab dog ikke overstige forskellen mellem afståelsessummen og andelsbevisernes m.v. handelsværdi den 19. maj 1993.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:20.114171",
+    "prompt_hash": "6f32570364db637bd169d09de9946954",
+    "version": "1.0"
+  }
+}

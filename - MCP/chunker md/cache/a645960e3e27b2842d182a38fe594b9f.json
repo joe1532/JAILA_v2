@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "7bff6294-0f45-4d04-bb37-3de6e2117f3d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 15.\t(34)Fradrag for tab efter § 14, stk. 1, på fordringer, der er optaget til handel på et reguleret marked, er betinget af, at told- og skatteforvaltningen inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, for det indkomstår, hvor erhvervelsen har fundet sted, har modtaget oplysninger om erhvervelsen af fordringen med angivelse af fordringens identitet, antallet eller pålydende værdi, anskaffelsestidspunktet og anskaffelsessummen.",
+      "Stk. 5. (37)For fordringer erhvervet ved udlodning fra et dødsbo, hvor boopgørelsen er indleveret efter fristen i stk. 1, anses betingel- seni stk. 1 for opfyldt, hvis udlodningsmodtageren senest samtidig med indlevering af boopgørelsen afgiver de i stk. 1 angivne oplysninger til told- og skatteforvaltningen."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      108,
+      109
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:28:58.210009"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 15.\t(34)Fradrag for tab efter § 14, stk. 1, på fordringer, der er optaget til handel på et reguleret marked, er betinget af, at told- og skatteforvaltningen inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, for det indkomstår, hvor erhvervelsen har fundet sted, har modtaget oplysninger om erhverv",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "37",
+      "char_offset": 8,
+      "context": "Stk. 5. (37)For fordringer erhve"
+    }
+  ],
+  "text_for_embedding": "§ 15.\t(34)Fradrag for tab efter § 14, stk. 1, på fordringer, der er optaget til handel på et reguleret marked, er betinget af, at told- og skatteforvaltningen inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, for det indkomstår, hvor erhvervelsen har fundet sted, har modtaget oplysninger om erhvervelsen af fordringen med angivelse af fordringens identitet, antallet eller pålydende værdi, anskaffelsestidspunktet og anskaffelsessummen. → Stk. 5. (37)For fordringer erhvervet ved udlodning fra et dødsbo, hvor boopgørelsen er indleveret efter fristen i stk. 1, anses betingel- seni stk. 1 for opfyldt, hvis udlodningsmodtageren senest samtidig med indlevering af boopgørelsen afgiver de i stk. 1 angivne oplysninger til told- og skatteforvaltningen.: Stk. 5. (37)For fordringer erhvervet ved udlodning fra et dødsbo, hvor boopgørelsen er indleveret efter fristen i stk. 1, anses betingel- seni stk. 1 for opfyldt, hvis udlodningsmodtageren senest samtidig med indlevering af boopgørelsen afgiver de i stk. 1 angivne oplysninger til told- og skatteforvaltningen....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:28:58.210100",
+    "prompt_hash": "a645960e3e27b2842d182a38fe594b9f",
+    "version": "1.0"
+  }
+}

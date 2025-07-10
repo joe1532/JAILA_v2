@@ -1,0 +1,44 @@
+{
+  "law": "inddrivelse af gæld til det offent",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Der ydes ikke omkostningsgodtgørelse efter dette kapitel for..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "inddrivelse_af_gæld_til_det_offent",
+    "year": 2025,
+    "title": "Stk. 7. Der ydes ikke omkostningsgodtgørelse efter dette kapitel for...",
+    "chunk_id": "688ae6ce-05f7-4671-b3f1-5efc866e28aa",
+    "structure_id": "4.28.6",
+    "summary": "Fallback chunk for Stk. 7. Der ydes ikke omkostningsgodtgørelse efter dette kapitel for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Der ydes ikke omkostningsgodtgørelse efter dette kapitel for...\nStk. 7. Der ydes ikke omkostningsgodtgørelse efter dette kapitel for klager over afgørelser om omkostningsgodtgørelse eller for klager over afgørelser efter lov om inddrivelse af gæld til det offent- lige.(284) Endvidere ydes der ikke omkostningsgodtgørelse efter dette kapitel for klager over afgørelser om tilbagekaldelse af afgø-\nrelser om refusion af udbytteskat eller afslag på anmodninger om refusion af udbytteskat.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.780312",
+    "prompt_hash": "6db9d6a41e85645bf285695d7aac6fb2",
+    "version": "1.0"
+  }
+}

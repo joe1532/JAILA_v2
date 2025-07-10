@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 9",
+  "main_rule": "Overdrager yderen forpligtelsen til at betale de løbende yde..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 9",
+    "stk. 5",
+    "stk. 3",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Overdrager yderen forpligtelsen til at betale de løbende yde...",
+    "chunk_id": "9dea36b1-3c0f-40c7-a60d-6214d33068d8",
+    "structure_id": "91.7",
+    "summary": "Fallback chunk for Stk. 9. Overdrager yderen forpligtelsen til at betale de løbende yde...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Overdrager yderen forpligtelsen til at betale de løbende yde...\nStk. 9. Overdrager yderen forpligtelsen til at betale de løbende ydelser, fragår det af yderen herfor betalte vederlag på yderens saldo, og stk. 5, finder tilsvarende anvendelse. Føres der ikke saldo, jf. stk. 3, 4. pkt., fradrages vederlaget i yderens skattepligtige indkomst. Den, der påtager sig forpligtelsen, skal føre saldo efter reglen i stk. 3, idet det vederlag, yderen betaler, dog anvendes som indgangsværdi. Stk. 5, 1.-4. pkt., og stk. 7 finder tilsvarende anvendelse, dog således, at henvisningen til stk. 5 i stk. 7 i disse tilfælde alene gælder stk. 5, 1.-4. pkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.061509",
+    "prompt_hash": "a25302e2ae24113f75ae8be28c1ab907",
+    "version": "1.0"
+  }
+}

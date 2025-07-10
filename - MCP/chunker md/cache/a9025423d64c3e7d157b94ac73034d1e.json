@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Fradraget opgøres på grundlag af lønindkomsten for udlandsar..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Fradraget opgøres på grundlag af lønindkomsten for udlandsar...",
+    "chunk_id": "c014fb17-1d10-4075-9c27-396a493ec783",
+    "structure_id": "81.2",
+    "summary": "Fallback chunk for Stk. 3. Fradraget opgøres på grundlag af lønindkomsten for udlandsar...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Fradraget opgøres på grundlag af lønindkomsten for udlandsar...\nStk. 3. Fradraget opgøres på grundlag af lønindkomsten for udlandsarbejdet efter de af Skatterådet fastsatte anvisninger for fradrag for merudgifter ved lønarbejde i udlandet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.524315",
+    "prompt_hash": "a9025423d64c3e7d157b94ac73034d1e",
+    "version": "1.0"
+  }
+}

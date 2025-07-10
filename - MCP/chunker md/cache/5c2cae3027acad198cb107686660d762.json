@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 gælder, uanset om den skattepligtige har udlejet sin ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1 gælder, uanset om den skattepligtige har udlejet sin ...",
+    "chunk_id": "80701734-e418-49fc-9225-d93e7efe46f4",
+    "structure_id": "112.1",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1 gælder, uanset om den skattepligtige har udlejet sin ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1 gælder, uanset om den skattepligtige har udlejet sin ...\nStk. 2. Stk. 1 gælder, uanset om den skattepligtige har udlejet sin bolig i ejendommen en del af indkomståret.(558)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.194227",
+    "prompt_hash": "5c2cae3027acad198cb107686660d762",
+    "version": "1.0"
+  }
+}

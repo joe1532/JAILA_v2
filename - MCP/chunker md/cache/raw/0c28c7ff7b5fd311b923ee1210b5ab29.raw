@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "776e311a-37a4-4fda-bc2c-66f6acf042cc",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 4.\t(50) Ægtefæller beskattes hver af deres indkomst.",
+      "Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller anses samlivet i skattemæssig henseende for ophævet på tidspunktet for separationen eller skilsmissen.(52)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      138,
+      139
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:21:45.650031"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 4.\t(50) Ægtefæller beskattes hver af deres indkomst. → Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller anses samlivet i skattemæssig henseende for ophævet på tidspunktet for separationen eller skilsmissen.(52)\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. *",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "52",
+      "char_offset": 171,
+      "context": "n eller skilsmissen.(52)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 4.\t(50) Ægtefæller beskattes hver af deres indkomst. → Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller anses samlivet i skattemæssig henseende for ophævet på tidspunktet for separationen eller skilsmissen.(52): Stk. 3. Ved separation eller skilsmisse mellem samlevende ægtefæller anses samlivet i skattemæssig henseende for ophævet på tidspunktet for separationen eller skilsmissen.(52)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:21:45.654089",
+    "prompt_hash": "0c28c7ff7b5fd311b923ee1210b5ab29",
+    "version": "1.0"
+  }
+}

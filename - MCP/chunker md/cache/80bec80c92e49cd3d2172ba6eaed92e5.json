@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke...",
+    "chunk_id": "37b8fff5-fac1-4432-8136-f6eae699c8a4",
+    "structure_id": "11.10.1",
+    "summary": "Fallback chunk for Stk. 2. Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke...\nStk. 2. Hvis ægtefællernes indkomstår ved ægteskabets indgåelse ikke er sammenfaldende, skal en af dem ændre sit indkomstår, så at det bliver sammenfaldende med den anden ægtefælles indkomst- år.(383) Ægtefællerne skal senest ved afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 vedrørende det kalenderår, hvori ægteskabet indgås, oplyse, hvilket fælles indkomstår de fremtidig agter at anvende. Er sådan oplysning ikke meddelt, fastsætter told- og skatteforvaltningen, hvilket af de af ægtefællerne hidtil benyttede indkomstår, der fremtidig skal anvendes af begge ægtefæller.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:11.283211",
+    "prompt_hash": "80bec80c92e49cd3d2172ba6eaed92e5",
+    "version": "1.0"
+  }
+}

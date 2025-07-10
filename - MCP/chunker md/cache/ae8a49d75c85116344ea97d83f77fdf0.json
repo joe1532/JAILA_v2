@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "(349)Finansministeren kan efter forhandling med indenrigs- o..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (349)Finansministeren kan efter forhandling med indenrigs- o...",
+    "chunk_id": "720fce8e-6c0f-4596-b992-9c0c2dadf8ad",
+    "structure_id": "5.8.2",
+    "summary": "Fallback chunk for Stk. 4. (349)Finansministeren kan efter forhandling med indenrigs- o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (349)Finansministeren kan efter forhandling med indenrigs- o...\nStk. 4. (349)Finansministeren kan efter forhandling med indenrigs- og sundhedsministeren fastsætte regler om beregning, administration, refusion, revision m.v. af pensionerne efter stk. 2 og 3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.445934",
+    "prompt_hash": "ae8a49d75c85116344ea97d83f77fdf0",
+    "version": "1.0"
+  }
+}

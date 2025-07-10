@@ -1,0 +1,44 @@
+{
+  "law": "Told- og Skatteloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Skatterådet kan fastsætte nærmere regler for told- og skatteforvaltningens udøvelse af kompetencen efter stk. 1.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "toldforvaltning",
+    "skatteforvaltning",
+    "kompetence"
+  ],
+  "metadata": {
+    "law_id": "told_og_skat",
+    "year": 2023,
+    "title": "Skatterådets kompetence",
+    "chunk_id": "d3f4e2b7-8c9f-4f3b-9f0e-2b5d6c8e9f1a",
+    "structure_id": "3.16.1",
+    "summary": "Skatterådet har bemyndigelse til at fastsætte regler for forvaltningens kompetenceudøvelse."
+  },
+  "embedding_text": "Stk. 2. (136) Skatterådet kan fastsætte nærmere regler for told- og skatteforvaltningens udøvelse af kompetencen efter stk. 1.",
+  "quality_score": 0.95,
+  "tags": [
+    "skatterådet",
+    "told- og skatteforvaltning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatterådet",
+      "told- og skatteforvaltning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:57:11.003719",
+    "prompt_hash": "08975dda5bbb5e076e92fcf01e65c954",
+    "version": "1.0"
+  }
+}

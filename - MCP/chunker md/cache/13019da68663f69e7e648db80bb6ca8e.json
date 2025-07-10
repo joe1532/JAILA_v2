@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f564196c-41e7-459b-a68c-ad6ba049adfa",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t6. (22)Gevinst og tab på gæld medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog §§ 8, 24 og 24 A om gevinst som følge af gældseftergivelse ved akkord mv.",
+      "Stk. 2. (23)Erhverver koncernforbundne selskaber m.v. eller aktionærer i de koncernforbundne selskabers fælles aktionærkreds, jf. § 4, stk. 2, direkte eller indirekte en fordring på debitorselskabet fra en kreditor, som hverken er koncernforbundet med debitorselskabet eller omfattet af den fælles aktionærkreds, sidestilles dette med frigørelse for gæld for debitorselskabet, der skal medregnes ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 1, 1. pkt. finder tilsvarende anvendelse, hvis fordringen erhverves af en person, der har bestemmende indflydelse i debitorselskabet, jf. ligningslovens § 2. Ved opgørelse af gevinst på gælden efter § 26, stk. 3, anvendes den overdragne fordrings kursværdi på tidspunktet for overdragelsen som gældens værdi ved frigørelsen. Værdien efter 3. pkt. anses herefter for at udgøre gældens værdi ved påtagelsen ved en efterfølgende opgørelse af gevinst og tab på samme gæld."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      58,
+      59
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:19:57.911205"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** §\t6. (22)Gevinst og tab på gæld medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog §§ 8, 24 og 24 A om gevinst som følge af gældseftergivelse ved akkord mv. → Stk. 2. (23)Erhverver koncernforbundne selskaber m.v. eller aktionærer i de koncernforbundne selskabers fælles aktionærkreds, jf. § 4, stk. 2, direkte eller ind",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "23",
+      "char_offset": 8,
+      "context": "Stk. 2. (23)Erhverver koncernfor"
+    }
+  ],
+  "text_for_embedding": "§\t6. (22)Gevinst og tab på gæld medregnes ved opgørelsen af den skattepligtige indkomst, jf. dog §§ 8, 24 og 24 A om gevinst som følge af gældseftergivelse ved akkord mv. → Stk. 2. (23)Erhverver koncernforbundne selskaber m.v. eller aktionærer i de koncernforbundne selskabers fælles aktionærkreds, jf. § 4, stk. 2, direkte eller indirekte en fordring på debitorselskabet fra en kreditor, som hverken er koncernforbundet med debitorselskabet eller omfattet af den fælles aktionærkreds, sidestilles dette med frigørelse for gæld for debitorselskabet, der skal medregnes ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 1, 1. pkt. finder tilsvarende anvendelse, hvis fordringen erhverves af en person, der har bestemmende indflydelse i debitorselskabet, jf. ligningslovens § 2. Ved opgørelse af gevinst på gælden efter § 26, stk. 3, anvendes den overdragne fordrings kursværdi på tidspunktet for overdragelsen som gældens værdi ved frigørelsen. Værdien efter 3. pkt. anses herefter for at udgøre gældens værdi ved påtagelsen ved en efterfølgende opgørelse af gevinst og tab på samme gæld.: Stk. 2. (23)Erhverver koncernforbundne selskaber m.v. eller aktionærer i de koncernforbundne selskabers fælles aktionærkreds, jf. § 4, stk. 2, direkte eller indirekte en fordring på debitorselskabet fra en kreditor, som hverken er koncernforbundet med debitorselskabet eller omfattet af den fælles aktionærkreds, sidestilles dette med frigørelse for gæld for debitorselskabet, der skal medregnes ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 1, 1. pkt. finder tilsvarende anvend...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:19:57.911269",
+    "prompt_hash": "13019da68663f69e7e648db80bb6ca8e",
+    "version": "1.0"
+  }
+}

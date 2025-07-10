@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(47)Hvis en fordring stiftes på sådanne vilkår, at fordringe..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (47)Hvis en fordring stiftes på sådanne vilkår, at fordringe...",
+    "chunk_id": "55ae68cc-cb30-44ce-924d-b88aaa43aa39",
+    "structure_id": "22.1",
+    "summary": "Fallback chunk for Stk. 2. (47)Hvis en fordring stiftes på sådanne vilkår, at fordringe...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (47)Hvis en fordring stiftes på sådanne vilkår, at fordringe...\nStk. 2. (47)Hvis en fordring stiftes på sådanne vilkår, at fordringen forrentes med en pålydende rente, der har varierende sats i adskilte perioder i fordringens løbetid, skal gevinst, som ikke er omfattet af stk. 1, og som en debitor realiserer ved frigørelse for gæld ifølge en sådan fordring, medregnes. Reglen i 1. pkt. gælder ikke, hvis renten varierer månedsvis og lånet ydet med sikkerhed som nævnt i stk. 1, 5. pkt., er baseret på fastforrentede obligationer eller værdipapirer og kreditor er et selskab eller en person eller et dødsbo, der driver næringsvirksomhed ved finansiering.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.554787",
+    "prompt_hash": "3ece31eeb07b9a3c686a64204c71a0b8",
+    "version": "1.0"
+  }
+}

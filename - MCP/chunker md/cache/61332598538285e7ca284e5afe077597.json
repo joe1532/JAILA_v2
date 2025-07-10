@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a01d4d08-59ea-4f42-8adc-783c99ea6235",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende.",
+      "Stk. 7. (332)Den ordinære funktionsperiode for medlemmer af skatteankenævn pr. 31. oktober 2005 forlænges til den 1. juli 2006. I perioden fra den 1. november 2005 til den 1. juli 2006 finder §§ 6-10 i skattestyrelsesloven tilsvarende anvendelse."
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      921,
+      922
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:02:52.433442"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende. → Stk. 7. (332)Den ordinære funktionsperiode for medlemmer af skatteankenævn pr. 31. oktober 2005 forlænges til den 1. juli 2006. I perioden fra den 1. november 2005 til den 1. juli 2006 finder §§ 6-10 i skattestyrelsesloven tilsvarende anvendelse.\n**CHUN",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "332",
+      "char_offset": 8,
+      "context": "Stk. 7. (332)Den ordinære funktio"
+    }
+  ],
+  "text_for_embedding": "§ 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende. → Stk. 7. (332)Den ordinære funktionsperiode for medlemmer af skatteankenævn pr. 31. oktober 2005 forlænges til den 1. juli 2006. I perioden fra den 1. november 2005 til den 1. juli 2006 finder §§ 6-10 i skattestyrelsesloven tilsvarende anvendelse.: Stk. 7. (332)Den ordinære funktionsperiode for medlemmer af skatteankenævn pr. 31. oktober 2005 forlænges til den 1. juli 2006. I perioden fra den 1. november 2005 til den 1. juli 2006 finder §§ 6-10 i skattestyrelsesloven tilsvarende anvendelse....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:02:52.434098",
+    "prompt_hash": "61332598538285e7ca284e5afe077597",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "1 finder heller ikke anvendelse på rentefordringer,..",
+  "conditions": [
+    "de omhandlede renter er medregnet ved opgørelsen af kreditors skattepligtige indkomst og kreditor ikke har været sambeskattet med debitor eller rentefordringen er stiftet efter ophør af sambeskatning"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "renter",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (16)Stk. 1 finder heller ikke anvendelse på rentefordringer,...",
+    "chunk_id": "a82067b3-e135-4b88-a5e7-cf92d727ca15",
+    "structure_id": "4.3",
+    "summary": "Fallback chunk for Stk. 4. (16)Stk. 1 finder heller ikke anvendelse på rentefordringer,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (16)Stk. 1 finder heller ikke anvendelse på rentefordringer,...\nStk. 4. (16)Stk. 1 finder heller ikke anvendelse på rentefordringer, såfremt de omhandlede renter er medregnet ved opgørelsen af kreditors skattepligtige indkomst og kreditor ikke har været sambeskattet med debitor eller rentefordringen er stiftet efter ophør af sambeskatning.(17)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.055924",
+    "prompt_hash": "be053dcf6a8fca35b5a671b2dffce56a",
+    "version": "1.0"
+  }
+}

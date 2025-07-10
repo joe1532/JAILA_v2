@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-**************************************************************************************************************************************************************************AOsI. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e393eaca-db89-4ef2-bbd9-f829454f6f9a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl"
+  },
+  "embedding_text": "\nChunk følgende juridiske markdown sektion til MCP-optimeret format med følgende krav:\n\n1. VIGTIG: BEVAR ALLE juridiske henvisninger præcist:\n   - § henvisninger (f.eks. \"§ 2, stk. 1, nr. 3\")  \n   - Lovforkortelser (f.eks. \"LL § 16, stk. 2\", \"KGL § 17\")\n   - Fodnoter og numre (f.eks. \"(1)\", \"(2)\", \"nr. 1-5\")\n   - Kombinerede henvisninger (f.eks. \"jf. § 6b\")\n\n2. MCP-OPTIMEREDE FELTER (NYT - MEGET VIGTIGT):\n   - law: Lovens navn (f.eks. \"Ligningsloven\", \"Kildeskatteloven\")\n   - section: § nummer (",
+  "quality_score": 0.1,
+  "law": "",
+  "section": "§ 1",
+  "subsection": "",
+  "main_rule": "(1) Told- og skatteforvaltningen udøver forvaltningen af lovgivning om skatter o..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:42:52.108853",
+    "prompt_hash": "11cc4a6153946b60d75d868f076ba11f",
+    "version": "1.0"
+  }
+}

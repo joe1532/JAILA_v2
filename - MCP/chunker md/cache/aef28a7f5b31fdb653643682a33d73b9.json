@@ -1,0 +1,47 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 28",
+  "subsection": "",
+  "main_rule": "Er en privatretlig disposition betinget af, at dispositionen tillægges nærmere skattemæssige konsekvenser, kan den omgøres efter nærmere regler.",
+  "conditions": [
+    "privatretlig disposition",
+    "betinget af skattemæssige konsekvenser"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 28"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "omgørelse",
+    "privatretlig disposition",
+    "skattemæssige konsekvenser"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Omgørelse af privatretlige dispositioner",
+    "chunk_id": "d3f4b5c7-8e2a-4f3b-9c8a-2f5a9b7e6c1d",
+    "structure_id": "3.15",
+    "summary": "Regler for omgørelse af privatretlige dispositioner, der er betinget af skattemæssige konsekvenser."
+  },
+  "embedding_text": "§ 28. Er en privatretlig disposition betinget af, at dispositionen tillægges nærmere skattemæssige konsekvenser, kan den omgøres efter nærmere regler.",
+  "quality_score": 0.9,
+  "tags": [
+    "omgørelse",
+    "privatretlige dispositioner"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "omgørelse",
+      "privatretlige dispositioner"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:53.723326",
+    "prompt_hash": "aef28a7f5b31fdb653643682a33d73b9",
+    "version": "1.0"
+  }
+}

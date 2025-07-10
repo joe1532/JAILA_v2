@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "j. Nedslag efter lov om skattenedslag for s...",
+    "chunk_id": "5570ea43-2bbc-4fd2-99a8-81fd03498ae5",
+    "structure_id": "7.78.10",
+    "summary": "Fallback chunk for j. Nedslag efter lov om skattenedslag for s...",
+    "status": "fallback"
+  },
+  "embedding_text": "j. Nedslag efter lov om skattenedslag for s...\n\nj)\tNedslag efter lov om skattenedslag for seniorer.(231)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.407515",
+    "prompt_hash": "eca631afb4f1614e0905db76aae1c2fa",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Legal Tags Schema",
+  "description": "Schema for validating legal tags extracted from text",
+  "required": ["tags"],
+  "properties": {
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 7,
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 50,
+        "pattern": "^[a-zæøåA-ZÆØÅ][a-zæøåA-ZÆØÅ0-9\\s\\-_]*$"
+      },
+      "description": "Array of legal tags/keywords"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Confidence score for the tags"
+    },
+    "extraction_method": {
+      "type": "string",
+      "enum": ["llm", "rule_based", "hybrid"],
+      "description": "Method used to extract tags"
+    },
+    "categorized_tags": {
+      "type": "object",
+      "description": "Tags categorized by legal domains",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  }
+} 

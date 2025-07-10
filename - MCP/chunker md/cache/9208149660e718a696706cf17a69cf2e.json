@@ -1,0 +1,45 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 33A",
+  "subsection": "stk. 4",
+  "main_rule": "Ændringer i den skattepligtige indkomst som følge af tilbagebetaling af en uretmæssigt opkrævet afgift indgår ikke ved afgørelsen af, om beløbsgrænserne i stk. 1 og 2 er opfyldt.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33A stk. 1",
+    "§ 33A stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig indkomst",
+    "tilbagebetaling",
+    "afgift"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Ændringer i den skattepligtige indkomst",
+    "chunk_id": "d3f4e2b1-5c3a-4f8b-9a6e-8f3d2e5b7c9a",
+    "structure_id": "3.26.3",
+    "summary": "Ændringer i skattepligtig indkomst ved tilbagebetaling af uretmæssigt opkrævet afgift påvirker ikke beløbsgrænserne i stk. 1 og 2."
+  },
+  "embedding_text": "Stk. 4. Ændringer i den skattepligtige indkomst som følge af tilbagebetaling af en uretmæssigt opkrævet afgift indgår ikke ved afgørelsen af, om beløbsgrænserne i stk. 1 og 2 er opfyldt.",
+  "quality_score": 0.9,
+  "tags": [
+    "afgift",
+    "beløbsgrænser"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "afgift",
+      "beløbsgrænser"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:03:33.214447",
+    "prompt_hash": "9208149660e718a696706cf17a69cf2e",
+    "version": "1.0"
+  }
+}

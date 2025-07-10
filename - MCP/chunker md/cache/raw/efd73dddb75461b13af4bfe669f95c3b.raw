@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b14d75e7-05fb-4a6e-9ec9-95e12de77645",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 30.\t(81) § 29 anvendes ikke på",
+      "6)\tvalutakontrakter i forbindelse med køb og salg af værdipapirer, når valutakontraktens løbetid svarer til sædvanlig afviklingstid for handel med de værdipapirer, som valutakontrakten vedrører,(87)"
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      261,
+      262
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:55:59.486529"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 30.\t(81) § 29 anvendes ikke på → 6)\tvalutakontrakter i forbindelse med køb og salg af værdipapirer, når valutakontraktens løbetid svarer til sædvanlig afviklingstid for handel med de værdipapirer, som valutakontrakten vedrører,(87)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indehold",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "87",
+      "char_offset": 194,
+      "context": "kontrakten vedrører,(87)"
+    }
+  ],
+  "text_for_embedding": "§ 30.\t(81) § 29 anvendes ikke på → 6)\tvalutakontrakter i forbindelse med køb og salg af værdipapirer, når valutakontraktens løbetid svarer til sædvanlig afviklingstid for handel med de værdipapirer, som valutakontrakten vedrører,(87): 6)\tvalutakontrakter i forbindelse med køb og salg af værdipapirer, når valutakontraktens løbetid svarer til sædvanlig afviklingstid for handel med de værdipapirer, som valutakontrakten vedrører,(87)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:59.487209",
+    "prompt_hash": "efd73dddb75461b13af4bfe669f95c3b",
+    "version": "1.0"
+  }
+}

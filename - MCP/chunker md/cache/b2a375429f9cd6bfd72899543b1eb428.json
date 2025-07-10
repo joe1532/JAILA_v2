@@ -1,0 +1,68 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 1",
+  "subsection": "stk. 1",
+  "main_rule": "Datterselskabet skal være omfattet af selskabsskattelovens bestemmelser eller være et tilsvarende udenlandsk selskab, der er selskabsskattepligtigt uden fritagelse.",
+  "conditions": [
+    "omfattet af selskabsskattelovens § 1, stk. 1, nr. 1-2 a, 2 d-2 h eller 3 a-5 b",
+    "tilsvarende udenlandsk selskab",
+    "selskabsskattepligtigt uden fritagelse",
+    "udveksling af oplysninger med danske skattemyndigheder"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 2",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [
+    "dobbeltbeskatningsoverenskomst",
+    "international overenskomst",
+    "konvention",
+    "administrativt indgået aftale om bistand i skattesager"
+  ],
+  "legal_concepts": [
+    "selskabsskattepligt",
+    "dobbeltbeskatning",
+    "udveksling af oplysninger"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2025,
+    "title": "Betingelser for datterselskaber",
+    "chunk_id": "d3f1c5b2-8f3e-4b9a-9f5e-2c4b8e9f7a1d",
+    "structure_id": "5.1",
+    "summary": "Datterselskabet skal være omfattet af selskabsskattelovens bestemmelser eller være et tilsvarende udenlandsk selskab, der er selskabsskattepligtigt uden fritagelse, og der skal være mulighed for informationsudveksling med danske skattemyndigheder."
+  },
+  "embedding_text": "Stk. 2. Det er en betingelse efter stk. 1, at datterselskabet er omfattet af selskabsskattelovens § 1, stk. 1, nr. 1-2 a, 2 d-2 h eller 3 a-5 b, eller at datterselskabet er et tilsvarende udenlandsk selskab, der er selskabsskattepligtigt uden fritagelse i den stat, hvor datterselskabet er hjemmehørende, herunder efter en dobbeltbeskatningsoverenskomst, og den kompetente myndighed i denne stat skal udveksle oplysninger med de danske skattemyndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager.",
+  "quality_score": 0.9,
+  "practical_examples": [
+    "efter en dobbeltbeskatningsoverenskomst, og den kompetente myndighed i denne stat skal udveksle oplysninger med de danske skattemyndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skat- tesager"
+  ],
+  "tags": [
+    "selskabsskattepligt",
+    "dobbeltbeskatningsoverenskomst",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskattepligt"
+    ],
+    "internationale": [
+      "dobbeltbeskatningsoverenskomst"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:26:20.785825",
+    "prompt_hash": "b2a375429f9cd6bfd72899543b1eb428",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 55",
+  "subsection": "stk. 3",
+  "main_rule": "Godtgørelse ydes i følgende tilfælde.",
+  "conditions": [
+    "sag ved skatteankenævn eller Landsskatteretten",
+    "sag ved skatteankeforvaltningen efter § 35 b, stk. 3",
+    "Landsskatterettens behandling af sag indbragt af Skatteministeriet efter § 40, stk. 1",
+    "anmodning om genoptagelse af tidligere afgørelse",
+    "sag vedrørende skatter for EU-Domstolen",
+    "sag omfattet af lov om mekanismer til bilæggelse af skattetvister i EU"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35 b, stk. 3",
+    "§ 40, stk. 1"
+  ],
+  "cross_references": [
+    "lov om mekanismer til bilæggelse af skattetvister i Den Europæiske Union"
+  ],
+  "legal_concepts": [
+    "godtgørelse",
+    "skatteankenævn",
+    "Landsskatteretten",
+    "skatteankeforvaltning",
+    "genoptagelse",
+    "EU-Domstolen"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Godtgørelse i skattesager",
+    "chunk_id": "d3f8e2b7-4c9b-4f3b-9a2e-8f7c9e5a6b2d",
+    "structure_id": "4.32",
+    "summary": "§ 55 beskriver de tilfælde, hvor godtgørelse kan ydes i skattesager, herunder sager ved skatteankenævn, Landsskatteretten og EU-Domstolen."
+  },
+  "embedding_text": "§ 55. Godtgørelse ydes i følgende tilfælde: 1) I en sag, hvor et skatteankenævn eller Landsskatteretten kan træffe afgørelse ved påklage. 2) I en sag, hvor skatteankeforvaltningen kan træffe afgørelse efter regler udstedt i medfør af § 35 b, stk. 3. 3) Ved Landsskatterettens behandling af en sag, som Skatteministeriet har indbragt efter § 40, stk. 1. 4) Ved en anmodning til skatteankeforvaltningen, skatteankenævnet eller Landsskatteretten om genoptagelse af vedkommende myndigheds egen tidligere afgørelse. 5) I en sag vedrørende skatter for EU-Domstolen, hvor den godtgørelsesberettigede er part. 6) I en sag omfattet af lov om mekanismer til bilæggelse af skattetvister i Den Europæiske Union, når det er de danske myndigheders afgørelse, som har givet anledning til sagen, og godtgørelse kan ydes, hvis afgørelsen, som har givet anledning til sagen, er af en type, som kan påklages til en administrativ klageinstans som nævnt i nr. 1-4.",
+  "quality_score": 0.95,
+  "tags": [
+    "godtgørelse",
+    "genoptagelse",
+    "eu-domstolen"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "godtgørelse",
+      "eu-domstolen"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:13:22.221954",
+    "prompt_hash": "910beaa63efbcef1a76bfca3ec9a458d",
+    "version": "1.0"
+  }
+}

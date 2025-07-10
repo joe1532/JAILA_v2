@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Erhverver den ansatte ubetinget ret til en købe- eller tegni..",
+  "conditions": [
+    "udnyttelseskursen er en procentdel af kursen denne dag, henholdsvis ved afslutningen af perioden, når udnyttelseskursen er en procentdel af kursen denne dag"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 2",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Erhverver den ansatte ubetinget ret til en købe- eller tegni...",
+    "chunk_id": "f27cc689-81de-4504-ac7c-7067295a6eaf",
+    "structure_id": "39.4",
+    "summary": "Fallback chunk for Stk. 5. Erhverver den ansatte ubetinget ret til en købe- eller tegni...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Erhverver den ansatte ubetinget ret til en købe- eller tegni...\nStk. 5. Erhverver den ansatte ubetinget ret til en købe- eller tegningsret før det tidspunkt, hvor den faktiske udnyttelseskurs foreligger, kan den ansatte vælge, at vurderingen skal foretages ud fra vederlagets værdi på det tidspunkt, hvor den faktiske udnyttelseskurs foreligger, og årslønnen på det tidspunkt, hvor aftalen er indgået. Er udnyttelseskursen for en købe- eller tegningsret fastsat som en fast procentdel af markedskursen for aktien ved begyndelsen henholdsvis afslutningen af en nærmere bestemt periode, skal vurderingen foretages ud fra vederlagets værdi ved begyndelsen af peri-\noden, når udnyttelseskursen er en procentdel af kursen denne dag, henholdsvis ved afslutningen af perioden, når udnyttelseskursen er en procentdel af kursen denne dag. Foretages vurderingen ud fra vederlagets værdi på det tidspunkt, hvor den faktiske udnyttelseskurs for købe- eller tegningsretter henholdsvis den faktiske købskurs for aktier foreligger, og overstiger værdien procentgrænsen af årslønnen som nævnt i stk. 2, nr. 2, på det tidspunkt, hvor aftalen er indgået, mens retserhvervelsen sker i 2 eller flere år, kan den ansatte fordele den samlede værdi af vederlaget på de år, hvori retserhvervelsen af vederlaget sker(190).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.816800",
+    "prompt_hash": "858b9ef6e08047a095e9f460e7d48be9",
+    "version": "1.0"
+  }
+}

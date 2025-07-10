@@ -1,0 +1,53 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 5A",
+  "subsection": "",
+  "main_rule": "Tab ved afståelse af aktier kan kun fradrages, i det omfang tabet overstiger modtagne udbytter.",
+  "conditions": [
+    "tab ved afståelse af aktier",
+    "modtagne udbytter",
+    "lempelse vedrørende udbytteudlodninger"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5"
+  ],
+  "cross_references": [
+    "dobbeltbeskatningsoverenskomst"
+  ],
+  "legal_concepts": [
+    "fradrag",
+    "aktier",
+    "udbytte",
+    "dobbeltbeskatning"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Tab ved afståelse af aktier",
+    "chunk_id": "b7f3e5c2-8d4e-4b9a-9f3e-3c9f5e7d8a1f",
+    "structure_id": "9",
+    "summary": "Reglen om fradrag for tab ved afståelse af aktier, hvor tabet kun kan fradrages, hvis det overstiger modtagne udbytter, især når der er opnået lempelse vedrørende udbytteudlodninger efter en dobbeltbeskatningsoverenskomst."
+  },
+  "embedding_text": "§ 5A Tab ved afståelse af aktier kan kun fradrages, i det omfang tabet overstiger modtagne udbytter, hvor den skattepligtige har opnået lempelse vedrørende udbytteudlodninger efter en dobbeltbeskatningsoverenskomst.",
+  "quality_score": 0.9,
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.6500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:27:59.110232",
+    "prompt_hash": "ea14344b48ec5b78974b5e78cee4597d",
+    "version": "1.0"
+  }
+}

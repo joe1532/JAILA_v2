@@ -1,0 +1,58 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 1",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst her fra landet i form af udbetaling af pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen.",
+  "conditions": [
+    "indkomst fra landet",
+    "udbetaling af pensionsopsparing",
+    "sociale ydelser"
+  ],
+  "exceptions": [
+    "udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5"
+  ],
+  "related_sections": [
+    "§ 1",
+    "§ 53",
+    "stk. 5"
+  ],
+  "cross_references": [
+    "pensionsbeskatningslovens § 53 A, stk. 5"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "pensionsopsparing",
+    "sociale ydelser"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2023,
+    "title": "Erhverver indkomst her fra landet i form af udbetaling",
+    "chunk_id": "f3b5c9e2-4d2b-4f8a-9c9b-8f5d7e2c9b1a",
+    "structure_id": "1.2.11",
+    "summary": "Sektionen beskriver skattepligt for personer, der modtager indkomst fra landet i form af pensionsudbetalinger og sociale ydelser, med undtagelse af visse pensionsudbetalinger."
+  },
+  "embedding_text": "Erhverver indkomst her fra landet i form af udbetaling af pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1. 1. pkt. gælder ikke for udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5.",
+  "quality_score": 0.95,
+  "tags": [
+    "pensionsbeskatning",
+    "skattepligt",
+    "sociale ydelser"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "pensionsbeskatning",
+      "sociale ydelser"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:30.470193",
+    "prompt_hash": "8877259f07eb2927bcc93955b5389e85",
+    "version": "1.0"
+  }
+}

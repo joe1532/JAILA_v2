@@ -1,0 +1,7 @@
+# Cache Manager Configuration
+cache_dir: "cache"
+raw_cache_dir: "cache/raw"
+max_cache_size_mb: 500
+max_raw_size_mb: 200
+default_max_age_days: 30
+log_level: "INFO" 

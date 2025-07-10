@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Det er endvidere en betingelse for skattefriheden for ydelse..",
+  "conditions": [
+    "skattefriheden for ydelse",
+    "skattefriheden for ydelser, som afholdes af arbejdsgiveren efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Det er endvidere en betingelse for skattefriheden for ydelse...",
+    "chunk_id": "f59cd7ee-b5cb-4c8d-a66a-dac006e100de",
+    "structure_id": "160.3",
+    "summary": "Fallback chunk for Stk. 4. Det er endvidere en betingelse for skattefriheden for ydelse...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Det er endvidere en betingelse for skattefriheden for ydelse...\nStk. 4. Det er endvidere en betingelse for skattefriheden for ydelser, som afholdes af arbejdsgiveren efter stk. 1 til medarbejderens behandling for misbrug af medicin, alkohol eller andre rusmidler, at der foreligger en skriftlig lægeerklæring om, at medarbejderen har behov for behandlingen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.157034",
+    "prompt_hash": "7d3beff0720a027c251a74bb1465b577",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Virksomheder, der efter udløbet af 4-ugersfristen i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "bøder",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "bøder"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Virksomheder, der efter udløbet af 4-ugersfristen i stk. 1 m...",
+    "chunk_id": "c95c1ae2-ae72-484a-b220-3a351147a901",
+    "structure_id": "9.4.1",
+    "summary": "Fallback chunk for Stk. 2. Virksomheder, der efter udløbet af 4-ugersfristen i stk. 1 m...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Virksomheder, der efter udløbet af 4-ugersfristen i stk. 1 m...\nStk. 2. Virksomheder, der efter udløbet af 4-ugersfristen i stk. 1 modtager en skriftlig meddelelse fra told- og skatteforvaltningen om at efterkomme pålægget som nævnt i stk. 1, straffes med bøde, hvis pålægget ikke efterkommes senest 14 dage efter meddelelsens modtagelse. Der straffes med bøde efter 1. pkt., indtil pålægget efterkommes(345).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.096207",
+    "prompt_hash": "a7e3b52084764fcecd75be0eaa721df0",
+    "version": "1.0"
+  }
+}

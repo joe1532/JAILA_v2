@@ -1,0 +1,56 @@
+{
+  "law": "Landsskatteretsloven",
+  "section": "§ 63",
+  "subsection": "stk. 6",
+  "main_rule": "Er et medlem fraværende i en samlet periode på over 6 måneder uden meddelt orlov, ophører medlemskabet af Landsskatteretten.",
+  "conditions": [
+    "fravær over 6 måneder",
+    "ingen meddelt orlov"
+  ],
+  "exceptions": [
+    "meddelt orlov efter stk. 3 eller 4"
+  ],
+  "related_sections": [
+    "stk. 3",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "medlemskab",
+    "orlov",
+    "Landsskatteretten"
+  ],
+  "metadata": {
+    "law_id": "landsskatteretsloven",
+    "year": 2023,
+    "title": "Medlemskab og orlov i Landsskatteretten",
+    "chunk_id": "e3b0c442-98fc-1c14-9af7-4f4b6d6c9b1f",
+    "structure_id": "2.16.4",
+    "summary": "Regler for fravær og orlov for medlemmer af Landsskatteretten, herunder konsekvenser ved fravær over 6 måneder uden orlov."
+  },
+  "embedding_text": "Stk. 6. Er et medlem fraværende i en samlet periode på over 6 måneder, uden at der er meddelt medlemmet orlov efter 2. pkt., ophører den pågældende med at være medlem af Landsskatteretten, og der vælges eller udnævnes i så fald i overensstemmelse med reglerne i stk. 3 og 4 et nyt medlem for den resterende del af funktionsperioden.",
+  "quality_score": 0.95,
+  "tags": [
+    "landsskatteretten",
+    "orlov",
+    "funktionsperiode",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.96,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "landsskatteretten",
+      "orlov",
+      "funktionsperiode",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:47:43.297999",
+    "prompt_hash": "1c1cb9c74c6f8814a942c24bb627c120",
+    "version": "1.0"
+  }
+}

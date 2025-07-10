@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 27",
+  "subsection": "stk. 4",
+  "main_rule": "2 og 3 er betinget af, at Bygnings Frednings Foreningen har indberettet fradraget til told- og skatteforvaltningen efter skatteindberetningslovens § 27",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 27",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "selvangivelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "selvangivelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Beregning af forfald pr. år og indberetning af fradrag, jf. ...",
+    "chunk_id": "698105b8-cd71-453a-9005-24d1ddd3e5a3",
+    "structure_id": "113.3",
+    "summary": "Fallback chunk for Stk. 4. Beregning af forfald pr. år og indberetning af fradrag, jf. ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Beregning af forfald pr. år og indberetning af fradrag, jf. ...\nStk. 4. Beregning af forfald pr. år og indberetning af fradrag, jf. stk. 2 og 3, foretages af Bygnings Frednings Foreningen. Fradrag efter stk. 2 og 3 er betinget af, at Bygnings Frednings Foreningen har indberettet fradraget til told- og skatteforvaltningen efter skatteindberetningslovens § 27.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.215622",
+    "prompt_hash": "75a528f9232f1e62e90494cac6d49e18",
+    "version": "1.0"
+  }
+}

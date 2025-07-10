@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 6",
+  "main_rule": "5 finder ikke anvendelse, når repræsentanten driver erh..",
+  "conditions": [
+    "repræsentanten driver erh",
+    "repræsentanten driver erhvervsvirksomhed her i landet som uafhængig repræsentant og handler for personen eller dødsboet inden for rammerne af denne erhvervsvirksomhed"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 6",
+    "stk. 5",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "erhvervsindkomst",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Stk. 5 finder ikke anvendelse, når repræsentanten driver erh...",
+    "chunk_id": "75596813-b066-43c9-919f-8d20612b4b29",
+    "structure_id": "1.2.5",
+    "summary": "Fallback chunk for Stk. 6. Stk. 5 finder ikke anvendelse, når repræsentanten driver erh...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Stk. 5 finder ikke anvendelse, når repræsentanten driver erh...\nStk. 6. Stk. 5 finder ikke anvendelse, når repræsentanten driver erhvervsvirksomhed her i landet som uafhængig repræsentant og handler for personen eller dødsboet inden for rammerne af denne erhvervsvirksomhed.(39) Handler repræsentanten udelukkende eller næsten udelukkende på vegne af en eller flere nærtstående, jf. ligningslovens § 2, stk. 2, 5. og 6. pkt., eller fysiske eller juridiske personer, hvormed repræsentanten har en forbindelse som omhandlet i ligningslovens § 2, anses repræsentanten ikke for at være en uafhængig repræsentant.(40)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:07.240907",
+    "prompt_hash": "e2c1fd41ef0dc8826ab6a4f865f8e0ed",
+    "version": "1.0"
+  }
+}

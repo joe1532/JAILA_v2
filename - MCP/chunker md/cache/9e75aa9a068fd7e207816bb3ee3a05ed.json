@@ -1,0 +1,53 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "kapitel 4",
+  "subsection": "stk. 3",
+  "main_rule": "Den administrative klageinstans afgiver en udtalelse om udgifter til sagkyndig bistand i forbindelse med klagesager om kontrollerede transaktioner.",
+  "conditions": [
+    "kontrollerede transaktioner",
+    "udgifter til sagkyndig bistand"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 54, stk. 1, nr. 4"
+  ],
+  "cross_references": [
+    "Skattekontrolloven § 54"
+  ],
+  "legal_concepts": [
+    "kontrollerede transaktioner",
+    "sagkyndig bistand",
+    "klagesager"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2023,
+    "title": "Kontrollerede transaktioner og sagkyndig bistand",
+    "chunk_id": "a3b5c6d7-e8f9-4b0a-bcde-123456789abc",
+    "structure_id": "4.33.1",
+    "summary": "I sager om kontrollerede transaktioner skal den administrative klageinstans vurdere udgifter til sagkyndig bistand i forbindelse med klagesager."
+  },
+  "embedding_text": "Stk. 3. (312) I sager om kontrollerede transaktioner, jf. skattekontrollovens kapitel 4, afgiver den administrative klageinstans en udtalelse om, i hvilket omfang udgifter til sagkyndig bistand skønnes at være medgået til udarbejdelse af dokumentation i forbindelse med klagesagen, jf. § 54, stk. 1, nr. 4. Bestemmelserne i stk. 1 og 2 finder tilsvarende anvendelse.",
+  "quality_score": 0.95,
+  "tags": [
+    "kontrollerede transaktioner",
+    "klage",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "kontrollerede transaktioner",
+      "klage"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:14:03.602681",
+    "prompt_hash": "9e75aa9a068fd7e207816bb3ee3a05ed",
+    "version": "1.0"
+  }
+}

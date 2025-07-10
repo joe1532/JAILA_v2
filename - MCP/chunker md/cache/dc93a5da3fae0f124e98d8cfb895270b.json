@@ -1,0 +1,69 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§ 87",
+  "subsection": "stk. 7",
+  "main_rule": "Genoptagelse eller foretagelse af en vurdering eller en del af en vurdering tillægges skattemæssig virkning fra tidspunktet for den vurdering eller del af en vurdering, der er blevet genoptaget eller foretaget.",
+  "conditions": [
+    "genoptagelse eller foretagelse er til ugunst for ejeren",
+    "ejeren vidste eller burde have vidst, at vurderingen er foretaget på et fejlagtigt grundlag"
+  ],
+  "exceptions": [
+    "ansættelse eller ændring af ansættelse er til gunst for ejeren",
+    "ejeren har rettet henvendelse til told- og skatteforvaltningen senest den 31. december 2018"
+  ],
+  "related_sections": [
+    "§ 88",
+    "§ 26, stk. 1, 1.-4. pkt."
+  ],
+  "cross_references": [
+    "lovbekendtgørelse nr. 1067 af 30. august 2013",
+    "lov nr. 1635 af 26. december 2013",
+    "lov nr. 1535 af 27. december 2014",
+    "lov nr. 61 af 16. januar 2017"
+  ],
+  "legal_concepts": [
+    "genoptagelse",
+    "vurdering",
+    "ejendomsværdiskat",
+    "skattemæssig virkning"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 2017,
+    "title": "Genoptagelse eller foretagelse af vurdering",
+    "chunk_id": "b7f3c5e2-8c4b-4f9b-9f3d-5a2f3e4d6b7c",
+    "structure_id": "3.20.6",
+    "summary": "Regler for genoptagelse eller foretagelse af vurderinger og deres skattemæssige virkning, herunder betingelser og undtagelser."
+  },
+  "embedding_text": "Stk. 7. Genoptagelse eller foretagelse af en vurdering efter ejendomsvurderingslovens §§ 87 og 88 tillægges skattemæssig virkning fra tidspunktet for vurderingen, medmindre det er til ugunst for ejeren, og ejeren vidste eller burde have vidst om fejlen. Ansættelse af ejendomsværdiskat kan kun ske inden for fristerne i § 26, stk. 1, medmindre det er til gunst for ejeren. Hvis ejeren har rettet henvendelse til told- og skatteforvaltningen inden 31. december 2018, kan der ikke ske ændring for indkomståret 2018 og tidligere.",
+  "quality_score": 0.95,
+  "tags": [
+    "genoptagelse",
+    "ejendomsvurdering",
+    "skattemæssig virkning",
+    "vurderingslov",
+    "ansættelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9714285714285714,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse",
+      "ansættelse"
+    ],
+    "øvrige": [
+      "ejendomsvurdering",
+      "skattemæssig virkning",
+      "vurderingslov",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:59:19.778513",
+    "prompt_hash": "dc93a5da3fae0f124e98d8cfb895270b",
+    "version": "1.0"
+  }
+}

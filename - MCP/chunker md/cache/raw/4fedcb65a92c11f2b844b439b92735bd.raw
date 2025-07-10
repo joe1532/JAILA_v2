@@ -1,0 +1,52 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 35",
+  "subsection": "stk. 7",
+  "main_rule": "Skatteankeforvaltningen kan give klageren en frist til at udbedre manglen, hvis en klage er udformet eller begrundet på en sådan måde, at den ikke kan tjene som grundlag for visiteringen af sagen eller sagens videre behandling.",
+  "conditions": [
+    "klage udformet på en sådan måde",
+    "mangel i klagen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage",
+    "skatteankeforvaltning",
+    "frist",
+    "afvisning"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Klagebehandling",
+    "chunk_id": "b3c1f5e2-8d4b-4a6e-9f4e-3e2f5a6b7c8d",
+    "structure_id": "4.1.5",
+    "summary": "Hvis en klage ikke er tilstrækkeligt begrundet, kan skatteankeforvaltningen give en frist til udbedring. Manglende udbedring kan føre til afvisning."
+  },
+  "embedding_text": "Stk. 7. Hvis en klage er udformet eller begrundet på en sådan måde, at den ikke kan tjene som grundlag for visiteringen af sagen eller sagens videre behandling, kan skatteankeforvaltningen give klageren en frist til at udbedre manglen. Det samme gælder, hvis den påklagede afgørelse og en udarbejdet sagsfremstilling ikke følger med klagen. Hvis klageren ikke udbedrer manglen inden fristens udløb, afviser skatteankeforvaltningen klagen.",
+  "quality_score": 0.95,
+  "tags": [
+    "klage",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:04:59.794992",
+    "prompt_hash": "4fedcb65a92c11f2b844b439b92735bd",
+    "version": "1.0"
+  }
+}

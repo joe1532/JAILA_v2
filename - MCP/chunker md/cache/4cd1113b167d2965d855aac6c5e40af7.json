@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 12",
+  "subsection": "stk. 2",
+  "main_rule": "Er afståelse sket ved gave eller arveforskud, betragtes den ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 12",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "indkomstskat",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Er afståelse sket ved gave eller arveforskud, betragtes den ...",
+    "chunk_id": "6652981b-368a-4a94-9209-036a1a62db5c",
+    "structure_id": "4.1",
+    "summary": "Fallback chunk for Stk. 2. Er afståelse sket ved gave eller arveforskud, betragtes den ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Er afståelse sket ved gave eller arveforskud, betragtes den ...\nStk. 2. Er afståelse sket ved gave eller arveforskud, betragtes den værdi, der lægges til grund ved beregningen af gaveafgift eller indkomstskat i forbindelse med overdragelsen, som afståelsessum. Er overdragelsen hverken gaveafgifts- eller indkomstskattepligtig, eller er værdiansættelsen foretaget efter boafgiftslovens § 12 a, betragtes værdien i handel og vandel på overdragelsestidspunktet som overdragelsessum.(8)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:53.830530",
+    "prompt_hash": "4cd1113b167d2965d855aac6c5e40af7",
+    "version": "1.0"
+  }
+}

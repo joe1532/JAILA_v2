@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "5 kan træffes af:\n1)\tTold- og skatteforvaltningen som sekretariat for Skatterådet",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Afgørelse efter stk. 5 kan træffes af:",
+    "chunk_id": "c302a7b7-a836-4e15-b073-bdac8e096fe7",
+    "structure_id": "4.28.5",
+    "summary": "Fallback chunk for Stk. 6. Afgørelse efter stk. 5 kan træffes af:",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Afgørelse efter stk. 5 kan træffes af:\nStk. 6. Afgørelse efter stk. 5 kan træffes af:\n1)\tTold- og skatteforvaltningen som sekretariat for Skatterådet.\n2)\tSkatteankeforvaltningen som sekretariat for Landsskatteretten eller et skatteankenævn.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.772584",
+    "prompt_hash": "75db56c5092f157dd589965ddb173155",
+    "version": "1.0"
+  }
+}

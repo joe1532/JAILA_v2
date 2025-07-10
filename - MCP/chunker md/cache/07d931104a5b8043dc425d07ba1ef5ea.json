@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 5",
+  "main_rule": "Godtgørelser til hotelophold og befordring, der ydes til læg..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "stk. 5",
+    "nr. 712"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1987,
+    "title": "Stk. 5. Godtgørelser til hotelophold og befordring, der ydes til læg...",
+    "chunk_id": "04dfd462-02f9-4aff-b10b-ef798e26ed87",
+    "structure_id": "76.4",
+    "summary": "Fallback chunk for Stk. 5. Godtgørelser til hotelophold og befordring, der ydes til læg...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Godtgørelser til hotelophold og befordring, der ydes til læg...\nStk. 5. Godtgørelser til hotelophold og befordring, der ydes til lægdommere, vidner og personer, der efter indkaldelse har afgivet forklaring til politiet i henhold til § 3 i bekendtgørelse nr. 712 af 17. november 1987, medregnes ikke ved indkomstopgørelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.240210",
+    "prompt_hash": "07d931104a5b8043dc425d07ba1ef5ea",
+    "version": "1.0"
+  }
+}

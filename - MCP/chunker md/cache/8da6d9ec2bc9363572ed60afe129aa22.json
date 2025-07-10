@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 3",
+  "main_rule": "1 gælder kun for personer, der har været skattepligtige efter kildeskattelovens §§ 1 eller 2 af gevinst på fordringer og kontrakter i en eller flere perioder på i alt mindst 7 år inden for de seneste 10 år før skattepligtsophøret eller flytningen af skattemæssigt hjemsted",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 33",
+    "§ 38",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "hjemsted",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "hjemsted"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (112) Reglerne i stk. 1 gælder kun for personer, der har vær...",
+    "chunk_id": "15447489-f266-4810-8632-779f6b0d5978",
+    "structure_id": "42.2",
+    "summary": "Fallback chunk for Stk. 3. (112) Reglerne i stk. 1 gælder kun for personer, der har vær...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (112) Reglerne i stk. 1 gælder kun for personer, der har vær...\nStk. 3. (112) Reglerne i stk. 1 gælder kun for personer, der har været skattepligtige efter kildeskattelovens §§ 1 eller 2 af gevinst på fordringer og kontrakter i en eller flere perioder på i alt mindst 7 år inden for de seneste 10 år før skattepligtsophøret eller flytningen af skattemæssigt hjemsted. Reglerne i stk. 1 gælder dog også, hvis fordringen eller kontrakten er erhvervet fra den skattepligtiges ægtefælle og denne opfylder betingelserne i 1. pkt. Reglerne i stk. 1 gælder ligeledes for skattepligtige, der er indtrådt i overdragerens skattemæssige stilling efter kildeskattelovens § 33 C. Betingelserne i 1. pkt. gælder ikke for personer, der efter § 38 B har fået nedsat handelsværdien af fordringer og kontrakter, der på tilflytningstidspunktet fortsat indgik på den i § 38 A, stk. 1, nævnte beholdningsoversigt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.883068",
+    "prompt_hash": "8da6d9ec2bc9363572ed60afe129aa22",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 55",
+  "subsection": "stk. 3",
+  "main_rule": "Ved opgørelsen af det beløb, der skal modregnes efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 55",
+    "stk. 3",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Ved opgørelsen af det beløb, der skal modregnes efter stk. 1...",
+    "chunk_id": "c9d49430-badf-4a66-9f68-af5292be8722",
+    "structure_id": "6.39.2",
+    "summary": "Fallback chunk for Stk. 3. Ved opgørelsen af det beløb, der skal modregnes efter stk. 1...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Ved opgørelsen af det beløb, der skal modregnes efter stk. 1...\nStk. 3. Ved opgørelsen af det beløb, der skal modregnes efter stk. 1 eller stk. 2, fradrages skatter, der måtte være tilbagebetalt i henhold til § 55.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.852576",
+    "prompt_hash": "e8e440a2e5a8b25c41399ff88d874cd3",
+    "version": "1.0"
+  }
+}

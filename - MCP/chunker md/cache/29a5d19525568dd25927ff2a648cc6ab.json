@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 2",
+  "main_rule": "Har nogen, der er skattepligtig efter selskabsskattelovens §..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 2",
+    "§ 65",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomstår"
+  ],
+  "tags": [
+    "indkomstskat",
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Har nogen, der er skattepligtig efter selskabsskattelovens §...",
+    "chunk_id": "3b5260d2-7646-4f71-abc3-0bf3bc1187e1",
+    "structure_id": "7.8.1",
+    "summary": "Fallback chunk for Stk. 2. Har nogen, der er skattepligtig efter selskabsskattelovens §...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Har nogen, der er skattepligtig efter selskabsskattelovens §...\nStk. 2. Har nogen, der er skattepligtig efter selskabsskattelovens § 1 eller § 2, stk. 1, litra a, eller fondsbeskatningsloven, erhvervet udbytte, hvori der efter § 65 er indeholdt udbytteskat, modregnes udbytteskatten i den indkomstskat, der af den skattepligtige skal betales for det indkomstår, i hvilket udbyttet er erhvervet.(307) Stk. 3. (308)Har nogen, som ikke er skattepligtig her i landet, erhvervet udbytte, hvori der efter § 65 er indeholdt udbytteskat, udbetales der efter begæring den pågældende et beløb svarende til udbytteskatten.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.533074",
+    "prompt_hash": "29a5d19525568dd25927ff2a648cc6ab",
+    "version": "1.0"
+  }
+}

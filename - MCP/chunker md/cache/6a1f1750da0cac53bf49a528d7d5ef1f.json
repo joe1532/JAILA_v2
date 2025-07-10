@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "1 finder ikke anvendelse, hvis den skattepligtige godtg..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Stk. 1 finder ikke anvendelse, hvis den skattepligtige godtg...",
+    "chunk_id": "69894345-ed47-48a1-ab0d-86444291e9ee",
+    "structure_id": "19.1",
+    "summary": "Fallback chunk for Stk. 3. Stk. 1 finder ikke anvendelse, hvis den skattepligtige godtg...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Stk. 1 finder ikke anvendelse, hvis den skattepligtige godtg...\nStk. 3. Stk. 1 finder ikke anvendelse, hvis den skattepligtige godtgør, at betalingens retmæssige modtager er skattemæssigt hjemmehørende i en stat, der er medlem af EU eller EØS, eller som har indgået en dobbeltbeskatningsoverenskomst med Danmark.(78)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.543017",
+    "prompt_hash": "6a1f1750da0cac53bf49a528d7d5ef1f",
+    "version": "1.0"
+  }
+}

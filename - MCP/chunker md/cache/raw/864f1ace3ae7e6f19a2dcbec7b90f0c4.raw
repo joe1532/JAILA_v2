@@ -1,0 +1,327 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a0a3a894-c584-470d-a91e-dc51813aef61",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "6.\tudgave 2020 samt Karsten Gianelli: \"Lettelse af generationsskifte\", RR 8 2017 51. Se også Michael Serup: Generationsskifte - Omstrukturering, 2. udg., 2004 s. 305 ff. samt Antonina Nørgaard, Jesper Havgaard, Susanne Kjær og Jacob B. Pedersen i SR-skat 2020.137: \"Generationsskifter i et skattemæssigt perspektiv - seneste ændringer på området\". Om beregning af passivposter ved overdragelse af aktier 1995-07-01 eller senere, se kildeskattelovens § 33 D og noterne hertil samt Kim Wind Andersen i SpO 2017.155: \"Nedsættelse af gaveafgiften ved generationsskifte af aktier og erhvervsvirksomheder\" . Se også Erik Werlauff, TfS 1995 692 og Alex Dalgaard, TfS 1995 813. I TfS 1999 213 H fastslog Højesteret, at udlæg af hovedaktionæraktier i forbindelse med en skilsmissebodeling afstedkom en succession i den anden ægtefælles hovedaktionærstatus. Dommen er kommenteret af hhv. Niels Schiersing, SpO 1999/2 s. 61 ff. og Ole Bjørn, SR-Skat 1999 nr. 3 s. 211 ff. Ved L 2008 532 blev reglerne om succession ved aktieoverdragelse ændret på en række områder med henblik på at skabe større ensartethed mellem generationsskifter i levende live og ved død."
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      1141,
+      1248
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:55:14.579105"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 6.\tudgave 2020 samt Karsten Gianelli: \"Lettelse af generationsskifte\", RR 8 2017 51. Se også Michael Serup: Generationsskifte - Omstrukturering, 2. udg., 2004 s. 305 ff. samt Antonina Nørgaard, Jesper Havgaard, Susanne Kjær og Jacob B. Pedersen i SR-skat 2020.137: \"Gener",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "176",
+      "char_offset": 1149,
+      "context": "de live og ved død.\n(176)\tEn forudsætning for"
+    },
+    {
+      "note_number": "177",
+      "char_offset": 3715,
+      "context": "kabet være opfyldt.\n(177)\tDet er således en f"
+    },
+    {
+      "note_number": "178",
+      "char_offset": 4689,
+      "context": "eskattelovens § 27.\n(178)\tEn overdragelse til"
+    },
+    {
+      "note_number": "179",
+      "char_offset": 5092,
+      "context": "omfang, jf. stk. 5.\n(179)\tSuccession er såled"
+    },
+    {
+      "note_number": "180",
+      "char_offset": 5975,
+      "context": "til noten i stk. 6.\n(180)\tBortforpagtning af "
+    },
+    {
+      "note_number": "181",
+      "char_offset": 7280,
+      "context": "ortil der henvises.\n(181)\tBestemmelsen angive"
+    },
+    {
+      "note_number": "182",
+      "char_offset": 8595,
+      "context": " næringsvirksomhed.\n(182)\tReglerne om success"
+    },
+    {
+      "note_number": "183",
+      "char_offset": 9127,
+      "context": "§ 2, stk. 1, nr. 4.\n(183)\tHenvisningen til be"
+    },
+    {
+      "note_number": "184",
+      "char_offset": 9710,
+      "context": "emæssige underskud.\n(184)\tEjerandele omfattet"
+    },
+    {
+      "note_number": "185",
+      "char_offset": 10139,
+      "context": "elskab, er opfyldt.\n(185)\tAt stk. 1, nr. 3, i"
+    },
+    {
+      "note_number": "186",
+      "char_offset": 11577,
+      "context": "nansiel virksomhed.\n(186)\tBestemmelsen indeho"
+    },
+    {
+      "note_number": "187",
+      "char_offset": 19115,
+      "context": "kapitalanbringelse.\n(187)\tVed L 2011 1380 ble"
+    },
+    {
+      "note_number": "188",
+      "char_offset": 19689,
+      "context": "neste omsætningsår.\n(188)\tIndsat ved L 2025 3"
+    },
+    {
+      "note_number": "189",
+      "char_offset": 19883,
+      "context": " herfor er opfyldt.\n(189)\tSom det fremgår ses"
+    },
+    {
+      "note_number": "190",
+      "char_offset": 21637,
+      "context": "indkomst og formue.\n(190)\tStk. 7 er indsat ve"
+    },
+    {
+      "note_number": "191",
+      "char_offset": 21968,
+      "context": "cession er opfyldt.\n(191)\tÆndret ved L 2025 3"
+    },
+    {
+      "note_number": "192",
+      "char_offset": 23057,
+      "context": "ovens § 22, stk. 1.\n(192)\tEn uafhængig tredje"
+    },
+    {
+      "note_number": "193",
+      "char_offset": 24454,
+      "context": "jningsvirksomheden.\n(193)\tHenvisningen til § "
+    },
+    {
+      "note_number": "194",
+      "char_offset": 25484,
+      "context": "domme, der udlejes.\n(194)\tIndgår ejendommen i"
+    },
+    {
+      "note_number": "195",
+      "char_offset": 25812,
+      "context": "lejningsvirksomhed.\n(195)\tBestemmelsen giver "
+    },
+    {
+      "note_number": "196",
+      "char_offset": 28174,
+      "context": "n dansk virksomhed.\n(196)\tReglen gælder ikke "
+    },
+    {
+      "note_number": "197",
+      "char_offset": 28392,
+      "context": "igtig overdragelse.\n(197)\tReglen finder anven"
+    },
+    {
+      "note_number": "198",
+      "char_offset": 28644,
+      "context": " afståelsesprincip.\n(198)\tIndsat ved L 2008 5"
+    },
+    {
+      "note_number": "199",
+      "char_offset": 28940,
+      "context": " dreven virksomhed.\n(199)\tDet er herefter mul"
+    },
+    {
+      "note_number": "200",
+      "char_offset": 29614,
+      "context": "for tilbageførslen.\n(200)\tIndsat ved L 2020 1"
+    },
+    {
+      "note_number": "201",
+      "char_offset": 30953,
+      "context": "rvsdrivende fonde.\"\n(201)\tSuccessionsreglerne"
+    },
+    {
+      "note_number": "202",
+      "char_offset": 33917,
+      "context": " aktier overdrages.\n(202)\tDer henvises til no"
+    },
+    {
+      "note_number": "203",
+      "char_offset": 35033,
+      "context": " skattemyndigheder.\n(203)\tDet har således vær"
+    },
+    {
+      "note_number": "204",
+      "char_offset": 36134,
+      "context": "ederne i selskabet.\n(204)\tVed opgørelsen skal"
+    },
+    {
+      "note_number": "205",
+      "char_offset": 36809,
+      "context": "rdrages til fonden.\n(205)\tFormålet hermed er "
+    },
+    {
+      "note_number": "206",
+      "char_offset": 37104,
+      "context": "erdragne virksomhed\n(206)\tAfgrænsningen i 3-6"
+    },
+    {
+      "note_number": "207",
+      "char_offset": 37496,
+      "context": " til overdragelsen.\n(207)\tMed kravet sikres, "
+    },
+    {
+      "note_number": "208",
+      "char_offset": 37977,
+      "context": "aktier i selskabet.\n(208)\tFormålet med denne "
+    },
+    {
+      "note_number": "209",
+      "char_offset": 38402,
+      "context": "ds ret til udbytte.\n(209)\tDer skal således væ"
+    },
+    {
+      "note_number": "210",
+      "char_offset": 38801,
+      "context": "l andre end fonden.\n(210)\tAfgørende er, at de"
+    },
+    {
+      "note_number": "211",
+      "char_offset": 40023,
+      "context": "r gældende praksis.\n(211)\tDer er ikke noget t"
+    },
+    {
+      "note_number": "212",
+      "char_offset": 40601,
+      "context": "et af bestemmelsen.\n(212)\tEn beholdningsovers"
+    },
+    {
+      "note_number": "213",
+      "char_offset": 40802,
+      "context": "for stifterskatten.\n(213)\tDer skal således ve"
+    },
+    {
+      "note_number": "214",
+      "char_offset": 40967,
+      "context": "ederne i selskabet.\n(214)\tDen i bestemmelsen "
+    },
+    {
+      "note_number": "215",
+      "char_offset": 41864,
+      "context": "telsen af aktierne.\n(215)\tBestemmelsen præcis"
+    },
+    {
+      "note_number": "216",
+      "char_offset": 43356,
+      "context": "afgiftslovens § 12.\n(216)\tFonden skal dermed "
+    },
+    {
+      "note_number": "217",
+      "char_offset": 43615,
+      "context": "aldet til betaling.\n(217)\tEn sådan negativ an"
+    },
+    {
+      "note_number": "218",
+      "char_offset": 44184,
+      "context": "etale skattebyrden.\n(218)\tDet anførte følger "
+    },
+    {
+      "note_number": "219",
+      "char_offset": 44802,
+      "context": "lde grundkapitalen.\n(219)\tDer er ikke tale om"
+    },
+    {
+      "note_number": "220",
+      "char_offset": 44994,
+      "context": " på stifterskatten.\n(220)\tDet vil sige, at op"
+    },
+    {
+      "note_number": "221",
+      "char_offset": 45071,
+      "context": "-for-aktie-princip.\n(221)\tDer vil ved avanceo"
+    },
+    {
+      "note_number": "222",
+      "char_offset": 46625,
+      "context": "er i samme selskab.\n(222)\tDette beløb forfald"
+    },
+    {
+      "note_number": "223",
+      "char_offset": 46700,
+      "context": "en for stifterskat.\n(223)\tDette kan være aktu"
+    },
+    {
+      "note_number": "224",
+      "char_offset": 46929,
+      "context": "e dobbeltbeskattet.\n(224)\tFradrag for dansk s"
+    },
+    {
+      "note_number": "225",
+      "char_offset": 47199,
+      "context": "e dobbeltbeskattet.\n(225)\tDermed tager bestem"
+    },
+    {
+      "note_number": "226",
+      "char_offset": 49100,
+      "context": " andre aktiviteter.\n(226)\tForfaldne afdrag ne"
+    },
+    {
+      "note_number": "227",
+      "char_offset": 49283,
+      "context": "lige indbetalinger.\n(227)\tMed nedskrivningen "
+    },
+    {
+      "note_number": "228",
+      "char_offset": 49624,
+      "context": " de anførte formål.\n(228)\tNedbringelsen af st"
+    },
+    {
+      "note_number": "229",
+      "char_offset": 50108,
+      "context": "ørelsen i udlandet.\n(229)\tBestemmelsen skal s"
+    },
+    {
+      "note_number": "230",
+      "char_offset": 51183,
+      "context": "ktierne til fonden.\n(230)\tDer skal for det fø"
+    },
+    {
+      "note_number": "231",
+      "char_offset": 52140,
+      "context": "ald af stifterskat.\n(231)\tI det omfang succes"
+    },
+    {
+      "note_number": "232",
+      "char_offset": 53012,
+      "context": "e hverdag kl. 9.00.\n(232)\tManglende overholde"
+    },
+    {
+      "note_number": "233",
+      "char_offset": 53597,
+      "context": "glende indsendelse.\n(233)\tKravet om sikkerhed"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 6.\tudgave 2020 samt Karsten Gianelli: \"Lettelse af generationsskifte\", RR 8 2017 51. Se også Michael Serup: Generationsskifte - Omstrukturering, 2. udg., 2004 s. 305 ff. samt Antonina Nørgaard, Jesper Havgaard, Susanne Kjær og Jacob B. Pedersen i SR-skat 2020.137: \"Generationsskifter i et skattemæssigt perspektiv - seneste ændringer på området\". Om beregning af passivposter ved overdragelse af aktier 1995-07-01 eller senere, se kildeskattelovens § 33 D og noterne hertil samt Kim Wind Andersen i SpO 2017.155: \"Nedsættelse af gaveafgiften ved generationsskifte af aktier og erhvervsvirksomheder\" . Se også Erik Werlauff, TfS 1995 692 og Alex Dalgaard, TfS 1995 813. I TfS 1999 213 H fastslog Højesteret, at udlæg af hovedaktionæraktier i forbindelse med en skilsmissebodeling afstedkom en succession i den anden ægtefælles hovedaktionærstatus. Dommen er kommenteret af hhv. Niels Schiersing, SpO 1999/2 s. 61 ff. og Ole Bjørn, SR-Skat 1999 nr. 3 s. 211 ff. Ved L 2008 532 blev reglerne om succession ved aktieoverdragelse ændret på en række områder med henblik på at skabe større ensartethed mellem generationsskifter i levende live og ved død.: 6.\tudgave 2020 samt Karsten Gianelli: \"Lettelse af generationsskifte\", RR 8 2017 51. Se også Michael Serup: Generationsskifte - Omstrukturering, 2. udg., 2004 s. 305 ff. samt Antonina Nørgaard, Jesper Havgaard, Susanne Kjær og Jacob B. Pedersen i SR-skat 2020.137: \"Generationsskifter i et skattemæssigt perspektiv - seneste ændringer på området\". Om beregning af passivposter ved overdragelse af aktier 1995-07-01 eller senere, se kildeskattelovens § 33 D og noterne hertil samt Kim Wind Andersen i ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:14.581042",
+    "prompt_hash": "864f1ace3ae7e6f19a2dcbec7b90f0c4",
+    "version": "1.0"
+  }
+}

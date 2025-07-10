@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Bindende svar gives ikke på spørgsmål om den skattemæssige v..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Bindende svar gives ikke på spørgsmål om den skattemæssige v...",
+    "chunk_id": "ed3f2e9e-c855-4607-84d7-09ac037fc249",
+    "structure_id": "3.8.2",
+    "summary": "Fallback chunk for Stk. 3. Bindende svar gives ikke på spørgsmål om den skattemæssige v...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Bindende svar gives ikke på spørgsmål om den skattemæssige v...\nStk. 3. Bindende svar gives ikke på spørgsmål om den skattemæssige virkning af toldlovgivningen. Bindende svar gives heller ikke på spørgsmål om bevillinger eller dispensationer vedrørende påtænkte dispositioner.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.683038",
+    "prompt_hash": "94f5315260338fa6705bbdfefc438b9e",
+    "version": "1.0"
+  }
+}

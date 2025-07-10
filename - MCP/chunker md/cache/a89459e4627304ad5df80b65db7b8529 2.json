@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "k. Beløb efter lov om skattefri kompensatio...",
+    "chunk_id": "59abc158-df01-46ec-bcd9-cfd06f785954",
+    "structure_id": "7.78.11",
+    "summary": "Fallback chunk for k. Beløb efter lov om skattefri kompensatio...",
+    "status": "fallback"
+  },
+  "embedding_text": "k. Beløb efter lov om skattefri kompensatio...\n\nk)\tBeløb efter lov om skattefri kompensation for forhøjede energi- og miljøafgifter.(232)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.407685",
+    "prompt_hash": "a89459e4627304ad5df80b65db7b8529",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "",
+  "main_rule": "(8) Selskaber, fonde og foreninger mv., der er skattepligtige efter selskabsskat..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "selskabsskat"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskat"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 2. (8) Selskaber, fonde og foreninger mv., der er skattepligtige efter selskabsskat...",
+    "chunk_id": "2f26b79c-2c24-4fcb-b19a-650bdb970c45",
+    "structure_id": "2",
+    "summary": "Fallback chunk for § 2. (8) Selskaber, fonde og foreninger mv., der er skattepligtige efter selskabsskat...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 2. (8) Selskaber, fonde og foreninger mv., der er skattepligtige efter selskabsskat...\nFordringer",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:26.997817",
+    "prompt_hash": "2c27c55690c17534c5dbbf546bc7524c",
+    "version": "1.0"
+  }
+}

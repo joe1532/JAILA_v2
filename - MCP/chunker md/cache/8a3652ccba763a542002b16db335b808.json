@@ -1,0 +1,58 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 26",
+  "subsection": "stk. 2",
+  "main_rule": "En ansættelse kan kun foretages i de i stk. 1 nævnte tilfælde, hvis den varsles af told- og skatteforvaltningen eller genoptagelsesanmodning fremsættes af den skattepligtige senest 6 måneder efter, at told- og skatteforvaltningen henholdsvis den skattepligtige er kommet til kundskab om det forhold, der begrunder fravigelsen af fristerne.",
+  "conditions": [
+    "varsling af told- og skatteforvaltningen",
+    "genoptagelsesanmodning fremsat inden 6 måneder"
+  ],
+  "exceptions": [
+    "særlige omstændigheder for genoptagelse"
+  ],
+  "related_sections": [
+    "§ 26"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse",
+    "varsling",
+    "genoptagelse",
+    "frister"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2023,
+    "title": "Ansættelse og frister",
+    "chunk_id": "d3f5c9b8-8f4e-4c3b-9f2e-5b3e6d9f7a2b",
+    "structure_id": "3.14.1",
+    "summary": "Regler for ansættelse og frister, herunder varsling og genoptagelse ved særlige omstændigheder."
+  },
+  "embedding_text": "Stk. 2. En ansættelse kan kun foretages i de i stk. 1 nævnte tilfælde, hvis den varsles af told- og skatteforvaltningen eller genoptagelsesanmodning fremsættes af den skattepligtige senest 6 måneder efter, at told- og skatteforvaltningen henholdsvis den skattepligtige er kommet til kundskab om det forhold, der begrunder fravigelsen af fristerne i § 26. En ansættelse, der er varslet af told- og skatteforvaltningen, skal foretages senest 3 måneder efter den dag, hvor varsling er afsendt. Denne frist gælder ikke for den skatteberegning, der er en følge af ansættelsen. Har det betydning for den skattepligtiges mulighed for at varetage sine interesser, at fristen for at foretage ansættelsen forlænges, skal en anmodning om en rimelig fristforlængelse imødekommes. Told- og skatteforvaltningen kan behandle en anmodning om genoptagelse, der er modtaget efter udløbet af fristen i 1. pkt., hvis særlige omstændigheder taler derfor.",
+  "quality_score": 0.95,
+  "tags": [
+    "varsling",
+    "genoptagelse",
+    "told- og skatteforvaltningen",
+    "ansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.98,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse",
+      "ansættelse"
+    ],
+    "øvrige": [
+      "varsling",
+      "told- og skatteforvaltningen",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:17.296446",
+    "prompt_hash": "8a3652ccba763a542002b16db335b808",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Hvis den skattepligtige efter en anden bestemmelse i skattel..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Hvis den skattepligtige efter en anden bestemmelse i skattel...",
+    "chunk_id": "183881b3-2f02-434c-9296-da2eefe64e49",
+    "structure_id": "70.6",
+    "summary": "Fallback chunk for Stk. 7. Hvis den skattepligtige efter en anden bestemmelse i skattel...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Hvis den skattepligtige efter en anden bestemmelse i skattel...\nStk. 7. Hvis den skattepligtige efter en anden bestemmelse i skattelovgivningen får eller har fået fradrag for en del af eller hele værdien af gaven eller de omkostninger, der har været afholdt for at frembringe eller erhverve kunstværket eller den kultur- og naturhistoriske genstand, reduceres fradraget efter stk. 1 og 2 tilsvaren- de.(350)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.928514",
+    "prompt_hash": "44663b206e497196194cb2f8401493d6",
+    "version": "1.0"
+  }
+}

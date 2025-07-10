@@ -1,0 +1,107 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 1",
+  "subsection": "stk. 1, nr. 2",
+  "main_rule": "Personer, der erhverver indkomst i Danmark i form af vederlag til domsmænd og nævninge ved domstolene, er skattepligtige.",
+  "conditions": [
+    "ophold i Danmark",
+    "erhvervelse af indkomst som domsmand eller nævning"
+  ],
+  "exceptions": [
+    "ingen specifikke undtagelser nævnt"
+  ],
+  "related_sections": [
+    "§ 6",
+    "§ 8",
+    "§ 44"
+  ],
+  "cross_references": [
+    "TfS 1994 225 TS",
+    "TfS 1988 319 LSR"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "bopæl",
+    "ophold"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2023,
+    "title": "Erhverver indkomst her fra landet i form af vederlag til domsmænd og nævninge ved domstolene",
+    "chunk_id": "d3b07384-d9a1-4b3f-9f1b-8f3e4c8b9c1e",
+    "structure_id": "1.2.27",
+    "summary": "Sektionen beskriver skattepligten for personer, der modtager vederlag som domsmænd og nævninge i Danmark."
+  },
+  "embedding_text": "Personer, der erhverver indkomst i Danmark som domsmænd og nævninge, er skattepligtige, jf. Kildeskatteloven § 1, stk. 1, nr. 2. Skattepligten afhænger af ophold i Danmark og indkomstens karakter. Se også TfS 1994 225 TS og TfS 1988 319 LSR for yderligere kontekst.",
+  "quality_score": 0.95,
+  "practical_examples": [
+    "i forbindelse med ophold i Danmark i arbejdsmæssig eller anden økonomisk sammenhæng, kan et sommerhus efter omstændighederne konstituere en bopæl i Danmark",
+    "alene har udlejet sin bolig uopsigeligt i en 2 års periode",
+    "består i vedligeholdelse eller nedtagning af anlæg, er således også omfattet af bestemmelsen",
+    "omfatte vederlag for aktiviteter knyttet til etablering, drift og benyttelse af den planlagte energiø i Nordsøen og havvindmølleparker i forbindelse her- med",
+    "i undergrunden i den danske del af Nordsøen",
+    "kunstige øer eller installationer uden for 12-sømile grænsen",
+    "ansvar for fejl og mangler eller for forsinkelser i arbejdet",
+    "består i vedligeholdelse eller nedtagning af anlæg, er dermed tillige omfattet af bestemmelsen",
+    "tillige vederlag for personligt arbejde for personer, der er arbejdsudlejet til virksomheder, der har aktiviteter vedrørende lagring af CO2 i Danmarks eksklusive økonomiske zone, f",
+    "på, at bopælsbegrebet i dansk skatteret beror på et bredere tilknytningskriterium",
+    "stilles krav om rådighed af en vis tidsmæssig udstrækning",
+    "at han på skift arbejdede 28 dage og holdt fri 28 dage",
+    "at den efter salget var ejet i sameje mellem hans samlever, hans datter og et selskab, hvor skatteyderen var medstifter og i en periode og så var bestyrelsesmedlem og administrerende direktør",
+    "vil også et værelse hos forældre kunne anses for en bolig i det omfang skatteyderen har rådighed herover",
+    "at det er en betingelse for statuering af fuld skattepligt, at et skib er optaget i Dansk Skibsregister",
+    "- som danske statsborgere - være skattepligtige til Danmark ved udsendelse til tjeneste uden for riget af den danske stat, region, kommune eller andre offentlige institutioner m",
+    "ikke muligt at fradrage finansieringsudgifter vedrørende anskaffelse af aktiver, hvis afkast Danmark på grund afen dobbeltbeskatningsaftale ikke kan beskatte, jf",
+    "ikke overstige 3 måneder, ligesom gæsteforskeren alene må modtage beløb, som ikke overstiger Skatterådets satser samt beløb til dækning af rejseudgiften til og fra Danmark",
+    "ikke skattepligtig\nderaf, medmindre han er fuldt skattepligtig efter § 1",
+    "kunne alene den del af lønnen, som kunne henføres til eventuelt arbejde på land uden tilknytning til selve arbejdet som pilot, eksempelvis arbejde med uddannelse af andre, holdes uden for beskatningen i Danmark",
+    "at alle former for arbejde, der har direkte sammenhæng med kunstige øer, installationer og anlæg i Danmarks eksklusive økonomiske zone, er omfattet",
+    "også omfattet af bestemmelsen",
+    "fortsat ikke foreligge ophold her i landet i relation til bestemmelsen i § 2, stk",
+    "ikke med skattemæssig virkning aftale sig til, at det arbejde, der udgør en integreret del af den danske virksomheds forretningsområde, og som udføres i selve virksomheden, skattemæssigt skal anses som entreprise",
+    "at arbejdsopgaven ikke længere kan anses for en integreret del af den danske virksomhed",
+    "i hovedsagen den økonomiske risiko for det udførte arbejde, vil dette pege i retning af selvstændig erhvervsvirksomhed",
+    "at alle former for virksomhed, der har direkte sammenhæng med kunstige øer, installationer og anlæg i Danmarks eksklusive økonomiske zone, er omfattet",
+    "ikke blive undergivet dansk beskatning, når de pågældende kabler eller rørledninger udelukkende benyttes til transit gennem Danmarks eksklusive økonomiske zone",
+    "af lejeværdien af deres eventuelle huse i et EU-land, idet fritagelsen for skattepligt kun gælder deres løn, vederlag og honorarer modtaget fra EU, jf",
+    "omkostningerne til boligen, blev betalt",
+    "om det er ufrivilligt, er uden betydning",
+    "inden for samme branche, uden at de ansatte skal beskattes efter reglerne om arbejdsudleje",
+    "under hensyn til hvem der reelt skal anses for arbejdsgiver for de tjenesteydelser, der udføres for en dansk virksomhed"
+  ],
+  "tags": [
+    "skattepligt",
+    "kildeskatteordning",
+    "indkomstbeskatning",
+    "dobbeltbeskatningsaftale",
+    "indkomstskat",
+    "fradrag",
+    "bopæl"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt",
+      "bopæl"
+    ],
+    "internationale": [
+      "dobbeltbeskatningsaftale"
+    ],
+    "øvrige": [
+      "kildeskatteordning",
+      "indkomstbeskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:39.557690",
+    "prompt_hash": "1d1abdccb894939f9922ae9976ca6b0b",
+    "version": "1.0"
+  }
+}

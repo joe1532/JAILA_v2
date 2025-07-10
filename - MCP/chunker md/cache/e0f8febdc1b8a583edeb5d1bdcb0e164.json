@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "96edf8d5-088d-468c-aeee-18a1a3756fae",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 52.\tDer ydes en godtgørelse på 50 pct. af de udgifter, som en person omfattet af § 53 ifølge regning skal betale eller har betalt til sagkyndig bistand m.v. som nævnt i § 54 i de sager, der er nævnt i § 55.(278) Dog ydes en godtgørelse på 100 pct., hvis den pågældende person i sagen har fået fuldt medhold eller medhold i overvejende grad.(279)",
+      "Stk. 3. (282)Udgifter, der er eller vil blive afholdt til syn og skøn efter § 47 i forbindelse med en sag for et skatteankenævn, Landsskatteretten, Skatterådet eller skatteankeforvaltningen, kan godtgøres fuldt ud."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      782,
+      783
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:36:58.356721"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 52.\tDer ydes en godtgørelse på 50 pct. af de udgifter, som en person omfattet af § 53 ifølge regning skal betale eller har betalt til sagkyndig bistand m.v. som nævnt i § 54 i de sager, der er nævnt i § 55.(278) Dog ydes en godtgørelse på 100 pct., hvis den pågældende person i sagen har fået fuldt medhold eller medhold i o",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "282",
+      "char_offset": 8,
+      "context": "Stk. 3. (282)Udgifter, der er ell"
+    }
+  ],
+  "text_for_embedding": "§ 52.\tDer ydes en godtgørelse på 50 pct. af de udgifter, som en person omfattet af § 53 ifølge regning skal betale eller har betalt til sagkyndig bistand m.v. som nævnt i § 54 i de sager, der er nævnt i § 55.(278) Dog ydes en godtgørelse på 100 pct., hvis den pågældende person i sagen har fået fuldt medhold eller medhold i overvejende grad.(279) → Stk. 3. (282)Udgifter, der er eller vil blive afholdt til syn og skøn efter § 47 i forbindelse med en sag for et skatteankenævn, Landsskatteretten, Skatterådet eller skatteankeforvaltningen, kan godtgøres fuldt ud.: Stk. 3. (282)Udgifter, der er eller vil blive afholdt til syn og skøn efter § 47 i forbindelse med en sag for et skatteankenævn, Landsskatteretten, Skatterådet eller skatteankeforvaltningen, kan godtgøres fuldt ud....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:36:58.358562",
+    "prompt_hash": "e0f8febdc1b8a583edeb5d1bdcb0e164",
+    "version": "1.0"
+  }
+}

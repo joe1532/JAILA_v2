@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 finder tilsvarende anvendelse på faste ejendomme beli..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1 finder tilsvarende anvendelse på faste ejendomme beli...",
+    "chunk_id": "73e45726-948a-4d5e-8622-e344055749a0",
+    "structure_id": "20.1",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1 finder tilsvarende anvendelse på faste ejendomme beli...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1 finder tilsvarende anvendelse på faste ejendomme beli...\nStk. 2. Stk. 1 finder tilsvarende anvendelse på faste ejendomme beliggende i en fremmed stat, Færøerne eller Grønland.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.163725",
+    "prompt_hash": "070ea03c95407ccde2a6b42d0806ac2a",
+    "version": "1.0"
+  }
+}

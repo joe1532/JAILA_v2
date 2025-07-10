@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "928e1283-539f-4448-95f3-f9ae8122a9e6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 27.\t(76) Realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal værdiansætte fordringer, som indgår i instituttets udlånsvirksomhed, til det beløb, hvormed fordringen kan indfries. For konverterbare lån skal værdiansættelsen dog ske uden hensyntagen til, at debitor altid kan indfri til gældens indfrielseskurs.",
+      "Stk. 3. (78) Stk. 1 og 2 finder tilsvarende anvendelse, for så vidt angår udlån med sikkerhed som nævnt i § 22, stk. 1, 5. pkt., ydet af andre selskaber end dem, der er nævnt i stk. 1, eller en person eller et dødsbo, der driver næringsvirksomhed ved finansiering, hvis selskabet, personen eller dødsboet har valgt at opgøre gevinst og tab på fordringer og gæld efter lagerprincippet."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      237,
+      238
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:51:03.157817"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 27.\t(76) Realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal værdiansætte fordringer, som indgår i instituttets udlånsvirksomhed, til det beløb, hvormed fordringen kan indfries. Fo",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "78",
+      "char_offset": 8,
+      "context": "Stk. 3. (78) Stk. 1 og 2 finder "
+    }
+  ],
+  "text_for_embedding": "§ 27.\t(76) Realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal værdiansætte fordringer, som indgår i instituttets udlånsvirksomhed, til det beløb, hvormed fordringen kan indfries. For konverterbare lån skal værdiansættelsen dog ske uden hensyntagen til, at debitor altid kan indfri til gældens indfrielseskurs. → Stk. 3. (78) Stk. 1 og 2 finder tilsvarende anvendelse, for så vidt angår udlån med sikkerhed som nævnt i § 22, stk. 1, 5. pkt., ydet af andre selskaber end dem, der er nævnt i stk. 1, eller en person eller et dødsbo, der driver næringsvirksomhed ved finansiering, hvis selskabet, personen eller dødsboet har valgt at opgøre gevinst og tab på fordringer og gæld efter lagerprincippet.: Stk. 3. (78) Stk. 1 og 2 finder tilsvarende anvendelse, for så vidt angår udlån med sikkerhed som nævnt i § 22, stk. 1, 5. pkt., ydet af andre selskaber end dem, der er nævnt i stk. 1, eller en person eller et dødsbo, der driver næringsvirksomhed ved finansiering, hvis selskabet, personen eller dødsboet har valgt at opgøre gevinst og tab på fordringer og gæld efter lagerprincippet....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:03.157897",
+    "prompt_hash": "e77fd5613ea1053e9bd78ba7f711fa99",
+    "version": "1.0"
+  }
+}

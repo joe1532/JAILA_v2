@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "2 om genbeskatning af tidligere fradragne underskud og reglen i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "fradrag",
+    "underskud"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "underskud"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Reglen i stk. 2 om genbeskatning af tidligere fradragne unde...",
+    "chunk_id": "2b6aa2e3-bf8d-4375-8d74-48bde87f52ef",
+    "structure_id": "174.3",
+    "summary": "Fallback chunk for Stk. 4. Reglen i stk. 2 om genbeskatning af tidligere fradragne unde...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Reglen i stk. 2 om genbeskatning af tidligere fradragne unde...\nStk. 4. Reglen i stk. 2 om genbeskatning af tidligere fradragne underskud og reglen i stk. 3 om begrænsning af fradrag for underskud gælder dog ikke, i det omfang overskuddet eller fortjenesten for efterfølgende henholdsvis tidligere indkomstår modsvares af personens eller selskabets negative indkomst ved anden virksomhed i samme indkomstår.(818)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.604765",
+    "prompt_hash": "1b697259ad565642cf9f10777cc57987",
+    "version": "1.0"
+  }
+}

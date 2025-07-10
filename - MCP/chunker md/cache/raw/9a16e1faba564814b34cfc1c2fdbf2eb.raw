@@ -1,0 +1,46 @@
+{
+  "law": "Skatteloven",
+  "section": "§ 1",
+  "subsection": "stk. 2",
+  "main_rule": "Skatteministeren kan fastsætte regler om, at kommunalbestyrelsen skal løse opgaver, der har karakter af borgervejledning og lignende faktisk forvaltningsvirksomhed.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 2"
+  ],
+  "cross_references": [
+    "§ 1"
+  ],
+  "legal_concepts": [
+    "borgervejledning",
+    "forvaltningsvirksomhed"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Skatteministerens bemyndigelse",
+    "chunk_id": "d3b07384-d9a7-4f3e-9f3b-2e5b2e5b2e5b",
+    "structure_id": "2.21.1",
+    "summary": "Skatteministeren kan fastsætte regler for kommunalbestyrelsens opgaver inden for borgervejledning og forvaltningsvirksomhed."
+  },
+  "embedding_text": "Stk. 2. (59) Skatteministeren kan fastsætte regler om, at kommunalbestyrelsen skal løse opgaver, der har karakter af borgervejledning og lignende faktisk forvaltningsvirksomhed, og som efter § 1 henhører under told- og skatteforvaltningens opgaver.",
+  "quality_score": 0.9,
+  "tags": [
+    "faktisk forvaltningsvirksomhed",
+    "told- og skatteforvaltning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "faktisk forvaltningsvirksomhed",
+      "told- og skatteforvaltning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:22.774033",
+    "prompt_hash": "9a16e1faba564814b34cfc1c2fdbf2eb",
+    "version": "1.0"
+  }
+}

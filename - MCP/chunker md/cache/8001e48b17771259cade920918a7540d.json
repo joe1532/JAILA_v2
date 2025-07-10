@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 31",
+  "subsection": "stk. 9",
+  "main_rule": "Af de skattebeløb, der opkræves eller inddrives for et indko..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 31",
+    "§ 59",
+    "stk. 9",
+    "stk. 1",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "indkomstskat",
+    "ejendomsskat",
+    "renter"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat",
+      "ejendomsskat"
+    ],
+    "sanktioner": [
+      "renter"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Af de skattebeløb, der opkræves eller inddrives for et indko...",
+    "chunk_id": "5f622357-6993-4487-95f5-35fc6d5aafcc",
+    "structure_id": "6.40.7",
+    "summary": "Fallback chunk for Stk. 9. Af de skattebeløb, der opkræves eller inddrives for et indko...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Af de skattebeløb, der opkræves eller inddrives for et indko...\nStk. 9. Af de skattebeløb, der opkræves eller inddrives for et indkomstår, dækkes indkomstskat forud for ejendomsværdiskat og grundskyld som nævnt i ejendomsskattelovens § 31, stk. 1, og renter, der forfalder til betaling efter ejendomsskattelovens § 59, stk. 5, og arbejdsmarkedsbidrag dækkes forud for A-skat og B- skat.(241)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.954445",
+    "prompt_hash": "8001e48b17771259cade920918a7540d",
+    "version": "1.0"
+  }
+}

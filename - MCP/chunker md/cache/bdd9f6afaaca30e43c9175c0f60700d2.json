@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Henstanden kan omfatte den del af den pålignede skat, som ef..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "værdiansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "værdiansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Henstanden kan omfatte den del af den pålignede skat, som ef...",
+    "chunk_id": "3c5fcba3-dcd2-4e1b-91f8-4b2ed68e2f4e",
+    "structure_id": "19.3",
+    "summary": "Fallback chunk for Stk. 3. Henstanden kan omfatte den del af den pålignede skat, som ef...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Henstanden kan omfatte den del af den pålignede skat, som ef...\nStk. 3. Henstanden kan omfatte den del af den pålignede skat, som efter et skøn kan henføres til fortjenesten på den afståede ejendom. Henstanden skal betinges af, at den skattepligtige stiller sikkerhed for det skyldige beløb og afvikler dette efter told- og skatteforvalt-\nningens nærmere bestemmelse. Henstandsbeløbet forrentes med en rentesats på 1 pct. p.a. over Nationalbankens diskonto, dog mindst med 6 pct. p.a.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.520581",
+    "prompt_hash": "bdd9f6afaaca30e43c9175c0f60700d2",
+    "version": "1.0"
+  }
+}

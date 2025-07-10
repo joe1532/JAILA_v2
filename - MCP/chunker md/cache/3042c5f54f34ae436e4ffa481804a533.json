@@ -1,0 +1,42 @@
+{
+  "law": "Skatteloven",
+  "section": "§ 11",
+  "subsection": "stk. 4",
+  "main_rule": "Formanden og en eventuel næstformand for Skatterådet udpeges af skatteministeren blandt rådets medlemmer.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "udpegelse",
+    "Skatterådet",
+    "skatteminister"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Udpegelse af formand og næstformand for Skatterådet",
+    "chunk_id": "d3b5f9a2-4c3e-4f9a-9f5a-2b7e9f8c6a3d",
+    "structure_id": "2.3.3",
+    "summary": "Skatteministeren udpeger formanden og en eventuel næstformand for Skatterådet blandt rådets medlemmer."
+  },
+  "embedding_text": "Stk. 4. Formanden og en eventuel næstformand for Skatterådet udpeges af skatteministeren blandt rådets medlemmer.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatterådet"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatterådet"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:41:31.340858",
+    "prompt_hash": "3042c5f54f34ae436e4ffa481804a533",
+    "version": "1.0"
+  }
+}

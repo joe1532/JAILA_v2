@@ -1,0 +1,53 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 19 B",
+  "subsection": "stk. 2",
+  "main_rule": "Et investeringsselskab er obligationsbaseret, medmindre investeringsselskabet opfylder betingelserne i § 19 B, stk. 2.",
+  "conditions": [
+    "opfylder betingelserne i § 19 B, stk. 2"
+  ],
+  "exceptions": [
+    "§ 16, stk. 1",
+    "§§ 18, 21 og 22"
+  ],
+  "related_sections": [
+    "§§ 12-14",
+    "§ 17"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "investeringsselskab",
+    "obligationsbaseret"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Stk. 2. Et investeringsselskab er obligationsbaseret",
+    "chunk_id": "d3f5c6a1-8f4e-4b3e-9f5b-2c9e4f8b7e2a",
+    "structure_id": "29.1",
+    "summary": "Reglen fastslår, at et investeringsselskab er obligationsbaseret, medmindre det opfylder specifikke betingelser i § 19 B, stk. 2. Visse undtagelser gælder."
+  },
+  "embedding_text": "Stk. 2. Et investeringsselskab er obligationsbaseret, medmindre investeringsselskabet opfylder betingelserne i § 19 B, stk. 2. I tilfælde omfattet af stk. 1 finder §§ 12-14 og 17 ikke anvendelse. Stk. 1 finder ikke anvendelse i de tilfælde, der er nævnt i § 16, stk. 1, og §§ 18, 21 og 22.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsselskab",
+    "obligationsbaseret",
+    "fradrag"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "investeringsselskab",
+      "obligationsbaseret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:33:04.742079",
+    "prompt_hash": "381b6cf843091c6f23f6e7f102a285a7",
+    "version": "1.0"
+  }
+}

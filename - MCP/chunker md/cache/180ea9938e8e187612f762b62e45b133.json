@@ -1,0 +1,46 @@
+{
+  "law": "friplejeboliger",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Ved opgørelsen af den skattepligtige indkomst fradrages belø..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "friplejeboliger",
+    "year": 2025,
+    "title": "Stk. 2. Ved opgørelsen af den skattepligtige indkomst fradrages belø...",
+    "chunk_id": "c97acb6e-e059-4b2c-acf9-c3327bf5bbbb",
+    "structure_id": "63.1",
+    "summary": "Fallback chunk for Stk. 2. Ved opgørelsen af den skattepligtige indkomst fradrages belø...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved opgørelsen af den skattepligtige indkomst fradrages belø...\nStk. 2. Ved opgørelsen af den skattepligtige indkomst fradrages beløb, som er indbetalt til Landsbyggefonden i forbindelse med, at friplejeboliger eller servicearealer tilknyttet friplejeboliger er solgt eller taget i brug til anden anvendelse efter kapitel 9 i lov om friplejeboliger.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.672907",
+    "prompt_hash": "180ea9938e8e187612f762b62e45b133",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 2",
+  "main_rule": "1 skal dog afgøres af Landsskatteretten eller skatteankeforvaltningen, hvis klagen henvises til afgørelse i Landsskatteretten eller skatteankeforvaltningen, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (22) En klage omfattet af stk. 1 skal dog afgøres af Landssk...",
+    "chunk_id": "93cc7058-bfc2-4455-9bcf-3a144bf72074",
+    "structure_id": "2.7.1",
+    "summary": "Fallback chunk for Stk. 2. (22) En klage omfattet af stk. 1 skal dog afgøres af Landssk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (22) En klage omfattet af stk. 1 skal dog afgøres af Landssk...\nStk. 2. (22) En klage omfattet af stk. 1 skal dog afgøres af Landsskatteretten eller skatteankeforvaltningen, hvis klagen henvises til afgørelse i Landsskatteretten eller skatteankeforvaltningen, jf. §§ 6 a eller 6 b.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.929651",
+    "prompt_hash": "56ac00fd9937de0dc80ea5808d65cb22",
+    "version": "1.0"
+  }
+}

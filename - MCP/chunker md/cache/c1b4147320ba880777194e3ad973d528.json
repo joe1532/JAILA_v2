@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 3",
+  "main_rule": "Stiftelsesprovisioner, engangspræmier og lignende engang- sy..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Stiftelsesprovisioner, engangspræmier og lignende engang- sy...",
+    "chunk_id": "b939661d-9ee2-4522-8d3f-0cc625c3e023",
+    "structure_id": "11.2",
+    "summary": "Fallback chunk for Stk. 3. Stiftelsesprovisioner, engangspræmier og lignende engang- sy...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Stiftelsesprovisioner, engangspræmier og lignende engang- sy...\nStk. 3. Stiftelsesprovisioner, engangspræmier og lignende engang- sydelser for lån eller kaution, der omfattes af § 8, stk. 3, litra c, fradrages med højst 2,5% af lånets hovedstol i det indkomstår, hvori provisionen mv. forfalder til betaling. Fradraget for overskydende provision mv. fordeles over den resterende låneperiode.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.300502",
+    "prompt_hash": "c1b4147320ba880777194e3ad973d528",
+    "version": "1.0"
+  }
+}

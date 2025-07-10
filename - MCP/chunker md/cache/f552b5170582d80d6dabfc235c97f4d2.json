@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "§ 91",
+  "subsection": "",
+  "main_rule": "Når skattepligten ophører for en person, som anvender et forskudt indkomstår, de..",
+  "conditions": [
+    "skattepligten ophører for en person, som anvender et forskudt indkomstår, de"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 91",
+    "§ 92"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "indkomstskat",
+    "skattepligt",
+    "kapitalindkomst"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "indtægtstyper": [
+      "kapitalindkomst"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 91. Når skattepligten ophører for en person, som anvender et forskudt indkomstår, de...",
+    "chunk_id": "5547c23b-eba5-4653-8a17-e1c2bb6a99be",
+    "structure_id": "11.2",
+    "summary": "Fallback chunk for § 91. Når skattepligten ophører for en person, som anvender et forskudt indkomstår, de...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 91. Når skattepligten ophører for en person, som anvender et forskudt indkomstår, de...\nsom det træder i stedet for,(377) foretages opgørelsen af skattepligtig indkomst, personlig indkomst, kapitalindkomst og arbejdsmarkedsbidragspligtig indkomst og skatteberegningen efter reglerne i §§ 92-95.(307)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:11.235244",
+    "prompt_hash": "f552b5170582d80d6dabfc235c97f4d2",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 2",
+  "main_rule": "(165)Told- og skatteforvaltningen kan efter udløbet af frist..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "§ 4",
+    "stk. 2",
+    "stk. 1",
+    "nr. 4",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (165)Told- og skatteforvaltningen kan efter udløbet af frist...",
+    "chunk_id": "09db000a-4772-43e1-98db-8ba217ffd931",
+    "structure_id": "3.21.1",
+    "summary": "Fallback chunk for Stk. 2. (165)Told- og skatteforvaltningen kan efter udløbet af frist...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (165)Told- og skatteforvaltningen kan efter udløbet af frist...\nStk. 2. (165)Told- og skatteforvaltningen kan efter udløbet af fristen i stk. 1, 1. pkt., varsle ændring af en foretaget vurdering, der medfører en nedsættelse af vurderingen. Ændringen skal være gennemført senest 3 måneder efter varslingen. Har et vurderingsankenævn, skatteankeforvaltningen, Landsskatteretten eller en domstol ændret grundværdiansættelsen for ejendomme som nævnt i ejendomsvurderingslovens § 3, stk. 1, nr. 4, eller i ejendomsvurderingslovens § 4, stk. 1, nr. 1-4, 6, 7 eller 8, kan told- og skatteforvaltningen på dette grundlag kun varsle og foretage ændring af en foretaget vurdering for andre ejendomme som nævnt i ejendomsvurderingslovens § 3, stk. 1, nr. 4, eller som nævnt i ejendomsvurderingslovens § 4, stk. 1, nr. 1-4, 6, 7 eller 8, hvis helt sammenlignelige forhold vil resultere i en ændring af grundværdiansættelsen med mere end 20 pct.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.391798",
+    "prompt_hash": "e64752057790a8cb3b5f2010369413af",
+    "version": "1.0"
+  }
+}

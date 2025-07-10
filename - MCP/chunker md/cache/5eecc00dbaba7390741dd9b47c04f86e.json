@@ -1,0 +1,57 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 33A",
+  "subsection": "stk. 2",
+  "main_rule": "Anmodning om tilladelse skal fremsættes inden 6 måneder efter kundskab om ansættelsen.",
+  "conditions": [
+    "fremsættes inden 6 måneder",
+    "kundskab om ansættelse"
+  ],
+  "exceptions": [
+    "særlige omstændigheder"
+  ],
+  "related_sections": [
+    "§ 33A, stk. 1"
+  ],
+  "cross_references": [
+    "Told- og skatteforvaltningen"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "ansættelse",
+    "dispensation"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Frister for anmodning om tilladelse",
+    "chunk_id": "d4f7c3b2-8f6e-4e9b-9c3a-2f4e5b6d7e8f",
+    "structure_id": "3.17.1",
+    "summary": "Anmodning om tilladelse skal fremsættes inden 6 måneder efter kundskab om ansættelsen, med mulighed for dispensation ved særlige omstændigheder."
+  },
+  "embedding_text": "Stk. 2. Anmodning om tilladelse efter stk. 1 skal fremsættes af den skattepligtige inden 6 måneder efter, at den skattepligtige er kommet til kundskab om den ansættelse, der begrunder anmodningen. Told- og skatteforvaltningen kan efter anmodning fra den skattepligtige dispensere fra fristen, hvis særlige omstændigheder taler derfor.",
+  "quality_score": 0.95,
+  "tags": [
+    "afgiftstilsvar",
+    "ansættelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ],
+    "øvrige": [
+      "afgiftstilsvar",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:57:26.730698",
+    "prompt_hash": "5eecc00dbaba7390741dd9b47c04f86e",
+    "version": "1.0"
+  }
+}

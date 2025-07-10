@@ -1,0 +1,61 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 22",
+  "subsection": "stk. 1",
+  "main_rule": "I følgende tilfælde gives bindende svar om ansættelse af indkomstskat, ejendomsværdiskat, grundskyld eller dækningsafgift.",
+  "conditions": [
+    "anmodning om bindende svar om opgørelsen af en afståelsessum",
+    "anmodning om bindende svar om ansættelsen af afgift af en gave",
+    "anmodning om bindende svar om ansættelsen af indkomstskat ved kontrolleret transaktion"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "afskrivningslovens § 45, stk. 1 og 2",
+    "ejendomsavancebeskatningslovens § 4, stk. 4 og 5",
+    "ligningslovens § 2",
+    "aktieavancebeskatningslovens § 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bindende svar",
+    "indkomstskat",
+    "ejendomsværdiskat",
+    "grundskyld",
+    "dækningsafgift",
+    "kontrolleret transaktion",
+    "hovedaktionær"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Bindende svar om ansættelse af skatter",
+    "chunk_id": "d3b5f9e2-8f3b-4c3d-9f3e-1a2b3c4d5e6f",
+    "structure_id": "3.9",
+    "summary": "§ 22 beskriver betingelserne for at få bindende svar om ansættelse af forskellige skatter, herunder indkomstskat og ejendomsværdiskat, ved specifikke transaktioner."
+  },
+  "embedding_text": "§ 22. I følgende tilfælde gives bindende svar om ansættelse af indkomstskat, ejendomsværdiskat, grundskyld eller dækningsafgift. 1) Ved anmodning om et bindende svar om opgørelsen af en afståelsessum eller fordelingen heraf efter afskrivningslovens § 45, stk. 1 og 2, eller ejendomsavancebeskatningslovens § 4, stk. 4 og 5, skal hver af parterne i købsaftalen anmode om svaret. 2) Ved anmodning om et bindende svar om ansættelsen af afgift af en gave skal såvel gavegiver som gavemodtager anmode om svaret. 3) Ved anmodning om et bindende svar om ansættelsen af indkomstskat, ejendomsværdiskat, grundskyld eller dækningsafgift af en kontrolleret transaktion som beskrevet i ligningslovens § 2 eller om en transaktion mellem en hovedaktionær og det af denne beherskede selskab skal hver af parterne i transaktionen anmode om svaret. Ved afgørelsen af, om der er tale om en hovedaktionær, finder definitionen i aktieavancebeskatningslovens § 4 anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "bindende svar",
+    "afståelsessum",
+    "kontrolleret transaktion",
+    "ejendomsværdiskat"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "kontrolleret transaktion"
+    ],
+    "øvrige": [
+      "bindende svar",
+      "afståelsessum",
+      "ejendomsværdiskat"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:36.176325",
+    "prompt_hash": "778e81f6442fe2002eba70c36627e084",
+    "version": "1.0"
+  }
+}

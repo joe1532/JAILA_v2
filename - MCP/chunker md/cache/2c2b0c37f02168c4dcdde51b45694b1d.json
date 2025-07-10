@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 2",
+  "main_rule": "1, og som også er omfattet af ligningslovens § 8 M, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "stk. 2",
+    "stk. 1",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. For personer, der er omfattet af stk. 1, og som også er omfa...",
+    "chunk_id": "f0c8be92-96a2-460c-99e5-28caa27cb4cd",
+    "structure_id": "6.10.1",
+    "summary": "Fallback chunk for Stk. 2. For personer, der er omfattet af stk. 1, og som også er omfa...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For personer, der er omfattet af stk. 1, og som også er omfa...\nStk. 2. For personer, der er omfattet af stk. 1, og som også er omfattet af ligningslovens § 8 M, stk. 5, beregnes skatten som 30 pct. af bruttoindtægten beregnet efter stk. 1 med fradrag af de udenlandske obligatoriske sociale arbejdsgiverbidrag, som påhviler lønmod- tageren.(176)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.438299",
+    "prompt_hash": "2c2b0c37f02168c4dcdde51b45694b1d",
+    "version": "1.0"
+  }
+}

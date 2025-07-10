@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Når alle de fordringer og kontrakter, der indgår på beholdni..",
+  "conditions": [
+    "alle de fordringer og kontrakter, der indgår på beholdni",
+    "alle de fordringer og kontrakter, der indgår på beholdningsoversigten, er afstået eller indfriet m"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Når alle de fordringer og kontrakter, der indgår på beholdni...",
+    "chunk_id": "cce10e8f-abe9-4f66-8d8f-02728456685d",
+    "structure_id": "44.6",
+    "summary": "Fallback chunk for Stk. 7. Når alle de fordringer og kontrakter, der indgår på beholdni...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Når alle de fordringer og kontrakter, der indgår på beholdni...\nStk. 7. Når alle de fordringer og kontrakter, der indgår på beholdningsoversigten, er afstået eller indfriet m.v., bortfalder den eventuelt resterende henstandssaldo. Henstandssaldoen bortfalder dog ikke, hvis personen har uudnyttede realiserede tab, som kan fremføres til fradrag i senere indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.979164",
+    "prompt_hash": "781ebb6eb89ed6a19f1319bf116cd71a",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1c799a0f-ba55-4fab-b31b-d034a5071341",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser.",
+      "Stk. 5. (618)Den skattepligtige værdi af en sommerbolig, der er stillet til rådighed(619) af en arbejdsgiver som nævnt i stk. 1, sættes til 1/2 pct. pr. uge af dansk ejendomsværdi eller hermed sammenlignelig udenlandsk ejendomsværdi(620) pr. 1. januar året før rådighedsåret eller i tilfælde, hvor der ikke er ansat en ejendomsværdi, handelsværdien som nævnt i ejendomsskattelovens § 14, stk. 2, pr. 1. januar året før rådighedsåret for hver af ugerne 22-34 og 1/4 pct. for hver af årets øvrige uger. Såfremt en sommerbolig som led i et ansættelsesforhold er stillet til rådighed for en ansat direktør eller en anden medarbejder med væsentlig indflydelse på egen aflønningsform, anses den pågældende at have sommerboligen til rådighed hele året.(621) Hvis sommerboligen er stillet til rådighed for flere direktører eller andre medarbejdere med væsentlig indflydelse"
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      991,
+      993
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:38:08.933619"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når til",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "618",
+      "char_offset": 8,
+      "context": "Stk. 5. (618)Den skattepligtige v"
+    },
+    {
+      "note_number": "619",
+      "char_offset": 84,
+      "context": "stillet til rådighed(619) af en arbejdsgiver "
+    },
+    {
+      "note_number": "620",
+      "char_offset": 232,
+      "context": "landsk ejendomsværdi(620) pr. 1. januar året "
+    },
+    {
+      "note_number": "621",
+      "char_offset": 745,
+      "context": " rådighed hele året.(621) Hvis sommerboligen "
+    }
+  ],
+  "text_for_embedding": "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser. → Stk. 5. (618)Den skattepligtige værdi af en sommerbolig, der er stillet til rådighed(619) af en arbejdsgiver som nævnt i stk. 1, sættes til 1/2 pct. pr. uge af dansk ejendomsværdi eller hermed sammenlignelig udenlandsk ejendomsværdi(620) pr. 1. januar året før rådighedsåret eller i tilfælde, hvor der ikke er ansat en ejendomsværdi, handelsværdien som nævnt i ejendomsskattelovens § 14, stk. 2, pr. 1. januar året før rådighedsåret for hver af ugerne 22-34 og 1/4 pct. for hver af årets øvrige uger. Såfremt en sommerbolig som led i et ansættelsesforhold er stillet til rådighed for en ansat direktør eller en anden medarbejder med væsentlig indflydelse på egen aflønningsform, anses den pågældende at have sommerboligen til rådighed hele året.(621) Hvis sommerboligen er stillet til rådighed for flere direktører eller andre medarbejdere med væsentlig indflydelse: Stk. 5. (618)Den skattepligtige værdi af en sommerbolig, der er stillet til rådighed(619) af en arbejdsgiver som nævnt i stk. 1, sættes til 1/2 pct. pr. uge af dansk ejendomsværdi eller hermed sammenlignelig udenlandsk ejendomsværdi(620) pr. 1. januar året før rådighedsåret eller i tilfælde, hvor der ikke er ansat en ejendomsværdi, handelsværdien som nævnt i ejendomsskattelovens § 14, stk. 2, pr. 1. januar året før rådighedsåret for hver af ugerne 22-34 og 1/4 pct. for hver af årets øvrige uger....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:38:08.933853",
+    "prompt_hash": "1a0df056d277c7c447e9d043beb4b787",
+    "version": "1.0"
+  }
+}

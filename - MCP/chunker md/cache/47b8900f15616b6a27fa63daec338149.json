@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 2",
+  "main_rule": "(310)For personer omfattet af kildeskattelovens § 1 fragår o..",
+  "conditions": [
+    "den pågældende\n1)\ti henhold til en eventuel dobbeltbeskatningsoverenskomst ikke er hjemmehørende i fremmed stat, Grønland eller Færøerne og\n2)\ter omfattet af social sikringslovgivning i fremmed stat i medfør af De Europæiske Fællesskabers forordninger om social sikring for arbejdstagere, selvstændigt erhvervsdrivende og deres familiemedlemmer, der flytter inden for Fællesskabet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (310)For personer omfattet af kildeskattelovens § 1 fragår o...",
+    "chunk_id": "8ec89fe0-4cd6-42e0-aa0c-01937fec6e52",
+    "structure_id": "64.1",
+    "summary": "Fallback chunk for Stk. 2. (310)For personer omfattet af kildeskattelovens § 1 fragår o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (310)For personer omfattet af kildeskattelovens § 1 fragår o...\nStk. 2. (310)For personer omfattet af kildeskattelovens § 1 fragår obligatoriske udenlandske sociale bidrag ved opgørelsen af den skattepligtige indkomst for det indkomstår, som bidraget vedrører, når den pågældende\n1)\ti henhold til en eventuel dobbeltbeskatningsoverenskomst ikke er hjemmehørende i fremmed stat, Grønland eller Færøerne og\n2)\ter omfattet af social sikringslovgivning i fremmed stat i medfør af De Europæiske Fællesskabers forordninger om social sikring for arbejdstagere, selvstændigt erhvervsdrivende og deres familiemedlemmer, der flytter inden for Fællesskabet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.683543",
+    "prompt_hash": "47b8900f15616b6a27fa63daec338149",
+    "version": "1.0"
+  }
+}

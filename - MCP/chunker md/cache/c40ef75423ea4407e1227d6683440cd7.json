@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f83ab4cb-6791-4b36-8b99-ed23bf2c3121",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige størrelse, når ydelsen løber ud over aftaleåret.(523) Er beskatningen af den løbende ydelse reguleret i anden lovgivning, er det dog de deri fastsatte bestemmelser, der finder anvendelse.",
+      "Stk. 2. Parterne skal til brug for opgørelsen af den skattepligtige indkomst foretage en kapitalisering af den løbende ydelse.(524) Kapitaliseringen skal foretages i forbindelse med indgåelsen af den gensidigt bebyrdende aftale. Den af parterne foretagne kapitalisering er undergivet told- og skatteforvaltningens prøvelse. Det skal endvidere fremgå af parternes aftale, hvilke aktiver der vederlægges med en løbende ydelse. Parterne skal senest samtidig med udløbet af oplysningsfristen efter skattekontrollovens §§ 10-13 for det indkomstår, hvori aftalen indgås, indgive meddelelse til told- og skatteforvaltningen om den indgåede aftale, herunder oplyse om kapitaliseringen og den efter 4. pkt., foretagne fordeling."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      847,
+      848
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:14:15.746120"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "524",
+      "char_offset": 126,
+      "context": " den løbende ydelse.(524) Kapitaliseringen sk"
+    }
+  ],
+  "text_for_embedding": "§ 12\tB. (522) Udgør en løbende ydelse helt eller delvist vederlag i en gensidigt bebyrdende aftale om overdragelse af et eller flere aktiver, gælder reglerne i stk. 2-11, såfremt aftalen er indgået den 1. juli 1999 eller senere. Der er tale om en løbende ydelse, når der hersker usikkerhed om enten ydelsens varighed eller ydelsens årlige størrelse, når ydelsen løber ud over aftaleåret.(523) Er beskatningen af den løbende ydelse reguleret i anden lovgivning, er det dog de deri fastsatte bestemmelser, der finder anvendelse. → Stk. 2. Parterne skal til brug for opgørelsen af den skattepligtige indkomst foretage en kapitalisering af den løbende ydelse.(524) Kapitaliseringen skal foretages i forbindelse med indgåelsen af den gensidigt bebyrdende aftale. Den af parterne foretagne kapitalisering er undergivet told- og skatteforvaltningens prøvelse. Det skal endvidere fremgå af parternes aftale, hvilke aktiver der vederlægges med en løbende ydelse. Parterne skal senest samtidig med udløbet af oplysningsfristen efter skattekontrollovens §§ 10-13 for det indkomstår, hvori aftalen indgås, indgive meddelelse til told- og skatteforvaltningen om den indgåede aftale, herunder oplyse om kapitaliseringen og den efter 4. pkt., foretagne fordeling.: Stk. 2. Parterne skal til brug for opgørelsen af den skattepligtige indkomst foretage en kapitalisering af den løbende ydelse.(524) Kapitaliseringen skal foretages i forbindelse med indgåelsen af den gensidigt bebyrdende aftale. Den af parterne foretagne kapitalisering er undergivet told- og skatteforvaltningens prøvelse. Det skal endvidere fremgå af parternes aftale, hvilke aktiver der vederlægges med en løbende ydelse. Parterne skal senest samtidig med udløbet af oplysningsfristen efter skatte...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:14:15.746414",
+    "prompt_hash": "c40ef75423ea4407e1227d6683440cd7",
+    "version": "1.0"
+  }
+}

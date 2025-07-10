@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 25",
+  "subsection": "stk. 3",
+  "main_rule": "Aktieretter og tegningsretter til aktier, der er omfattet af..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 25",
+    "§ 44",
+    "§ 16",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Aktieretter og tegningsretter til aktier, der er omfattet af...",
+    "chunk_id": "f9c51d02-9676-4ef9-a7ff-00da8657224b",
+    "structure_id": "39.2",
+    "summary": "Fallback chunk for Stk. 3. Aktieretter og tegningsretter til aktier, der er omfattet af...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Aktieretter og tegningsretter til aktier, der er omfattet af...\nStk. 3. Aktieretter og tegningsretter til aktier, der er omfattet af § 25, skal ikke medregnes ved opgørelser efter stk. 2 og 5, og der skal ikke foretages en opgørelse efter stk. 2 og 5 ved afståelse af sådanne retter. Tilsvarende gælder for aktier, som indgår i en beholdning omfattet af § 44, og tegningsretter til aktier omfattet af § 16, stk. 1, hvor der er tale om tegningsretter til aktier, der hverken er optaget til handel på et reguleret marked eller en multilateral handelsfacilitet. Tegningsretter som nævnt i 2. pkt. er ikke omfattet af reglerne i stk. 4.(144)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.538407",
+    "prompt_hash": "6eeadff826a95fa2f3ab7321e669fec3",
+    "version": "1.0"
+  }
+}

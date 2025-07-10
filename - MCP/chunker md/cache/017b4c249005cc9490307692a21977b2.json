@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "",
+  "main_rule": "(40) Hvis personen eller dødsboet driver næringsvirksomhed ved finansiering, og ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 19. (40) Hvis personen eller dødsboet driver næringsvirksomhed ved finansiering, og ...",
+    "chunk_id": "f20b3471-69bf-46b7-9f67-3973aa25972a",
+    "structure_id": "19",
+    "summary": "Fallback chunk for § 19. (40) Hvis personen eller dødsboet driver næringsvirksomhed ved finansiering, og ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 19. (40) Hvis personen eller dødsboet driver næringsvirksomhed ved finansiering, og ...\nAnden gæld",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.331014",
+    "prompt_hash": "017b4c249005cc9490307692a21977b2",
+    "version": "1.0"
+  }
+}

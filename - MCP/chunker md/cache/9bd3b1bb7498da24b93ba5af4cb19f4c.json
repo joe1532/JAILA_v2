@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "6dc87b21-0204-4354-93a8-e0000b49db1c",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 15\tB. (Ophævet).",
+      "Stk. 3. Lejere og ejere som nævnt i stk. 1 og 2, der ikke anvender bundfradragsreglen i stk. 1 eller 2, kan ved indkomstopgørelsen foretage fradrag for udgifter mv. som nævnt i stk. 1, 6. pkt., og stk. 2, 6. pkt. Det samlede fradragsbeløb kan dog ikke overstige brutto- lejeindtægten. Foretages fradraget efter 1. pkt., kan den pågældende lejer eller ejer ikke senere overgå til bundfradrag efter stk. 1 eller 2."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      944,
+      945
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:30:04.581907"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 15\tB. (Ophævet). → Stk. 3. Lejere og ejere som nævnt i stk. 1 og 2, der ikke anvender bundfradragsreglen i stk. 1 eller 2, kan ved indkomstopgørelsen foretage fradrag for udgifter mv. som nævnt i stk. 1, 6. pkt., og stk. 2, 6. pkt. Det samlede fradragsbeløb kan dog ikke overstige brutto- lejeindtægten. Foretages fradraget efter 1. pkt",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 15\tB. (Ophævet). → Stk. 3. Lejere og ejere som nævnt i stk. 1 og 2, der ikke anvender bundfradragsreglen i stk. 1 eller 2, kan ved indkomstopgørelsen foretage fradrag for udgifter mv. som nævnt i stk. 1, 6. pkt., og stk. 2, 6. pkt. Det samlede fradragsbeløb kan dog ikke overstige brutto- lejeindtægten. Foretages fradraget efter 1. pkt., kan den pågældende lejer eller ejer ikke senere overgå til bundfradrag efter stk. 1 eller 2.: Stk. 3. Lejere og ejere som nævnt i stk. 1 og 2, der ikke anvender bundfradragsreglen i stk. 1 eller 2, kan ved indkomstopgørelsen foretage fradrag for udgifter mv. som nævnt i stk. 1, 6. pkt., og stk. 2, 6. pkt. Det samlede fradragsbeløb kan dog ikke overstige brutto- lejeindtægten. Foretages fradraget efter 1. pkt., kan den pågældende lejer eller ejer ikke senere overgå til bundfradrag efter stk. 1 eller 2....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:30:04.581974",
+    "prompt_hash": "9bd3b1bb7498da24b93ba5af4cb19f4c",
+    "version": "1.0"
+  }
+}

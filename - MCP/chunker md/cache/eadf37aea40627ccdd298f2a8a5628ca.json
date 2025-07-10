@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteministeren kan fastsætte regler om henstand med opkræv..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Skatteministeren kan fastsætte regler om henstand med opkræv...",
+    "chunk_id": "67d67517-3b2e-496a-b516-babb9fd9d144",
+    "structure_id": "171.3",
+    "summary": "Fallback chunk for Stk. 4. Skatteministeren kan fastsætte regler om henstand med opkræv...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Skatteministeren kan fastsætte regler om henstand med opkræv...\nStk. 4. Skatteministeren kan fastsætte regler om henstand med opkrævning af skatten(808).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.474729",
+    "prompt_hash": "eadf37aea40627ccdd298f2a8a5628ca",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d86e162d-62f0-44bb-b0b7-8ddfb736a96a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "6.\tFor tildelte tegningsretter til konvertible obligationer gælder det samme som for tildelte tegningsretter til aktier."
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      984,
+      1078
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:54:58.667902"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 6.\tFor tildelte tegningsretter til konvertible obligationer gælder det samme som for tildelte tegningsretter til aktier.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "117",
+      "char_offset": 121,
+      "context": "sretter til aktier.\n(117)\tDet er herefter ale"
+    },
+    {
+      "note_number": "118",
+      "char_offset": 588,
+      "context": "SKM 2019.395 SKTST.\n(118)\tIndsat ved L 2016 6"
+    },
+    {
+      "note_number": "119",
+      "char_offset": 1001,
+      "context": "klarerede udbytter.\n(119)\tDet er dermed mulig"
+    },
+    {
+      "note_number": "120",
+      "char_offset": 1789,
+      "context": "katteforvaltningen.\n(120)\tNogle personer besk"
+    },
+    {
+      "note_number": "121",
+      "char_offset": 2443,
+      "context": "er et lagerprincip.\n(121)\tHerefter skal selsk"
+    },
+    {
+      "note_number": "122",
+      "char_offset": 3654,
+      "context": "tuttets indkomstår.\n(122)\tHerefter kan selska"
+    },
+    {
+      "note_number": "123",
+      "char_offset": 5803,
+      "context": " la- gerbeskattede.\n(123)\tIndsat ved L 2024 1"
+    },
+    {
+      "note_number": "124",
+      "char_offset": 6194,
+      "context": " porteføljeaktier).\n(124)\tVed salg af aktier "
+    },
+    {
+      "note_number": "125",
+      "char_offset": 6488,
+      "context": " herfor er opfyldt.\n(125)\tHvis der udstedes n"
+    },
+    {
+      "note_number": "126",
+      "char_offset": 7629,
+      "context": "ommer under 10 pct.\n(126)\tDer vil således ikk"
+    },
+    {
+      "note_number": "127",
+      "char_offset": 7780,
+      "context": " omstruktureringer.\n(127)\tHvor der købes akti"
+    },
+    {
+      "note_number": "128",
+      "char_offset": 7935,
+      "context": "aktiekøbet er sket.\n(128)\tValget er således b"
+    },
+    {
+      "note_number": "129",
+      "char_offset": 8275,
+      "context": "år i 7-årsperioden.\n(129)\tBestemmelsen indebæ"
+    },
+    {
+      "note_number": "130",
+      "char_offset": 9580,
+      "context": "SKM 2019.395 SKTST.\n(130)\tIndsat ved L 2016 6"
+    },
+    {
+      "note_number": "131",
+      "char_offset": 9992,
+      "context": "klarerede udbytter.\n(131)\tVed markedskursen f"
+    },
+    {
+      "note_number": "132",
+      "char_offset": 10651,
+      "context": " indløsningskursen.\n(132)\tBaggrunden for best"
+    },
+    {
+      "note_number": "133",
+      "char_offset": 11743,
+      "context": "minimumsbeskatning.\n(133)\tSkattepligtige skal"
+    },
+    {
+      "note_number": "134",
+      "char_offset": 12535,
+      "context": "ver hele ejertiden.\n(134)\tOpgørelsen sker på "
+    },
+    {
+      "note_number": "135",
+      "char_offset": 14312,
+      "context": "rne i valutakursen.\n(135)\tDet er efter denne "
+    },
+    {
+      "note_number": "136",
+      "char_offset": 15159,
+      "context": "l handelsfacilitet.\n(136)\tEt skattemæssigt st"
+    },
+    {
+      "note_number": "137",
+      "char_offset": 15531,
+      "context": "anskaffelsessummen.\n(137)\tFormålet med reglen"
+    },
+    {
+      "note_number": "138",
+      "char_offset": 16085,
+      "context": "holdningen er sket.\n(138)\tHvis aktien er erhv"
+    },
+    {
+      "note_number": "139",
+      "char_offset": 16500,
+      "context": "en vedrørende § 38.\n(139)\tAfståelsessummen fo"
+    },
+    {
+      "note_number": "140",
+      "char_offset": 17278,
+      "context": "l handelsfacilitet.\n(140)\tFor så vidt angår t"
+    },
+    {
+      "note_number": "141",
+      "char_offset": 17858,
+      "context": " samt JV C.B.2.5.2.\n(141)\tPersoner og selskab"
+    },
+    {
+      "note_number": "142",
+      "char_offset": 18438,
+      "context": "visning til § 23 A.\n(142)\tSe vedrørende fastl"
+    },
+    {
+      "note_number": "143",
+      "char_offset": 24678,
+      "context": "dret ved 2019 1576.\n(143)\tBestemmelsen indeho"
+    },
+    {
+      "note_number": "144",
+      "char_offset": 25966,
+      "context": "ret til køberetten.\n(144)\tÆndret ved L 2009 4"
+    },
+    {
+      "note_number": "145",
+      "char_offset": 26807,
+      "context": "l handelsfacilitet.\n(145)\tAktieretter og tegn"
+    },
+    {
+      "note_number": "146",
+      "char_offset": 28798,
+      "context": "n, jf. § 1, stk. 4.\n(146)\tBestemmelsen i § 26"
+    },
+    {
+      "note_number": "147",
+      "char_offset": 33587,
+      "context": "1576 for eksempler.\n(147)\tDer skal på tilsvar"
+    },
+    {
+      "note_number": "148",
+      "char_offset": 35865,
+      "context": "ingsretten er købt.\n(148)\tVed opgørelse af ge"
+    },
+    {
+      "note_number": "149",
+      "char_offset": 36607,
+      "context": "esteringsselskabet.\n(149)\tBestemmelsen skal s"
+    },
+    {
+      "note_number": "150",
+      "char_offset": 36798,
+      "context": "gen ikke udbetales.\n(150)\tFormålet med reglen"
+    },
+    {
+      "note_number": "151",
+      "char_offset": 40068,
+      "context": "des SKM 2014.422 H.\n(151)\tDvs. når kreditor/k"
+    },
+    {
+      "note_number": "152",
+      "char_offset": 40899,
+      "context": "r porteføljeaktier.\n(152)\tDette vil være tilf"
+    },
+    {
+      "note_number": "153",
+      "char_offset": 41115,
+      "context": "absaktier, jf. § 8.\n(153)\tIndsat ved L 2011 2"
+    },
+    {
+      "note_number": "154",
+      "char_offset": 42864,
+      "context": "kapital nedskrives.\n(154)\tBestemmelsen omhand"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 6.\tFor tildelte tegningsretter til konvertible obligationer gælder det samme som for tildelte tegningsretter til aktier.: 6.\tFor tildelte tegningsretter til konvertible obligationer gælder det samme som for tildelte tegningsretter til aktier.\n(117)\tDet er herefter alene fysiske personer, der har adgang til at vælge beskatning efter lagerprincippet. Er lagerprincippet først valgt, er det ikke muligt på et senere tidspunkt at gå tilbage til beskatning efter et realisationsprincip, jf. \"en gang for alle\". Beskatning efter et lagerprincip indebærer, at det ikke er afståelsen af aktieposten, der udløser beskatningen men...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:58.687156",
+    "prompt_hash": "e2422cde65a1c27e16eb94b51c90273e",
+    "version": "1.0"
+  }
+}

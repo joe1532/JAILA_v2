@@ -1,0 +1,57 @@
+{
+  "law": "Afgiftsloven",
+  "section": "§ 31",
+  "subsection": "stk. 2",
+  "main_rule": "En ændring af afgiftstilsvaret eller godtgørelsen af afgift kan kun foretages efter stk. 1, hvis den varsles af told- og skatteforvaltningen eller anmodningen fra den afgiftspligtige fremsættes senest 6 måneder efter kundskab om forholdet.",
+  "conditions": [
+    "varsling af told- og skatteforvaltningen",
+    "anmodning fremsat inden 6 måneder"
+  ],
+  "exceptions": [
+    "særlige omstændigheder for genoptagelse"
+  ],
+  "related_sections": [
+    "§ 31"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgiftstilsvar",
+    "godtgørelse",
+    "fravigelse af frister"
+  ],
+  "metadata": {
+    "law_id": "afgiftsloven",
+    "year": 2023,
+    "title": "Ændring af afgiftstilsvar og godtgørelse",
+    "chunk_id": "d3f4e8b2-9c3b-4f8e-8f4b-2a9e4f8b3c2d",
+    "structure_id": "3.19.1",
+    "summary": "Ændringer i afgiftstilsvar eller godtgørelse kan kun foretages inden for en 6-måneders frist efter kundskab om forholdet, med mulighed for fristforlængelse under særlige omstændigheder."
+  },
+  "embedding_text": "Stk. 2. En ændring af afgiftstilsvaret eller godtgørelsen af afgift kan kun foretages efter stk. 1, hvis den varsles af told- og skatteforvaltningen eller anmodningen fra den afgiftspligtige fremsættes senest 6 måneder efter, at told- og skatteforvaltningen henholdsvis den afgiftspligtige er kommet til kundskab om det forhold, der begrunder fravigelsen af fristerne i § 31. En ændring varslet af told- og skatteforvaltningen skal foretages senest 3 måneder efter varsling. Anmodning om rimelig fristforlængelse skal imødekommes, hvis det har betydning for den afgiftspligtiges interesser. Told- og skatteforvaltningen kan behandle en anmodning om genoptagelse efter fristens udløb, hvis særlige omstændigheder taler derfor.",
+  "quality_score": 0.95,
+  "tags": [
+    "afgiftstilsvar",
+    "godtgørelse",
+    "varsling",
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.98,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "afgiftstilsvar",
+      "godtgørelse",
+      "varsling",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:57:57.132978",
+    "prompt_hash": "33bfb87811005e178429c89b6e0f69dd",
+    "version": "1.0"
+  }
+}

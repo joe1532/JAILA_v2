@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 4b",
+  "subsection": "stk. 5",
+  "main_rule": "Aktieindkomst indgår ikke i den skattepligtige indkomst.(52)..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4b",
+    "§ 16H",
+    "§ 16",
+    "stk. 5",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "CFC-regler",
+    "aktieindkomst"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "aktieindkomst"
+    ],
+    "øvrige": [
+      "CFC-regler"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Aktieindkomst indgår ikke i den skattepligtige indkomst.(52)...",
+    "chunk_id": "5a49df0b-2cfe-4d30-a9fd-6f182f83ccb1",
+    "structure_id": "5.4",
+    "summary": "Fallback chunk for Stk. 5. Aktieindkomst indgår ikke i den skattepligtige indkomst.(52)...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Aktieindkomst indgår ikke i den skattepligtige indkomst.(52)...\nStk. 5. Aktieindkomst indgår ikke i den skattepligtige indkomst.(52) § 4b. (53)CFC-indkomst (Controlled Foreign Company) omfatter det samlede beløb af indkomst som omhandlet i ligningslovens § 16Hog§ 16 I, stk. 6 og 7.(54)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.563646",
+    "prompt_hash": "fa4d2d8f528b605de76d9dbe29aeb5d4",
+    "version": "1.0"
+  }
+}

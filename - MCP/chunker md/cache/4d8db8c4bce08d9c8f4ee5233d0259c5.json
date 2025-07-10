@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 30",
+  "subsection": "stk. 1",
+  "main_rule": "(755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige person..",
+  "conditions": [],
+  "exceptions": [
+    "virksomheder omfattet af personskattelovens § 4, stk"
+  ],
+  "related_sections": [
+    "§ 30",
+    "§ 4",
+    "stk. 1",
+    "stk. 3",
+    "nr. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 30. A. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige person...",
+    "chunk_id": "96ca9a42-9652-4e3d-9333-259584670ac5",
+    "structure_id": "161",
+    "summary": "Fallback chunk for § 30. A. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige person...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 30. A. (755) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige person...\n1)\tden person, som behandlingen vedrører, deltager i virksomhedens drift med en personlig arbejdsindsats af ikke uvæsentligt omfang(756) og\n2)\teventuelle medarbejdere i virksomheder, der drives af den selvstændigt erhvervsdrivende, bortset fra virksomheder omfattet af personskattelovens § 4, stk. 1, nr. 9 eller 11, med mindst to ejere som led i virksomhedernes generelle personalepolitik senest samtidig med etableringen af ordningen for den selvstændigt erhvervsdrivende er tilbudt(757) en tilsvarende ordning med skattefrihed for arbejdsgiverbetalt behandling for misbrug af medicin, alkohol eller andre rusmidler eller rygeafvænning, jf. § 30. Hvis der efter § 30, stk. 3, 2. pkt., er fastsat generelle anciennitetskrav, skal den selvstændigt erhvervsdrivende og en eventuel ægtefælle opfylde et tilsvarende anciennitetskrav.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.223754",
+    "prompt_hash": "4d8db8c4bce08d9c8f4ee5233d0259c5",
+    "version": "1.0"
+  }
+}

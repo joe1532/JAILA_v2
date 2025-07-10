@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "11, ikke skal anvendes for indkomst ved udlejning af aktiver, som er anskaffet inden den 19",
+  "conditions": [
+    "det efter rådets skøn må anses som godtgjort, at udlejningen indgår i et generationsskifte, eller særlige omstændigheder i øvrigt taler derfor"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 1",
+    "nr. 11"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "værdiansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "værdiansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1993,
+    "title": "Stk. 8. Skatterådet kan tillade, at reglen i stk. 1, nr. 11, ikke sk...",
+    "chunk_id": "7ba3e95b-1738-40c6-a07d-cca804254035",
+    "structure_id": "4.6",
+    "summary": "Fallback chunk for Stk. 8. Skatterådet kan tillade, at reglen i stk. 1, nr. 11, ikke sk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Skatterådet kan tillade, at reglen i stk. 1, nr. 11, ikke sk...\nStk. 8. Skatterådet kan tillade, at reglen i stk. 1, nr. 11, ikke skal anvendes for indkomst ved udlejning af aktiver, som er anskaffet inden den 19. maj 1993, når det efter rådets skøn må anses som godtgjort, at udlejningen indgår i et generationsskifte, eller særlige omstændigheder i øvrigt taler derfor.(40)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:19.981820",
+    "prompt_hash": "aa7e8246cc3ddf41db1dc3995a52fc21",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 4. Medfører en ændret årsopgørelse, at der fremkommer overskyde...",
+    "chunk_id": "d4630c27-36d6-4f0c-8431-f7041323b2ef",
+    "structure_id": "7.86.4",
+    "summary": "Fallback chunk for Stk. 4. Medfører en ændret årsopgørelse, at der fremkommer overskyde...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Medfører en ændret årsopgørelse, at der fremkommer overskyde...\nStk. 4. Medfører en ændret årsopgørelse, at der fremkommer overskydende skat eller yderligere overskydende skat, tilbagebetales beløbet med godtgørelse efter § 62, stk. 2, og eventuelle renter efter § 62, stk. 3, 2. pkt., inden udgangen af den måned, der følger nærmest efter udskrivningsdatoen. Told- og skatteforvaltningen kan vælge, atde yderligere renter, der skal beregnes, hvis udbetalingen forsinkes i forhold til den udbetalingsdag, der blev lagt til grund ved den automatiske renteberegning efter 1. pkt., beregnes af det samlede beløb, der inklusive renter forventedes udbetalt denne dag. Inden tilbagebetaling finder sted, modregnes eventuelle restancer af personlig skat med påløbne morarenter, uanset om renterne er forfaldne. Modregningen kræver ingen særskilt erklæring herom fra told- og skatteforvaltningen(256).",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.410795",
+    "prompt_hash": "d7be6373831ab31a99a0efb843794d00",
+    "version": "1.0"
+  }
+}

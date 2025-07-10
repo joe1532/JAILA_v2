@@ -1,0 +1,54 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 29",
+  "subsection": "stk. 2",
+  "main_rule": "Summen af modtagne udbytter i stk. 1 forhøjes, i det omfang den skattepligtige af udbyttepræferenceaktier i det pågældende selskab har modtaget tilsvarende udbytter.",
+  "conditions": [
+    "modtagne udbytter i stk. 1",
+    "udbyttepræferenceaktier"
+  ],
+  "exceptions": [
+    "udbytter, som ikke allerede har reduceret tabsfradrag efter stk. 1"
+  ],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "udbytte",
+    "skattepligt",
+    "tabsfradrag"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2023,
+    "title": "Stk. 2. Summen af modtagne udbytter i stk. 1 forhøjes",
+    "chunk_id": "d3f8e6b4-9c3e-4f8b-9b2f-3f4e8c9d5a6b",
+    "structure_id": "9.1",
+    "summary": "Reglen beskriver forhøjelse af summen af modtagne udbytter i det omfang, der er modtaget tilsvarende udbytter fra udbyttepræferenceaktier."
+  },
+  "embedding_text": "Stk. 2. Summen af modtagne udbytter i stk. 1 forhøjes, i det omfang den skattepligtige af udbyttepræferenceaktier i det pågældende selskab har modtaget tilsvarende udbytter, som ikke allerede har reduceret tabsfradrag efter stk. 1.",
+  "quality_score": 0.9,
+  "tags": [
+    "tabsfradrag",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tabsfradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:28:06.994922",
+    "prompt_hash": "0c5264916a8429476b41c7958b38138d",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 40",
+  "subsection": "stk. 3",
+  "main_rule": "Landsskatteretten afgør sager, som Skatteministeriet har ind..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 40",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Landsskatteretten afgør sager, som Skatteministeriet har ind...",
+    "chunk_id": "729aba56-7495-496f-831a-1e1d4b7f77ec",
+    "structure_id": "2.15.2",
+    "summary": "Fallback chunk for Stk. 3. Landsskatteretten afgør sager, som Skatteministeriet har ind...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Landsskatteretten afgør sager, som Skatteministeriet har ind...\nStk. 3. Landsskatteretten afgør sager, som Skatteministeriet har indbragt for Landsskatteretten efter § 40, stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:29.879946",
+    "prompt_hash": "a81ce245bab0a844ae984d1d845ee9bb",
+    "version": "1.0"
+  }
+}

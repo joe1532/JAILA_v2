@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Den, som har indeholdt skat efter denne lov, hæfter over for..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Den, som har indeholdt skat efter denne lov, hæfter over for...",
+    "chunk_id": "d588e293-14c2-44ac-8f42-b2f2063a545f",
+    "structure_id": "8.2.1",
+    "summary": "Fallback chunk for Stk. 2. Den, som har indeholdt skat efter denne lov, hæfter over for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Den, som har indeholdt skat efter denne lov, hæfter over for...\nStk. 2. Den, som har indeholdt skat efter denne lov, hæfter over for det offentlige for betaling af det indeholdte beløb.(314)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.619793",
+    "prompt_hash": "50d596035c8a5e8c16cc8526e3b1a6a5",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Med henblik på kontrol af indeholdelsespligten efter denne o..",
+  "conditions": [],
+  "exceptions": [
+    "gennemføres på en ejendom, der alene tjener til privatbolig eller fritidsbolig"
+  ],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Med henblik på kontrol af indeholdelsespligten efter denne o...",
+    "chunk_id": "dcc66dab-4caa-41b0-b2a1-2aa1bc4eded5",
+    "structure_id": "10.7.4",
+    "summary": "Fallback chunk for Stk. 5. Med henblik på kontrol af indeholdelsespligten efter denne o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Med henblik på kontrol af indeholdelsespligten efter denne o...\nStk. 5. Med henblik på kontrol af indeholdelsespligten efter denne og andre skattelove (arbejdsgiverkontrollen) har told- og skatteforvaltningen, hvis det skønnes nødvendigt, til enhver tid mod behørig legitimation uden retskendelse adgang til arbejdssteder, hvor det skønnes at der udføres lønnet arbejde for en arbejdsgiver. Personer, der ved kontrol som nævnt i 1. pkt. skønnes at udføre beskæftigelse hos den pågældende arbejdsgiver, har pligt til at oplyse navn, adresse, fødselsdato, om der består et ansættelsesforhold, og, hvor dette er tilfældet, ansættelsesperiode og løn- og ansættelsesvilkår. Kontrol som nævnt i 1. pkt., kan dog ikke gennemføres på en ejendom, der alene tjener til privatbolig eller fritidsbolig.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.339177",
+    "prompt_hash": "6dd3e76683d353f62b71cae69af0ed96",
+    "version": "1.0"
+  }
+}

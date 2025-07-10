@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 35",
+  "subsection": "stk. 4",
+  "main_rule": "(157)Told- og skatteforvaltningen kan efter anmodning fra en..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35",
+    "stk. 4",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (157)Told- og skatteforvaltningen kan efter anmodning fra en...",
+    "chunk_id": "340a920e-a529-4674-b87a-27326ecc9fbd",
+    "structure_id": "3.20.3",
+    "summary": "Fallback chunk for Stk. 4. (157)Told- og skatteforvaltningen kan efter anmodning fra en...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (157)Told- og skatteforvaltningen kan efter anmodning fra en...\nStk. 4. (157)Told- og skatteforvaltningen kan efter anmodning fra en klageberettiget, jf. § 35 a, stk. 2, eller af egen drift ekstraordinært genoptage en vurdering eller en del af en vurdering eller foretage en vurdering eller en del af en vurdering uanset den frist, der er nævnt i stk. 1, hvis hidtidig praksis endeligt underkendes ved en dom eller ved en afgørelse fra skatteankeforvaltningen, et vurderingsankenævn eller Landsskatteretten, eller hvis en praksisændring i andre tilfælde offentliggøres af Skatteministeriet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.215700",
+    "prompt_hash": "84904cac81e200b5c6f43d63f46cad68",
+    "version": "1.0"
+  }
+}

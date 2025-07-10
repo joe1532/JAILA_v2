@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5a1df5a8-0ff6-4a71-969e-fcc4794e1a59",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler:",
+      "2.\t(3) personer, der uden at have bopæl her i landet opholder"
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      15,
+      17
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T14:59:14.473045"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → 2.\t(3) personer, der uden at have bopæl her i landet opholder\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "3",
+      "char_offset": 3,
+      "context": "2.\t(3) personer, der uden "
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → 2.\t(3) personer, der uden at have bopæl her i landet opholder: 2.\t(3) personer, der uden at have bopæl her i landet opholder\nsig her i et tidsrum af mindst 6 måneder, heri medregnet kortvarige ophold i udlandet på grund af ferie eller lignende,...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:59:14.474554",
+    "prompt_hash": "ba3ace08ea6e0c8d8f69fb8db525f327",
+    "version": "1.0"
+  }
+}

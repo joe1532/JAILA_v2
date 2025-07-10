@@ -1,0 +1,46 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§ 20",
+  "subsection": "b",
+  "main_rule": "Ved vurdering af fast ejendom, der foretages efter forudgående deklaration, anvendes vurderingen fra tidspunktet for dens indtræden.",
+  "conditions": [
+    "forudgående deklaration"
+  ],
+  "exceptions": [
+    "medmindre skatteministeren fastsætter et senere tidspunkt"
+  ],
+  "related_sections": [
+    "§ 20"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fast ejendom",
+    "vurdering",
+    "deklaration"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 2025,
+    "title": "Vurdering af fast ejendom efter deklaration",
+    "chunk_id": "d3b5f8a2-9c3e-4f8b-8f3e-9b7f3e2c9a1b",
+    "structure_id": "3.4",
+    "summary": "Reglen omhandler vurdering af fast ejendom efter deklaration, hvor vurderingen anvendes fra deklarationens indtræden, med mulighed for skatteministeren at fastsætte et senere tidspunkt."
+  },
+  "embedding_text": "§ 20. b. Ved vurdering af fast ejendom, der foretages efter forudgående deklaration, anvendes vurderingen fra tidspunktet for dens indtræden, medmindre skatteministeren fastsætter et senere tidspunkt.",
+  "quality_score": 0.9,
+  "tags": [
+    "fast ejendom"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "fast ejendom"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:48.684153",
+    "prompt_hash": "9d2674f0a214427b342931e2fb1885c4",
+    "version": "1.0"
+  }
+}

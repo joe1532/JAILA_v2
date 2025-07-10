@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Endvidere finder lovens regler om aktier tilsvarende anvende..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Endvidere finder lovens regler om aktier tilsvarende anvende...",
+    "chunk_id": "735ca809-c4f6-4550-99b8-a4104bb4f040",
+    "structure_id": "1.2",
+    "summary": "Fallback chunk for Stk. 3. Endvidere finder lovens regler om aktier tilsvarende anvende...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Endvidere finder lovens regler om aktier tilsvarende anvende...\nStk. 3. Endvidere finder lovens regler om aktier tilsvarende anvendelse på konvertible obligationer.(3)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:41.150065",
+    "prompt_hash": "8fcce61f251073e171fd8bf388fba7d8",
+    "version": "1.0"
+  }
+}

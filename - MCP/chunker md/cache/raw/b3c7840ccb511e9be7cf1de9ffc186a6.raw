@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a8090871-5fb1-4cd3-8fbc-c9fb85e21597",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t55. Godtgørelse ydes i følgende tilfælde:(297)",
+      "6)\tI en sag omfattet af lov om mekanismer til bilæggelse af skattetvister i Den Europæiske Union, når det er de danske myndigheders afgørelse, som har givet anledning til sagen, og godtgørelse kan ydes, hvis afgørelsen, som har givet anledning til sagen, er af en type, som kan påklages til en administrativ klageinstans som nævnt i nr. 1-4.(303)"
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      853,
+      854
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:50:13.957173"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t55. Godtgørelse ydes i følgende tilfælde:(297) → 6)\tI en sag omfattet af lov om mekanismer til bilæggelse af skattetvister i Den Europæiske Union, når det er de danske myndigheders afgørelse, som har givet anledning til sagen, og godtgørelse kan ydes, hvis afgørelsen, som har givet anledning til sagen, er af en type, som k",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "303",
+      "char_offset": 341,
+      "context": "som nævnt i nr. 1-4.(303)"
+    }
+  ],
+  "text_for_embedding": "§\t55. Godtgørelse ydes i følgende tilfælde:(297) → 6)\tI en sag omfattet af lov om mekanismer til bilæggelse af skattetvister i Den Europæiske Union, når det er de danske myndigheders afgørelse, som har givet anledning til sagen, og godtgørelse kan ydes, hvis afgørelsen, som har givet anledning til sagen, er af en type, som kan påklages til en administrativ klageinstans som nævnt i nr. 1-4.(303): 6)\tI en sag omfattet af lov om mekanismer til bilæggelse af skattetvister i Den Europæiske Union, når det er de danske myndigheders afgørelse, som har givet anledning til sagen, og godtgørelse kan ydes, hvis afgørelsen, som har givet anledning til sagen, er af en type, som kan påklages til en administrativ klageinstans som nævnt i nr. 1-4.(303)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:50:13.957445",
+    "prompt_hash": "b3c7840ccb511e9be7cf1de9ffc186a6",
+    "version": "1.0"
+  }
+}

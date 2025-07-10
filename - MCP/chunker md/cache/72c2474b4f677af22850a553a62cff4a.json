@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Genanskaffelsen skal ske enten i det indkomstår, hvori fortj..",
+  "conditions": [
+    "ganske særlige omstændigheder taler derfor, kan fristen forlænges efter ansøgning fra den skattepligtige"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Genanskaffelsen skal ske enten i det indkomstår, hvori fortj...",
+    "chunk_id": "c57c7ae0-b958-41b8-8a34-7fb5e62f5ba8",
+    "structure_id": "19.4",
+    "summary": "Fallback chunk for Stk. 4. Genanskaffelsen skal ske enten i det indkomstår, hvori fortj...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Genanskaffelsen skal ske enten i det indkomstår, hvori fortj...\nStk. 4. Genanskaffelsen skal ske enten i det indkomstår, hvori fortjenesten konstateres, eller i det nærmest følgende indkomstår. Når ganske særlige omstændigheder taler derfor, kan fristen forlænges efter ansøgning fra den skattepligtige.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.525872",
+    "prompt_hash": "72c2474b4f677af22850a553a62cff4a",
+    "version": "1.0"
+  }
+}

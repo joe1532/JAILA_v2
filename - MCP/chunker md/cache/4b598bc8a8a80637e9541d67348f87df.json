@@ -1,0 +1,47 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 33A",
+  "subsection": "stk. 7",
+  "main_rule": "Der ydes ikke omkostningsgodtgørelse efter dette kapitel for klager over afgørelser om omkostningsgodtgørelse eller for klager over afgørelser efter lov om inddrivelse af gæld til det offentlige.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [
+    "lov om inddrivelse af gæld til det offentlige"
+  ],
+  "legal_concepts": [
+    "omkostningsgodtgørelse",
+    "klager",
+    "afgørelser",
+    "refusion af udbytteskat"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Omkostningsgodtgørelse",
+    "chunk_id": "d3b07384-d9a7-4f3b-9f3b-2f3b9f3b9f3b",
+    "structure_id": "4.28.6",
+    "summary": "Stk. 7 fastslår, at der ikke ydes omkostningsgodtgørelse for klager over afgørelser om omkostningsgodtgørelse eller afgørelser efter lov om inddrivelse af gæld til det offentlige."
+  },
+  "embedding_text": "Stk. 7. Der ydes ikke omkostningsgodtgørelse efter dette kapitel for klager over afgørelser om omkostningsgodtgørelse eller for klager over afgørelser efter lov om inddrivelse af gæld til det offentlige. Endvidere ydes der ikke omkostningsgodtgørelse for klager over afgørelser om tilbagekaldelse af afgørelser om refusion af udbytteskat eller afslag på anmodninger om refusion af udbytteskat.",
+  "quality_score": 0.9,
+  "tags": [
+    "omkostningsgodtgørelse",
+    "refusion af udbytteskat"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "omkostningsgodtgørelse",
+      "refusion af udbytteskat"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:12:24.649637",
+    "prompt_hash": "4b598bc8a8a80637e9541d67348f87df",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Skatteankeforvaltningen kan anmode den myndighed, der har tr..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Skatteankeforvaltningen kan anmode den myndighed, der har tr...",
+    "chunk_id": "47dd4325-457d-4dc2-925e-c2ebaf71a502",
+    "structure_id": "4.5.1",
+    "summary": "Fallback chunk for Stk. 2. Skatteankeforvaltningen kan anmode den myndighed, der har tr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Skatteankeforvaltningen kan anmode den myndighed, der har tr...\nStk. 2. Skatteankeforvaltningen kan anmode den myndighed, der har truffet den påklagede afgørelse, om at være repræsenteret ved mødet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.528370",
+    "prompt_hash": "1b8cbda96253efbf32f74141862cdb35",
+    "version": "1.0"
+  }
+}

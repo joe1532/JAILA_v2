@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c8580b5b-0f30-4eb3-86c4-549cfa461dce",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "Stk. 7. Virksomhed med investering i aktier og erhvervelse af fordringer, gæld og finansielle kontrakter omfattet af kursgevinstloven anses kun for udøvelse af erhverv efter stk. 1, nr. 4, når der foreligger næringsvirksomhed. Dette gælder dog ikke, hvis en nærtstående, jf. ligningslovens § 2, stk. 2, 5. og 6. pkt., eller en fysisk eller juridisk person, hvormed personen eller dødsboet har en forbindelse som omhandlet i ligningslovens § 2, udøver erhvervsvirksomhed i Danmark og virksomheden som nævnt i 1. pkt. indgår som et integreret led heri.(41)"
+    ],
+    "section_info": {
+      "stykke": "7"
+    },
+    "line_range": [
+      105,
+      106
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:15:29.224711"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 7. Virksomhed med investering i aktier og erhvervelse af fordring",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "41",
+      "char_offset": 550,
+      "context": "integreret led heri.(41)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → Stk. 7. Virksomhed med investering i aktier og erhvervelse af fordringer, gæld og finansielle kontrakter omfattet af kursgevinstloven anses kun for udøvelse af erhverv efter stk. 1, nr. 4, når der foreligger næringsvirksomhed. Dette gælder dog ikke, hvis en nærtstående, jf. ligningslovens § 2, stk. 2, 5. og 6. pkt., eller en fysisk eller juridisk person, hvormed personen eller dødsboet har en forbindelse som omhandlet i ligningslovens § 2, udøver erhvervsvirksomhed i Danmark og virksomheden som nævnt i 1. pkt. indgår som et integreret led heri.(41): Stk. 7. Virksomhed med investering i aktier og erhvervelse af fordringer, gæld og finansielle kontrakter omfattet af kursgevinstloven anses kun for udøvelse af erhverv efter stk. 1, nr. 4, når der foreligger næringsvirksomhed. Dette gælder dog ikke, hvis en nærtstående, jf. ligningslovens § 2, stk. 2, 5. og 6. pkt., eller en fysisk eller juridisk person, hvormed personen eller dødsboet har en forbindelse som omhandlet i ligningslovens § 2, udøver erhvervsvirksomhed i Danmark og virksomheden som ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:29.224862",
+    "prompt_hash": "c14e34eb78c542adc07bcb718ab5fb03",
+    "version": "1.0"
+  }
+}

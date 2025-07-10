@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "37e3e283-8233-43f0-8d7a-29da067b5931",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser.",
+      "Stk. 15. (643)Værdien af fri kost beskattes ikke, hvis pædagogisk spisetræning indgår som en del af den ansattes arbejde og den ansatte spiser sammen med og får samme mad som de personer, den ansatte spisetræner med."
+    ],
+    "section_info": {
+      "stykke": "15"
+    },
+    "line_range": [
+      1013,
+      1014
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:42:14.184589"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når til",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "643",
+      "char_offset": 9,
+      "context": "Stk. 15. (643)Værdien af fri kost "
+    }
+  ],
+  "text_for_embedding": "§ 16. (598)Ved opgørelsen af den skattepligtige indkomst medregnes tilskud til telefon uden for arbejdsstedet, jf. stk. 2, samt efter reglerne i stk. 3-14 vederlag i form af formuegoder af pengeværdi, sparet privatforbrug og værdien af helt eller delvis vederlagsfri benyttelse af andres formuegoder, jf. statsskattelovens §§ 4-6, når tilskuddet eller godet modtages som led i et ansættelsesforhold eller som led i en aftale om ydelse af personligt arbejde i øvrigt.(599) Tilsvarende gælder personer, der er valgt til medlem af eller medhjælp for bestyrelser, udvalg, kommissioner, råd, nævn eller andre kollektive organer, herunder Folketinget, regionsråd og kommunalbestyrelser. → Stk. 15. (643)Værdien af fri kost beskattes ikke, hvis pædagogisk spisetræning indgår som en del af den ansattes arbejde og den ansatte spiser sammen med og får samme mad som de personer, den ansatte spisetræner med.: Stk. 15. (643)Værdien af fri kost beskattes ikke, hvis pædagogisk spisetræning indgår som en del af den ansattes arbejde og den ansatte spiser sammen med og får samme mad som de personer, den ansatte spisetræner med....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:42:14.184821",
+    "prompt_hash": "a6551685e489bd43f230310f4f1de07e",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "(121) Hvis personen på fraflytningstidspunktet ejede fordrin..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (121) Hvis personen på fraflytningstidspunktet ejede fordrin...",
+    "chunk_id": "5fc53bb4-af04-4276-b1bb-6afbc4aa9d7e",
+    "structure_id": "45.4",
+    "summary": "Fallback chunk for Stk. 5. (121) Hvis personen på fraflytningstidspunktet ejede fordrin...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (121) Hvis personen på fraflytningstidspunktet ejede fordrin...\nStk. 5. (121) Hvis personen på fraflytningstidspunktet ejede fordringer og kontrakter, hvorpå der samlet blev opgjort et nettotab, kan der ske en forhøjelse af handelsværdien for de fordringer og kontrakter, som personen fortsat ejer på tilflytningstidspunktet. Forhøjelsen sker med den andel af nettotabet, der svarer til fordringens eller kontraktens forholdsmæssige andel af den samlede værdi på tilflytningstidspunktet af de fordringer og kontrakter, som indgik ved opgørelsen af nettotabet, og som fortsat er i personens besiddelse ved tilbageflytningen til Danmark. Har en kontrakt negativ værdi på tilflytningstidspunktet, sker der ingen regulering af værdien, og ved fastsættelse af den samlede værdi på tilflytningstidspunktet, jf. 2. pkt., sættes kontraktens værdi til 0. Er den samlede værdi på tilflytningstidspunktet af de i 2. pkt. nævnte fordringer og kontrakter negativ, sker der ingen regulering af handelsværdien.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.112657",
+    "prompt_hash": "027a0baf82cd042b518f1a9814bda54f",
+    "version": "1.0"
+  }
+}

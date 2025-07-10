@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b9ca55ac-4d87-48ec-a695-08dad5fd4ba0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til danske aktie- eller anpartsselskaber, men som er hjemmehørende i lande uden for EU.(236) Som fusionsdato anses i denne sammenhæng datoen for aktieombytningen. Anvendelse af reglerne i 1. pkt. er betinget af, at der er opnået tilladelse hertil fra told- og skatteforvaltningen. Told- og skatteforvaltningen kan fastsætte særlige vilkår for tilladelsen.(237) 1.-4. pkt. finder ikke anvendelse, når det erhvervede eller det erhvervende selskab ved beskatningen her i landet anses for at være en transparent enhed.",
+      "Stk. 3. (240)Told- og skatteforvaltningen kan tillade, at der ikke sker beskatning efter §§ 9, 12-14, 17, 18, 19 A-19 C og22 i tilfælde, hvor et selskab erhverver hele aktiekapitalen i et andet selskab, eller hvor et selskab, deri forvejen ejer aktier i et andet selskab, erhverver resten af aktiekapitalen i det andet selskab. Det er en betingelse, at aktionærerne i det andet selskab som vederlag alene modtager aktier i det første selskab og eventuelt en kontant udligningssum. Fusionsskattelovens §§ 9-11 finder tilsvarende anvendelse."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      552,
+      553
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:24:58.066471"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til da",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "240",
+      "char_offset": 8,
+      "context": "Stk. 3. (240)Told- og skatteforva"
+    }
+  ],
+  "text_for_embedding": "§ 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til danske aktie- eller anpartsselskaber, men som er hjemmehørende i lande uden for EU.(236) Som fusionsdato anses i denne sammenhæng datoen for aktieombytningen. Anvendelse af reglerne i 1. pkt. er betinget af, at der er opnået tilladelse hertil fra told- og skatteforvaltningen. Told- og skatteforvaltningen kan fastsætte særlige vilkår for tilladelsen.(237) 1.-4. pkt. finder ikke anvendelse, når det erhvervede eller det erhvervende selskab ved beskatningen her i landet anses for at være en transparent enhed. → Stk. 3. (240)Told- og skatteforvaltningen kan tillade, at der ikke sker beskatning efter §§ 9, 12-14, 17, 18, 19 A-19 C og22 i tilfælde, hvor et selskab erhverver hele aktiekapitalen i et andet selskab, eller hvor et selskab, deri forvejen ejer aktier i et andet selskab, erhverver resten af aktiekapitalen i det andet selskab. Det er en betingelse, at aktionærerne i det andet selskab som vederlag alene modtager aktier i det første selskab og eventuelt en kontant udligningssum. Fusionsskattelovens §§ 9-11 finder tilsvarende anvendelse.: Stk. 3. (240)Told- og skatteforvaltningen kan tillade, at der ikke sker beskatning efter §§ 9, 12-14, 17, 18, 19 A-19 C og22 i tilfælde, hvor et selskab erhverver hele aktiekapitalen i et andet selskab, eller hvor et selskab, deri forvejen ejer aktier i et andet selskab, erhverver resten af aktiekapitalen i det andet selskab. Det er en betingelse, at aktionærerne i det andet selskab som vederlag alene modtager aktier i det første selskab og eventuelt en kontant udligningssum. Fusionsskattelovens...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:24:58.066557",
+    "prompt_hash": "bbb109b79eecb7dfdef120971eadddb4",
+    "version": "1.0"
+  }
+}

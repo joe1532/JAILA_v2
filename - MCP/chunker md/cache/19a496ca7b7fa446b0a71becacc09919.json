@@ -1,0 +1,68 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 6",
+  "main_rule": "Det er uden betydning for, hvornår den faktiske udnyttelsesk..",
+  "conditions": [
+    "den faktiske udnyttelsesk",
+    "den faktiske udnyttelseskurs for købe- eller tegningsretter henholdsvis den faktiske købskurs for aktier efter stk",
+    "reguleringen er indeholdt i aftalen, og når reguleringen alene har til formål at fastholde værdien af købe- eller tegningsretten henholdsvis aktien uændret",
+    "det har haft sit første kommercielle salg(199)",
+    "det første kommercielle salg er foretaget, ske i forhold til det første selskab, der med hensyn til de pågældende aktiver var indskydende selskab i en skattefri omstrukturering efter fusionsskatteloven(200)",
+    "selskabet modtager støtte, i form af at den ansatte tildeles vederlag efter stk",
+    "tilbagebetaling af støtte, som Europa-Kommissionen ved en tidligere afgørelse har erklæret ulovlig og uforenelig med det indre marked(203)"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "§ 34",
+    "§ 17",
+    "stk. 6",
+    "stk. 4",
+    "stk. 7",
+    "stk. 1",
+    "stk. 2",
+    "stk. 3",
+    "stk. 5",
+    "nr. 2",
+    "nr. 1",
+    "nr. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "selvangivelse",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "selvangivelse",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Det er uden betydning for, hvornår den faktiske udnyttelsesk...",
+    "chunk_id": "c5ed5d87-6d5d-4e65-95b3-69e92252efbe",
+    "structure_id": "39.5",
+    "summary": "Fallback chunk for Stk. 6. Det er uden betydning for, hvornår den faktiske udnyttelsesk...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Det er uden betydning for, hvornår den faktiske udnyttelsesk...\nStk. 6. Det er uden betydning for, hvornår den faktiske udnyttelseskurs for købe- eller tegningsretter henholdsvis den faktiske købskurs for aktier efter stk. 4 og 5 foreligger, at udnyttelseskursen eller antallet af købe- eller tegningsretter henholdsvis købskursen eller antallet af aktier skal reguleres ved en kapitalforhøjelse til andet end markedskursen eller ved fondsaktieudstedelse, kapitalnedsættelse, udbytteudlodning, aktieombytning, aktiesplit, rekapitalisering, fusion, spaltning eller tilførsel af aktiver, når reguleringen er indeholdt i aftalen, og når reguleringen alene har til formål at fastholde værdien af købe- eller tegningsretten henholdsvis aktien uændret. Stk. 7. (191) Skattefriheden efter stk. 1, jf. stk. 2, nr. 2, 4. pkt., er betinget af følgende:\n1)\tSelskabet, hvor personen er ansat, har på det tidspunkt, hvor aftalen indgås, i et af de to seneste godkendte årsregnskaber haft højst 50 ansatte(192). Antallet af ansatte opgøres efter reglerne i årsregnskabsloven(193). Hvis selskabet i et regnskabsår er indgået i en koncern, jf. årsregnskabslovens bilag\n1,\tB, nr. 1, opgøres antallet af ansatte for koncernen som helhed(194).\n2)\tSelskabet, hvor personen er ansat, har på det tidspunkt, hvor aftalen indgås, i et af de to seneste godkendte årsregnskaber haft en nettoomsætning, der ikke oversteg 15 mio. kr., eller en balancesum, der ikke oversteg 15 mio. kr(195). Den årlige nettoomsætning og balancesum opgøres efter reglerne i årsregnskabslovens § 7, stk. 3(196). Hvis selskabet i et regnskabsår er indgået i en koncern, jf. årsregnskabslovens bilag\n1,\tB, nr. 1, opgøres nettoomsætning og balancesum for koncernen som helhed(197).\n3)\tSelskabet, hvor personen er ansat, har været aktivt på et marked i mindre end 5 år før kalenderåret, hvor aftalen ind- gås(198). Selskabet anses for aktivt på et marked, når det har haft sit første kommercielle salg(199). Selskabet anses efter 1. pkt. for a...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.231431",
+    "prompt_hash": "19a496ca7b7fa446b0a71becacc09919",
+    "version": "1.0"
+  }
+}

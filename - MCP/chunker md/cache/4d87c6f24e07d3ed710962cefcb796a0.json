@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 289",
+  "subsection": "stk. 2",
+  "main_rule": "Begås overtrædelsen med forsæt til at unddrage det offentlig..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 289",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Begås overtrædelsen med forsæt til at unddrage det offentlig...",
+    "chunk_id": "fcdbe2b2-77cd-4e75-bea7-587107bac03d",
+    "structure_id": "9.1.1",
+    "summary": "Fallback chunk for Stk. 2. Begås overtrædelsen med forsæt til at unddrage det offentlig...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Begås overtrædelsen med forsæt til at unddrage det offentlig...\nStk. 2. Begås overtrædelsen med forsæt til at unddrage det offentlige skat,(338) eller foreligger der i øvrigt skærpende omstændighe- der,(339) kan straffen stige til fængsel indtil 1 år og 6 måneder, medmindre højere straf er forskyldt efter straffelovens § 289.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.052752",
+    "prompt_hash": "4d87c6f24e07d3ed710962cefcb796a0",
+    "version": "1.0"
+  }
+}

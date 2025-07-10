@@ -1,0 +1,63 @@
+{
+  "law": "",
+  "section": "§ 48",
+  "subsection": "stk. 10",
+  "main_rule": "3, er endeligt opfyldt ved indeholdelse af skat efter § 48 B og erlæggelse af arbejdsmarkedsbidrag",
+  "conditions": [
+    "den skattepligtige ansøger om opholdstilladelse efter udlændingelovens § 7",
+    "udbyttets retmæssige ejer er skattemæssigt hjemmehørende i et af de i ligningslovens § 5 H, stk",
+    "anvendelsen af 3"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 48",
+    "§ 7",
+    "§ 4",
+    "§ 5",
+    "§ 2",
+    "stk. 10",
+    "stk. 1",
+    "stk. 11",
+    "stk. 2",
+    "nr. 3",
+    "nr. 1",
+    "nr. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. Skattepligten i medfør af stk. 1, nr. 3, er endeligt opfyldt...",
+    "chunk_id": "482dda16-8c71-491e-a229-e2a5664a7e9d",
+    "structure_id": "1.2.9",
+    "summary": "Fallback chunk for Stk. 10. Skattepligten i medfør af stk. 1, nr. 3, er endeligt opfyldt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. Skattepligten i medfør af stk. 1, nr. 3, er endeligt opfyldt...\nStk. 10. Skattepligten i medfør af stk. 1, nr. 3, er endeligt opfyldt ved indeholdelse af skat efter § 48 B og erlæggelse af arbejdsmarkedsbidrag. Tilsvarende gælder for skattepligten i medfør af stk. 1, nr. 1 og 13-21, når den skattepligtige ansøger om opholdstilladelse efter udlændingelovens § 7. Personer, som er omfattet af stk. 1, nr. 3, kan dog vælge at blive beskattet, som om den pågældende var omfattet af stk. 1, nr. 1. Valget skal træffes senest den 1. maj i året efter det pågældende indkomstår. Valget kan omgøres til og med den 30. juni i det andet kalenderår efter indkomstårets udløb. Stk. 11. Indkomstskatten i medfør af stk. 1, nr. 6, udgør 27 pct. af de samlede udbytter, medmindre andet følger af 2.-6. pkt.(44) Indkomstskatten udgør 44 pct. af udbyttet af hovedaktionæraktier, jf. aktieavancebeskatningslovens § 4, når udbyttets retmæssige ejer er skattemæssigt hjemmehørende i et af de i ligningslovens § 5 H, stk. 2, anførte lande.(45) Indkomstskatten udgør 15 pct. af udbytte, hvis den kompetente myndighed i den stat, i Grønland eller på Færøerne, hvor personen er hjemmehørende, skal udveksle oplys-\nninger med de danske myndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager. Det er en betingelse for anvendelsen af 3. pkt., at personen ejer mindre end 10 pct. af aktiekapitalen i det udbyttegivende selskab. Hvis personen er hjemmehørende i et land uden for EU, er det endvidere en betingelse, at den pågældende sammen med koncernforbundne parter, jf. ligningslovens § 2, ejer mindre end 10 pct. af aktiekapitalen i det udbyttegivende selskab. 2.-5. pkt. omfatter også personer, der efter en dobbeltbeskatningsoverenskomst er hjemmehørende i en fremmed stat, i Grønland eller på Færøerne.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.320254",
+    "prompt_hash": "23416a8ed7d5f8b329f870bb2d7f5492",
+    "version": "1.0"
+  }
+}

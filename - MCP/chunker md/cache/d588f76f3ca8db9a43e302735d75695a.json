@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(107)En skattepligtig, der ønsker at få ændret sin ansættels..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "ansættelse"
+  ],
+  "tags": [
+    "indkomstskat",
+    "ejendomsskat",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat",
+      "ejendomsskat"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (107)En skattepligtig, der ønsker at få ændret sin ansættels...",
+    "chunk_id": "d98cf1f0-7bff-4180-aa8c-ad7a488847a6",
+    "structure_id": "3.13.1",
+    "summary": "Fallback chunk for Stk. 2. (107)En skattepligtig, der ønsker at få ændret sin ansættels...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (107)En skattepligtig, der ønsker at få ændret sin ansættels...\nStk. 2. (107)En skattepligtig, der ønsker at få ændret sin ansættelse af indkomstskat, ejendomsværdiskat, grundskyld eller dækningsafgift, skal senest den 1. maj i det fjerde år efter indkomstårets udløb fremlægge oplysninger af faktisk eller retlig karakter, der kan begrunde ændringen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:31.653997",
+    "prompt_hash": "d588f76f3ca8db9a43e302735d75695a",
+    "version": "1.0"
+  }
+}

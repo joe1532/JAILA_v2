@@ -1,0 +1,57 @@
+{
+  "law": "udbygning og drift af Flyvestation Skrydstrup eller i medfør af",
+  "section": "§ 1",
+  "subsection": "stk. 3",
+  "main_rule": "2, i lov om udbygning og drift af Flyvestation Skrydstrup eller i medfør af § 1, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 11",
+    "§ 6",
+    "§ 7",
+    "§ 56",
+    "§ 64",
+    "§ 161",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "udbygning_og_drift_af_flyvestation_skrydstrup_eller_i_medfør_af",
+    "year": 2025,
+    "title": "Stk. 3. (142)Gevinst ved salg til staten af ejendomme m.v. efter § 1...",
+    "chunk_id": "4e7ab482-eabd-432a-b646-5993cb3e7588",
+    "structure_id": "30.2",
+    "summary": "Fallback chunk for Stk. 3. (142)Gevinst ved salg til staten af ejendomme m.v. efter § 1...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (142)Gevinst ved salg til staten af ejendomme m.v. efter § 1...\nStk. 3. (142)Gevinst ved salg til staten af ejendomme m.v. efter § 11, stk. 2, i lov om udbygning og drift af Flyvestation Skrydstrup eller i medfør af § 1, stk. 1, og regler fastsat efter § 1, stk. 3, i lov om kompensation til naboer omkring Udrejsecenter Kærshovedgård skal ikke medregnes ved opgørelsen af den skattepligtige indkomst. Skattefritagelsen efter 1. pkt. omfatter ikke eventuelle genvundne afskrivninger(143) eller genanbragt(144) fortjeneste fra afståelse af en erhvervsejendom efter §§ 6 A, 6 C eller 10 i ejendomsavancebeskatningsloven. Bestemmelserne i ejendomsavancebeskatningslovens § 11, stk. 2, 2.-5. pkt., finder tilsvarende anvendelse.(145) § 7 G. (146)Til den skattepligtige indkomst medregnes ikke udlodning af beløb fra en andelsboligforening til andelshaverne, i det omfang beløbet hidrører fra et tilskud i henhold til byfornyelses- og boligforbedringslovens § 56, stk. 1, eller saneringslovens § 64 c eller lov om byfornyelse § 161, stk. 1(147).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.509193",
+    "prompt_hash": "592a44f35c5858824aef0bd7b98c467e",
+    "version": "1.0"
+  }
+}

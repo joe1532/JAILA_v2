@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "(238)Vurderingsankenævnet kan undlade at imødekomme en anmod..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (238)Vurderingsankenævnet kan undlade at imødekomme en anmod...",
+    "chunk_id": "a64f1cb9-e8dc-4fdc-9b77-adf60ea6eb8b",
+    "structure_id": "4.11.5",
+    "summary": "Fallback chunk for Stk. 6. (238)Vurderingsankenævnet kan undlade at imødekomme en anmod...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (238)Vurderingsankenævnet kan undlade at imødekomme en anmod...\nStk. 6. (238)Vurderingsankenævnet kan undlade at imødekomme en anmodning om afholdelse af et vurderingsankenævnsmøde, jf. stk. 4 og 5, hvor denne fremgangsmåde efter forholdene må anses for overflødig.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.594416",
+    "prompt_hash": "7a63786d2059b0c9d95e97d7ae50589d",
+    "version": "1.0"
+  }
+}

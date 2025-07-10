@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(53) Debitor skal for hvert indkomstår, indtil debitor blive..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (53) Debitor skal for hvert indkomstår, indtil debitor blive...",
+    "chunk_id": "1f902d28-be66-4b0e-95ce-151e7ec190a8",
+    "structure_id": "23.1",
+    "summary": "Fallback chunk for Stk. 2. (53) Debitor skal for hvert indkomstår, indtil debitor blive...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (53) Debitor skal for hvert indkomstår, indtil debitor blive...\nStk. 2. (53) Debitor skal for hvert indkomstår, indtil debitor bliver frigjort fra gælden, medregne en renteindtægt svarende til, at gevinsten udgjorde en fast negativ rente på lånet i perioden fra lånets stiftelse til det førstkommende tidspunkt af enten obligationernes udløb eller lånets udløb. Renteindtægten beregnes ud fra den aftalte afdragsprofil ved stiftelsen. Har debitor i perioder afdragsfrihed, foretages beregningen med denne forudsætning, hvis perioderne er fastlagt ved stiftelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.682810",
+    "prompt_hash": "8e97fcf3cbcc7172ffaea118a6fb1341",
+    "version": "1.0"
+  }
+}

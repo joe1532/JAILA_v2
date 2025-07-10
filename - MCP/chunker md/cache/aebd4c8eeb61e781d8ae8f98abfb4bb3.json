@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1f98e685-9797-45d5-95e6-405d3116618a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klagen, for vurderingsankenævnet, der påkender disse afgørelser i forbindelse med klagen.",
+      "Stk. 4. (236)Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for vurderingsankenævnet ved et vurderingsankenævnsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om et vurderingsankenævnsmøde."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      685,
+      686
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:21:03.993615"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klage",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "236",
+      "char_offset": 8,
+      "context": "Stk. 4. (236)Klageren kan anmode "
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klagen, for vurderingsankenævnet, der påkender disse afgørelser i forbindelse med klagen. → Stk. 4. (236)Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for vurderingsankenævnet ved et vurderingsankenævnsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om et vurderingsankenævnsmøde.: Stk. 4. (236)Klageren kan anmode om at få lejlighed til at udtale sig mundtligt for vurderingsankenævnet ved et vurderingsankenævnsmøde. Klageren kan på et hvilket som helst tidspunkt frafalde en anmodning om et vurderingsankenævnsmøde....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:21:03.994662",
+    "prompt_hash": "aebd4c8eeb61e781d8ae8f98abfb4bb3",
+    "version": "1.0"
+  }
+}

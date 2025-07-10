@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "",
+  "main_rule": "42).docx\nconverted_at: 2025-07-08T10:52:41.365444\nformat: legal_document\ntitle: Ligningsloven\n---\n\nLovbekendtgørelse 2025-04-11 nr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "nr. 42"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "indkomstskat",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Ukendt sektion",
+    "chunk_id": "a1644a2e-bb3a-427f-b0a8-a27b30a8e56a",
+    "structure_id": "",
+    "summary": "Fallback chunk for Ukendt sektion",
+    "status": "fallback"
+  },
+  "embedding_text": "---\nsource_file: Ligningsloven (2025-04-11 nr. 42).docx\nconverted_at: 2025-07-08T10:52:41.365444\nformat: legal_document\ntitle: Ligningsloven\n---\n\nLovbekendtgørelse 2025-04-11 nr. 42 om påligningen af indkomstskat til staten1)\n(*)\n(ligningsloven)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:22.857064",
+    "prompt_hash": "402cd077bb5a1f9483b2a855a64b635e",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "law": "boligforhold",
+  "section": "§ 59",
+  "subsection": "stk. 3",
+  "main_rule": "Beløb til vedligeholdelse og forbedring af ejendommen, som f..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 59",
+    "§ 63",
+    "§ 212",
+    "§ 122",
+    "stk. 3",
+    "stk. 2",
+    "nr. 963"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "boligforhold",
+    "year": 2010,
+    "title": "Stk. 3. Beløb til vedligeholdelse og forbedring af ejendommen, som f...",
+    "chunk_id": "bfdb2e0f-c387-4fbf-858c-3e746023e566",
+    "structure_id": "101.2",
+    "summary": "Fallback chunk for Stk. 3. Beløb til vedligeholdelse og forbedring af ejendommen, som f...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Beløb til vedligeholdelse og forbedring af ejendommen, som f...\nStk. 3. Beløb til vedligeholdelse og forbedring af ejendommen, som fradrages i den årlige indbetaling til ejendommens konto i Grundejernes Investeringsfond efter § 59, stk. 2, i lov om boligforhold, og udgifter, der afholdes af beløb, der udbetales af kontoen efter § 63 e i lov om leje, jf. lovbekendtgørelse nr. 963 af 11. august 2010 med senere ændringer, jf. § 212 i lov om leje, eller § 122 i lov om leje, kan ikke fradrages ved opgørelsen af den skattepligtige indkomst eller medregnes ved opgørelsen af grundlaget for skattemæssige afskrivninger og til anskaffelsessummen ved opgørelse af skattepligtig fortjeneste ved afståelse af ejendommen.(549) Udgifter til vedligeholdelse og forbedring af ejendommen anses for fortrinsvis at være afholdt af de beløb, der er nævnt i 1. pkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.143696",
+    "prompt_hash": "74264b272122335e686ce5122cc6f1b5",
+    "version": "1.0"
+  }
+}

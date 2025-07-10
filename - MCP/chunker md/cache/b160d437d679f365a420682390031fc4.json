@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "adb0cccf-1fce-4b95-9ac7-47465a979548",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 43.\t(290) Ved opgørelse af gevinst og tab på aktier efter § 26 ses der bort fra aktier, der er erhvervet den 18. november 1990 eller tidligere. Reglen i 1. pkt. gælder dog ikke, såfremt selskabet m.v. den 18. november 1993 eller senere tegner nye aktier til overkurs i forhold til aktiernes handelsværdi. Endvidere gælder reglen i 1. pkt. ikke for aktier, der er erhvervet fra et dødsbo ved udlodning med succession den 18. november 1993 eller senere. Har selskabet m.v. tegnet nye aktier til overkurs, jf. 2. pkt., kan selskabet m.v. for aktier erhvervet den 18. november 1990 eller tidligere anvende aktiernes handelsværdi den 19. maj 1993 eller den 18. november 1993 i stedet for anskaffelsessummen ved opgørelsen af den gennemsnitlige anskaffelsessum.(291)",
+      "Stk. 3. Uudnyttede fradragsberettigede tab som nævnt i aktieavancebeskatningslovens § 8, stk. 3, jf. § 43, stk. 1, og § 9 A, stk. 3, i"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      643,
+      648
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:39:52.274411"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 43.\t(290) Ved opgørelse af gevinst og tab på aktier efter § 26 ses der bort fra aktier, der er erhvervet den 18. november 1990 eller tidligere. Reglen i 1. pkt. gælder dog ikke, såfremt selskabet m.v. den 18. november 1993 eller senere tegner nye aktier til overkurs i forhold til aktiernes handelsværdi. Endvidere gælder",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "292",
+      "char_offset": 1210,
+      "context": "b for anvendt først.(292) Stk. 4. (293) Tab v"
+    },
+    {
+      "note_number": "293",
+      "char_offset": 1224,
+      "context": "først.(292) Stk. 4. (293) Tab ved skift af sk"
+    },
+    {
+      "note_number": "294",
+      "char_offset": 1589,
+      "context": "tierne er anskaffet.(294) Det opgjorte tab ef"
+    },
+    {
+      "note_number": "295",
+      "char_offset": 2085,
+      "context": "iernes handelsværdi.(295) Tabet bortfalder, h"
+    },
+    {
+      "note_number": "296",
+      "char_offset": 2222,
+      "context": "ære omfattet af § 8.(296) Livsforsikringssels"
+    }
+  ],
+  "text_for_embedding": "§ 43.\t(290) Ved opgørelse af gevinst og tab på aktier efter § 26 ses der bort fra aktier, der er erhvervet den 18. november 1990 eller tidligere. Reglen i 1. pkt. gælder dog ikke, såfremt selskabet m.v. den 18. november 1993 eller senere tegner nye aktier til overkurs i forhold til aktiernes handelsværdi. Endvidere gælder reglen i 1. pkt. ikke for aktier, der er erhvervet fra et dødsbo ved udlodning med succession den 18. november 1993 eller senere. Har selskabet m.v. tegnet nye aktier til overkurs, jf. 2. pkt., kan selskabet m.v. for aktier erhvervet den 18. november 1990 eller tidligere anvende aktiernes handelsværdi den 19. maj 1993 eller den 18. november 1993 i stedet for anskaffelsessummen ved opgørelsen af den gennemsnitlige anskaffelsessum.(291) → Stk. 3. Uudnyttede fradragsberettigede tab som nævnt i aktieavancebeskatningslovens § 8, stk. 3, jf. § 43, stk. 1, og § 9 A, stk. 3, i: Stk. 3. Uudnyttede fradragsberettigede tab som nævnt i aktieavancebeskatningslovens § 8, stk. 3, jf. § 43, stk. 1, og § 9 A, stk. 3, i\nlovbekendtgørelse nr. 171 af 6. marts 2009, fra indkomstårene 2002-2009 fradrages i nettogevinster efter § 9, stk. 1, i indkomståret 2010 eller senere, jf. dog 2.-6. pkt. Tab kan kun overføres til fradrag i senere indkomstår, hvis det ikke kan rummes i nettogevinster i et tidligere indkomstår. Hvis den skattepligtige anvender realisationsprincippet på porteføljea...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:39:52.287040",
+    "prompt_hash": "b160d437d679f365a420682390031fc4",
+    "version": "1.0"
+  }
+}

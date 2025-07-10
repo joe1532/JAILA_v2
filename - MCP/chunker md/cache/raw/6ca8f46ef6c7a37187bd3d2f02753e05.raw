@@ -1,0 +1,49 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 14",
+  "subsection": "stk. 2",
+  "main_rule": "Reglerne for told- og skatteforvaltningens sagsbehandling finder tilsvarende anvendelse for Skatterådets sagsbehandling.",
+  "conditions": [
+    "medmindre andet er bestemt ved lov",
+    "medmindre andet er bestemt efter stk. 4"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "sagsbehandling",
+    "told- og skatteforvaltning",
+    "Skatterådet"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Regler for Skatterådets sagsbehandling",
+    "chunk_id": "d3f8e5b2-4c3b-4f8e-9f1b-2f7e5b9c3a4d",
+    "structure_id": "2.4.1",
+    "summary": "Reglerne for told- og skatteforvaltningens sagsbehandling anvendes også for Skatterådets sagsbehandling, med undtagelser fastsat ved lov eller i stk. 4."
+  },
+  "embedding_text": "Stk. 2. Reglerne for told- og skatteforvaltningens sagsbehandling finder tilsvarende anvendelse for Skatterådets sagsbehandling, medmindre andet er bestemt ved lov eller efter stk. 4.",
+  "quality_score": 0.95,
+  "tags": [
+    "sagsbehandling",
+    "told- og skatteforvaltning",
+    "skatterådet"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "sagsbehandling",
+      "told- og skatteforvaltning",
+      "skatterådet"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:41:44.002272",
+    "prompt_hash": "6ca8f46ef6c7a37187bd3d2f02753e05",
+    "version": "1.0"
+  }
+}

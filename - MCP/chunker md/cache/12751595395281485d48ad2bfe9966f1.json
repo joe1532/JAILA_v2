@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Afgørelser truffet af Skatteankestyrelsen i sager om aktinds..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Afgørelser truffet af Skatteankestyrelsen i sager om aktinds...",
+    "chunk_id": "57c01add-cec4-4001-9363-fba747d053a5",
+    "structure_id": "5.15.1",
+    "summary": "Fallback chunk for Stk. 2. Afgørelser truffet af Skatteankestyrelsen i sager om aktinds...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Afgørelser truffet af Skatteankestyrelsen i sager om aktinds...\nStk. 2. Afgørelser truffet af Skatteankestyrelsen i sager om aktindsigt, sammenstilling af oplysninger og indsigt i databeskrivelser er ikke omfattet af denne bekendtgørelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:03.966154",
+    "prompt_hash": "12751595395281485d48ad2bfe9966f1",
+    "version": "1.0"
+  }
+}

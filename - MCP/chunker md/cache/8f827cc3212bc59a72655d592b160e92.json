@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "1 og2, tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (169)Vurderinger, der er revideret efter stk. 1 og2, tillægg...",
+    "chunk_id": "955a2cb3-bc54-4763-b370-534ecac5c6ee",
+    "structure_id": "3.21.5",
+    "summary": "Fallback chunk for Stk. 6. (169)Vurderinger, der er revideret efter stk. 1 og2, tillægg...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (169)Vurderinger, der er revideret efter stk. 1 og2, tillægg...\nStk. 6. (169)Vurderinger, der er revideret efter stk. 1 og2, tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:35.916473",
+    "prompt_hash": "8f827cc3212bc59a72655d592b160e92",
+    "version": "1.0"
+  }
+}

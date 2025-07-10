@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 35",
+  "subsection": "stk. 4",
+  "main_rule": "3 afgør formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35",
+    "stk. 4",
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (39) Uanset stk. 3 afgør formanden for vurderingsankenævnet ...",
+    "chunk_id": "383531a9-9cc3-4d2f-8545-fd10df953102",
+    "structure_id": "2.14.3",
+    "summary": "Fallback chunk for Stk. 4. (39) Uanset stk. 3 afgør formanden for vurderingsankenævnet ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (39) Uanset stk. 3 afgør formanden for vurderingsankenævnet ...\nStk. 4. (39) Uanset stk. 3 afgør formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. stk. 2, anmodninger om genoptagelse af en påkendt vurderingsankenævnssag, jf. § 35 g.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.285222",
+    "prompt_hash": "cee9a9b7e7b495f6b46a4cf97ac3082e",
+    "version": "1.0"
+  }
+}

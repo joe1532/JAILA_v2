@@ -1,0 +1,57 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 4",
+  "subsection": "stk. 3",
+  "main_rule": "Er den skattepligtige gift, og overstiger den skattepligtiges samlede tab summen af de samlede udbytter og gevinster, overføres det overskydende beløb i indkomståret til fradrag i nettobeløbet af ægtefællens samlede udbytter, gevinster og tab.",
+  "conditions": [
+    "ægtefællerne er samlevende ved indkomstårets udgang"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [
+    "kildeskattelovens § 4"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "fradrag",
+    "udbytter",
+    "gevinster",
+    "tab"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2023,
+    "title": "Stk. 3. Er den skattepligtige gift, og overstiger den skattepligtige...",
+    "chunk_id": "d3f4e8b2-9c4b-4f8e-9f3b-2e5f3c8a9b1e",
+    "structure_id": "19.2",
+    "summary": "Reglen beskriver, hvordan overskydende tab kan overføres til ægtefællens indkomst, hvis den skattepligtige er gift og tabet overstiger udbytter og gevinster."
+  },
+  "embedding_text": "Stk. 3. Er den skattepligtige gift, og overstiger den skattepligtiges samlede tab summen af de samlede udbytter og gevinster, overføres det overskydende beløb i indkomståret til fradrag i nettobeløbet af ægtefællens samlede udbytter, gevinster og tab, hvis ægtefællerne er samlevende ved indkomstårets udgang, jf. kildeskattelovens § 4. Tabet overføres ligeledes efter reglen i 1. pkt. til fradrag i nettobeløbet af ægtefællens samlede udbytter, gevinster og tab i de følgende indkomstår, hvis tabet ikke kan indeholdes i summen af den skattepligtiges udbytter og gevinster i det pågældende indkomstår. Stk. 1, 2. og 3. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "indkomstår",
+    "fradrag",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "indkomstår",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:52.526442",
+    "prompt_hash": "dba69a78aa41e016d123e46bc758b764",
+    "version": "1.0"
+  }
+}

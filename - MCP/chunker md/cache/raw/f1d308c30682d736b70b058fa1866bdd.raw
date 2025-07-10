@@ -1,0 +1,58 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 168",
+  "subsection": "stk. 5",
+  "main_rule": "Ændring af en vurdering efter stk. 1-3 tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget.",
+  "conditions": [
+    "ændring af vurdering efter stk. 1-3",
+    "ændring af vurdering efter stk. 4 accepteres af alle klageberettigede"
+  ],
+  "exceptions": [
+    "ikke alle klageberettigede accepterer ændringen"
+  ],
+  "related_sections": [
+    "stk. 1",
+    "stk. 2",
+    "stk. 3",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattemæssig virkning",
+    "vurdering",
+    "klageberettigede"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2025,
+    "title": "Ændring af vurdering",
+    "chunk_id": "d3f9c9b2-8f4a-4e3b-9b6e-2f8d9f9b9c3a",
+    "structure_id": "3.23.3",
+    "summary": "Ændringer i vurderinger efter stk. 1-3 og stk. 4 får skattemæssig virkning fra det oprindelige vurderingstidspunkt, medmindre alle klageberettigede ikke accepterer."
+  },
+  "embedding_text": "Ændring af en vurdering efter stk. 1-3 tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget. Ændring af en vurdering efter stk. 4 tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget, hvis dette accepteres af alle klageberettigede.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattemæssig virkning",
+    "forældelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "forældelse"
+    ],
+    "øvrige": [
+      "skattemæssig virkning",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:01:38.511601",
+    "prompt_hash": "f1d308c30682d736b70b058fa1866bdd",
+    "version": "1.0"
+  }
+}

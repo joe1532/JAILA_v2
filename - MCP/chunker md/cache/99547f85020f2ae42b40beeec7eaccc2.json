@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Hvis en part begærer syn og skøn, udsætter skatteankefor- va..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "værdiansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "værdiansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Hvis en part begærer syn og skøn, udsætter skatteankefor- va...",
+    "chunk_id": "01b9c113-5e7d-4fc6-9493-f10f928bd938",
+    "structure_id": "4.24.2",
+    "summary": "Fallback chunk for Stk. 3. Hvis en part begærer syn og skøn, udsætter skatteankefor- va...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Hvis en part begærer syn og skøn, udsætter skatteankefor- va...\nStk. 3. Hvis en part begærer syn og skøn, udsætter skatteankefor- valtningen, skatteankenævnet, Landsskatteretten eller Skatterådet behandlingen af sagen, indtil klageren efter modtagelsen af skønserklæringen meddeler vedkommende myndighed, hvorvidt sagen opretholdes.(264)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.967152",
+    "prompt_hash": "99547f85020f2ae42b40beeec7eaccc2",
+    "version": "1.0"
+  }
+}

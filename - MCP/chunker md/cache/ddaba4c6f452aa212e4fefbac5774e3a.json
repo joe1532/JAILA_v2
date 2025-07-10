@@ -1,0 +1,64 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 2",
+  "main_rule": "Ved afståelse af ejendomme, der på afståelsestidspunktet ben..",
+  "conditions": [
+    "den skattepligtige ejer ejendommen i sameje med andre, kan vedkommende kun anvende så stor en del af bundfradraget, som forholdsmæssigt svarer til vedkommendes ejerandel",
+    "anskaffelsessummen er opgjort efter § 5 A",
+    "der er afstået en del af ejendommen, hvor anskaffelsessummen blev opgjort efter § 5 A, eller hvor den opgjorte fortjeneste blev nedsat efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "§ 35",
+    "§ 5",
+    "§ 20",
+    "stk. 2",
+    "stk. 1",
+    "stk. 4",
+    "stk. 3",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 2. Ved afståelse af ejendomme, der på afståelsestidspunktet ben...",
+    "chunk_id": "074fe877-597e-41a8-a74c-e1ed5ca7c307",
+    "structure_id": "10.1",
+    "summary": "Fallback chunk for Stk. 2. Ved afståelse af ejendomme, der på afståelsestidspunktet ben...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved afståelse af ejendomme, der på afståelsestidspunktet ben...\nStk. 2. Ved afståelse af ejendomme, der på afståelsestidspunktet benyttes landbrug, skovbrug eller blandet benyttede ejendomme, jf. ejendomsvurderingslovens § 3, stk. 1, nr. 2 og 3, og § 35, stk. 1, medregnes den opgjorte fortjeneste efter fradrag efter stk. 4, dog\nkun i det omfang denne overstiger et bundfradrag(44) med et grundbeløb på 268.600 kr. (2010-niveau). Anvendelse af reglerne i 1. pkt. er betinget af, at ejendommen på afståelsestidspunktet har været ejet i mindst 5 år, og at afståelsen omfatter stuehuset med tilhørende grund og have eller ejerboligen. Endvidere er anvendelse af reglerne i 1. pkt. betinget af, at ejendommen har tjent som bolig for ejeren eller dennes husstand i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har været omfattet af ejendomsvurderingslovens § 3, stk. 1, nr. 2 eller 3, eller § 35, stk. 1. Der kan anvendes ét bundfradrag pr. ejendom. Såfremt den skattepligtige ejer ejendommen i sameje med andre, kan vedkommende kun anvende så stor en del af bundfradraget, som forholdsmæssigt svarer til vedkommendes ejerandel. Reglerne i 1.-5. pkt. finder ikke anvendelse, såfremt anskaffelsessummen er opgjort efter § 5 A. Endvidere finder reglerne i 1.-5. pkt. ikke anvendelse, såfremt der er afstået en del af ejendommen, hvor anskaffelsessummen blev opgjort efter § 5 A, eller hvor den opgjorte fortjeneste blev nedsat efter stk. 3. Grundbeløbet i 1. pkt. reguleres efter personskattelovens § 20.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.649135",
+    "prompt_hash": "ddaba4c6f452aa212e4fefbac5774e3a",
+    "version": "1.0"
+  }
+}

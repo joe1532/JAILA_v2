@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 28",
+  "subsection": "stk. 7",
+  "main_rule": "Såfremt købe- og tegningsretter omfattet af ligningslovens §..",
+  "conditions": [
+    "købe- og tegningsretter omfattet af ligningslovens §",
+    "købe- og tegningsretter omfattet af ligningslovens § 28 udløber uudnyttet, bortfalder henstandsbeløbet for disse købe- eller tegningsretter"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 28",
+    "§ 10",
+    "§ 13",
+    "stk. 7",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Såfremt købe- og tegningsretter omfattet af ligningslovens §...",
+    "chunk_id": "c63bb587-be27-492c-970c-e5c717a749e1",
+    "structure_id": "8.14.1",
+    "summary": "Fallback chunk for Stk. 7. Såfremt købe- og tegningsretter omfattet af ligningslovens §...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Såfremt købe- og tegningsretter omfattet af ligningslovens §...\nStk. 7. Såfremt købe- og tegningsretter omfattet af ligningslovens § 28 udløber uudnyttet, bortfalder henstandsbeløbet for disse købe- eller tegningsretter. Bortfald af henstandsbeløb efter 1. pkt. er betinget af, at der indgives meddelelse om udløbet til told- og skatteforvaltningen inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13. I modsat fald anses henstandsbeløbet for forfaldent på tidspunktet for købe- eller tegningsrettens udløb. Reglerne i stk. 6, 2. og 3. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.994938",
+    "prompt_hash": "ba524fb861fc623eac0ae18dfd0de369",
+    "version": "1.0"
+  }
+}

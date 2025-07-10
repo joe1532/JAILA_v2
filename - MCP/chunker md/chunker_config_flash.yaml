@@ -1,18 +1,18 @@
-# MCP Chunker Configuration - Gemini Flash (Hurtigere)
+# MCP Chunker Configuration - GPT-4o (Hurtigere og mere præcis)
 input_dir: "input"
 output_dir: "output"
 cache_dir: "cache"
 raw_cache_dir: "cache/raw"
 schema_dir: "schemas"
 
-# Gemini API Settings - Flash model for higher throughput
-model_name: "gemini-1.5-flash"
+# OpenAI GPT-4o API Settings - Optimeret for høj throughput
+model_name: "gpt-4o"  # Skiftet fra gemini-1.5-flash til gpt-4o
 max_retries: 3
-retry_delay: 2.0
+retry_delay: 1.0
 
-# Rate Limiting - Gemini 1.5 Flash has much higher limits
-rate_limit_requests_per_minute: 15  # Flash allows more requests
-rate_limit_tokens_per_minute: 1000000  # Much higher token limit
+# Rate Limiting - OpenAI GPT-4o har høje limits
+rate_limit_requests_per_minute: 60
+rate_limit_tokens_per_minute: 100000
 
 # Chunk Size Limits
 chunk_size_min: 100

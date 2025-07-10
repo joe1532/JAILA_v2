@@ -1,0 +1,60 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Kan told- og skatteforvaltningen på grund af modtagerens for..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "kildeskat"
+  ],
+  "tags": [
+    "tab",
+    "klage",
+    "renter",
+    "kildeskat"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "procedurer": [
+      "klage"
+    ],
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "kildeskat"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Kan told- og skatteforvaltningen på grund af modtagerens for...",
+    "chunk_id": "8fd28940-d09f-4d18-95b3-1d130fdfde79",
+    "structure_id": "8.4.1",
+    "summary": "Fallback chunk for Stk. 2. Kan told- og skatteforvaltningen på grund af modtagerens for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Kan told- og skatteforvaltningen på grund af modtagerens for...\nStk. 2. Kan told- og skatteforvaltningen på grund af modtagerens forhold ikke foretage kontrol af, om betingelserne for tilbagebetaling af kildeskat er opfyldt, afbrydes udbetalingsfristen efter stk. 1, indtil modtagerens forhold ikke længere hindrer kontrol.(321) Stk. 3. Skønner told- og skatteforvaltningen, at udbetaling på det foreliggende grundlag vil indebære en nærliggende risiko for tab, kan forvaltningen kræve sikkerhedsstillelse af modtageren, herunder for renter efter stk. 1, 4. pkt. Told- og skatteforvaltningen kan kun kræve sikkerhedsstillelse, hvis kravet om indeholdelse af kildeskat er omtvistet og ikke endeligt afgjort ved en administrativ klageinstans eller domstolene.(322)",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "for renter efter stk"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.751121",
+    "prompt_hash": "ca0fc9b0410158e1619cbeb65044b34f",
+    "version": "1.0"
+  }
+}

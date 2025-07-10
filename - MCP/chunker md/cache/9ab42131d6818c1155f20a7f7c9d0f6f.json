@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Skatteministeren kan fastsætte regler om, at indeholdelsespl..",
+  "conditions": [
+    "udbetalingen eller godskrivningen ikke foretages direkte til rentemodtageren, men til en person, et dødsbo, et selskab, en fond, en forening eller en institution m"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "renter",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Skatteministeren kan fastsætte regler om, at indeholdelsespl...",
+    "chunk_id": "7c6eef8b-6d63-466b-8550-75b69d5a70aa",
+    "structure_id": "7.4.1",
+    "summary": "Fallback chunk for Stk. 2. Skatteministeren kan fastsætte regler om, at indeholdelsespl...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Skatteministeren kan fastsætte regler om, at indeholdelsespl...\nStk. 2. Skatteministeren kan fastsætte regler om, at indeholdelsespligten ikke påhviler den, for hvis regning udbetaling eller godskrivning af renter foretages, såfremt udbetalingen eller godskrivningen ikke foretages direkte til rentemodtageren, men til en person, et dødsbo, et selskab, en fond, en forening eller en institution m.v. med hjemting her i landet, der varetager rentemodtagerens interesser. I så fald pålægges indeholdelsespligten og de hertil knyttede pligter til at indbetale og indsende oplysninger i stedet den nævnte person, dødsbo, selskab, fond, forening eller institution m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.462835",
+    "prompt_hash": "9ab42131d6818c1155f20a7f7c9d0f6f",
+    "version": "1.0"
+  }
+}

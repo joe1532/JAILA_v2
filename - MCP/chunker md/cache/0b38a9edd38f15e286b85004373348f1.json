@@ -1,0 +1,63 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 4",
+  "main_rule": "(51)En skattepligtig, der i forbindelse med afståelse af akt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "§ 15",
+    "§ 3",
+    "stk. 4",
+    "stk. 1",
+    "stk. 2",
+    "nr. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "fradrag",
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "fradrag",
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (51)En skattepligtig, der i forbindelse med afståelse af akt...",
+    "chunk_id": "44a8932b-538f-469a-af32-862ad2a85c7e",
+    "structure_id": "5.3",
+    "summary": "Fallback chunk for Stk. 4. (51)En skattepligtig, der i forbindelse med afståelse af akt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (51)En skattepligtig, der i forbindelse med afståelse af akt...\nStk. 4. (51)En skattepligtig, der i forbindelse med afståelse af aktierne i et selskab, hvori den pågældende har været hovedaktionær, jf. aktieavancebeskatningslovens § 4, har oprettet en pensionsordning omfattet af pensionsbeskatningslovens § 15 A, kan i det eller de indkomstår, hvori aktierne er afstået, vælge helt eller delvis at fradrage bidrag eller præmier til pensionsordningen i aktieindkomsten. Fradrag kan kun foretages, hvis aktieindkomsten opgjort efter stk. 1 og 2 er positiv, og fradraget kan ikke overstige aktieindkomsten opgjort efter stk. 1 og 2. Beløb, som fradrages i aktieindkomsten, kan ikke tillige fradrages i den personlige indkomst efter § 3, stk. 2, nr. 3. En skattepligtig, som vælger at foretage fradrag i aktieindkomsten, skal give told- og skatteforvaltningen meddelelse herom. Meddelelsen skal indeholde oplysninger om størrelsen af det fradrag, der ønskes foretaget i aktieindkomsten. En skattepligtig kan omgøre sin beslutning om at foretage fradrag i aktieindkomsten, hvis tilkendegivelse herom sker til told- og skatteforvaltningen senest den 30. juni i det andet kalenderår efter udløbet af det pågældende indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.554354",
+    "prompt_hash": "0b38a9edd38f15e286b85004373348f1",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 5",
+  "main_rule": "Hvis aktierne ejet af selskabsaktionærer som nævnt i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 5",
+    "stk. 3",
+    "stk. 6",
+    "nr. 5",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Hvis aktierne ejet af selskabsaktionærer som nævnt i stk. 3,...",
+    "chunk_id": "116e23aa-eb22-47bb-af3f-d2a8fb5ffd0b",
+    "structure_id": "5.4",
+    "summary": "Fallback chunk for Stk. 5. Hvis aktierne ejet af selskabsaktionærer som nævnt i stk. 3,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Hvis aktierne ejet af selskabsaktionærer som nævnt i stk. 3,...\nStk. 5. Hvis aktierne ejet af selskabsaktionærer som nævnt i stk. 3, nr. 5, er tillagt udbyttepræference, medregnes følgende aktiebesiddelser i mellemholdingselskabet ved opgørelsen i stk. 3, nr. 5:(24)\n1)\tAktiebesiddelser tilhørende personlige aktionærer med bestemmende indflydelse, jf. ligningslovens § 16 H, stk. 6, i selskabsaktionæren.\n2)\tAktiebesiddelser tilhørende personer, der er nærtstående til de personlige aktionærer, jf. ligningslovens § 16 H.\n3)\tPorteføljeaktiebesiddelser tilhørende selskaber m.v., hvorover personkredsen nævnt i nr. 1 og 2 har bestemmende indflydelse, jf. ligningslovens § 16 H, stk. 6.\n4)\tPorteføljeaktiebesiddelser tilhørende fonde m.v. stiftet af personkredsen nævnt i nr. 1 og 2, jf. ligningslovens § 16 H, stk. 6.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:41.868141",
+    "prompt_hash": "f52b4eb9d116e723d92a443a4f55d3a8",
+    "version": "1.0"
+  }
+}

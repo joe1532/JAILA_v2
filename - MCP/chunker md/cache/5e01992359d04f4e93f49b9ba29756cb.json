@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "07518ef3-92dd-408b-a266-ef68f8a5947b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 6. Skattepligtige omfattet af kildeskattelovens § 1 eller dødsboskattelovens § 1, stk. 2, der direkte eller indirekte kontrollerer et dansk eller et udenlandsk selskab eller forening m.v. (selskabet), som har en fortrinsstilling, jf. stk. 1, 2. pkt., i en kapital-, venture- eller infrastrukturfond, skal ved opgørelsen af den skattepligtige indkomst medregne selskabets merafkast af investeringer foretaget via fonden som CFC-indkomst. Den skattepligtige anses for at have kontrol over selskabet m.v., når enten betingelserne i § 16 H, stk. 6, er opfyldt eller den skattepligtige eller dennes nærtstående som omhandlet i § 16 H, stk. 6, 3. og 4. pkt., er medstifter af fonden eller er eller har været deltager i ledelsen eller driften af fonden eller i virksomheder ejet af denne."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      1204,
+      1205
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:15:26.964514"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 6. Skattepligtige omfattet af kildeskattelovens § 1 eller dødsboskattelovens § 1, stk. 2, der direkte eller indirekte kontrollerer et dansk eller et udenlandsk selskab eller forening m.v. (selskabet), som har en fortrinsstilling, jf. stk. 1, 2. pkt., i en kapital-, venture- eller infrastrukturfond, skal ved opgørelsen af den skattepligtige indkomst medregne selskabets merafkast af investeringer foretaget via fonden som CFC-indkomst. Den skattepligtige anses for at have kontrol over selskabet m.v., når enten betingelserne i § 16 H, stk. 6, er opfyldt eller den skattepligtige eller dennes nærtstående som omhandlet i § 16 H, stk. 6, 3. og 4. pkt., er medstifter af fonden eller er eller har været deltager i ledelsen eller driften af fonden eller i virksomheder ejet af denne.: Stk. 6. Skattepligtige omfattet af kildeskattelovens § 1 eller dødsboskattelovens § 1, stk. 2, der direkte eller indirekte kontrollerer et dansk eller et udenlandsk selskab eller forening m.v. (selskabet), som har en fortrinsstilling, jf. stk. 1, 2. pkt., i en kapital-, venture- eller infrastrukturfond, skal ved opgørelsen af den skattepligtige indkomst medregne selskabets merafkast af investeringer foretaget via fonden som CFC-indkomst. Den skattepligtige anses for at have kontrol over selskabe...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:26.965893",
+    "prompt_hash": "5e01992359d04f4e93f49b9ba29756cb",
+    "version": "1.0"
+  }
+}

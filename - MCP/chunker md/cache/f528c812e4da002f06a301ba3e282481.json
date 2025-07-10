@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 52",
+  "subsection": "stk. 4",
+  "main_rule": "Er godtgørelsesbeløbet mindre end det beløb, som efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 52",
+    "§ 15",
+    "§ 51",
+    "stk. 4",
+    "stk. 3",
+    "stk. 8",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Er godtgørelsesbeløbet mindre end det beløb, som efter stk. ...",
+    "chunk_id": "9faf17dd-42e4-4d57-9280-6f8bfbfb5a74",
+    "structure_id": "4.34.3",
+    "summary": "Fallback chunk for Stk. 4. Er godtgørelsesbeløbet mindre end det beløb, som efter stk. ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Er godtgørelsesbeløbet mindre end det beløb, som efter stk. ...\nStk. 4. Er godtgørelsesbeløbet mindre end det beløb, som efter stk. 3 er udbetalt med forbehold, skal den godtgørelsesberettigede eller den sagkyndige, hvis udbetalingen er sket til denne efter overdragelse af kravet, jf. § 52, stk. 8, 2. pkt., tilbagebetale det for meget udbetalte godtgørelsesbeløb med en rente beregnet efter opkrævningslovens § 15 b, stk. 1, 1. pkt. Renten beregnes fra tidspunktet for udbetalingen af det for meget udbetalte godtgørelsesbeløb og kan ikke fradrages ved opgørelsen af den skattepligtige ind- komst.(316) Den, der efter 1. pkt. skal tilbagebetale godtgørelsen, har ret til henstand, hvis afgørelsen om godtgørelsens tilbagebetaling påklages eller indbringes for domstolene. § 51, stk. 4-6, finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.254347",
+    "prompt_hash": "f528c812e4da002f06a301ba3e282481",
+    "version": "1.0"
+  }
+}

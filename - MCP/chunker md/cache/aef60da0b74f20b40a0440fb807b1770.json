@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "(47)Skatteministeren kan under ganske særlige omstændigheder..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. (47)Skatteministeren kan under ganske særlige omstændigheder...",
+    "chunk_id": "b4cdf8e3-5282-46b0-9dd9-9a5d59df3560",
+    "structure_id": "2.16.5",
+    "summary": "Fallback chunk for Stk. 7. (47)Skatteministeren kan under ganske særlige omstændigheder...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (47)Skatteministeren kan under ganske særlige omstændigheder...\nStk. 7. (47)Skatteministeren kan under ganske særlige omstændigheder afskedige et medlem af Landsskatteretten.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:30.263340",
+    "prompt_hash": "aef60da0b74f20b40a0440fb807b1770",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3d2695a8-e71e-4e4a-a847-d2b7310cb68b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)"
+    ],
+    "section_info": {
+      "paragraf": "34"
+    },
+    "line_range": [
+      461,
+      462
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:08:02.270376"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"para",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "175",
+      "char_offset": 6,
+      "context": "§ 34. (175) Ved overdragelse i "
+    },
+    {
+      "note_number": "176",
+      "char_offset": 165,
+      "context": "ldt, jf. dog stk. 5:(176)"
+    }
+  ],
+  "text_for_embedding": "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176): § 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:08:02.275119",
+    "prompt_hash": "db8a9bc4dd231123155c3bed6123b558",
+    "version": "1.0"
+  }
+}

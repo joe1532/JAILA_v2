@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 33",
+  "subsection": "stk. 8",
+  "main_rule": "1 gælder ikke med hensyn til lønindkomst, der er o..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "§ 5",
+    "stk. 8",
+    "stk. 1",
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. (791)Stk. 1 gælder ikke med hensyn til lønindkomst, der er o...",
+    "chunk_id": "a57de0b8-9756-42f5-897e-804f753ff9ed",
+    "structure_id": "170.6",
+    "summary": "Fallback chunk for Stk. 8. (791)Stk. 1 gælder ikke med hensyn til lønindkomst, der er o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (791)Stk. 1 gælder ikke med hensyn til lønindkomst, der er o...\nStk. 8. (791)Stk. 1 gælder ikke med hensyn til lønindkomst, der er omfattet af § 33 A eller af sømandsbeskatningslovens §§ 5-8(792). Stk. 9. (793)Fragtskat betalt til en fremmed stat, som overstiger den danske skat, der falder på indkomsten fra den fremmede stat, jf. stk. 1, 2. pkt., kan fremføres til fradrag i skatten i de følgende indkomstår. En fremført fragtskat, jf. 1. pkt., kan kun fradrages i et senere år i det omfang, den med tillæg af den i dette år betalte fragtskat ikke overstiger den danske skat, der i dette år falder på den udenlandske indkomst. Som fragtskat anses skat på bruttofortjenesten ved international skibstrafik.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.437371",
+    "prompt_hash": "eb5aa25341e462d37cfbc5843a473724",
+    "version": "1.0"
+  }
+}

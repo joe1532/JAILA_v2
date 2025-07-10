@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 45",
+  "subsection": "",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 45"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 45. A. (Ophævet).(304)",
+    "chunk_id": "b5d5fc13-5355-459f-b525-329c84a24000",
+    "structure_id": "69",
+    "summary": "Fallback chunk for § 45. A. (Ophævet).(304)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 45. A. (Ophævet).(304)\nØvrige overgangsregler",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:19.537131",
+    "prompt_hash": "7ad6e1ae77bd3015293e26a678134039",
+    "version": "1.0"
+  }
+}

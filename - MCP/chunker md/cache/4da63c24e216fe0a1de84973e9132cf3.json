@@ -1,0 +1,77 @@
+{
+  "law": "",
+  "section": "§ 14",
+  "subsection": "stk. 5",
+  "main_rule": "1-10, fratrækkes følgende tab m.v.:\n1)\tRenteudgifter.(681)\n2)\tTab på fordringer omfattet(682) af kursgevinstlovens § 14, stk",
+  "conditions": [
+    "fordringen også er omfattet af kursgevinstlovens § 4"
+  ],
+  "exceptions": [
+    "tab på fordringer på selskaber, med hvilke et medlem af foreningen er koncernforbundet, jf",
+    "tab omfattet af stk"
+  ],
+  "related_sections": [
+    "§ 14",
+    "§ 38",
+    "§ 1",
+    "§ 4",
+    "§ 26",
+    "§ 29",
+    "§ 33",
+    "§ 19",
+    "§ 25",
+    "§ 23",
+    "stk. 5",
+    "stk. 4",
+    "stk. 1",
+    "stk. 8",
+    "stk. 2",
+    "stk. 9",
+    "nr. 1",
+    "nr. 11",
+    "nr. 1002",
+    "nr. 4",
+    "nr. 110"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følge...",
+    "chunk_id": "152c583c-ad81-4d4c-99fd-6082a8951fce",
+    "structure_id": "123.4",
+    "summary": "Fallback chunk for Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følge...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følge...\nStk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.:\n1)\tRenteudgifter.(681)\n2)\tTab på fordringer omfattet(682) af kursgevinstlovens § 14, stk. 1, bortset fra tab omfattet af stk. 4, nr. 11, og tab på fordringer i danske kroner, der er erhvervet før den 27. januar 2010, og som på erhvervelsestidspunktet ikke opfyldte mindsterentekravet efter kursgevinstlovens § 38, jf. lovbekendtgørelse nr. 1002 af 26. oktober 2009. For investeringsforeninger omfattet af selskabsskattelovens § 1, stk. 8, gælder dette dog ikke tab på fordringer på selskaber, med hvilke et medlem af foreningen er koncernforbundet, jf. kursgevinstlovens § 4, når fordringen også er omfattet af kursgevinstlovens § 4. Tabet, jf. 1. pkt., opgøres efter kursgevinstlovens § 26, stk. 5, idet stk. 4, nr. 4, 3. og 4. pkt., finder tilsvarende anvendelse.\n3)\tTab på finansielle kontrakter omfattet af kursgevinstlovens § 29. Tabet opgøres efter kursgevinstlovens § 33.\n4)\tTab ved afståelse af værdipapirer m.v., der er omfattet af aktieavancebeskatningsloven, dog ikke aktier m.v. omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. Tabet opgøres efter aktieavancebeskatningslovens § 25 og § 26, stk. 2-4 og 6.\n5)\tTab på aktier m.v. omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. Tabet opgøres efter aktieavancebeskatningslovens § 23, stk. 8.\n6)\tTab på hybride gældslignende instrumenter udstedt af selska\nber og omfattet af statsskatteloven(683).\n7)\tBeløb fremført efter stk. 8 som følge af en negativ minimums\nindkomst.\n8)\tBeløb, der er anvendt til indløsning af beviser, i det omfang beløbet kan henføres til indtægter som nævnt i stk. 4, nr. 110, der er erhvervet før eller som følge af indløsningen, jf. dog stk. 9.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.068521",
+    "prompt_hash": "4da63c24e216fe0a1de84973e9132cf3",
+    "version": "1.0"
+  }
+}

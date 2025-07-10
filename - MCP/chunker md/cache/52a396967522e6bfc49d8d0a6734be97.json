@@ -1,0 +1,39 @@
+{
+  "law": "Ikrafttrædelsesloven",
+  "section": "Kapitel 20",
+  "subsection": "",
+  "main_rule": "Ikrafttrædelses- og overgangsbestemmelser for lovens implementering.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "ikrafttrædelse",
+    "overgangsbestemmelser"
+  ],
+  "metadata": {
+    "law_id": "ikrafttrædelsesloven",
+    "year": 2023,
+    "title": "Ikrafttrædelses-, overgangs- og delingsbestemmelser",
+    "chunk_id": "d3b07384-d9a0-4f3b-8f8b-6e7f3e4c8f8b",
+    "structure_id": "5",
+    "summary": "Afsnit IV indeholder bestemmelser om lovens ikrafttrædelse og overgangsregler."
+  },
+  "embedding_text": "Afsnit IV omhandler ikrafttrædelses-, overgangs- og delingsbestemmelser, herunder kapitel 20, som specificerer reglerne for lovens implementering.",
+  "quality_score": 0.9,
+  "tags": [
+    "overgangsbestemmelser"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "overgangsbestemmelser"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:50.029716",
+    "prompt_hash": "52a396967522e6bfc49d8d0a6734be97",
+    "version": "1.0"
+  }
+}

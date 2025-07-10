@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "",
+  "main_rule": "Personer, der er skattepligtige efter kildeskatteloven, og dødsboer, der er skat..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 7. Personer, der er skattepligtige efter kildeskatteloven, og dødsboer, der er skat...",
+    "chunk_id": "2af2c855-be60-498d-9d70-8672a1ff3762",
+    "structure_id": "11",
+    "summary": "Fallback chunk for § 7. Personer, der er skattepligtige efter kildeskatteloven, og dødsboer, der er skat...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 7. Personer, der er skattepligtige efter kildeskatteloven, og dødsboer, der er skat...\nKapitel 3\nAlmindelige aktier\nDatterselskabsaktier, koncernselskabsaktier og skattefri porteføljeaktier\nSelskaber m.v.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.062526",
+    "prompt_hash": "1b02bf5202e46307d3c20cdb6f7a8f28",
+    "version": "1.0"
+  }
+}

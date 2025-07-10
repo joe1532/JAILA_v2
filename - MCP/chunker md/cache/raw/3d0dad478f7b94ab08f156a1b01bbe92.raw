@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "55935c09-406c-468a-864f-026489279a3e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 1.\tDenne lov omfatter"
+    ],
+    "section_info": {
+      "paragraf": "1"
+    },
+    "line_range": [
+      13,
+      14
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:09:15.731893"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 1.\tDenne lov omfatter\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_path: ['§ 1.\\tDenne lov omfatter']\n   - section_info: {'paragraf': '1'}\n   - law_title: Kildeskatteloven\n   - law_n",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 1.\tDenne lov omfatter: § 1.\tDenne lov omfatter...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:09:15.734039",
+    "prompt_hash": "3d0dad478f7b94ab08f156a1b01bbe92",
+    "version": "1.0"
+  }
+}

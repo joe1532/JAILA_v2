@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Overskydende skat for en person, som har haft lønindkomst so..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Overskydende skat for en person, som har haft lønindkomst so...",
+    "chunk_id": "8ff3be54-ae79-4951-ac3c-e3fd6b871e93",
+    "structure_id": "6.46.1",
+    "summary": "Fallback chunk for Stk. 2. Overskydende skat for en person, som har haft lønindkomst so...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Overskydende skat for en person, som har haft lønindkomst so...\nStk. 2. Overskydende skat for en person, som har haft lønindkomst som nævnt i stk. 1, kan overføres til den pågældendes arbejdsgiver, i det omfang denne har betalt den pågældendes skat til arbejdsstaten af lønindkomsten for arbejdet dér.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.118450",
+    "prompt_hash": "fdbe22a3941d78bc524435146495774c",
+    "version": "1.0"
+  }
+}

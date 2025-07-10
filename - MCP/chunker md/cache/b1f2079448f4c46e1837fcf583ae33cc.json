@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 28",
+  "subsection": "stk. 13",
+  "main_rule": "(139) Ved opgørelsen af skattepligtige gevinster og tab i in..",
+  "conditions": [
+    "der er tale om fordringer, hvor selskabet hidtil har anvendt realisationsprincippet ved opgørelsen af skattepligtige gevinster og tab"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 28",
+    "stk. 13"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1998,
+    "title": "Stk. 13. (139) Ved opgørelsen af skattepligtige gevinster og tab i in...",
+    "chunk_id": "eed39da7-3194-4ac9-b494-9dea8e3ac1be",
+    "structure_id": "47.12",
+    "summary": "Fallback chunk for Stk. 13. (139) Ved opgørelsen af skattepligtige gevinster og tab i in...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 13. (139) Ved opgørelsen af skattepligtige gevinster og tab i in...\nStk. 13. (139) Ved opgørelsen af skattepligtige gevinster og tab i indkomståret 1998 på fordringer som nævnt i § 28, der var til stede ved indkomstårets begyndelse, træder værdien ved fordringens anskaffelse i stedet for værdien efter § 28 ved begyndelsen af indkomståret 1998, såfremt der er tale om fordringer, hvor selskabet hidtil har anvendt realisationsprincippet ved opgørelsen af skattepligtige gevinster og tab. Har selskabet ikke anvendt realisationsprincippet ved opgørelsen af skattepligtige gevinster og tab, træder den af selskabet anvendte skattemæssige værdi ved udgangen af\nindkomståret 1997 i stedet for værdien efter § 28 ved begyndelsen af indkomståret 1998.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.240738",
+    "prompt_hash": "b1f2079448f4c46e1837fcf583ae33cc",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 13",
+  "subsection": "stk. 3",
+  "main_rule": "(261)Det skal fremgå af Landsskatterettens afgørelse, hvorvi..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 13",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (261)Det skal fremgå af Landsskatterettens afgørelse, hvorvi...",
+    "chunk_id": "5d0eab37-6c91-405f-8e9a-3fbc3cc8bba6",
+    "structure_id": "4.22.2",
+    "summary": "Fallback chunk for Stk. 3. (261)Det skal fremgå af Landsskatterettens afgørelse, hvorvi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (261)Det skal fremgå af Landsskatterettens afgørelse, hvorvi...\nStk. 3. (261)Det skal fremgå af Landsskatterettens afgørelse, hvorvidt afgørelsen er truffet med deltagelse af læge retsmedlemmer, jf. § 13. Har læge retsmedlemmer deltaget, skal afgørelsen indeholde oplysninger om forskellige meninger under afstemningen både vedrørende resultatet og begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse, og det skal fremgå, om retsformanden har afgivet dissens. Afgørelsen skal angive navn på den eller de personer, der har truffet afgørelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.672849",
+    "prompt_hash": "6ab3ddbda615926b3db990a85bb95c61",
+    "version": "1.0"
+  }
+}

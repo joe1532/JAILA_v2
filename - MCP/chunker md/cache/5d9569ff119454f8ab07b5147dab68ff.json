@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2ff6b3f9-0410-4152-a227-38652ce06c11",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., har bestemmelsen dog virkning for tab på fordringer og gevinst på gæld, der realiseres den 27. december 1990 eller senere, for så vidt angår fordringer og gæld i danske kroner, som ikke er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser.(126)",
+      "Stk. 13. (139) Ved opgørelsen af skattepligtige gevinster og tab i indkomståret 1998 på fordringer som nævnt i § 28, der var til stede ved indkomstårets begyndelse, træder værdien ved fordringens anskaffelse i stedet for værdien efter § 28 ved begyndelsen af indkomståret 1998, såfremt der er tale om fordringer, hvor selskabet hidtil har anvendt realisationsprincippet ved opgørelsen af skattepligtige gevinster og tab. Har selskabet ikke anvendt realisationsprincippet ved opgørelsen af skattepligtige gevinster og tab, træder den af selskabet anvendte skattemæssige værdi ved udgangen af"
+    ],
+    "section_info": {
+      "stykke": "13"
+    },
+    "line_range": [
+      418,
+      420
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:23:02.497986"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige se",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "139",
+      "char_offset": 9,
+      "context": "Stk. 13. (139) Ved opgørelsen af s"
+    }
+  ],
+  "text_for_embedding": "§ 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., har bestemmelsen dog virkning for tab på fordringer og gevinst på gæld, der realiseres den 27. december 1990 eller senere, for så vidt angår fordringer og gæld i danske kroner, som ikke er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser.(126) → Stk. 13. (139) Ved opgørelsen af skattepligtige gevinster og tab i indkomståret 1998 på fordringer som nævnt i § 28, der var til stede ved indkomstårets begyndelse, træder værdien ved fordringens anskaffelse i stedet for værdien efter § 28 ved begyndelsen af indkomståret 1998, såfremt der er tale om fordringer, hvor selskabet hidtil har anvendt realisationsprincippet ved opgørelsen af skattepligtige gevinster og tab. Har selskabet ikke anvendt realisationsprincippet ved opgørelsen af skattepligtige gevinster og tab, træder den af selskabet anvendte skattemæssige værdi ved udgangen af: Stk. 13. (139) Ved opgørelsen af skattepligtige gevinster og tab i indkomståret 1998 på fordringer som nævnt i § 28, der var til stede ved indkomstårets begyndelse, træder værdien ved fordringens anskaffelse i stedet for værdien efter § 28 ved begyndelsen af indkomståret 1998, såfremt der er tale om fordringer, hvor selskabet hidtil har anvendt realisationsprincippet ved opgørelsen af skattepligtige gevinster og tab. Har selskabet ikke anvendt realisationsprincippet ved opgørelsen af skattepligt...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:23:02.499951",
+    "prompt_hash": "5d9569ff119454f8ab07b5147dab68ff",
+    "version": "1.0"
+  }
+}

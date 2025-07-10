@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a8625828-3d26-4267-9779-fd63a560145e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 5.\t(55) Børn ansættes selvstændigt til skat.",
+      "Stk. 4. (58) Til et barns indtægt medregnes ikke, hvad forældre, stedforældre eller plejeforældre har ydet barnet i helt eller delvis underhold, medmindre det udgør vederlag for arbejde i en af forældrenes erhvervsvirksomhed og kan fradrages i yderens skattepligtige indkomst eller ydes i form af underholdsbidrag, jf. dog ligningslovens §§ 10 og 11."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      152,
+      153
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:24:06.432465"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 5.\t(55) Børn ansættes selvstændigt til skat. → Stk. 4. (58) Til et barns indtægt medregnes ikke, hvad forældre, stedforældre eller plejeforældre har ydet barnet i helt eller delvis underhold, medmindre det udgør vederlag for arbejde i en af forældrenes erhvervsvirksomhed og kan fradrages i yderens skattep",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "58",
+      "char_offset": 8,
+      "context": "Stk. 4. (58) Til et barns indtæg"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 5.\t(55) Børn ansættes selvstændigt til skat. → Stk. 4. (58) Til et barns indtægt medregnes ikke, hvad forældre, stedforældre eller plejeforældre har ydet barnet i helt eller delvis underhold, medmindre det udgør vederlag for arbejde i en af forældrenes erhvervsvirksomhed og kan fradrages i yderens skattepligtige indkomst eller ydes i form af underholdsbidrag, jf. dog ligningslovens §§ 10 og 11.: Stk. 4. (58) Til et barns indtægt medregnes ikke, hvad forældre, stedforældre eller plejeforældre har ydet barnet i helt eller delvis underhold, medmindre det udgør vederlag for arbejde i en af forældrenes erhvervsvirksomhed og kan fradrages i yderens skattepligtige indkomst eller ydes i form af underholdsbidrag, jf. dog ligningslovens §§ 10 og 11....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:24:06.432683",
+    "prompt_hash": "062b68b4b28d0c2dbc34e2ac97ff0ca8",
+    "version": "1.0"
+  }
+}

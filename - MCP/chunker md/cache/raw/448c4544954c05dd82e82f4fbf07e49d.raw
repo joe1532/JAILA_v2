@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "001f30f4-b46b-4779-a101-cf67c4de1c10",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 30.\t(81) § 29 anvendes ikke på",
+      "7)\tsædvanlige aftaler om levering af varer og andre aktiver samt tjenesteydelser til privat brug eller til brug i modtagerens virksomhed eller som produkt af egen virksomhed,(88) samt valutakontrakter indgået i forbindelse hermed, når kontrakterne ikke er optaget til handel på et reguleret marked,(89) og"
+    ],
+    "section_info": {
+      "nummer": "7"
+    },
+    "line_range": [
+      263,
+      264
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:56:04.944698"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 30.\t(81) § 29 anvendes ikke på → 7)\tsædvanlige aftaler om levering af varer og andre aktiver samt tjenesteydelser til privat brug eller til brug i modtagerens virksomhed eller som produkt af egen virksomhed,(88) samt valutakontrakter indgået i forbindelse hermed, når kontrakterne ikke er optaget til handel på et reguleret marked,",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "88",
+      "char_offset": 174,
+      "context": " af egen virksomhed,(88) samt valutakontrakt"
+    },
+    {
+      "note_number": "89",
+      "char_offset": 298,
+      "context": "et reguleret marked,(89) og"
+    }
+  ],
+  "text_for_embedding": "§ 30.\t(81) § 29 anvendes ikke på → 7)\tsædvanlige aftaler om levering af varer og andre aktiver samt tjenesteydelser til privat brug eller til brug i modtagerens virksomhed eller som produkt af egen virksomhed,(88) samt valutakontrakter indgået i forbindelse hermed, når kontrakterne ikke er optaget til handel på et reguleret marked,(89) og: 7)\tsædvanlige aftaler om levering af varer og andre aktiver samt tjenesteydelser til privat brug eller til brug i modtagerens virksomhed eller som produkt af egen virksomhed,(88) samt valutakontrakter indgået i forbindelse hermed, når kontrakterne ikke er optaget til handel på et reguleret marked,(89) og...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:04.948198",
+    "prompt_hash": "448c4544954c05dd82e82f4fbf07e49d",
+    "version": "1.0"
+  }
+}

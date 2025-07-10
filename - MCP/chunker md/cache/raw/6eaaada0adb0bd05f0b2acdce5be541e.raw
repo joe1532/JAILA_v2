@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d4a1500e-020a-40d5-976d-1ba7d740cc40",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 19.\t(40) Hvis personen eller dødsboet driver næringsvirksomhed ved finansiering, og gælden vedrører denne virksomhed, medregnes gevinst og tab på gæld ved opgørelsen af den skattepligtige indkomst, jf. dog § 24 om gevinst som følge af gældseftergivelse ved akkord mv."
+    ],
+    "section_info": {
+      "paragraf": "19"
+    },
+    "line_range": [
+      118,
+      120
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:30:09.171516"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 19.\t(40) Hvis personen eller dødsboet driver næringsvirksomhed ved finansiering, og gælden vedrører denne virksomhed, medregnes gevinst og tab på gæld ved opgørelsen af den skattepligtige indkomst, jf. dog § 24 om gevinst som følge af gældseftergivelse ved akkord mv.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "40",
+      "char_offset": 6,
+      "context": "§ 19.\t(40) Hvis personen eller"
+    }
+  ],
+  "text_for_embedding": "§ 19.\t(40) Hvis personen eller dødsboet driver næringsvirksomhed ved finansiering, og gælden vedrører denne virksomhed, medregnes gevinst og tab på gæld ved opgørelsen af den skattepligtige indkomst, jf. dog § 24 om gevinst som følge af gældseftergivelse ved akkord mv.: § 19.\t(40) Hvis personen eller dødsboet driver næringsvirksomhed ved finansiering, og gælden vedrører denne virksomhed, medregnes gevinst og tab på gæld ved opgørelsen af den skattepligtige indkomst, jf. dog § 24 om gevinst som følge af gældseftergivelse ved akkord mv.\nAnden gæld...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:30:09.171749",
+    "prompt_hash": "6eaaada0adb0bd05f0b2acdce5be541e",
+    "version": "1.0"
+  }
+}

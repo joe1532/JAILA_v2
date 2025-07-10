@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d3bd52eb-5a66-4f95-85d7-9d5740001fe0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klagen, for vurderingsankenævnet, der påkender disse afgørelser i forbindelse med klagen.",
+      "Stk. 8. (240)Det skal fremgå af vurderingsankenævnets afgørelse, hvorvidt afgørelsen er truffet med deltagelse af vurderingsankenævnsmedlemmer, jf. § 8, stk. 4. Har vurderingsankenævnsmedlemmer deltaget, skal afgørelsen indeholde oplysninger om forskellige meninger under afstemningen, både vedrørende resultatet og begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse, og det skal fremgå, om formanden eller en ansat, der har deltaget i afgørelsen i formandens sted, jf. § 10 a, stk. 2, har afgivet dissens. Afgørelsen skal angive navn på den eller de personer, der har truffet afgørelsen."
+    ],
+    "section_info": {
+      "stykke": "8"
+    },
+    "line_range": [
+      693,
+      694
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:22:51.524687"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klage",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "240",
+      "char_offset": 8,
+      "context": "Stk. 8. (240)Det skal fremgå af v"
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klagen, for vurderingsankenævnet, der påkender disse afgørelser i forbindelse med klagen. → Stk. 8. (240)Det skal fremgå af vurderingsankenævnets afgørelse, hvorvidt afgørelsen er truffet med deltagelse af vurderingsankenævnsmedlemmer, jf. § 8, stk. 4. Har vurderingsankenævnsmedlemmer deltaget, skal afgørelsen indeholde oplysninger om forskellige meninger under afstemningen, både vedrørende resultatet og begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse, og det skal fremgå, om formanden eller en ansat, der har deltaget i afgørelsen i formandens sted, jf. § 10 a, stk. 2, har afgivet dissens. Afgørelsen skal angive navn på den eller de personer, der har truffet afgørelsen.: Stk. 8. (240)Det skal fremgå af vurderingsankenævnets afgørelse, hvorvidt afgørelsen er truffet med deltagelse af vurderingsankenævnsmedlemmer, jf. § 8, stk. 4. Har vurderingsankenævnsmedlemmer deltaget, skal afgørelsen indeholde oplysninger om forskellige meninger under afstemningen, både vedrørende resultatet og begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse, og det skal fremgå, om formanden eller en ansat, der har deltaget i afgørelsen i formandens sted, jf. § 10 a, stk...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:22:51.525131",
+    "prompt_hash": "c53cc36a512d39fe0ea75ec9925863aa",
+    "version": "1.0"
+  }
+}

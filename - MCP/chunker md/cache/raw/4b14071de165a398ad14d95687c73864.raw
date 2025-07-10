@@ -1,0 +1,103 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d496fb63-c6e4-40e5-a49c-172f4ac88d4c",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018.",
+      "Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves.",
+      "1.\tDer skal derfor ske varsling senest den 1. maj i det fjerde år efter udløbet af det indkomstår, for hvilket underskuddet eller tabet er selvangivet, jf. SKM2017.555.LSR."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      2032,
+      2261
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:55:39.809564"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 1.\tDer skal derfor ske varsling senest den 1. maj i det fjerde år efter udløbet af det indko",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "110",
+      "char_offset": 1704,
+      "context": "oen er selvangivet.\n(110)\tEfter skatteforvalt"
+    },
+    {
+      "note_number": "111",
+      "char_offset": 22005,
+      "context": "aget efter SEL § 3.\n(111)\tHvis borgerens indk"
+    },
+    {
+      "note_number": "112",
+      "char_offset": 22915,
+      "context": "ældende kalenderår.\n(112)\tBestemmelsen svarer"
+    },
+    {
+      "note_number": "113",
+      "char_offset": 32235,
+      "context": "som kan genoptages.\n(113)\tVed L 2007 343 blev"
+    },
+    {
+      "note_number": "114",
+      "char_offset": 34287,
+      "context": "ladelsesordningen«.\n(114)\tFristreglerne i ska"
+    },
+    {
+      "note_number": "115",
+      "char_offset": 35719,
+      "context": " anset for ugyldig.\n(115)\tHistorisk set er SF"
+    },
+    {
+      "note_number": "116",
+      "char_offset": 39671,
+      "context": "else i §§ 26 og 27.\n(116)\tEfter nr. 1 kan en "
+    },
+    {
+      "note_number": "117",
+      "char_offset": 47850,
+      "context": "temmelsen anvendes.\n(117)\tEfter nr. 2 kan en "
+    },
+    {
+      "note_number": "118",
+      "char_offset": 68707,
+      "context": " dokumenteret lidt.\n(118)\tI nr. 3 omhandles \""
+    },
+    {
+      "note_number": "119",
+      "char_offset": 72706,
+      "context": " 27, stk. 1, nr. 8.\n(119)\tEfter nr. 4 kan en "
+    },
+    {
+      "note_number": "120",
+      "char_offset": 78697,
+      "context": "ke skattemyndighed.\n(120)\tBestemmelsen, som k"
+    },
+    {
+      "note_number": "121",
+      "char_offset": 147898,
+      "context": ". SFL § 27, stk. 2.\n(121)\tSFL § 27, stk. 1, n"
+    },
+    {
+      "note_number": "122",
+      "char_offset": 149976,
+      "context": "i SKM 2013.95 SKAT.\n(122)\tEfter skatteforvalt"
+    }
+  ],
+  "text_for_embedding": "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 1.\tDer skal derfor ske varsling senest den 1. maj i det fjerde år efter udløbet af det indkomstår, for hvilket underskuddet eller tabet er selvangivet, jf. SKM2017.555.LSR.: 1.\tDer skal derfor ske varsling senest den 1. maj i det fjerde år efter udløbet af det indkomstår, for hvilket underskuddet eller tabet er selvangivet, jf. SKM2017.555.LSR.\nUnderskud eller tab skal hermed lignes inden for den ordinære ansættelsesfrist for det indkomstår, for hvilket underskuddet eller tabet er selvangivet. Når der er selvangivet og den ordinære frist er udløbet, kan bedømmelsen af underskud og tab ikke ændres med virkning for skatteansættelsen, hverken i det år, hvor underskud/t...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:55:39.814616",
+    "prompt_hash": "4b14071de165a398ad14d95687c73864",
+    "version": "1.0"
+  }
+}

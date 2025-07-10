@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "(68)Told- og skatteforvaltningen kan tillade, at en anden op..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (68)Told- og skatteforvaltningen kan tillade, at en anden op...",
+    "chunk_id": "09a0a0bf-1051-4dd0-afbf-b63af1dcd92b",
+    "structure_id": "27.4",
+    "summary": "Fallback chunk for Stk. 6. (68)Told- og skatteforvaltningen kan tillade, at en anden op...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (68)Told- og skatteforvaltningen kan tillade, at en anden op...\nStk. 6. (68)Told- og skatteforvaltningen kan tillade, at en anden opgørelsesmåde anvendes, jf. dog stk. 3 og 5. Er en sådan tilladelse givet, kan den herved godkendte opgørelsesmåde kun ændres efter tilladelse fra told- og skatteforvaltningen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.883923",
+    "prompt_hash": "76665b51f666ce595749b73ce7757b84",
+    "version": "1.0"
+  }
+}

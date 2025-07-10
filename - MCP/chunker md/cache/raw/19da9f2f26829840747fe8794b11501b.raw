@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "4e308ac7-b63f-4f37-9183-46481bb67ab3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 34. (105)Erhvervelse og afståelse afen fordring eller en kontrakt ved gave, arv eller arveforskud sidestilles i denne lov med køb henholdsvis salg. Som anskaffelsessum eller afståelsessum betragtes i disse tilfælde det beløb, der er lagt til grund ved beregningen af gaveafgift, boafgift eller indkomstskat af den pågældende erhvervelse. Har denne ikke været afgifts- eller indkomstskattepligtig, eller er værdiansættelsen foretaget efter boafgiftslovens § 12 a, betragtes som anskaffelsessum eller afståelsessum den pågældende fordrings eller kontrakts handelsværdi på overdragelsestidspunktet. Reglerne i 1.-3. pkt. gælder ikke i det omfang, erhververen efter skattelovgivningens regler indtræder i overdragerens skattemæssige stilling.",
+      "Stk. 2. For skattepligtige, der beskattes som deltagere i et interessentskab og overgår til beskatning som medlemmer af en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, eller et investeringsselskab, jf. aktieavancebeskatningslovens § 19, finder reglerne i aktieavancebeskatningslovens § 33, stk. 7, tilsvarende anvendelse på interessentskabets fordringer, gæld og finansielle kontrakter."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      321,
+      322
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:06:10.120791"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 34. (105)Erhvervelse og afståelse afen fordring eller en kontrakt ved gave, arv eller arveforskud sidestilles i denne lov med køb henholdsvis salg. Som anskaffelsessum eller afståelsessum betragtes i disse tilfælde det beløb, der er lagt til grund ved beregningen af gaveafgift, boafgift eller indkomstskat af den pågældende erhver",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 34. (105)Erhvervelse og afståelse afen fordring eller en kontrakt ved gave, arv eller arveforskud sidestilles i denne lov med køb henholdsvis salg. Som anskaffelsessum eller afståelsessum betragtes i disse tilfælde det beløb, der er lagt til grund ved beregningen af gaveafgift, boafgift eller indkomstskat af den pågældende erhvervelse. Har denne ikke været afgifts- eller indkomstskattepligtig, eller er værdiansættelsen foretaget efter boafgiftslovens § 12 a, betragtes som anskaffelsessum eller afståelsessum den pågældende fordrings eller kontrakts handelsværdi på overdragelsestidspunktet. Reglerne i 1.-3. pkt. gælder ikke i det omfang, erhververen efter skattelovgivningens regler indtræder i overdragerens skattemæssige stilling. → Stk. 2. For skattepligtige, der beskattes som deltagere i et interessentskab og overgår til beskatning som medlemmer af en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, eller et investeringsselskab, jf. aktieavancebeskatningslovens § 19, finder reglerne i aktieavancebeskatningslovens § 33, stk. 7, tilsvarende anvendelse på interessentskabets fordringer, gæld og finansielle kontrakter.: Stk. 2. For skattepligtige, der beskattes som deltagere i et interessentskab og overgår til beskatning som medlemmer af en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, eller et investeringsselskab, jf. aktieavancebeskatningslovens § 19, finder reglerne i aktieavancebeskatningslovens § 33, stk. 7, tilsvarende anvendelse på interessentskabets fordringer, gæld og finansielle kontrakter....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:10.121173",
+    "prompt_hash": "19da9f2f26829840747fe8794b11501b",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "",
+  "main_rule": "# Afsnit II\nRegler for sagsbehandling(65)\nKapitel 7\nSagsfremstilling og agterskrivelse\nSagsfremstilling",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Afsnit II",
+    "chunk_id": "777dae02-1a31-4894-9b36-f4cd290eb1fa",
+    "structure_id": "3",
+    "summary": "Fallback chunk for Afsnit II",
+    "status": "fallback"
+  },
+  "embedding_text": "Afsnit II\nRegler for sagsbehandling(65)\nKapitel 7\nSagsfremstilling og agterskrivelse\nSagsfremstilling",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.525905",
+    "prompt_hash": "f7334aeb92b98393da2aedcd5efc222a",
+    "version": "1.0"
+  }
+}

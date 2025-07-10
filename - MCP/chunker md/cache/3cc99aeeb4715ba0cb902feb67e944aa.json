@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(197)Klagen skal være skriftlig og begrundet, og den afgørel..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (197)Klagen skal være skriftlig og begrundet, og den afgørel...",
+    "chunk_id": "b0785713-03b9-44ea-aa60-301e9e5d0296",
+    "structure_id": "4.1.1",
+    "summary": "Fallback chunk for Stk. 3. (197)Klagen skal være skriftlig og begrundet, og den afgørel...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (197)Klagen skal være skriftlig og begrundet, og den afgørel...\nStk. 3. (197)Klagen skal være skriftlig og begrundet, og den afgørelse, der påklages, skal følge med klagen. Er der udarbejdet en sagsfremstilling til brug for afgørelsen, skal også sagsfremstillingen følge med klagen. Klagen skal være modtaget i skatteankeforvalt- ningen senest 3 måneder efter modtagelsen af den afgørelse, der klages over.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.621558",
+    "prompt_hash": "3cc99aeeb4715ba0cb902feb67e944aa",
+    "version": "1.0"
+  }
+}

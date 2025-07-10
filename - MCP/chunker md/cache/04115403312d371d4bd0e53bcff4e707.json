@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 18",
+  "subsection": "stk. 4",
+  "main_rule": "4 og 5, medregnes udlodninger fra andelsforeninger som nævnt i aktieavancebeskatningslovens § 18 dog til den personlige indkomst, medmindre udlodningen udgør en normal forrentning af en indbetalt andelskapital.(37) Stk",
+  "conditions": [
+    "de ville være omfattet af aktieavancebeskatningslovens § 17, hvis de ikke var omfattet af samme lovs § 19 C"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 18",
+    "§ 17",
+    "§ 19",
+    "stk. 4",
+    "stk. 1",
+    "stk. 5",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Uanset bestemmelserne i stk. 1, nr. 4 og 5, medregnes udlodn...",
+    "chunk_id": "371fced7-5755-4f5d-b4a6-69fe6d4ca16d",
+    "structure_id": "4.3",
+    "summary": "Fallback chunk for Stk. 4. Uanset bestemmelserne i stk. 1, nr. 4 og 5, medregnes udlodn...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Uanset bestemmelserne i stk. 1, nr. 4 og 5, medregnes udlodn...\nStk. 4. Uanset bestemmelserne i stk. 1, nr. 4 og 5, medregnes udlodninger fra andelsforeninger som nævnt i aktieavancebeskatningslovens § 18 dog til den personlige indkomst, medmindre udlodningen udgør en normal forrentning af en indbetalt andelskapital.(37) Stk. 5. Uanset bestemmelserne i stk. 1, nr. 4 og 5, medregnes udlodninger vedrørende aktier, som omfattes af aktieavancebeskatningslovens § 17, dog til den personlige indkomst(38). Det samme gælder udlodninger, fortjenester og tab vedrørende aktier m.v. omfattet af aktieavancebeskatningslovens § 19 C, såfremt de ville være omfattet af aktieavancebeskatningslovens § 17, hvis de ikke var omfattet af samme lovs § 19 C.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:19.948911",
+    "prompt_hash": "04115403312d371d4bd0e53bcff4e707",
+    "version": "1.0"
+  }
+}

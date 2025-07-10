@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "aa666127-0ea0-45b5-be90-7ac97125e79d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 8A\t. Virksomhed her i landet anses først for opgivet, når afståelse af virksomhedens varelager, maskiner, driftsmidler og inventar m.v. har fundet sted.(85)"
+    ],
+    "section_info": {
+      "paragraf": "8A"
+    },
+    "line_range": [
+      206,
+      207
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:32:36.285379"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 8A\t. Virksomhed her i landet anses først for opgivet, når afståelse af virksomhedens varelager, maskiner, driftsmidler og inventar m.v. har fundet sted.(85)\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "85",
+      "char_offset": 154,
+      "context": ".v. har fundet sted.(85)"
+    }
+  ],
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 8A\t. Virksomhed her i landet anses først for opgivet, når afståelse af virksomhedens varelager, maskiner, driftsmidler og inventar m.v. har fundet sted.(85): § 8A\t. Virksomhed her i landet anses først for opgivet, når afståelse af virksomhedens varelager, maskiner, driftsmidler og inventar m.v. har fundet sted.(85)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:32:36.285524",
+    "prompt_hash": "c0c0fe43e0c39b1d7c33bccdcdc07ddc",
+    "version": "1.0"
+  }
+}

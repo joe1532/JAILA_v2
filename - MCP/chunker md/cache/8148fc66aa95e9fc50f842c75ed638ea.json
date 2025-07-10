@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 33",
+  "subsection": "stk. 7",
+  "main_rule": "Overdrages en virksomhed, en del af en virksomhed eller en a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "stk. 7",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Overdrages en virksomhed, en del af en virksomhed eller en a...",
+    "chunk_id": "0362fb05-fbd1-46c8-95e4-d01880f2aebb",
+    "structure_id": "4.10.6",
+    "summary": "Fallback chunk for Stk. 7. Overdrages en virksomhed, en del af en virksomhed eller en a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Overdrages en virksomhed, en del af en virksomhed eller en a...\nStk. 7. Overdrages en virksomhed, en del af en virksomhed eller en af flere virksomheder fra en ægtefælle til den anden ægtefælle, og anvender overdrageren kapitalafkastordningen på indkomst fra virksomheden, kan den erhvervende ægtefælle indtræde i kapital-\nafkastordningen efter reglerne i § 33 C, stk. 6. Stk. 6, 3. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.895513",
+    "prompt_hash": "8148fc66aa95e9fc50f842c75ed638ea",
+    "version": "1.0"
+  }
+}

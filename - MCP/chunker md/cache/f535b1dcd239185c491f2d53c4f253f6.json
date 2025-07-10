@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 11",
+  "main_rule": "Told- og skatteforvaltningen kan udfærdige skemaer, hvorpå o..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 11",
+    "stk. 9",
+    "stk. 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 11. Told- og skatteforvaltningen kan udfærdige skemaer, hvorpå o...",
+    "chunk_id": "a5cea9a1-1bae-473b-bb0a-6c18484529bf",
+    "structure_id": "129.9",
+    "summary": "Fallback chunk for Stk. 11. Told- og skatteforvaltningen kan udfærdige skemaer, hvorpå o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 11. Told- og skatteforvaltningen kan udfærdige skemaer, hvorpå o...\nStk. 11. Told- og skatteforvaltningen kan udfærdige skemaer, hvorpå oplysningerne efter stk. 9, 2. pkt., og stk. 10 skal afgives.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.745782",
+    "prompt_hash": "f535b1dcd239185c491f2d53c4f253f6",
+    "version": "1.0"
+  }
+}

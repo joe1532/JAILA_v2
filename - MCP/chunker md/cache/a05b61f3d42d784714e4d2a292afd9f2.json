@@ -1,0 +1,49 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 92",
+  "subsection": "stk. 3",
+  "main_rule": "Underretning som nævnt i stk. 1 og 2 kan undlades.",
+  "conditions": [
+    "afgørelse træffes efter anmodning fra sagens parter",
+    "told- og skatteforvaltningen kan fuldt ud imødekomme anmodningen",
+    "told- og skatteforvaltningen og sagens parter er enige om afgørelsen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 92 stk. 1",
+    "§ 92 stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "underretning",
+    "afgørelse",
+    "told- og skatteforvaltningen"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Underretning om afgørelser",
+    "chunk_id": "d4f7e8b2-9c3e-4f3b-8f3e-9b3e7f8c9d2f",
+    "structure_id": "3.2.2",
+    "summary": "Underretning kan undlades, hvis afgørelsen træffes efter anmodning fra parterne og told- og skatteforvaltningen kan imødekomme anmodningen eller parterne er enige."
+  },
+  "embedding_text": "Stk. 3. Underretning som nævnt i stk. 1 og 2 kan undlades, i det omfang afgørelsen træffes efter anmodning fra sagens parter og told- og skatteforvaltningen fuldt ud kan imødekomme anmodningen eller told- og skatteforvaltningen og sagens parter i øvrigt er enige om afgørelsen.",
+  "quality_score": 0.95,
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:05.271441",
+    "prompt_hash": "a05b61f3d42d784714e4d2a292afd9f2",
+    "version": "1.0"
+  }
+}

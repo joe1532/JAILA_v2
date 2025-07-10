@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b27758cd-7b6f-4ab4-a9c0-9fa43b5b09ee",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018.",
+      "Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves.",
+      "1.\tmaj i det 4. kalenderår efter vurderingsåret udløb anmode Vurderingsstyrelsen om at genoptage vurderingen, forudsat at den første gang vurderingen blev foretaget på dette forkerte grundlag, ligger inden for samme frist. Det følger af SFL § 33, stk. 1. En fysisk eller juridisk person, der kan begære genoptagelse skal være klageberettiget efter SFL § 35 a, stk. 2. Den klageberettigede kan anmode Vurderingsstyrelsen om at genoptage en vurdering, hvis den pågældende kan godtgøre, at vurderingen er foretaget på et fejlagtigt grundlag som følge af fejlagtig eller manglende registrering."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      2659,
+      2742
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:57:43.647819"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 1.\tmaj i det 4. kalenderår efter vurderingsåret udløb anmode Vurderingsstyrelsen om at genop",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "154",
+      "char_offset": 12159,
+      "context": "deringsmyndigheden.\n(154)Før 1. januar 2022 g"
+    },
+    {
+      "note_number": "155",
+      "char_offset": 16230,
+      "context": " domstolssprøvelse.\n(155)\tBestemmelsen er hen"
+    },
+    {
+      "note_number": "156",
+      "char_offset": 22065,
+      "context": "inær genoptagelse.\"\n(156)\tGenoptagelse af en "
+    },
+    {
+      "note_number": "157",
+      "char_offset": 33744,
+      "context": ". SFL § 33, stk. 7.\n(157)\tStk. 4 omhandler de"
+    },
+    {
+      "note_number": "158",
+      "char_offset": 37907,
+      "context": "e ske genoptagelse.\n(158)\tLovgiver har fundet"
+    },
+    {
+      "note_number": "159",
+      "char_offset": 41637,
+      "context": "ejlagtigt grundlag.\n(159)\tBestemmelsen i stk."
+    },
+    {
+      "note_number": "160",
+      "char_offset": 42460,
+      "context": "jendomsvurderingen.\n(160)\tVed L 2019 1581 er "
+    },
+    {
+      "note_number": "2019",
+      "char_offset": 53606,
+      "context": "eværende indkomstår (2019). Det forvaltningsre"
+    },
+    {
+      "note_number": "161",
+      "char_offset": 56752,
+      "context": "ne om genoptagelse.\n(161)\tVed L 2019 1580 er "
+    }
+  ],
+  "text_for_embedding": "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 1.\tmaj i det 4. kalenderår efter vurderingsåret udløb anmode Vurderingsstyrelsen om at genoptage vurderingen, forudsat at den første gang vurderingen blev foretaget på dette forkerte grundlag, ligger inden for samme frist. Det følger af SFL § 33, stk. 1. En fysisk eller juridisk person, der kan begære genoptagelse skal være klageberettiget efter SFL § 35 a, stk. 2. Den klageberettigede kan anmode Vurderingsstyrelsen om at genoptage en vurdering, hvis den pågældende kan godtgøre, at vurderingen er foretaget på et fejlagtigt grundlag som følge af fejlagtig eller manglende registrering.: 1.\tmaj i det 4. kalenderår efter vurderingsåret udløb anmode Vurderingsstyrelsen om at genoptage vurderingen, forudsat at den første gang vurderingen blev foretaget på dette forkerte grundlag, ligger inden for samme frist. Det følger af SFL § 33, stk. 1. En fysisk eller juridisk person, der kan begære genoptagelse skal være klageberettiget efter SFL § 35 a, stk. 2. Den klageberettigede kan anmode Vurderingsstyrelsen om at genoptage en vurdering, hvis den pågældende kan godtgøre, at vurderingen e...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:57:43.649489",
+    "prompt_hash": "4e06dc5fcb9ef8e4a0174320079f6d01",
+    "version": "1.0"
+  }
+}

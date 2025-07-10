@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 100",
+  "subsection": "stk. 2",
+  "main_rule": "(92) En selvstændigt erhvervsdrivende kan anvende et andet i..",
+  "conditions": [
+    "alle indkomstperioder kommer til beskatning, og såfremt intet indkomstår overspringes eller dubleres"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 100",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (92) En selvstændigt erhvervsdrivende kan anvende et andet i...",
+    "chunk_id": "850622f3-ca00-4af1-b10d-1cfcb6fd0c30",
+    "structure_id": "4.2.1",
+    "summary": "Fallback chunk for Stk. 2. (92) En selvstændigt erhvervsdrivende kan anvende et andet i...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (92) En selvstændigt erhvervsdrivende kan anvende et andet i...\nStk. 2. (92) En selvstændigt erhvervsdrivende kan anvende et andet indkomstår end kalenderåret, hvis det er begrundet i de forhold, der gør sig gældende for den skattepligtige, såsom hensyn til sæson, brancheændring, personaleferie eller nye forretningsforbindelser. Omlægning af et indkomstår kan kun ske, såfremt alle indkomstperioder kommer til beskatning, og såfremt intet indkomstår overspringes eller dubleres. Et indkomstår, der afviger fra kalenderåret, skal begynde den første i en måned. Den selvstændigt erhvervsdrivende skal inden udløbet af det indkomstår, der ønskes omlagt, give meddelelse herom til told- og skatteforvaltningen. Ved valg af et andet indkomstår end kalenderåret skal en samlevende ægtefælle anvende samme indkomstår, jf. dog § 100, 1. pkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:07.987092",
+    "prompt_hash": "4da5bdb5c3924f1691e92ae6133902df",
+    "version": "1.0"
+  }
+}

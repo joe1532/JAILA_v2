@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "9451111f-74a9-4317-af6c-695a420b3b54",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 2. Til udbytte henregnes:",
+      "2)\tUdlodning af likvidationsprovenu for tiden fra begyndelsen af det indkomstår, i hvilket ophør sker, til ophørstidspunktet fra et investeringsinstitut med minimumsbeskatning, der er omfattet af aktieavancebeskatningslovens § 21, i det omfang udlodningen ikke overstiger minimumsindkomsten, jf. § 16 C, stk. 3."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      1025,
+      1026
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:44:14.256297"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 2. Til udbytte henregnes: → 2)\tUdlodning af likvidationsprovenu for tiden fra begyndelsen af det indkomstår, i hvilket ophør sker, til ophørstidspunktet fra et investeringsinstitut m",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 2. Til udbytte henregnes: → 2)\tUdlodning af likvidationsprovenu for tiden fra begyndelsen af det indkomstår, i hvilket ophør sker, til ophørstidspunktet fra et investeringsinstitut med minimumsbeskatning, der er omfattet af aktieavancebeskatningslovens § 21, i det omfang udlodningen ikke overstiger minimumsindkomsten, jf. § 16 C, stk. 3.: 2)\tUdlodning af likvidationsprovenu for tiden fra begyndelsen af det indkomstår, i hvilket ophør sker, til ophørstidspunktet fra et investeringsinstitut med minimumsbeskatning, der er omfattet af aktieavancebeskatningslovens § 21, i det omfang udlodningen ikke overstiger minimumsindkomsten, jf. § 16 C, stk. 3....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:44:14.257717",
+    "prompt_hash": "bf2b86fa0cede3be04ba3108f4154300",
+    "version": "1.0"
+  }
+}

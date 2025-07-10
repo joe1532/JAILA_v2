@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 12",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 12",
+    "stk. 1",
+    "nr. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 12. Indkomstskatten i medfør af stk. 1, nr. 8, udgør 22 pct. af ...",
+    "chunk_id": "004ec3cc-64d9-463b-8df2-f735f5e85c73",
+    "structure_id": "1.2.10",
+    "summary": "Fallback chunk for Stk. 12. Indkomstskatten i medfør af stk. 1, nr. 8, udgør 22 pct. af ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 12. Indkomstskatten i medfør af stk. 1, nr. 8, udgør 22 pct. af ...\nStk. 12. Indkomstskatten i medfør af stk. 1, nr. 8, udgør 22 pct. af royaltybeløbet.(46)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.324339",
+    "prompt_hash": "124b724a3f73584cbc445cdbe435826a",
+    "version": "1.0"
+  }
+}

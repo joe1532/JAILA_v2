@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "db5759a7-7484-4dc7-9441-a86449e8fdd1",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 57.\tGiver en ansøgning om omkostningsgodtgørelse anledning til nærmere at undersøge, i hvilket omfang den godtgørelsesberettigede har fået medhold i sin sag, udbetales forskudsvis 50 pct. af det ansøgte godtgørelsesbeløb.(313)",
+      "Stk. 5. Er der tilbagebetalt godtgørelse efter stk. 4, 1. pkt., og findes det tilbagebetalte beløb senere at være blevet opkrævet med urette, udbetales beløbet med en rente. Renten beregnes med rentesatsen i kildeskattelovens § 62, stk. 3, pr. påbegyndt måned regnet fra dagen for indbetaling af det opkrævede godtgørelsesbeløb."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      877,
+      878
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:55:05.919375"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 57.\tGiver en ansøgning om omkostningsgodtgørelse anledning til nærmere at undersøge, i hvilket omfang den godtgørelsesberettigede har fået medhold i sin sag, udbetales forskudsvis 50 pct. af det ansøgte godtgørelsesbeløb.(313) → Stk. 5. Er der tilbagebetalt godtgørelse efter stk. 4, 1. pkt., og findes det tilbagebetalte be",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 57.\tGiver en ansøgning om omkostningsgodtgørelse anledning til nærmere at undersøge, i hvilket omfang den godtgørelsesberettigede har fået medhold i sin sag, udbetales forskudsvis 50 pct. af det ansøgte godtgørelsesbeløb.(313) → Stk. 5. Er der tilbagebetalt godtgørelse efter stk. 4, 1. pkt., og findes det tilbagebetalte beløb senere at være blevet opkrævet med urette, udbetales beløbet med en rente. Renten beregnes med rentesatsen i kildeskattelovens § 62, stk. 3, pr. påbegyndt måned regnet fra dagen for indbetaling af det opkrævede godtgørelsesbeløb.: Stk. 5. Er der tilbagebetalt godtgørelse efter stk. 4, 1. pkt., og findes det tilbagebetalte beløb senere at være blevet opkrævet med urette, udbetales beløbet med en rente. Renten beregnes med rentesatsen i kildeskattelovens § 62, stk. 3, pr. påbegyndt måned regnet fra dagen for indbetaling af det opkrævede godtgørelsesbeløb....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:05.927116",
+    "prompt_hash": "bee4a0c0b6f71acfc264464c6750bf4c",
+    "version": "1.0"
+  }
+}

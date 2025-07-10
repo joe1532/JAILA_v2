@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "",
+  "main_rule": "Ved beregningen af den skattepligtige indkomst bliver at fradrage:(24)\na)\tdriftsomkostninger,(25) dvs",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "renter",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 6. Ved beregningen af den skattepligtige indkomst bliver at fradrage:(24)",
+    "chunk_id": "546e49cf-6d4e-4243-b0c6-8ce4e629bf41",
+    "structure_id": "6",
+    "summary": "Fallback chunk for § 6. Ved beregningen af den skattepligtige indkomst bliver at fradrage:(24)",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 6. Ved beregningen af den skattepligtige indkomst bliver at fradrage:(24)\na)\tdriftsomkostninger,(25) dvs. de udgifter, som i årets løb(26) er anvendt(27) til at erhverve, sikre og vedligeholde indkom- sten,(28) herunder ordinære afskrivninger;(29)\nb)\tfra embedsindtægter de udgifter til kontorhold mv., som embedets besiddelse har medført;\nc)\tpensioner og andre byrder, der påhviler et embede:(30)\nd)\t- - -\ne)\trenter(31) samt hvad der er anvendt til blot vedligeholdelse eller forsikring af de af den skattepligtiges ejendele, hvis udbytte beregnes som indkomst.(32) Derimod kan ikke fradrages, hvad der af den skattepligtige er anvendt til afdrag på hans gæld, hvilket også gælder om fideikommisbesidderes afdrag på fideikommisets gæld.\nDen beregnede skatteindtægt er skattepligtig uden hensyn til, hvorledes den anvendes, altså hvad enten den benyttes til egen eller families underhold, betjening, nytte eller behagelighed, eller til formueforøgelse, til forbedring af ejendom, til udvidelse af næring eller drift, henlæggelse til reserve- eller andre lignende fonds, til gaver eller på anden måde:(33)",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "ordinære afskrivninger;(29)\nb)\tfra embedsindtægter de udgifter til kontorhold mv"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:02.373229",
+    "prompt_hash": "8a792d149ea14be949efc37739a6e091",
+    "version": "1.0"
+  }
+}

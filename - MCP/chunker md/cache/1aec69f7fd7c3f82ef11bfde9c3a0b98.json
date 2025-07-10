@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 5",
+  "main_rule": "1 og 2 medregner indkomsten i en trust, hvis trusten er stiftet af eller aktiverne er indskudt af kontrollerede selskaber, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 5",
+    "stk. 1",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Skattepligtige som nævnt i stk. 1 og 2 medregner indkomsten ...",
+    "chunk_id": "8d26fb4b-ad75-404a-be48-5a2f7d64a7ff",
+    "structure_id": "131.4",
+    "summary": "Fallback chunk for Stk. 5. Skattepligtige som nævnt i stk. 1 og 2 medregner indkomsten ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Skattepligtige som nævnt i stk. 1 og 2 medregner indkomsten ...\nStk. 5. Skattepligtige som nævnt i stk. 1 og 2 medregner indkomsten i en trust, hvis trusten er stiftet af eller aktiverne er indskudt af kontrollerede selskaber, jf. § 16 H, stk. 6, og den skattepligtige ville være blevet skattepligtig af indkomsten, hvis den skattepligtige selv havde stiftet trusten eller indskudt aktiverne. Der medregnes alene en andel af trustens indkomst svarende til den skattepligtiges direkte eller indirekte ejerandel af det kontrollerede selskab.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.673435",
+    "prompt_hash": "1aec69f7fd7c3f82ef11bfde9c3a0b98",
+    "version": "1.0"
+  }
+}

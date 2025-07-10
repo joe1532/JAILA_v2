@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Nævnet består af 4 medlemmer, der udpeges af skatteministere..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Nævnet består af 4 medlemmer, der udpeges af skatteministere...",
+    "chunk_id": "429715fc-1d9a-493b-8cc0-623c4d53eeba",
+    "structure_id": "5.10.1",
+    "summary": "Fallback chunk for Stk. 2. Nævnet består af 4 medlemmer, der udpeges af skatteministere...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Nævnet består af 4 medlemmer, der udpeges af skatteministere...\nStk. 2. Nævnet består af 4 medlemmer, der udpeges af skatteministeren. 1 medlem, der tillige er formand, indstilles af finansministeren, og 2 medlemmer indstilles af Kommunernes Landsforening. Stk. 3. Nævnet træffer beslutning ved stemmeflertal. Ved stemmelighed er formandens stemme afgørende. Nævnets afgørelser kan ikke indbringes for anden administrativ myndighed.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.964036",
+    "prompt_hash": "f36695c76c4563198408cfa188dca057",
+    "version": "1.0"
+  }
+}

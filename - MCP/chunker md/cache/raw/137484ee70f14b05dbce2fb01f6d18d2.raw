@@ -1,0 +1,50 @@
+{
+  "law": "Told- og Skatteforvaltningsloven",
+  "section": "§ 15",
+  "subsection": "stk. 1",
+  "main_rule": "Ansatte i told- og skatteforvaltningen kan ikke være medlemmer af skatte- eller vurderingsankenævn.",
+  "conditions": [
+    "ansat i told- og skatteforvaltningen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 15",
+    "stk. 8",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "medlemskab",
+    "skatteankenævn",
+    "vurderingsankenævn"
+  ],
+  "metadata": {
+    "law_id": "told_og_skatteforvaltningsloven",
+    "year": 2006,
+    "title": "Forbud mod medlemskab af ankenævn for ansatte",
+    "chunk_id": "d3b07384-d9a0-4f5b-9f3b-8f7e7f3b0e1c",
+    "structure_id": "5.1.7",
+    "summary": "Forbuddet mod, at ansatte i told- og skatteforvaltningen kan være medlemmer af skatte- eller vurderingsankenævn, træder i kraft fra 1. juli 2006."
+  },
+  "embedding_text": "Stk. 8. (333)Forbuddet i § 15, stk. 1, hvorefter ansatte i told- og skatteforvaltningen ikke kan være medlemmer af bl.a. skatte- eller vurderingsankenævn, finder først anvendelse på medlemmer af skatte- eller vurderingsankenævn fra den 1. juli 2006.",
+  "quality_score": 0.95,
+  "tags": [
+    "told- og skatteforvaltning",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "told- og skatteforvaltning",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:45.810175",
+    "prompt_hash": "137484ee70f14b05dbce2fb01f6d18d2",
+    "version": "1.0"
+  }
+}

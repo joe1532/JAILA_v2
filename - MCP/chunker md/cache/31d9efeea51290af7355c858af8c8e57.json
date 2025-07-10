@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(244)Motorankenævnet kan indkalde et køretøj til besigtigels..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (244)Motorankenævnet kan indkalde et køretøj til besigtigels...",
+    "chunk_id": "6e236afc-d9c6-4b91-88b9-ff2aacf42f9e",
+    "structure_id": "4.13.1",
+    "summary": "Fallback chunk for Stk. 2. (244)Motorankenævnet kan indkalde et køretøj til besigtigels...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (244)Motorankenævnet kan indkalde et køretøj til besigtigels...\nStk. 2. (244)Motorankenævnet kan indkalde et køretøj til besigtigelse, hvis det findes nødvendigt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.630881",
+    "prompt_hash": "31d9efeea51290af7355c858af8c8e57",
+    "version": "1.0"
+  }
+}

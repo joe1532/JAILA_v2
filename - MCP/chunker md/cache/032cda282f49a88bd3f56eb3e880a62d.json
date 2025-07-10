@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "(329)Ligningsrådet nedlægges med udgangen af oktober måned 2..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2005,
+    "title": "Stk. 4. (329)Ligningsrådet nedlægges med udgangen af oktober måned 2...",
+    "chunk_id": "d5990eaf-11ef-4210-89db-d87ed622657a",
+    "structure_id": "5.1.3",
+    "summary": "Fallback chunk for Stk. 4. (329)Ligningsrådet nedlægges med udgangen af oktober måned 2...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (329)Ligningsrådet nedlægges med udgangen af oktober måned 2...\nStk. 4. (329)Ligningsrådet nedlægges med udgangen af oktober måned 2005. De på dette tidspunkt igangværende sager i Ligningsrådet, herunder modtagne klager til Ligningsrådet, overgår til behandling i Skatterådet, i Landsskatteretten eller i told- og skatteforvaltningen, alt for så vidt sagerne i øvrigt ligger inden for disse forvaltningsorganers kompetence pr. 1. november 2005.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "modtagne klager til Ligningsrådet, overgår til behandling i Skatterådet, i Landsskatteretten eller i told- og skatteforvaltningen, alt for så vidt sagerne i øvrigt ligger inden for disse forvaltningsorganers kompetence pr"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.334226",
+    "prompt_hash": "032cda282f49a88bd3f56eb3e880a62d",
+    "version": "1.0"
+  }
+}

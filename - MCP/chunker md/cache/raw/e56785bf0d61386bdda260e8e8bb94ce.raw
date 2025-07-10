@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "959f2f31-2ad4-4c08-a9ac-e3d2547f378f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10.",
+      "Stk. 13. Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-10. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden måned efter fremsendelse af betalingskravet med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Stk. 12, 2. og 3. pkt., finder tilsvarende anvendelse.(285) § 39 B. (286) Får personen på ny skattemæssigt hjemsted i Danmark, finder reglen i § 37 anvendelse for aktier, der indgik på beholdningsoversigten, og som personen fortsat ejer. Er der på dette tidspunkt fortsat en henstandssaldo, skal der dog ske en nedsættelse af handelsværdien for de aktier, der på tilflytningstidspunktet fortsat indgår på beholdningsoversigten. Handelsværdien nedsættes med det laveste af følgende beløb:",
+      "2)\tDen samlede nettogevinst på de aktier, som personen ejer på tilflytningstidspunktet, opgjort på grundlag af handelsværdien"
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      616,
+      618
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:35:51.621659"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10. → Stk. 13. Told- og skatteforvaltningen kan anmode personen om inden for en rimelig frist at indsende dokumentation til brug for fastsættelsen af henstandsbeløb, der forfalder til betaling efter reglerne i stk. 2-10. Indsendes dokumentationen ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelsen af den fastsatte frist. Fristen for betaling af beløb omfattet af 2. pkt. er den anden måned efter fremsendelse af betalingskravet med sidste rettidige betalingsdag den 20. i forfaldsmåneden. Stk. 12, 2. og 3. pkt., finder tilsvarende anvendelse.(285) § 39 B. (286) Får personen på ny skattemæssigt hjemsted i Danmark, finder reglen i § 37 anvendelse for aktier, der indgik på beholdningsoversigten, og som personen fortsat ejer. Er der på dette tidspunkt fortsat en henstandssaldo, skal der dog ske en nedsættelse af handelsværdien for de aktier, der på tilflytningstidspunktet fortsat indgår på beholdningsoversigten. Handelsværdien nedsættes med det laveste af følgende beløb: → 2)\tDen samlede nettogevinst på de aktier, som personen ejer på tilflytningstidspunktet, opgjort på grundlag af handelsværdien: 2)\tDen samlede nettogevinst på de aktier, som personen ejer på tilflytningstidspunktet, opgjort på grundlag af handelsværdien\npå tilflytningstidspunktet og den anskaffelsessum, der indgik ved beregningen efter § 38, stk. 4....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:35:51.621729",
+    "prompt_hash": "e56785bf0d61386bdda260e8e8bb94ce",
+    "version": "1.0"
+  }
+}

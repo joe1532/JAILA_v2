@@ -1,0 +1,97 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 5",
+  "subsection": "stk. 3",
+  "main_rule": "Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser.",
+  "conditions": [
+    "Forskudsregistrering af indkomst",
+    "Ansættelse af indkomstskat",
+    "Bindende svar efter kapitel 8",
+    "Ansættelse af underskud eller tab",
+    "Ansættelse af ejendomsværdiskat, grundskyld eller dækningsafgift",
+    "Beregning af passivposter efter boafgiftslovens § 13 a",
+    "Beregning af passivposter efter kildeskattelovens § 33 D",
+    "Ansættelse af anskaffelsessummer efter skattekontrollovens § 32, § 34, stk. 3-5, og § 35, stk. 2 og 3",
+    "Behandling af anmodninger efter skattekontrollovens § 29, stk. 4, 2. pkt., § 30, § 34, stk. 2, og § 35, stk. 2",
+    "Afgørelser efter § 14 i lov om skattenedslag for seniorer",
+    "Skønsmæssige ansættelser af moms efter opkrævningslovens § 5, stk. 2",
+    "Boafgiftslovens § 12 b"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "§ 13",
+    "§ 12",
+    "§ 33",
+    "§ 32",
+    "§ 34",
+    "§ 35",
+    "§ 29",
+    "§ 30",
+    "§ 14",
+    "stk. 3",
+    "stk. 2",
+    "stk. 4",
+    "nr. 1"
+  ],
+  "cross_references": [
+    "Boafgiftslovens § 13 a",
+    "Kildeskattelovens § 33 D",
+    "Skattekontrollovens § 32",
+    "Skattekontrollovens § 34, stk. 3-5",
+    "Skattekontrollovens § 35, stk. 2 og 3",
+    "Opkrævningslovens § 5, stk. 2",
+    "Boafgiftslovens § 12 b"
+  ],
+  "legal_concepts": [
+    "skatteankenævn",
+    "klager",
+    "told- og skatteforvaltning",
+    "forskudsregistrering",
+    "indkomstskat",
+    "bindende svar",
+    "underskud",
+    "ejendomsværdiskat",
+    "grundskyld",
+    "dækningsafgift",
+    "passivposter",
+    "anskaffelsessummer",
+    "skønsmæssige ansættelser",
+    "moms"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Skatteankenævnets afgørelser",
+    "chunk_id": "d3b07384-d9a0-4f3b-9f3b-7e9f3b7e9f3b",
+    "structure_id": "2.6",
+    "summary": "Skatteankenævnene behandler klager over forskellige afgørelser fra told- og skatteforvaltningen, herunder forskudsregistrering, indkomstskat og ejendomsværdiskat."
+  },
+  "embedding_text": "§ 5. Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelser, herunder forskudsregistrering af indkomst, ansættelse af indkomstskat, bindende svar efter kapitel 8, ansættelse af underskud eller tab, ansættelse af ejendomsværdiskat, grundskyld eller dækningsafgift, beregning af passivposter efter boafgiftslovens § 13 a, beregning af passivposter efter kildeskattelovens § 33 D, ansættelse af anskaffelsessummer efter skattekontrollovens § 32, § 34, stk. 3-5, og § 35, stk. 2 og 3, behandling af anmodninger efter skattekontrollovens § 29, stk. 4, 2. pkt., § 30, § 34, stk. 2, og § 35, stk. 2, afgørelser efter § 14 i lov om skattenedslag for seniorer, skønsmæssige ansættelser af moms efter opkrævningslovens § 5, stk. 2, og boafgiftslovens § 12 b.",
+  "quality_score": 0.95,
+  "tags": [
+    "forskudsregistrering",
+    "indkomstskat",
+    "ejendomsværdiskat",
+    "underskud"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "øvrige": [
+      "forskudsregistrering",
+      "ejendomsværdiskat"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:42:58.696480",
+    "prompt_hash": "67f422882643ebaecf2a8ae98069b923",
+    "version": "1.0"
+  }
+}

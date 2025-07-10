@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "til et land, der ikke er omfattet af overenskomst af 7",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1989,
+    "title": "Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omf...",
+    "chunk_id": "c9d99d2f-f80e-41e8-b592-ef0a9171e07a",
+    "structure_id": "61.2",
+    "summary": "Fallback chunk for Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omf...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Sker personens fraflytning m.v. til et land, der ikke er omf...\nStk. 3. Sker personens fraflytning m.v. til et land, der ikke er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 2010/24/EU af 16. marts 2010, er henstand efter stk. 1 endvidere betinget af, at der stilles betryggende sikkerhed. Sikkerheden skal stå i passende forhold til henstandsbeløbet og kan stilles i form af aktier, obligationer, der er optaget til handel på et reguleret marked, bankgaranti eller anden betryggende sikkerhed.(261) Er personens fraflytning sket til et land, der er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der ikke er omfattet af den nævnte overenskomst eller det nævnte direktiv, er fortsat henstand betinget af, at der stilles betryggende sikkerhed, jf. 2. pkt.(262) Er personens fraflytning sket til et land, der ikke er omfattet af den i 1. pkt. nævnte overenskomst eller det i 1. pkt. nævnte direktiv, og flytter personen efterfølgende videre til et land, der er omfattet af den nævnte overenskomst eller det nævnte direktiv, frigives den stillede sikkerhed efter anmodning.(263)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:18.529415",
+    "prompt_hash": "de075440fdc33b7c2928709f8c017371",
+    "version": "1.0"
+  }
+}

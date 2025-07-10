@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(297)Told- og skatteforvaltningen kan fastsætte regler om, a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (297)Told- og skatteforvaltningen kan fastsætte regler om, a...",
+    "chunk_id": "034a744b-7c2f-46e6-bf82-4e8806075615",
+    "structure_id": "7.3.1",
+    "summary": "Fallback chunk for Stk. 2. (297)Told- og skatteforvaltningen kan fastsætte regler om, a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (297)Told- og skatteforvaltningen kan fastsætte regler om, a...\nStk. 2. (297)Told- og skatteforvaltningen kan fastsætte regler om, at der enten slet ikke skal foretages indeholdelse, eller at der skal foretages indeholdelse med en sats, der er mindre end 22 pct.,(298) hvis Danmark og den stat, hvor royaltymodtageren er hjemmehørende, i en dobbeltbeskatningsoverenskomst har aftalt, at royaltybetalinger fra kilder her i landet til modtagere i den pågældende stat ikke kan beskattes eller kun beskattes med en sats, der er lavere end 22 pct.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:11.310777",
+    "prompt_hash": "8472c6adc4b9ced2051870a2daf385b7",
+    "version": "1.0"
+  }
+}

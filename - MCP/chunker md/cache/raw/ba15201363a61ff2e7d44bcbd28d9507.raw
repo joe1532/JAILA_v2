@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "443e9390-efa3-416b-89a8-29881c33a858",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst:",
+      "Stk. 2. Indkomstskattepligtige pensionsudbetalinger omfattet af pensionsbeskatningslovens § 20, stk. 1, nr. 1-4, fragår i den efter stk. 1 beregnede sum af fradragsberettigede pensionsindbetalinger omfattet af pensionsbeskatningslovens § 18 og bortseelsesberetti- gede pensionsindbetalinger omfattet af pensionsbeskatningslovens § 19, når der i det foregående indkomstår er foretaget sådanne ud- betalinger(493). 1. pkt. gælder dog ikke:",
+      "2)\tUdbetaling af rateforsikring i tilfælde af forsikredes invaliditet."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      796,
+      797
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:04:18.506558"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst: → Stk. 2. Indkomstskattepligtige pensionsudbetalinger omfattet af pensionsbeskatningslovens § 20, stk. 1, nr. 1-4, fragår i den efter stk. 1 beregnede sum af fradragsberettigede pensionsindbetaling",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst: → Stk. 2. Indkomstskattepligtige pensionsudbetalinger omfattet af pensionsbeskatningslovens § 20, stk. 1, nr. 1-4, fragår i den efter stk. 1 beregnede sum af fradragsberettigede pensionsindbetalinger omfattet af pensionsbeskatningslovens § 18 og bortseelsesberetti- gede pensionsindbetalinger omfattet af pensionsbeskatningslovens § 19, når der i det foregående indkomstår er foretaget sådanne ud- betalinger(493). 1. pkt. gælder dog ikke: → 2)\tUdbetaling af rateforsikring i tilfælde af forsikredes invaliditet.: 2)\tUdbetaling af rateforsikring i tilfælde af forsikredes invaliditet....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:04:18.507581",
+    "prompt_hash": "ba15201363a61ff2e7d44bcbd28d9507",
+    "version": "1.0"
+  }
+}

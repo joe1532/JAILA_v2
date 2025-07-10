@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b92d1612-bf5f-428d-9d7d-8d4d77c481ff",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 4. I minimumsindkomsten indgår følgende indtægter:",
+      "6)\tGevinst på finansielle kontrakter omfattet af kursgevinstlovens § 29. Gevinsten opgøres efter kursgevinstlovens § 33."
+    ],
+    "section_info": {
+      "nummer": "6"
+    },
+    "line_range": [
+      1100,
+      1101
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:56:03.208278"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 4. I minimumsindkomsten indgår følgende indtægter: → 6)\tGevinst på finansielle kontrakter omfattet af kursgevinstlovens § 29. Gevinsten opgøres efter kursgevinstlovens § 33.\n**CHUNK ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 4. I minimumsindkomsten indgår følgende indtægter: → 6)\tGevinst på finansielle kontrakter omfattet af kursgevinstlovens § 29. Gevinsten opgøres efter kursgevinstlovens § 33.: 6)\tGevinst på finansielle kontrakter omfattet af kursgevinstlovens § 29. Gevinsten opgøres efter kursgevinstlovens § 33....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:03.212849",
+    "prompt_hash": "35f724cea4c74b83ced8d4d992a8c2bd",
+    "version": "1.0"
+  }
+}

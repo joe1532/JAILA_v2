@@ -1,0 +1,51 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 47",
+  "subsection": "stk. 3",
+  "main_rule": "Udgifter til syn og skøn i forbindelse med en sag for et skatteankenævn, Landsskatteretten, Skatterådet eller skatteankeforvaltningen kan godtgøres fuldt ud.",
+  "conditions": [
+    "sag for skatteankenævn",
+    "sag for Landsskatteretten",
+    "sag for Skatterådet",
+    "sag for skatteankeforvaltningen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 47",
+    "stk. 3"
+  ],
+  "cross_references": [
+    "§ 47"
+  ],
+  "legal_concepts": [
+    "godtgørelse",
+    "syn og skøn"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2025,
+    "title": "Udgifter til syn og skøn",
+    "chunk_id": "d3b07384-d9a1-4c3b-9f7b-8f0c951ba17e",
+    "structure_id": "4.28.2",
+    "summary": "Udgifter til syn og skøn i skattesager kan godtgøres fuldt ud."
+  },
+  "embedding_text": "Stk. 3. (282) Udgifter, der er eller vil blive afholdt til syn og skøn efter § 47 i forbindelse med en sag for et skatteankenævn, Landsskatteretten, Skatterådet eller skatteankeforvaltningen, kan godtgøres fuldt ud.",
+  "quality_score": 0.9,
+  "tags": [
+    "syn og skøn",
+    "skatteankenævn"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "syn og skøn",
+      "skatteankenævn"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:11:56.036255",
+    "prompt_hash": "8804ea96f2ea78dff76ff5b9a03b1a4b",
+    "version": "1.0"
+  }
+}

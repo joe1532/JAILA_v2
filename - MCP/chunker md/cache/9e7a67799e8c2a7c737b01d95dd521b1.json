@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 18",
+  "subsection": "stk. 6",
+  "main_rule": "(186)Selskabets virksomhed anses fori overvejende grad at be..",
+  "conditions": [
+    "mindst 50 pct"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 18",
+    "stk. 6",
+    "stk. 1",
+    "stk. 7",
+    "nr. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (186)Selskabets virksomhed anses fori overvejende grad at be...",
+    "chunk_id": "00478730-945b-4be7-9dc6-851762279222",
+    "structure_id": "49.5",
+    "summary": "Fallback chunk for Stk. 6. (186)Selskabets virksomhed anses fori overvejende grad at be...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (186)Selskabets virksomhed anses fori overvejende grad at be...\nStk. 6. (186)Selskabets virksomhed anses fori overvejende grad at bestå i passiv kapitalanbringelse som nævnt i stk. 1, nr. 3, såfremt mindst 50 pct.(187) af selskabets indtægter, hvorved forstås den regnskabsmæssige nettoomsætning tillagt summen af øvrige regnskabsførte indtægter, opgjort som gennemsnittet af de seneste 3 regnskabsår stammer fra fast ejendom, kontanter, værdipapirer el.lign., der efter stk. 1, nr. 3, skal anses for passiv kapitalanbringel-\nse, eller hvis handelsværdien af selskabets sådanne ejendomme, kontanter, værdipapirer el.lign. enten på overdragelsestidspunktet eller opgjort som gennemsnittet af de seneste 3 regnskabsår udgør mindst 50 pct. af handelsværdien af selskabets samlede aktiver. Besiddelse af andele omfattet af § 18 anses ved bedømmelsen ikke som besiddelse af værdipapirer. Afkastet og værdien af aktier i datterselskaber, hvori selskabet direkte eller indirekte ejer mindst 25 pct. af aktiekapitalen m.v., eller som udøver virksomhed med aktiv udlejning af fast ejendom, jf. stk. 7, medregnes ikke(188). I stedet medregnes den del af datterselskabets indtægter og aktiver, som svarer til ejerforholdet. Ved bedømmelsen ses der bort fra indkomst ved udlejning af fast ejendom mellem selskabet og et datterselskab eller mellem datterselskaber. Fast ejendom, der udlejes mellem selskabet og et datterselskab eller mellem datterselskaber, og som lejer anvender i driften, anses ved bedømmelsen ikke som en passiv kapitalanbringelse.(189)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.013353",
+    "prompt_hash": "9e7a67799e8c2a7c737b01d95dd521b1",
+    "version": "1.0"
+  }
+}

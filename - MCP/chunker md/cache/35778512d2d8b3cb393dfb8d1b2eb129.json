@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Lovens regler om aktier finder tilsvarende anvendelse på anp..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 1",
+    "stk. 2",
+    "stk. 1",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Lovens regler om aktier finder tilsvarende anvendelse på anp...",
+    "chunk_id": "78ca07f9-8311-491c-ab9a-5ea112019b75",
+    "structure_id": "1.1",
+    "summary": "Fallback chunk for Stk. 2. Lovens regler om aktier finder tilsvarende anvendelse på anp...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Lovens regler om aktier finder tilsvarende anvendelse på anp...\nStk. 2. Lovens regler om aktier finder tilsvarende anvendelse på anparter i anpartsselskaber, andelsbeviser, omsættelige investeringsbeviser og lignende værdipapirer. Lovens regler finder endvidere tilsvarende anvendelse på ejerandele i selskaber omfattet af selskabsskattelovens § 2 C samt andele i medarbejderinvesteringsselskaber omfattet af selskabsskattelovens § 1, stk. 1, nr. 2 b.(2)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:15.224838",
+    "prompt_hash": "35778512d2d8b3cb393dfb8d1b2eb129",
+    "version": "1.0"
+  }
+}

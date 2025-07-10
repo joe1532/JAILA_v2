@@ -1,0 +1,64 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 1",
+  "subsection": "stk. 3",
+  "main_rule": "Datterselskabsaktierne anses for ejet direkte af de af moderselskabets (mellemholdingselskabets) direkte og indirekte aktionærer.",
+  "conditions": [
+    "Mellemholdingselskabets primære funktion er ejerskab af datterselskabsaktier og koncernselskabsaktier, jf. § 4 B.",
+    "Mellemholdingselskabet udøver ikke reel økonomisk virksomhed vedrørende aktiebesiddelsen.",
+    "Mellemholdingselskabet ejer ikke hele aktiekapitalen i datterselskabet, eller mellemholdingselskabet ejer hele aktiekapitalen i et datterselskab, som ikke er selskabsskattepligtigt eller er fritaget for selskabsskattepligt i Danmark eller udlandet, eller som er hjemmehørende i en stat, hvor den kompetente myndighed ikke skal udveksle oplysninger med de danske skattemyndigheder.",
+    "Aktierne i mellemholdingselskabet er ikke optaget til handel på et reguleret marked eller en multilateral handelsfacilitet.",
+    "Mere end 50 pct. af aktiekapitalen i mellemholdingselskabet ejes direkte eller indirekte af selskaber m.v. som nævnt i 1. pkt., som ikke ville kunne modtage udbytter skattefrit ved direkte ejerskab af aktierne i det enkelte datterselskab."
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1, litra a",
+    "§§ 31 A",
+    "§§ 32",
+    "§ 4 B"
+  ],
+  "cross_references": [
+    "fondsbeskatningslovens § 1",
+    "ligningslovens § 16 H"
+  ],
+  "legal_concepts": [
+    "datterselskabsaktier",
+    "mellemholdingselskab",
+    "selskabsskattepligt"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2023,
+    "title": "Datterselskabsaktier og mellemholdingselskaber",
+    "chunk_id": "d3b07384-d9a1-4c3b-9f3b-8f6e6c2b9f3b",
+    "structure_id": "5.2",
+    "summary": "Regler for ejerskab af datterselskabsaktier gennem mellemholdingselskaber, herunder betingelser for direkte ejerskab og skattepligt."
+  },
+  "embedding_text": "Stk. 3. (17) Datterselskabsaktierne anses for ejet direkte af de af moderselskabets (mellemholdingselskabets) direkte og indirekte aktionærer, som er omfattet af selskabsskattelovens § 1, § 2, stk. 1, litra a, eller §§ 31 A eller 32, fondsbeskatningslovens § 1 eller ligningslovens § 16 H, og som i ethvert led mellem aktionæren og mellemholdingselskabet ejer mindst 10 pct. af aktiekapitalen i det underliggende selskab. Det gælder dog kun, hvis følgende betingelser alle er opfyldt: 1) Mellemholdingselskabets primære funktion er ejerskab af datterselskabsaktier og koncernselskabsaktier, jf. § 4 B. 2) Mellemholdingselskabet udøver ikke reel økonomisk virksomhed vedrørende aktiebesiddelsen. 3) Mellemholdingselskabet ejer ikke hele aktiekapitalen i datterselskabet, eller mellemholdingselskabet ejer hele aktiekapitalen i et datterselskab, som ikke er selskabsskattepligtigt eller er fritaget for selskabsskattepligt i Danmark eller udlandet, eller som er hjemmehørende i en stat, hvor den kompetente myndighed ikke skal udveksle oplysninger med de danske skattemyndigheder. 4) Aktierne i mellemholdingselskabet er ikke optaget til handel på et reguleret marked eller en multilateral handelsfacilitet. 5) Mere end 50 pct. af aktiekapitalen i mellemholdingselskabet ejes direkte eller indirekte af selskaber m.v. som nævnt i 1. pkt., som ikke ville kunne modtage udbytter skattefrit ved direkte ejerskab af aktierne i det enkelte datterselskab.",
+  "quality_score": 0.95,
+  "tags": [
+    "datterselskabsaktier",
+    "mellemholdingselskab",
+    "selskabsskatteloven",
+    "fondsbeskatningsloven",
+    "reel økonomisk virksomhed"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskatteloven"
+    ],
+    "øvrige": [
+      "datterselskabsaktier",
+      "mellemholdingselskab",
+      "fondsbeskatningsloven",
+      "reel økonomisk virksomhed"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:25:37.753460",
+    "prompt_hash": "0ce82d0069e3979d0b84e3ff98d55011",
+    "version": "1.0"
+  }
+}

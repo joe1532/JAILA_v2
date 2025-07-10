@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Enhver, der hæver eller får godskrevet renter, kan, når den ...",
+    "chunk_id": "afd00c6d-749b-462a-8b24-ae7768ee4e33",
+    "structure_id": "8.14.4",
+    "summary": "Fallback chunk for Stk. 3. Enhver, der hæver eller får godskrevet renter, kan, når den ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Enhver, der hæver eller får godskrevet renter, kan, når den ...\nStk. 3. Enhver, der hæver eller får godskrevet renter, kan, når den pågældende på fyldestgørende måde godtgør sin identitet, forlange, at den, der foretager udbetalingen eller godskrivningen, samtidig i en af skatteministeren foreskreven form attesterer den stedfundne udbetaling eller godskrivning.(304)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.418871",
+    "prompt_hash": "d831f264f036cce3a0c4545f1c183c76",
+    "version": "1.0"
+  }
+}

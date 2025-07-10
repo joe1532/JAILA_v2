@@ -1,0 +1,50 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 3",
+  "main_rule": "Gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber skal henregnes til udbytte.",
+  "conditions": [
+    "udlodning overstiger minimumsindkomsten"
+  ],
+  "exceptions": [
+    "investeringsinstitut med minimumsbeskatning"
+  ],
+  "related_sections": [
+    "§ 21"
+  ],
+  "cross_references": [
+    "ligningslovens § 16 C, stk. 3"
+  ],
+  "legal_concepts": [
+    "udbytte",
+    "likvidationsprovenu",
+    "minimumsindkomst"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber",
+    "chunk_id": "b7f3e5d2-8a4b-4c9a-9f3b-2e5f8c9d7a1e",
+    "structure_id": "2",
+    "summary": "Regler for hvordan gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber behandles skattemæssigt."
+  },
+  "embedding_text": "§ 2. Gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v. skal henregnes til udbytte. Ved udlodning fra et investeringsinstitut med minimumsbeskatning, jf. § 21, anvendes reglen kun, hvis udlodningen overstiger minimumsindkomsten, jf. ligningslovens § 16 C, stk. 3.",
+  "quality_score": 0.9,
+  "tags": [
+    "likvidationsprovenu",
+    "minimumsbeskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "likvidationsprovenu",
+      "minimumsbeskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:25:16.273304",
+    "prompt_hash": "0af886b9a787ca873a2549fa13a371b1",
+    "version": "1.0"
+  }
+}

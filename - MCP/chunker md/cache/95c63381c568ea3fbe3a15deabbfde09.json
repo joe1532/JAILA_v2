@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "79044de0-2063-4233-929f-f60bddb9d50d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)",
+      "3)\tDer er tale om aktier i et selskab m.v., hvis virksomhed ikke i overvejende grad består af passiv kapitalanbringelse, jf. stk. 6.(179) Aktiv udlejningsvirksomhed med fast ejendom, jf. stk. 7, og bortforpagtning af fast ejendom, som efter ejendomsvurderingsloven anses for landbrugs- eller skovejendom, anses i denne forbindelse ikke som passiv kapitalan- bringelse.(180)"
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      467,
+      468
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:09:14.435743"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → 3)\tDer er tale om aktier i et selskab m.v., hvis virksomhed ikke i overvejende grad består af passiv kapitalanbringelse, jf. stk. 6.(179) Aktiv udlejn",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "179",
+      "char_offset": 132,
+      "context": "ingelse, jf. stk. 6.(179) Aktiv udlejningsvir"
+    },
+    {
+      "note_number": "180",
+      "char_offset": 368,
+      "context": "apitalan- bringelse.(180)"
+    }
+  ],
+  "text_for_embedding": "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → 3)\tDer er tale om aktier i et selskab m.v., hvis virksomhed ikke i overvejende grad består af passiv kapitalanbringelse, jf. stk. 6.(179) Aktiv udlejningsvirksomhed med fast ejendom, jf. stk. 7, og bortforpagtning af fast ejendom, som efter ejendomsvurderingsloven anses for landbrugs- eller skovejendom, anses i denne forbindelse ikke som passiv kapitalan- bringelse.(180): 3)\tDer er tale om aktier i et selskab m.v., hvis virksomhed ikke i overvejende grad består af passiv kapitalanbringelse, jf. stk. 6.(179) Aktiv udlejningsvirksomhed med fast ejendom, jf. stk. 7, og bortforpagtning af fast ejendom, som efter ejendomsvurderingsloven anses for landbrugs- eller skovejendom, anses i denne forbindelse ikke som passiv kapitalan- bringelse.(180)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:09:14.436653",
+    "prompt_hash": "95c63381c568ea3fbe3a15deabbfde09",
+    "version": "1.0"
+  }
+}

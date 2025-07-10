@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ef8b5e15-5177-4986-a7b8-dcb45d7ecbdd",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10.",
+      "Stk. 3. (72) Gevinst eller tab på gæld opgøres som forskellen mellem gældens værdi ved påtagelsen af gælden og værdien ved frigørelsen eller indfrielsen. Sker indfrielsen gennem afdrag, medregnes en så stor del, som svarer til forholdet mellem på den ene side indfrielsessummen med fradrag af anskaffelsessummen og på den anden side indfrielsessummen."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      224,
+      225
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:48:04.679860"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10. → Stk. 3. (72) Gevinst eller tab på gæld opgøres som forskellen mellem gældens værdi ved påtagelsen af gælden og værdien ved frigørelsen eller indfrielsen. Sker indfrielsen gennem afdrag,",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "72",
+      "char_offset": 8,
+      "context": "Stk. 3. (72) Gevinst eller tab p"
+    }
+  ],
+  "text_for_embedding": "§ 26.\t(70) Gevinst og tab på fordringer og gæld opgøres efter reglerne i stk. 2-5, jf. dog § 25, stk. 2-5, om lagerprincippet og § 25, stk. 7-10. → Stk. 3. (72) Gevinst eller tab på gæld opgøres som forskellen mellem gældens værdi ved påtagelsen af gælden og værdien ved frigørelsen eller indfrielsen. Sker indfrielsen gennem afdrag, medregnes en så stor del, som svarer til forholdet mellem på den ene side indfrielsessummen med fradrag af anskaffelsessummen og på den anden side indfrielsessummen.: Stk. 3. (72) Gevinst eller tab på gæld opgøres som forskellen mellem gældens værdi ved påtagelsen af gælden og værdien ved frigørelsen eller indfrielsen. Sker indfrielsen gennem afdrag, medregnes en så stor del, som svarer til forholdet mellem på den ene side indfrielsessummen med fradrag af anskaffelsessummen og på den anden side indfrielsessummen....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:04.681312",
+    "prompt_hash": "8afc1a050bc8f4a3815db4b35c4d0c55",
+    "version": "1.0"
+  }
+}

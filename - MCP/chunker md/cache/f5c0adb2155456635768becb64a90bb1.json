@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "(81) Fortjeneste eller tab ved afståelse, herunder ved udlod..",
+  "conditions": [
+    "der hører et bestemt grundareal til lejligheden"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (81) Fortjeneste eller tab ved afståelse, herunder ved udlod...",
+    "chunk_id": "fe5c8741-1634-4468-8c31-d4f6e83b6851",
+    "structure_id": "16.3",
+    "summary": "Fallback chunk for Stk. 4. (81) Fortjeneste eller tab ved afståelse, herunder ved udlod...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (81) Fortjeneste eller tab ved afståelse, herunder ved udlod...\nStk. 4. (81) Fortjeneste eller tab ved afståelse, herunder ved udlodning af likvidationsprovenu i det kalenderår, hvori selskabet m.v. endeligt opløses, af aktier, andelsbeviser og lignende værdipapirer, der er forbundet med brugsret til en beboelseslejlighed i en ejendom med flere beboelseslejligheder, medregnes ikke ved opgørelsen af skattepligtig indkomst efter aktieavancebeskatningsloven, hvis lejligheden har tjent til bolig for ejeren af værdipapiret eller dennes husstand i en del af eller hele den periode, hvori denne har ejet værdipapiret, og hvor betingelserne for at kunne afstå værdipapiret skattefrit efter nærværende stykke har været opfyldt. Stk. 1, 2. pkt., finder tilsvarende anvendelse, såfremt der hører et bestemt grundareal til lejligheden.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "ved udlodning af likvidationsprovenu i det kalenderår, hvori selskabet m"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.227277",
+    "prompt_hash": "f5c0adb2155456635768becb64a90bb1",
+    "version": "1.0"
+  }
+}

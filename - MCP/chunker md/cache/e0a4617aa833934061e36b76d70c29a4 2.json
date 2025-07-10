@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. For personer, der anvender et andet indkomstår end kalenderå...",
+    "chunk_id": "997ba366-329e-4af3-b9ec-c5924b2603a0",
+    "structure_id": "7.78.2",
+    "summary": "Fallback chunk for Stk. 2. For personer, der anvender et andet indkomstår end kalenderå...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For personer, der anvender et andet indkomstår end kalenderå...\nStk. 2. For personer, der anvender et andet indkomstår end kalenderåret, modregnes de i stk. 1, litra c-f og litra j og k, nævnte beløb samt",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.407832",
+    "prompt_hash": "e0a4617aa833934061e36b76d70c29a4",
+    "version": "1.0"
+  }
+}

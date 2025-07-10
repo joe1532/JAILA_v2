@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2016,
+    "title": "1. Der var tale om en praksisændring på området, som er nærmere beskrevet...",
+    "chunk_id": "17261dc9-64a9-4163-933a-2ea187d0a764",
+    "structure_id": "13.6.1",
+    "summary": "Fallback chunk for 1. Der var tale om en praksisændring på området, som er nærmere beskrevet...",
+    "status": "fallback"
+  },
+  "embedding_text": "1. Der var tale om en praksisændring på området, som er nærmere beskrevet...\n\n1.\tDer var tale om en praksisændring på området, som er nærmere beskrevet i SKM 2016 269 SKAT. Den ændrede praksis fik virkning fra og med indkomståret 2015 og blev indarbejdet i Den Juridiske Vejledning, hvorefter styresignalet blev ophævet.\n(85)\tBestemmelsen blev ændret ved L 2015 202, hvorved der skete en harmonisering af reglerne for exitbeskatning af personer, herunder selvstændigt erhvervsdrivende, med de regler, der gælder for selskaber. Med ændringen blev de to tidligere bestemmelser om exitbeskatning i loven, § 8 A og § 10, sammenskrevet i én bestemmelse i § 10, hvortil der henvises.\n(86)\tBestemmelsen omhandler først og fremmest spørgsmålet om fastsættelse af indgangsværdier for aktiver og passiver ved indtræden af skattepligt som følge af tilflytning til Danmark. Således anses f.eks. aktier for anskaffet på det faktiske anskaffelsestidspunkt til værdien på tilflytningstidspunktet. I tilfælde, hvor tilflytteren tidligere er blevet pålignet en fraflytterskat, jf. aktieavancebeskatningslovens § 40, vil denne bestemmelse gå forud for § 9 ifølge cirk 1997 82 pkt. 3.2.6, hvilket vil sige, at den oprindelige anskaffelsessum lægges til grund ved en eventuel senere aktieavancebeskatning, jf. kritisk hertil Lene Hjermind, SU 1997/4 91. Ifølge bestemmelsen bliver et eventuelt afskrivningsgrundlag det samme, som hvis skatteyderen hele tiden havde været undergivet dansk beskatning. Det er en forudsætning for afskrivning, at det pågældende aktiv er erhvervet mod vederlag, og der opnås således ikke ved indtræden af skattepligt ret til afskrivning på f.eks. oparbejdet goodwill. Tilsvarende gælder såfremt der har kunnet foretages straksafskriv- ninger på det pågældende aktiv. Se om bestemmelsen Malene Kerzel i Skatteretten 1, 9. udgave, 2021, afsnit V, kap. 1.5.4.\nI SKM 2002 654 LSR blev det statueret, at der ved en skatteyders tilflytning til Danmark pr. 1998-01-01 skulle ske værdiansættelse af ...",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.434731",
+    "prompt_hash": "c50fb34234eba5b05e341d7727647447",
+    "version": "1.0"
+  }
+}

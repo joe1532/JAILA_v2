@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Hvis de samlede udgifter til vedligeholdelse og forbedring a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Hvis de samlede udgifter til vedligeholdelse og forbedring a...",
+    "chunk_id": "0ae72f0f-8a63-4ff2-bb8b-891dfea840ef",
+    "structure_id": "101.3",
+    "summary": "Fallback chunk for Stk. 4. Hvis de samlede udgifter til vedligeholdelse og forbedring a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Hvis de samlede udgifter til vedligeholdelse og forbedring a...\nStk. 4. Hvis de samlede udgifter til vedligeholdelse og forbedring af en udlejningsejendom, som ejeren har afholdt i et indkomstår, overstiger summen af de fratrukne og udbetalte beløb efter stk. 3 vedr. samme indkomstår, anses de i stk. 3 nævnte beløb for fortrinsvis at være anvendt til forbedring af ejendommen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.162272",
+    "prompt_hash": "1b5e3c1855ddaa09c72025be0870c1a8",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "620c21cd-c058-4e4a-88c8-02ebb20b28eb",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      931,
+      941
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:51:58.553275"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - h",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "97",
+      "char_offset": 113,
+      "context": " 17 A blev ophævet.\n(97)\tBetingelsen gælder "
+    },
+    {
+      "note_number": "98",
+      "char_offset": 1185,
+      "context": " en nettoopgørelse.\n(98)\tDisse bestemmelser "
+    },
+    {
+      "note_number": "99",
+      "char_offset": 1377,
+      "context": "m indberetning med.\n(99)\tVed bestemmelsen fa"
+    },
+    {
+      "note_number": "100",
+      "char_offset": 2922,
+      "context": "er om erhvervelsen.\n(100)\tÆndret ved L 2019 1"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet.: 1.\tpkt., § 19 C, stk. 3, 1. pkt., § 20, stk. 2, og § 21, stk. 1, udgik, idet bestemmelsen i § 17 A blev ophævet.\n(97)\tBetingelsen gælder i forhold til den enkelte aktie henholdsvis det enkelte investeringsbevis og gælder både i forhold til tab, der konstateres under den løbende lagerbeskatning, og tab, der konstateres ved afståelse af aktien henholdsvis investeringsbeviset. Der kan ikke tages hensyn til tab, hvor oplysningspligten ikke er opfyldt.\nOplysningsfristen efter skattekontrollovens § 10...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:58.554094",
+    "prompt_hash": "ed9464a325f3b092496c5779eb942368",
+    "version": "1.0"
+  }
+}

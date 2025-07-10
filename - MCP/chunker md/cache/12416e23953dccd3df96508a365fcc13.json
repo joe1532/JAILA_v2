@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5a9fac2e-3f1f-4893-9830-7a118987f8f3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10.",
+      "Stk. 4. Når der er foretaget en regulering af handelsværdien efter stk. 1-3, bortfalder den resterende henstandssaldo."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      623,
+      624
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:37:02.312311"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10. → Stk. 4. Når der er foretaget en regulering af handelsværdien efter stk. 1-3, bortfalder den resterende henstandssaldo.: Stk. 4. Når der er foretaget en regulering af handelsværdien efter stk. 1-3, bortfalder den resterende henstandssaldo....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:37:02.312436",
+    "prompt_hash": "12416e23953dccd3df96508a365fcc13",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Den del af udgifterne til foranstaltninger til begrænsning a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Den del af udgifterne til foranstaltninger til begrænsning a...",
+    "chunk_id": "d4e194dc-868b-4377-bd9e-ceca265934ec",
+    "structure_id": "42.3",
+    "summary": "Fallback chunk for Stk. 4. Den del af udgifterne til foranstaltninger til begrænsning a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Den del af udgifterne til foranstaltninger til begrænsning a...\nStk. 4. Den del af udgifterne til foranstaltninger til begrænsning af støj, som dækkes af tilskudsbeløb efter stk. 1-3, kan ikke fradrages ved indkomstopgørelsen eller medregnes ved opgørelsen af\ngrundlaget for skattemæssige afskrivninger og medregnes ikke til anskaffelsessummen ved opgørelsen af den skattepligtige fortjeneste eller tab ved afståelse af ejendommen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.350803",
+    "prompt_hash": "b4dc38cc0ec371de3c4e41a5facabcfe",
+    "version": "1.0"
+  }
+}

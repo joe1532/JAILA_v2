@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a01ae753-452c-45b6-8d7a-1b68b18afb10",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 40.\tHenstandsbeløbet efter § 39 A nedskrives med den skat, som personen har betalt på aktier medtaget i beholdningsoversigten som følge af selskabsskattelovens § 5, stk. 5, jf. ligningslovens § 16 A, stk. 3, nr. 1, litra c. Saldoen nedskrives, når skatten er betalt. Saldoen kan ikke nedskrives til mindre end 0 kr.(288)"
+    ],
+    "section_info": {
+      "paragraf": "40"
+    },
+    "line_range": [
+      627,
+      628
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:37:51.869033"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 40.\tHenstandsbeløbet efter § 39 A nedskrives med den skat, som personen har betalt på aktier medtaget i beholdningsoversigten som følge af selskabsskattelovens § 5, stk. 5, jf. ligningslovens § 16 A, stk. 3, nr. 1, litra c. Saldoen nedskrives, når skatten er betalt. Saldoen kan ikke nedskrives til mindre end 0 kr.(288)\n",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "288",
+      "char_offset": 317,
+      "context": "til mindre end 0 kr.(288)"
+    }
+  ],
+  "text_for_embedding": "§ 40.\tHenstandsbeløbet efter § 39 A nedskrives med den skat, som personen har betalt på aktier medtaget i beholdningsoversigten som følge af selskabsskattelovens § 5, stk. 5, jf. ligningslovens § 16 A, stk. 3, nr. 1, litra c. Saldoen nedskrives, når skatten er betalt. Saldoen kan ikke nedskrives til mindre end 0 kr.(288): § 40.\tHenstandsbeløbet efter § 39 A nedskrives med den skat, som personen har betalt på aktier medtaget i beholdningsoversigten som følge af selskabsskattelovens § 5, stk. 5, jf. ligningslovens § 16 A, stk. 3, nr. 1, litra c. Saldoen nedskrives, når skatten er betalt. Saldoen kan ikke nedskrives til mindre end 0 kr.(288)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:37:51.869560",
+    "prompt_hash": "d4d0d405dec6d82986e29b265279a548",
+    "version": "1.0"
+  }
+}

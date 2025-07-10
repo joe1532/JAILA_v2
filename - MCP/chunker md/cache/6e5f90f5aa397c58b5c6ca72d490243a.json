@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "6a7db22a-1e22-46df-920a-fad64dc2a219",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "16)\tErhverver indkomst her fra landet i form af skoleydelse, der udbetales af produktionsskoler i henhold til § 17 i lov om produktionsskoler. Tilsvarende gælder for skoleydelse, der udbetales i henhold til § 47 i lov om institutioner for forberedende grunduddannelse."
+    ],
+    "section_info": {
+      "nummer": "16"
+    },
+    "line_range": [
+      63,
+      64
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:07:24.707757"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 16)\tErhverver indkomst her fra landet i form af skoleydelse, der udbet",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 16)\tErhverver indkomst her fra landet i form af skoleydelse, der udbetales af produktionsskoler i henhold til § 17 i lov om produktionsskoler. Tilsvarende gælder for skoleydelse, der udbetales i henhold til § 47 i lov om institutioner for forberedende grunduddannelse.: 16)\tErhverver indkomst her fra landet i form af skoleydelse, der udbetales af produktionsskoler i henhold til § 17 i lov om produktionsskoler. Tilsvarende gælder for skoleydelse, der udbetales i henhold til § 47 i lov om institutioner for forberedende grunduddannelse....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:07:24.730200",
+    "prompt_hash": "6e5f90f5aa397c58b5c6ca72d490243a",
+    "version": "1.0"
+  }
+}

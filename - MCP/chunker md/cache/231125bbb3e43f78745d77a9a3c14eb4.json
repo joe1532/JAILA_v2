@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "stk. 2",
+  "main_rule": "(469)Ved opgørelsen af den skattepligtige indkomst kan lønmodtagere m.fl",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9",
+    "§ 19",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 9. J. (469)Ved opgørelsen af den skattepligtige indkomst kan lønmodtagere m.fl. og ...",
+    "chunk_id": "22324333-3319-434d-a947-8f31203f9953",
+    "structure_id": "85",
+    "summary": "Fallback chunk for § 9. J. (469)Ved opgørelsen af den skattepligtige indkomst kan lønmodtagere m.fl. og ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 9. J. (469)Ved opgørelsen af den skattepligtige indkomst kan lønmodtagere m.fl. og ...\nder er bortseelsesret efter pensionsbeskatningslovens § 19.(472) Indbetalinger til Arbejdsmarkedets Tillægspension indgår med de indbetalinger, som arbejdsgiverne indberetter til skatteforvaltnin- gen.(473) Indbetalinger omfattet af pensionsbeskatningslovens § 19, stk. 2 og 4, indgår ikke.(474) Fradraget kan dog højst udgøre grundbeløbet anført i stk. 2. 1.-5. pkt. finder ikke anvendelse for bidragspligtige, som efter bestemmelserne i en dobbeltbeskatningsoverenskomst anses for hjemmehørende i en fremmed stat, i Grønland eller på Færøerne, og som erhverver bidragspligtig indkomst ved beskæftigelse udført i udlandet for en udenlandsk arbejdsgiver. Hvis beregningen medfører, at fradraget er negativt, sættes fradraget til 0 kr. for det pågældende indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.671212",
+    "prompt_hash": "231125bbb3e43f78745d77a9a3c14eb4",
+    "version": "1.0"
+  }
+}

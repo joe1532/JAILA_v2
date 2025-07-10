@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 67",
+  "subsection": "stk. 6",
+  "main_rule": "Den myndighed, hvorfra der overføres ansatte, skal så hurtig..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 67",
+    "§ 70",
+    "§ 71",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Den myndighed, hvorfra der overføres ansatte, skal så hurtig...",
+    "chunk_id": "ec1a992b-e192-4127-9e70-891091305e48",
+    "structure_id": "5.12.5",
+    "summary": "Fallback chunk for Stk. 6. Den myndighed, hvorfra der overføres ansatte, skal så hurtig...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Den myndighed, hvorfra der overføres ansatte, skal så hurtig...\nStk. 6. Den myndighed, hvorfra der overføres ansatte, skal så hurtigt som muligt skriftligt orientere de ansatte, der overføres efter § 67, om indgåelse af aftale efter § 70 eller nævnsbeslutning efter § 71 om overførslen til Skatteministeriet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.998912",
+    "prompt_hash": "2a48ada99cd27c1ece8581518ba76635",
+    "version": "1.0"
+  }
+}

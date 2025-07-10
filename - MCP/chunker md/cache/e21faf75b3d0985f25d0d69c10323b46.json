@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 3",
+  "main_rule": "Hvis den personlige indkomst er negativ, modregnes den inden..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "indkomstskat",
+    "kapitalindkomst",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "indtægtstyper": [
+      "kapitalindkomst"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Hvis den personlige indkomst er negativ, modregnes den inden...",
+    "chunk_id": "f6a43657-4b8f-45ea-a8b3-2fcb1dc629ec",
+    "structure_id": "19.1",
+    "summary": "Fallback chunk for Stk. 3. Hvis den personlige indkomst er negativ, modregnes den inden...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Hvis den personlige indkomst er negativ, modregnes den inden...\nStk. 3. Hvis den personlige indkomst er negativ, modregnes den inden opgørelsen af beregningsgrundlaget efter §§ 6 og7 i indkomstårets positive kapitalindkomst. Et resterende negativt beløb fremføres til modregning først i kapitalindkomst og derefter i personlig indkomst for de følgende indkomstår inden opgørelsen af beregningsgrundlagene efter §§ 6 og 7. Negativ personlig indkomst kan\nkun fremføres, i det omfang den ikke kan modregnes efter 1. eller 2. pkt. for et tidligere indkomstår.(86)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:21.208930",
+    "prompt_hash": "e21faf75b3d0985f25d0d69c10323b46",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Enhver, der hæver eller får godskrevet udbytte, kan, når han..",
+  "conditions": [
+    "han på fyldestgørende måde godtgør sin identitet, forlange, at den, der foretager udbetalingen eller godskrivningen, samtidig i en af skatteministeren foreskreven form attesterer den stedfundne udbetaling eller godskrivning"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Enhver, der hæver eller får godskrevet udbytte, kan, når han...",
+    "chunk_id": "7ee70543-2879-48ac-9d24-276d1c5f07bf",
+    "structure_id": "7.8.2",
+    "summary": "Fallback chunk for Stk. 4. Enhver, der hæver eller får godskrevet udbytte, kan, når han...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Enhver, der hæver eller får godskrevet udbytte, kan, når han...\nStk. 4. Enhver, der hæver eller får godskrevet udbytte, kan, når han på fyldestgørende måde godtgør sin identitet, forlange, at den, der foretager udbetalingen eller godskrivningen, samtidig i en af skatteministeren foreskreven form attesterer den stedfundne udbetaling eller godskrivning.(309)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.541151",
+    "prompt_hash": "89f608a21dd3f513ca74ea4c63751d75",
+    "version": "1.0"
+  }
+}

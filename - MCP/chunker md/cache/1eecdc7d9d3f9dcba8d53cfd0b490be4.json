@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a1d8bc0b-15c9-49d3-8a38-f49566819d48",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., har bestemmelsen dog virkning for tab på fordringer og gevinst på gæld, der realiseres den 27. december 1990 eller senere, for så vidt angår fordringer og gæld i danske kroner, som ikke er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser.(126)",
+      "Stk. 6. (131) For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., omfatter § 6 og § 7, stk. 1, ikke gevinst og tab på gæld i danske kroner, der er stiftet før den 27. december 1990.(132) Debitorskifte betragtes ikke som stiftelse afny gæld. For selskaber mv., der var omfattet af ligningslovens § 4, men som ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lov nr. 532 af 13. december 1985, omfatter § 7, stk. 1, dog gevinst og tab på lån, der er optaget før den 1. januar 1986."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      403,
+      404
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:20:22.282199"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige se",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "131",
+      "char_offset": 8,
+      "context": "Stk. 6. (131) For selskaber mv., "
+    },
+    {
+      "note_number": "132",
+      "char_offset": 385,
+      "context": "n 27. december 1990.(132) Debitorskifte betra"
+    }
+  ],
+  "text_for_embedding": "§ 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., har bestemmelsen dog virkning for tab på fordringer og gevinst på gæld, der realiseres den 27. december 1990 eller senere, for så vidt angår fordringer og gæld i danske kroner, som ikke er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser.(126) → Stk. 6. (131) For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., omfatter § 6 og § 7, stk. 1, ikke gevinst og tab på gæld i danske kroner, der er stiftet før den 27. december 1990.(132) Debitorskifte betragtes ikke som stiftelse afny gæld. For selskaber mv., der var omfattet af ligningslovens § 4, men som ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lov nr. 532 af 13. december 1985, omfatter § 7, stk. 1, dog gevinst og tab på lån, der er optaget før den 1. januar 1986.: Stk. 6. (131) For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., omfatter § 6 og § 7, stk. 1, ikke gevinst og tab på gæld i danske kroner, der er stiftet før den 27. december 1990.(132) Debitorskifte betragtes ikke som stiftelse afny gæld. For selskaber mv., der var omfattet af ligningslovens §...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:20:22.288989",
+    "prompt_hash": "1eecdc7d9d3f9dcba8d53cfd0b490be4",
+    "version": "1.0"
+  }
+}

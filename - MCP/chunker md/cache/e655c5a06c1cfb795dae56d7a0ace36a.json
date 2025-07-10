@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(187)I sager om tilbagebetaling af uretmæssigt opkrævede ska..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (187)I sager om tilbagebetaling af uretmæssigt opkrævede ska...",
+    "chunk_id": "88c7043a-b254-4761-a0e1-cdcb50d69415",
+    "structure_id": "3.26.1",
+    "summary": "Fallback chunk for Stk. 2. (187)I sager om tilbagebetaling af uretmæssigt opkrævede ska...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (187)I sager om tilbagebetaling af uretmæssigt opkrævede ska...\nStk. 2. (187)I sager om tilbagebetaling af uretmæssigt opkrævede skatter og afgifter, der vedrører beløb mellem 25.000 kr. og 500.000 kr., og hvor told- og skatteforvaltningen gør gældende, at tilbagebetalingskravet skal reduceres under henvisning til, at der er sket overvæltning, kan tilbagebetaling efter den skatte- eller afgiftspligtiges anmodning ske på grundlag af en tabsprocent, som told- og skatteforvaltningen kan fastsætte ud fra forholdene i den pågældende branche. For så vidt angår den del af beløbet, der ligger under 25.000 kr., finder stk. 1 anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.546843",
+    "prompt_hash": "e655c5a06c1cfb795dae56d7a0ace36a",
+    "version": "1.0"
+  }
+}

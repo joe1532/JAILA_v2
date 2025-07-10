@@ -1,0 +1,51 @@
+{
+  "law": "Tjenestemandsloven",
+  "section": "§ 67",
+  "subsection": "stk. 3",
+  "main_rule": "Finansministeren fastsætter regler om beregning og fordeling af pensionsforpligtelsen for tjenestemænd, der overføres.",
+  "conditions": [
+    "overførsel af tjenestemænd"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 67",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "pensionsforpligtelse",
+    "tjenestemænd",
+    "overførsel"
+  ],
+  "metadata": {
+    "law_id": "tjenestemandsloven",
+    "year": 2023,
+    "title": "Regler om pensionsforpligtelse ved overførsel",
+    "chunk_id": "d3f8c9a5-4b6e-4f3b-9f2d-8e2f3b7c9a1e",
+    "structure_id": "5.8.1",
+    "summary": "Finansministeren fastsætter regler for beregning og fordeling af pensionsforpligtelser ved overførsel af tjenestemænd."
+  },
+  "embedding_text": "Stk. 3. Finansministeren fastsætter efter forhandling med indenrigs- og sundhedsministeren regler om beregning og fordeling af pensionsforpligtelsen for tjenestemænd, der overføres efter § 67.",
+  "quality_score": 0.9,
+  "tags": [
+    "pensionsforpligtelse",
+    "ansættelsesmyndighed",
+    "tjenestemænd"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelsesmyndighed"
+    ],
+    "øvrige": [
+      "pensionsforpligtelse",
+      "tjenestemænd"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:18:04.061045",
+    "prompt_hash": "a9ec97e774bb3fab98f070dda26f69d5",
+    "version": "1.0"
+  }
+}

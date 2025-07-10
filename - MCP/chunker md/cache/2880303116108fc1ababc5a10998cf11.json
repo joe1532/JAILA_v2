@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "1-5 finder tilsvarende anvendelse på udgifter til ..",
+  "conditions": [],
+  "exceptions": [
+    "adgangen til straksfradrag for udgifter, der ikke overstiger 25"
+  ],
+  "related_sections": [
+    "stk. 6",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (307)Stk. 1-5 finder tilsvarende anvendelse på udgifter til ...",
+    "chunk_id": "a3cef307-3bf1-435a-b37d-8e217aba72d8",
+    "structure_id": "62.4",
+    "summary": "Fallback chunk for Stk. 6. (307)Stk. 1-5 finder tilsvarende anvendelse på udgifter til ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (307)Stk. 1-5 finder tilsvarende anvendelse på udgifter til ...\nStk. 6. (307)Stk. 1-5 finder tilsvarende anvendelse på udgifter til plantning på lejet eller forpagtet jord. Det gælder dog ikke adgangen til straksfradrag for udgifter, der ikke overstiger 25.000 kr. pr. år pr. ejendom, jf. stk. 1, 2. pkt., og stk. 2, 2. pkt., samt adgangen til at fratrække udgifter, der endnu ikke er fradraget ved salg af ejendommen, jf. stk. 1, 3. pkt., og stk. 2, 4. pkt. Ophører et leje- eller forpagtningsforhold, kan lejeren eller forpagteren fratrække udgifter, der endnu ikke er fradraget efter stk. 1 eller stk. 2, 1. pkt., i det år, hvori leje- eller forpagtningsforholdet ophører.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.516272",
+    "prompt_hash": "2880303116108fc1ababc5a10998cf11",
+    "version": "1.0"
+  }
+}

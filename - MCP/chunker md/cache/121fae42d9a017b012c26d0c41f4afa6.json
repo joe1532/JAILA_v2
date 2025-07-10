@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "Investeringsinstituttet kan ved opgørelse af minimumsindkoms..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 4",
+    "stk. 5",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Investeringsinstituttet kan ved opgørelse af minimumsindkoms...",
+    "chunk_id": "07efb2a3-137a-41f5-9a90-08bbb3d3ef55",
+    "structure_id": "123.5",
+    "summary": "Fallback chunk for Stk. 6. Investeringsinstituttet kan ved opgørelse af minimumsindkoms...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Investeringsinstituttet kan ved opgørelse af minimumsindkoms...\nStk. 6. Investeringsinstituttet kan ved opgørelse af minimumsindkomsten fradrage udgifter til administration, i det omfang udgifterne ikke overstiger et eventuelt positivt beløb opgjort efter stk. 4, nr. 1-10, og stk. 5.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.283822",
+    "prompt_hash": "121fae42d9a017b012c26d0c41f4afa6",
+    "version": "1.0"
+  }
+}

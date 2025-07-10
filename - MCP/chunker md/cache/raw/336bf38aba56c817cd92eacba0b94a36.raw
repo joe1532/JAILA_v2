@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "32a23e60-6b63-43ab-a424-56cab6c1f47a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler:",
+      "3. danske statsborgere, der uden at være omfattet af bestemmelserne under nr. 1 og 2 gør tjeneste eller varigt opholder sig om bord på skibe med hjemsted her,(4) medmindre de godtgør, at de har bopæl i udlandet, eller at de aldrig har haft bopæl her i landet. Udenlandsk statsborger, der inden sin tjeneste eller sit ophold om bord senest har været skattepligtig her i landet i medfør af bestemmelserne i nærværende paragraf, sidestilles i denne forbindelse med dansk statsborger,"
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      18,
+      19
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:00:03.219443"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → 3. danske statsborgere, der uden at være omfattet af bestemmelserne under nr. 1 og 2 gør tjeneste eller varigt opholder sig om bord på skibe med hjemsted her,(4) medmindre de godtgør, at de har bopæl ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "4",
+      "char_offset": 158,
+      "context": "be med hjemsted her,(4) medmindre de godtgø"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → 3. danske statsborgere, der uden at være omfattet af bestemmelserne under nr. 1 og 2 gør tjeneste eller varigt opholder sig om bord på skibe med hjemsted her,(4) medmindre de godtgør, at de har bopæl i udlandet, eller at de aldrig har haft bopæl her i landet. Udenlandsk statsborger, der inden sin tjeneste eller sit ophold om bord senest har været skattepligtig her i landet i medfør af bestemmelserne i nærværende paragraf, sidestilles i denne forbindelse med dansk statsborger,: 3. danske statsborgere, der uden at være omfattet af bestemmelserne under nr. 1 og 2 gør tjeneste eller varigt opholder sig om bord på skibe med hjemsted her,(4) medmindre de godtgør, at de har bopæl i udlandet, eller at de aldrig har haft bopæl her i landet. Udenlandsk statsborger, der inden sin tjeneste eller sit ophold om bord senest har været skattepligtig her i landet i medfør af bestemmelserne i nærværende paragraf, sidestilles i denne forbindelse med dansk statsborger,...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:00:03.219848",
+    "prompt_hash": "336bf38aba56c817cd92eacba0b94a36",
+    "version": "1.0"
+  }
+}

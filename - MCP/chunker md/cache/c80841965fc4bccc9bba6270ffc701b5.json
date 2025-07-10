@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 10",
+  "main_rule": "(637)Værdien af helt eller delvis vederlagsfri privat benytt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. (637)Værdien af helt eller delvis vederlagsfri privat benytt...",
+    "chunk_id": "5a551da8-ac1e-4b19-8f17-2dbfffb1d92e",
+    "structure_id": "121.9",
+    "summary": "Fallback chunk for Stk. 10. (637)Værdien af helt eller delvis vederlagsfri privat benytt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. (637)Værdien af helt eller delvis vederlagsfri privat benytt...\nStk. 10. (637)Værdien af helt eller delvis vederlagsfri privat benyttelse af parkeringsplads, der af hensyn til arbejdet er stillet til rådighed af arbejdsgiveren, beskattes ikke.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.716790",
+    "prompt_hash": "c80841965fc4bccc9bba6270ffc701b5",
+    "version": "1.0"
+  }
+}

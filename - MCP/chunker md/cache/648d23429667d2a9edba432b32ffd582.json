@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 35",
+  "subsection": "stk. 5",
+  "main_rule": "3 og 4 skal indgives til told- og skatteforvaltningen, senest 6 måneder efter at den klageberettigede, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35",
+    "stk. 5",
+    "stk. 3",
+    "stk. 2",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "genoptagelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (158)Anmodning om genoptagelse efter stk. 3 og 4 skal indgiv...",
+    "chunk_id": "8aea2577-af90-4d0a-9e03-ff313f89622c",
+    "structure_id": "3.20.4",
+    "summary": "Fallback chunk for Stk. 5. (158)Anmodning om genoptagelse efter stk. 3 og 4 skal indgiv...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (158)Anmodning om genoptagelse efter stk. 3 og 4 skal indgiv...\nStk. 5. (158)Anmodning om genoptagelse efter stk. 3 og 4 skal indgives til told- og skatteforvaltningen, senest 6 måneder efter at den klageberettigede, jf. § 35 a, stk. 2, har fået kendskab til det forhold, der begrunder en genoptagelse. Anmodninger efter stk. 4 kan dog altid indgives inden for den frist, der er nævnt i stk. 1. Ved anmodning om genoptagelse efter stk. 3 og4 skal den klageberettigede samtidig over for told- og skatteforvaltningen dokumentere, at vurderingen er foretaget på et fejlagtigt grundlag.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.228957",
+    "prompt_hash": "648d23429667d2a9edba432b32ffd582",
+    "version": "1.0"
+  }
+}

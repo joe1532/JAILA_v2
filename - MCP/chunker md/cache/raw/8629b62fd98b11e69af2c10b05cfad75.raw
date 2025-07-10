@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "35540a59-3cd4-431a-b82a-af08a488a6a7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37.",
+      "Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at",
+      "4)\tselskabet ved udarbejdelse af årsrapporten anvender reglerne"
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      217,
+      219
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:47:01.808916"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at → 4)\tselsk",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at → 4)\tselskabet ved udarbejdelse af årsrapporten anvender reglerne: 4)\tselskabet ved udarbejdelse af årsrapporten anvender reglerne\ni årsregnskabslovens afsnit V, og at årsrapporten revideres af en statsautoriseret revisor....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:47:01.817281",
+    "prompt_hash": "8629b62fd98b11e69af2c10b05cfad75",
+    "version": "1.0"
+  }
+}

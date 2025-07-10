@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 9",
+  "main_rule": "Ejere af vedvarende energi-anlæg, der anvender reglerne i li..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "stk. 9",
+    "stk. 2",
+    "stk. 1",
+    "nr. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Ejere af vedvarende energi-anlæg, der anvender reglerne i li...",
+    "chunk_id": "e5dc4e5b-a4b0-40ce-882f-95a969e20870",
+    "structure_id": "4.7",
+    "summary": "Fallback chunk for Stk. 9. Ejere af vedvarende energi-anlæg, der anvender reglerne i li...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Ejere af vedvarende energi-anlæg, der anvender reglerne i li...\nStk. 9. Ejere af vedvarende energi-anlæg, der anvender reglerne i ligningslovens § 8 P, stk. 2 og 3, medregnes ikke ved opgørelsen af antallet af ejere i stk. 1, nr. 9.(41)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:19.986140",
+    "prompt_hash": "262b038fb8e8084641caf5915fc3f5ca",
+    "version": "1.0"
+  }
+}

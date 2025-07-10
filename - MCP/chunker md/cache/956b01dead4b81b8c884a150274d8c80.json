@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 11",
+  "subsection": "",
+  "main_rule": "(42) Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren eft..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 11"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 11. (42) Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren eft...",
+    "chunk_id": "82204129-56a6-4a37-9f0a-2a11d68dbddb",
+    "structure_id": "2.15",
+    "summary": "Fallback chunk for § 11. (42) Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren eft...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 11. (42) Landsskatteretten afgør, medmindre andet er bestemt af skatteministeren eft...\n1)\tTold- og skatteforvaltningens afgørelser, hvor klagen ikke afgøres af skatteankeforvaltningen, et skatteankenævn, et vurderingsankenævn eller et motorankenævn.\n2)\tSkatterådets afgørelser.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:29.873838",
+    "prompt_hash": "956b01dead4b81b8c884a150274d8c80",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 9",
+  "main_rule": "1 omtalte erhververe ikke er skattepligtig her til landet efter § 1, gælder stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 2",
+    "stk. 9",
+    "stk. 1",
+    "stk. 2",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. Hvis en af de i stk. 1 omtalte erhververe ikke er skatteplig...",
+    "chunk_id": "1a496d91-44b3-481e-9ddc-24376778aa14",
+    "structure_id": "4.21.6",
+    "summary": "Fallback chunk for Stk. 9. Hvis en af de i stk. 1 omtalte erhververe ikke er skatteplig...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Hvis en af de i stk. 1 omtalte erhververe ikke er skatteplig...\nStk. 9. Hvis en af de i stk. 1 omtalte erhververe ikke er skattepligtig her til landet efter § 1, gælder stk. 2, 5 og 6 kun i det omfang, aktiverne efter overdragelsen indgår i en virksomhed, som er skattepligtig for erhververen efter § 2, stk. 1, nr. 4 eller 5.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:08.522856",
+    "prompt_hash": "a0cb7c54742606163cc0c468d3ddecf5",
+    "version": "1.0"
+  }
+}

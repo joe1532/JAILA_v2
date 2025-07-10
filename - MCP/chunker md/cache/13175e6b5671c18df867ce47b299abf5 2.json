@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2024,
+    "title": "3. pkt er ændret ved L 2024 333. Herefter skal de personer og selskaber,...",
+    "chunk_id": "999a1d06-e38d-41a5-81a5-cfdcafd4583a",
+    "structure_id": "13.6.4",
+    "summary": "Fallback chunk for 3. pkt er ændret ved L 2024 333. Herefter skal de personer og selskaber,...",
+    "status": "fallback"
+  },
+  "embedding_text": "3. pkt er ændret ved L 2024 333. Herefter skal de personer og selskaber,...\n\n3.\tpkt er ændret ved L 2024 333. Herefter skal de personer og selskaber, der er omfattet af kredsen af indeholdelsespligtige i forhold til royaltyskat, indsende angivelse ved udbetaling eller godskrivning af royalty til udenlandske modtagere, uanset om der er indeholdt royaltyskat ved udbetalingen eller godskrivningen eller ej. Den omfattede kreds af angivelsespligtige personer og selskaber m.v. er personer, dødsboer, selskaber, fonde, foreninger, institutioner m.v., der foretager udbetaling eller godskrivning af royalty til begrænset skattepligtige, og som har hjemting her i landet. Hvis den, for hvis regning udbetaling eller godskrivning af royalty foretages, ikke har hjemting her i\nlandet, og udbetalingen eller godskrivningen foretages af en anden, der har hjemting her i landet, er denne anden omfattet af kredsen af angivelsespligtige personer.\n(307)\tModregningen i indkomstskatten er dermed udskudt med 1 år. Som følge af det heraf følgende likviditetstab for selskaber, foreninger og fonde mv., er det bestemt, at udbytteskatten indarbejdes i acontoskattesystemet, således at udbytteskatten indgår i tillægsberegningen ved slutskatteopgørelsen. Selskaber, foreninger og fonde mv. kan på den baggrund nedsætte deres frivillige acontobetalinger, hvorved de opnår en likviditetsgevinst.\nI TfS 2005 451 TSS tiltrådte told- og skattestyrelsen, at indeholdt udbytteskat anses for en a conto skat, der modregnes i beregnet indkomstskat før beregning af restskattetillæg, jf. hertil Bjarne Gimsing og Anders Harzberg, TfS 2005 453 (»Underkendelse af administrativ praksis for modregning af indeholdt udbytteskat for selskaber«).\nSKM 2006 288 SKAT: Meddelelsen er en genudsendelse af det tidligere Told- og Skattestyrelsens cirkulære 2005-25 med en præcisering vedrørende sambeskattede selskaber.\n(308)\tKun hvor udbyttemodtageren er undtaget fra enhver skattepligt her i landet, herunder også fra den af § 2, stk. 1...",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.436822",
+    "prompt_hash": "13175e6b5671c18df867ce47b299abf5",
+    "version": "1.0"
+  }
+}

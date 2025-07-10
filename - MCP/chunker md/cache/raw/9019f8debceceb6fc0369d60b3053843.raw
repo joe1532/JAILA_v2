@@ -1,0 +1,63 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 16 A",
+  "subsection": "stk. 3",
+  "main_rule": "Gevinst og tab ved udlodning i forbindelse med nedsættelse af aktiekapitalen og likvidationsprovenu behandles efter reglerne i denne lov.",
+  "conditions": [
+    "tilladelse til fritagelse for beskatning som udbytte"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "stk. 2",
+    "stk. 3",
+    "nr. 2",
+    "nr. 3"
+  ],
+  "cross_references": [
+    "ligningslovens § 16 A, stk. 3, nr. 2",
+    "ligningslovens § 16 A, stk. 3, nr. 3"
+  ],
+  "legal_concepts": [
+    "gevinst",
+    "tab",
+    "udlodning",
+    "aktiekapital",
+    "likvidationsprovenu",
+    "beskatning",
+    "udbytte"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Gevinst og tab ved udlodning i forbindelse med nedsættelse af aktiekapitalen",
+    "chunk_id": "d3f9a8b7-4c2b-4f9e-8e9b-5f3c5b7e8f9a",
+    "structure_id": "2.1",
+    "summary": "Regler for behandling af gevinst og tab ved udlodning i forbindelse med nedsættelse af aktiekapital og likvidationsprovenu, når der er opnået tilladelse til fritagelse for beskatning som udbytte."
+  },
+  "embedding_text": "Stk. 2. Gevinst og tab ved udlodning i forbindelse med nedsættelse af aktiekapitalen m.v. i et selskab m.v. og gevinst og tab ved udlodning af likvidationsprovenu fra aktieselskaber m.v. forud for det kalenderår, hvori selskabet m.v. endeligt opløses, behandles efter reglerne i denne lov, såfremt der efter reglerne i ligningslovens § 16 A, stk. 3, nr. 2, er opnået tilladelse til, at de udloddede beløb fritages for beskatning som udbytte, og i tilfælde omfattet af ligningslovens § 16 A, stk. 3, nr. 3.",
+  "quality_score": 0.9,
+  "tags": [
+    "likvidationsprovenu",
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9750000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "likvidationsprovenu",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:25:24.190560",
+    "prompt_hash": "9019f8debceceb6fc0369d60b3053843",
+    "version": "1.0"
+  }
+}

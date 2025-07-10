@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c2765940-2aab-45ae-a7e0-19f131a80fbe",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt:",
+      "7)\tAktiernes værdi med fradrag af stifterskatten tilfalder fondens grundkapital(210)."
+    ],
+    "section_info": {
+      "nummer": "7"
+    },
+    "line_range": [
+      514,
+      515
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:16:36.993684"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → 7)\tAktiernes værdi med fradrag af stifterskatten tilfalder fondens grundkapital(210).\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "210",
+      "char_offset": 79,
+      "context": "fondens grundkapital(210)."
+    }
+  ],
+  "text_for_embedding": "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → 7)\tAktiernes værdi med fradrag af stifterskatten tilfalder fondens grundkapital(210).: 7)\tAktiernes værdi med fradrag af stifterskatten tilfalder fondens grundkapital(210)....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:16:36.993764",
+    "prompt_hash": "bccd3bef7be4ac421e53758783021e65",
+    "version": "1.0"
+  }
+}

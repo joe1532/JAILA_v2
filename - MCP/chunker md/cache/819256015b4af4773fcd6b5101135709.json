@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 3",
+  "main_rule": "Ved opgørelsen af den skattepligtige indkomst kan ejere af e..",
+  "conditions": [],
+  "exceptions": [
+    "renter af indestående prioriteter samt reservefonds- og administrationsbidrag til realkreditinstitutter, ikke fradrage den efter 2"
+  ],
+  "related_sections": [
+    "§ 3",
+    "stk. 3",
+    "stk. 1",
+    "nr. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "renter",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Ved opgørelsen af den skattepligtige indkomst kan ejere af e...",
+    "chunk_id": "8804b0f9-4bcf-4098-aed6-5a9bb233a6ee",
+    "structure_id": "112.2",
+    "summary": "Fallback chunk for Stk. 3. Ved opgørelsen af den skattepligtige indkomst kan ejere af e...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Ved opgørelsen af den skattepligtige indkomst kan ejere af e...\nStk. 3. Ved opgørelsen af den skattepligtige indkomst kan ejere af en udlejningsejendom omfattet af ejendomsskattelovens § 3, stk. 1, nr. 6 og 7, bortset fra renter af indestående prioriteter samt reservefonds- og administrationsbidrag til realkreditinstitutter, ikke fradrage den efter 2. pkt. beregnede del af de til ejendommen knyttede udgifter, herunder afskrivninger på særlige installationer. Denne del beregnes som summen af de ved vurderingen fremkomne værdier af de af ejerne beboede lejligheder i ejendommen divideret med summen af samme værdi og den ved vurderingen fremkomne værdi af den øvrige del af ejendommen.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "afskrivninger på særlige installationer"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.114304",
+    "prompt_hash": "819256015b4af4773fcd6b5101135709",
+    "version": "1.0"
+  }
+}

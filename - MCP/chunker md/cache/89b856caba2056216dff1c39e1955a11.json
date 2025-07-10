@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Begæres syn og skøn udmeldt, indtræder told- og skatteforval..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "værdiansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "værdiansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Begæres syn og skøn udmeldt, indtræder told- og skatteforval...",
+    "chunk_id": "89c77c29-7461-4ee0-b0a5-54ab1ce5f56f",
+    "structure_id": "4.24.3",
+    "summary": "Fallback chunk for Stk. 4. Begæres syn og skøn udmeldt, indtræder told- og skatteforval...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Begæres syn og skøn udmeldt, indtræder told- og skatteforval...\nStk. 4. Begæres syn og skøn udmeldt, indtræder told- og skatteforvaltningen som(265) part i sagen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.968798",
+    "prompt_hash": "89b856caba2056216dff1c39e1955a11",
+    "version": "1.0"
+  }
+}

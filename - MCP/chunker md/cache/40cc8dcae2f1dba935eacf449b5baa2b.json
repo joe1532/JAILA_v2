@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b9f62406-1e25-45ed-9dcc-b54670709dd5",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 5. En hovedaktionær som nævnt i aktieavancebeskatningslovens § 4, der modtager udbytte fra selskabet i form af, at der stilles en bil, en ladestander(660), en sommerbolig, en lystbåd eller en helårsbolig til rådighed, skal ved opgørelsen af den skattepligtige indkomst medregne værdien af godet tillagt eventuelt sparet privatforbrug i relation til godet. Godernes værdi ansættes efter reglerne i henholdsvis § 16, stk. 4, 5, 6 og 9. 1. og 2. pkt. finder dog ikke anvendelse for udbytte i form af en helårsbolig, der stilles til rådighed for en hovedaktionær som nævnt i § 16, stk. 9, sidste pkt.(661) § 16 B. (662)Afstår en aktionær eller andelshaver aktier, andelsbeviser og lignende værdipapirer, herunder konvertible obligationer, samt tegningsret til sådanne værdipapirer til det selskab, der har udstedt de pågældende værdipapirer, medregnes afståelsessummen i den pågældendes skattepligtige indkomst(663). 1. pkt. finder tilsvarende anvendelse, hvis afståelsen sker til et selskab, hvorover det selskab, der har udstedt de pågældende værdipapirer, har be-",
+      "4)\tVed afståelse af aktier m.v., der er omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C, eller ved afståelse af investeringsbeviser.(668)"
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      1071,
+      1072
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:51:03.122964"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 5. En hovedaktionær som nævnt i aktieavancebeskatningslovens § 4, der modtager udbytte fra selskabet i form af, at der stilles en bil, en ladestander(660), en sommerbolig, en lystbåd",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "668",
+      "char_offset": 150,
+      "context": "investeringsbeviser.(668)"
+    }
+  ],
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 5. En hovedaktionær som nævnt i aktieavancebeskatningslovens § 4, der modtager udbytte fra selskabet i form af, at der stilles en bil, en ladestander(660), en sommerbolig, en lystbåd eller en helårsbolig til rådighed, skal ved opgørelsen af den skattepligtige indkomst medregne værdien af godet tillagt eventuelt sparet privatforbrug i relation til godet. Godernes værdi ansættes efter reglerne i henholdsvis § 16, stk. 4, 5, 6 og 9. 1. og 2. pkt. finder dog ikke anvendelse for udbytte i form af en helårsbolig, der stilles til rådighed for en hovedaktionær som nævnt i § 16, stk. 9, sidste pkt.(661) § 16 B. (662)Afstår en aktionær eller andelshaver aktier, andelsbeviser og lignende værdipapirer, herunder konvertible obligationer, samt tegningsret til sådanne værdipapirer til det selskab, der har udstedt de pågældende værdipapirer, medregnes afståelsessummen i den pågældendes skattepligtige indkomst(663). 1. pkt. finder tilsvarende anvendelse, hvis afståelsen sker til et selskab, hvorover det selskab, der har udstedt de pågældende værdipapirer, har be- → 4)\tVed afståelse af aktier m.v., der er omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C, eller ved afståelse af investeringsbeviser.(668): 4)\tVed afståelse af aktier m.v., der er omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C, eller ved afståelse af investeringsbeviser.(668)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:03.123604",
+    "prompt_hash": "40cc8dcae2f1dba935eacf449b5baa2b",
+    "version": "1.0"
+  }
+}

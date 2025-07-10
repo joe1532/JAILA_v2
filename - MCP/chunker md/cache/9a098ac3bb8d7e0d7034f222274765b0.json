@@ -1,0 +1,55 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "3 udgør et fast forretningssted ikke et fast driftssted efter stk",
+  "conditions": [
+    "det faste forretningssted anvendes eller opretholdes udelukkende med henblik på udøvelse af virksomhed af forberedende eller hjælpende karakter"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 4",
+    "stk. 3",
+    "stk. 1",
+    "stk. 2",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "erhvervsindkomst",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Uanset stk. 3 udgør et fast forretningssted ikke et fast dri...",
+    "chunk_id": "a65b5c92-3421-455b-953b-91f97262dec5",
+    "structure_id": "1.2.3",
+    "summary": "Fallback chunk for Stk. 4. Uanset stk. 3 udgør et fast forretningssted ikke et fast dri...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Uanset stk. 3 udgør et fast forretningssted ikke et fast dri...\nStk. 4. Uanset stk. 3 udgør et fast forretningssted ikke et fast driftssted efter stk. 1, nr. 4, når det faste forretningssted anvendes eller opretholdes udelukkende med henblik på udøvelse af virksomhed af forberedende eller hjælpende karakter.(36) 1. pkt. finder ikke anvendelse, hvis de funktioner, som personen eller dødsboet udøver på det i 1. pkt. omhandlede faste forretningssted, indgår blandt flere gensidigt supplerende funktioner i en samlet udøvelse af erhvervsvirksomhed, der ikke er af forberedende eller hjælpende karakter, og som personen eller dødsboet, disses nærtstående, jf. ligningslovens § 2, stk. 2, 5. og 6. pkt., eller fysiske eller juridiske personer, hvormed personen eller dødsboet har en forbindelse som omhandlet i ligningslovens § 2, udøver gennem faste forretningssteder her i landet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:07.146350",
+    "prompt_hash": "9a098ac3bb8d7e0d7034f222274765b0",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(77) Ved refinansiering eller hel eller delvis indfrielse af..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (77) Ved refinansiering eller hel eller delvis indfrielse af...",
+    "chunk_id": "50177b03-145e-4076-9a17-cbd3cdaf9701",
+    "structure_id": "30.1",
+    "summary": "Fallback chunk for Stk. 2. (77) Ved refinansiering eller hel eller delvis indfrielse af...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (77) Ved refinansiering eller hel eller delvis indfrielse af...\nStk. 2. (77) Ved refinansiering eller hel eller delvis indfrielse af fordringer som nævnt i stk. 1 skal den del af instituttets gæld, der modsvarer indfrielsen eller refinansieringen, ved indkomstårets udløb værdiansættes til gældens indfrielseskurs henholdsvis gældens dagskurs, hvis der sker annullation.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.233883",
+    "prompt_hash": "fc1eb2e44f7d8a18463747a7813f20bb",
+    "version": "1.0"
+  }
+}

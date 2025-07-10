@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "274ae5e6-1bca-4edb-bb1a-c9a2c5449ebe",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 67.\t(344) Skatteministeriet overtager fra den 1. november 2005 de kommunalt ansatte, der udelukkende eller helt overvejende er beskæftiget med varetagelsen af skatteopgaven."
+    ],
+    "section_info": {
+      "paragraf": "67"
+    },
+    "line_range": [
+      945,
+      946
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:08:09.871067"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 67.\t(344) Skatteministeriet overtager fra den 1. november 2005 de kommunalt ansatte, der udelukkende eller helt overvejende er beskæftiget med varetagelsen af skatteopgaven.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"pa",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "344",
+      "char_offset": 6,
+      "context": "§ 67.\t(344) Skatteministeriet o"
+    }
+  ],
+  "text_for_embedding": "§ 67.\t(344) Skatteministeriet overtager fra den 1. november 2005 de kommunalt ansatte, der udelukkende eller helt overvejende er beskæftiget med varetagelsen af skatteopgaven.: § 67.\t(344) Skatteministeriet overtager fra den 1. november 2005 de kommunalt ansatte, der udelukkende eller helt overvejende er beskæftiget med varetagelsen af skatteopgaven....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:08:09.873290",
+    "prompt_hash": "2c979e130d0af576817bb1c095e628b0",
+    "version": "1.0"
+  }
+}

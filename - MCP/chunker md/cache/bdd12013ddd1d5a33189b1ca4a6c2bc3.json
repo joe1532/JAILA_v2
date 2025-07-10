@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d9778c2f-fdeb-4e9f-acda-c472822bda19",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176)",
+      "Stk. 6. (186)Selskabets virksomhed anses fori overvejende grad at bestå i passiv kapitalanbringelse som nævnt i stk. 1, nr. 3, såfremt mindst 50 pct.(187) af selskabets indtægter, hvorved forstås den regnskabsmæssige nettoomsætning tillagt summen af øvrige regnskabsførte indtægter, opgjort som gennemsnittet af de seneste 3 regnskabsår stammer fra fast ejendom, kontanter, værdipapirer el.lign., der efter stk. 1, nr. 3, skal anses for passiv kapitalanbringel-"
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      479,
+      481
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:11:14.621716"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → Stk. 6. (186)Selskabets virksomhed anses fori overvejende grad at bestå i passiv kapitalanbringelse som nævnt i stk. 1, nr. 3, såfremt mindst 50 pct.(",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "186",
+      "char_offset": 8,
+      "context": "Stk. 6. (186)Selskabets virksomhe"
+    },
+    {
+      "note_number": "187",
+      "char_offset": 149,
+      "context": "fremt mindst 50 pct.(187) af selskabets indtæ"
+    },
+    {
+      "note_number": "188",
+      "char_offset": 1043,
+      "context": "k. 7, medregnes ikke(188). I stedet medregnes"
+    },
+    {
+      "note_number": "189",
+      "char_offset": 1474,
+      "context": " kapitalanbringelse.(189)"
+    }
+  ],
+  "text_for_embedding": "§ 34. (175) Ved overdragelse i levende live af aktier kan parterne i overdragelsen anvende reglerne i stk. 2-4, hvis følgende betingelser er opfyldt, jf. dog stk. 5:(176) → Stk. 6. (186)Selskabets virksomhed anses fori overvejende grad at bestå i passiv kapitalanbringelse som nævnt i stk. 1, nr. 3, såfremt mindst 50 pct.(187) af selskabets indtægter, hvorved forstås den regnskabsmæssige nettoomsætning tillagt summen af øvrige regnskabsførte indtægter, opgjort som gennemsnittet af de seneste 3 regnskabsår stammer fra fast ejendom, kontanter, værdipapirer el.lign., der efter stk. 1, nr. 3, skal anses for passiv kapitalanbringel-: Stk. 6. (186)Selskabets virksomhed anses fori overvejende grad at bestå i passiv kapitalanbringelse som nævnt i stk. 1, nr. 3, såfremt mindst 50 pct.(187) af selskabets indtægter, hvorved forstås den regnskabsmæssige nettoomsætning tillagt summen af øvrige regnskabsførte indtægter, opgjort som gennemsnittet af de seneste 3 regnskabsår stammer fra fast ejendom, kontanter, værdipapirer el.lign., der efter stk. 1, nr. 3, skal anses for passiv kapitalanbringel-\nse, eller hvis handelsværdien af selsk...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:11:14.622032",
+    "prompt_hash": "bdd12013ddd1d5a33189b1ca4a6c2bc3",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 17",
+  "subsection": "stk. 4",
+  "main_rule": "For aktier omfattet af § 17, der overgår til den skattepligt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 17",
+    "§ 23",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomstår"
+  ],
+  "tags": [
+    "tab",
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. For aktier omfattet af § 17, der overgår til den skattepligt...",
+    "chunk_id": "4e1e642d-3966-4dd2-ba7e-82bec6c8c8ea",
+    "structure_id": "37.3",
+    "summary": "Fallback chunk for Stk. 4. For aktier omfattet af § 17, der overgår til den skattepligt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. For aktier omfattet af § 17, der overgår til den skattepligt...\nStk. 4. For aktier omfattet af § 17, der overgår til den skattepligtiges anlægsbeholdning, og hvor den skattepligtige har valgt at opgøre gevinst og tab efter lagerprincippet, jf. § 23, stk. 2, anses aktierne for overgået til anlægsbeholdningen fra det efterfølgende indkomstår. Ved en senere afståelse opgøres gevinst og tab på grundlag af aktiernes værdi ved slutningen af indkomståret før overgangen i stedet for anskaffelsessummen.(137)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.495932",
+    "prompt_hash": "14a8c22ddd471fed9f67b22421d22e6e",
+    "version": "1.0"
+  }
+}

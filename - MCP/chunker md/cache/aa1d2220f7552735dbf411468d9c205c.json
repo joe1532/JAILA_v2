@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "For gaver og gratialer, der udbetales i anledning af en meda..",
+  "conditions": [
+    "skattefriheden efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. For gaver og gratialer, der udbetales i anledning af en meda...",
+    "chunk_id": "313e89f2-f5f5-43e1-be54-934192d00747",
+    "structure_id": "44.2",
+    "summary": "Fallback chunk for Stk. 3. For gaver og gratialer, der udbetales i anledning af en meda...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. For gaver og gratialer, der udbetales i anledning af en meda...\nStk. 3. For gaver og gratialer, der udbetales i anledning af en medarbejders jubilæum i virksomheden, er det en betingelse for skattefriheden efter stk. 1, at ansættelsen har bestået i 25, 35 eller et større antal år deleligt med 5.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.164504",
+    "prompt_hash": "aa1d2220f7552735dbf411468d9c205c",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "law": "Skattelovgivningen",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Afgørelser truffet af Skatteforvaltningen og Spillemyndigheden kan påklages til Skatteministeriets departement.",
+  "conditions": [
+    "afgørelser i disciplinærsager",
+    "afgørelser om uansøgt afsked"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgørelse",
+    "klage",
+    "Skatteforvaltningen",
+    "Spillemyndigheden"
+  ],
+  "metadata": {
+    "law_id": "skattelovgivningen",
+    "year": 2023,
+    "title": "Afgørelser der kan påklages",
+    "chunk_id": "b7f3e2a1-5d4b-4c9e-9f3b-2f8e9d3c4e5f",
+    "structure_id": "5.14.2",
+    "summary": "Afgørelser fra Skatteforvaltningen og Spillemyndigheden kan påklages til Skatteministeriets departement, herunder disciplinærsager og uansøgt afsked."
+  },
+  "embedding_text": "Stk. 2. Følgende afgørelser truffet af Skatteforvaltningen og Spillemyndigheden kan påklages til Skatteministeriets departement: 1. Afgørelser i disciplinærsager. 2. Afgørelser om uansøgt afsked.",
+  "quality_score": 0.9,
+  "tags": [
+    "disciplinærsager",
+    "uansøgt afsked"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "disciplinærsager",
+      "uansøgt afsked"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:20:41.086945",
+    "prompt_hash": "f4d31d4fd7d31d6cbd186c677c0100fe",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "En ansættelse kan ikke foretages eller ændres efter stk. 1, i det omfang ansættelsen beror på en ændret bedømmelse af et fremførselsberettiget underskud eller tab.",
+  "conditions": [
+    "ændret bedømmelse af fremførselsberettiget underskud",
+    "oplyst til told- og skatteforvaltningen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "selskabsskattelovens § 13, stk. 4-10"
+  ],
+  "cross_references": [
+    "skattekontrollovens § 2"
+  ],
+  "legal_concepts": [
+    "ansættelse",
+    "fremførselsberettiget underskud",
+    "told- og skatteforvaltningen"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2025,
+    "title": "Stk. 4. (109)En ansættelse kan ikke foretages eller ændres efter stk...",
+    "chunk_id": "d3f8c9b2-7f4e-4b8a-9c5d-2e3f8b9a7c5d",
+    "structure_id": "3.13.3",
+    "summary": "Bestemmelsen fastsætter, at en ansættelse ikke kan ændres baseret på ændret bedømmelse af underskud uden for fristerne."
+  },
+  "embedding_text": "Stk. 4. (109)En ansættelse kan ikke foretages eller ændres efter stk. 1, i det omfang ansættelsen beror på en ændret bedømmelse af et fremførselsberettiget underskud eller tab, der er oplyst til told- og skatteforvaltningen efter skattekontrollovens § 2 i et indkomstår, der ligger uden for fristerne efter denne bestemmelse. Bestemmelsen i 1. pkt. finder tilsvarende anvendelse vedrørende opgørelserne efter selskabsskattelovens § 13, stk. 4-10.",
+  "quality_score": 0.9,
+  "tags": [
+    "fremførselsberettiget underskud",
+    "skattekontrolloven",
+    "underskud",
+    "tab"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fremførselsberettiget underskud",
+      "underskud",
+      "tab"
+    ],
+    "procedurer": [
+      "skattekontrolloven"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.185868",
+    "prompt_hash": "a379860ab860e289f7be36989c0f9486",
+    "version": "1.0"
+  }
+}

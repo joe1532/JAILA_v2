@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 2",
+  "main_rule": "(59) Skatteministeren kan fastsætte regler om, at kommunalbe..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (59) Skatteministeren kan fastsætte regler om, at kommunalbe...",
+    "chunk_id": "e5c6713b-9ba0-4fa4-b528-4d253a36b6b2",
+    "structure_id": "2.21.1",
+    "summary": "Fallback chunk for Stk. 2. (59) Skatteministeren kan fastsætte regler om, at kommunalbe...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (59) Skatteministeren kan fastsætte regler om, at kommunalbe...\nStk. 2. (59) Skatteministeren kan fastsætte regler om, at kommunalbestyrelsen skal løse opgaver, der har karakter af borgervejledning og lignende faktisk forvaltningsvirksomhed, og som efter § 1 henhører under told- og skatteforvaltningens opgaver.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:30.613931",
+    "prompt_hash": "a0522fc1a778152f9173af014302aae8",
+    "version": "1.0"
+  }
+}

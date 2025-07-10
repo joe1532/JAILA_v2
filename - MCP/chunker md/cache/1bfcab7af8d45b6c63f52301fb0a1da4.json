@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "1 indgives samtidig med afgivelsen af oplysninger efter skattekontrollovens § 2 for det pågældende indkomstår",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "§ 29",
+    "stk. 4",
+    "stk. 1",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "underskud",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Anmodning efter stk. 1 indgives samtidig med afgivelsen af o...",
+    "chunk_id": "922d5eb3-b4ff-411d-bfc5-bf788f575233",
+    "structure_id": "74.3",
+    "summary": "Fallback chunk for Stk. 4. Anmodning efter stk. 1 indgives samtidig med afgivelsen af o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Anmodning efter stk. 1 indgives samtidig med afgivelsen af o...\nStk. 4. Anmodning efter stk. 1 indgives samtidig med afgivelsen af oplysninger efter skattekontrollovens § 2 for det pågældende indkomstår. Ved afgivelsen af disse oplysninger skal årets underskud nedsættes med den del af underskuddet, hvoraf der anmodes om udbetaling, jf. stk. 1. Ved udbetalingen finder selskabsskattelovens § 29 B, stk. 5, 5.-8. pkt., om udbetaling af overskydende skat tilsvarende anvendelse.(373)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.096692",
+    "prompt_hash": "1bfcab7af8d45b6c63f52301fb0a1da4",
+    "version": "1.0"
+  }
+}

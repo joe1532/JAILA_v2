@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b7f5a799-d99b-49d6-a1c9-d7979e7ac354",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 9. Investeringsinstitutter, der er minimumsbeskattet, kan vælge at foretage en regulering af de indtægter, tab og administrationsudgifter, jf. stk. 4-6, der indgår ved opgørelse af minimumsindkomsten, som følge af udstedelse af nye beviser og indløsning af beviser. Investeringsinstitutter kan ikke efterfølgende ændre princip. Hvis investeringsinstituttet vælger at foretage en regulering som nævnt i 1. pkt., kan investeringsinstituttet ved opgørelse af minimumsindkomsten for det pågældende kalenderår dog ikke foretage fradrag",
+      "2)\tVed indløsning af beviser nedsættes de indtægter, tab og administrationsudgifter indtil indløsningstidspunktet, som skal tages i betragtning ved opgørelse af minimumsindkomsten efter indløsningen. Nedsættelsen af de enkelte indtægter, tab og administrationsudgifter sker efter forholdet mellem den pålydende værdi af alle beviser efter indløsningen og den pålydende værdi af alle beviser inden indløsningen."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      1144,
+      1145
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:04:11.355342"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 9. Investeringsinstitutter, der er minimumsbeskattet, kan vælge at foretage en regulering af de indtægter, tab og administrationsudgifter, jf. stk. 4-6, der indgår ved opgørelse af m",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 9. Investeringsinstitutter, der er minimumsbeskattet, kan vælge at foretage en regulering af de indtægter, tab og administrationsudgifter, jf. stk. 4-6, der indgår ved opgørelse af minimumsindkomsten, som følge af udstedelse af nye beviser og indløsning af beviser. Investeringsinstitutter kan ikke efterfølgende ændre princip. Hvis investeringsinstituttet vælger at foretage en regulering som nævnt i 1. pkt., kan investeringsinstituttet ved opgørelse af minimumsindkomsten for det pågældende kalenderår dog ikke foretage fradrag → 2)\tVed indløsning af beviser nedsættes de indtægter, tab og administrationsudgifter indtil indløsningstidspunktet, som skal tages i betragtning ved opgørelse af minimumsindkomsten efter indløsningen. Nedsættelsen af de enkelte indtægter, tab og administrationsudgifter sker efter forholdet mellem den pålydende værdi af alle beviser efter indløsningen og den pålydende værdi af alle beviser inden indløsningen.: 2)\tVed indløsning af beviser nedsættes de indtægter, tab og administrationsudgifter indtil indløsningstidspunktet, som skal tages i betragtning ved opgørelse af minimumsindkomsten efter indløsningen. Nedsættelsen af de enkelte indtægter, tab og administrationsudgifter sker efter forholdet mellem den pålydende værdi af alle beviser efter indløsningen og den pålydende værdi af alle beviser inden indløsningen....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:04:11.355506",
+    "prompt_hash": "dc5f748b8754c2f4ec0476d05f5d08c0",
+    "version": "1.0"
+  }
+}

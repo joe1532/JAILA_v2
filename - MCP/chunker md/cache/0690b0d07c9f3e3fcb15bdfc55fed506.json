@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "1b678f7f-3fe0-40d3-b352-94d01f1828a0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende.",
+      "Stk. 12. (337)Bestemmelserne i kapitel 21 har virkning samtidig med ikrafttrædelsestidspunktet efter stk. 1."
+    ],
+    "section_info": {
+      "stykke": "12"
+    },
+    "line_range": [
+      931,
+      932
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:05:06.619389"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende. → Stk. 12. (337)Bestemmelserne i kapitel 21 har virkning samtidig med ikrafttrædelsestidspunktet efter stk. 1.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type:",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "337",
+      "char_offset": 9,
+      "context": "Stk. 12. (337)Bestemmelserne i kap"
+    }
+  ],
+  "text_for_embedding": "§ 62.\tLoven træder i kraft dagen efter offentliggørelsen i Lovtidende. → Stk. 12. (337)Bestemmelserne i kapitel 21 har virkning samtidig med ikrafttrædelsestidspunktet efter stk. 1.: Stk. 12. (337)Bestemmelserne i kapitel 21 har virkning samtidig med ikrafttrædelsestidspunktet efter stk. 1....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:05:06.619452",
+    "prompt_hash": "0690b0d07c9f3e3fcb15bdfc55fed506",
+    "version": "1.0"
+  }
+}

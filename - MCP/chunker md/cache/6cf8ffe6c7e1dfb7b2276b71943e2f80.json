@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 14",
+  "main_rule": "2, 7 og 10-27, når den udbetales af:\n1)\tFremmede magters herværende diplomatiske repræsentationer og medlemmer af sådanne samt fremmede magters herværende udsendte konsuler",
+  "conditions": [
+    "den udbetales af:\n1)\tFremmede magters herværende diplomatiske repræsentationer og medlemmer af sådanne samt fremmede magters herværende udsendte konsuler"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 14",
+    "stk. 1",
+    "nr. 1",
+    "nr. 2",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og n...",
+    "chunk_id": "3299f489-0027-4c00-aca8-0e3f9790fd31",
+    "structure_id": "1.2.12",
+    "summary": "Fallback chunk for Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og n...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og n...\nStk. 14. En indkomst omfattes ikke af stk. 1, nr. 1, 1.-7. pkt., og nr. 2, 7 og 10-27, når den udbetales af:\n1)\tFremmede magters herværende diplomatiske repræsentationer og medlemmer af sådanne samt fremmede magters herværende udsendte konsuler.\n2)\tEn fysisk eller juridisk person, der ikke har hjemting her i landet, medmindre indkomsten optjenes af en person, der opholder sig her i landet i en eller flere perioder, der tilsammen overstiger 183 dage inden for en 12-måneders-periode. Hvis den, for hvis regning udbetalingen foretages ikke har hjemting her i landet, men udbetalingen foretages afen fysisk eller juridisk person, som er skattepligtig efter stk. 1, nr. 4, eller selskabsskattelovens § 2, stk. 1, litra a, omfattes indkomsten dog af stk. 1, nr. 1, 1.-7. pkt., og nr. 2, 7 og 10-27.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.369901",
+    "prompt_hash": "6cf8ffe6c7e1dfb7b2276b71943e2f80",
+    "version": "1.0"
+  }
+}

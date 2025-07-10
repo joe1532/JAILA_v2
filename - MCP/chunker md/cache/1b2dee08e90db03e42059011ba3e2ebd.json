@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "stk. 2",
+  "main_rule": "1 kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakten, hvori der ikke er fradraget tab på andre kontrakter som nævnt i stk",
+  "conditions": [],
+  "exceptions": [
+    "et tidligere indkomstår end 2002"
+  ],
+  "related_sections": [
+    "§ 29",
+    "§ 9",
+    "§ 43",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2002,
+    "title": "Stk. 2. Tab på en kontrakt som nævnt i stk. 1 kan fradrages, i det o...",
+    "chunk_id": "b77d81a9-299b-4121-a59e-077966c72355",
+    "structure_id": "35.1",
+    "summary": "Fallback chunk for Stk. 2. Tab på en kontrakt som nævnt i stk. 1 kan fradrages, i det o...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Tab på en kontrakt som nævnt i stk. 1 kan fradrages, i det o...\nStk. 2. Tab på en kontrakt som nævnt i stk. 1 kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakten, hvori der ikke er fradraget tab på andre kontrakter som nævnt i stk. 1, dog ikke et tidligere indkomstår end 2002. Tab, der ikke kan fradrages efter 1. pkt., fradrages i indkomstårets nettogevinster på alle kontrakter omfattet af § 29, der indeholder ret eller pligt til at afstå eller erhverve aktier, og derefter i indkomstårets nettogevinster på realisationsbeskattede porteføljeaktier, jf. aktieavancebeskatningslovens § 9, stk. 1. Tab i det pågældende indkomstår efter aktieavancebeskatningslovens § 9 og § 43, stk. 3, modregnes før tab efter 2. pkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.517217",
+    "prompt_hash": "1b2dee08e90db03e42059011ba3e2ebd",
+    "version": "1.0"
+  }
+}

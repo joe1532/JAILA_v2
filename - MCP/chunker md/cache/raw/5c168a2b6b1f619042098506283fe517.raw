@@ -1,0 +1,54 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Lovens regler om aktier finder tilsvarende anvendelse på anparter i anpartsselskaber, andelsbeviser, omsættelige investeringsbeviser og lignende værdipapirer.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2 C",
+    "§ 1, stk. 1, nr. 2 b"
+  ],
+  "cross_references": [
+    "Selskabsskatteloven § 2 C",
+    "Selskabsskatteloven § 1, stk. 1, nr. 2 b"
+  ],
+  "legal_concepts": [
+    "aktier",
+    "anparter",
+    "andelsbeviser",
+    "investeringsbeviser",
+    "værdipapirer",
+    "ejerandele",
+    "medarbejderinvesteringsselskaber"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2025,
+    "title": "Stk. 2. Lovens regler om aktier",
+    "chunk_id": "d4f5e6a7-8c9b-4f2a-b3d1-9e7f6c8a9b0c",
+    "structure_id": "1.1",
+    "summary": "Reglerne for aktier anvendes også på anparter, andelsbeviser og lignende værdipapirer samt ejerandele i visse selskaber."
+  },
+  "embedding_text": "Stk. 2. Lovens regler om aktier finder tilsvarende anvendelse på anparter i anpartsselskaber, andelsbeviser, omsættelige investeringsbeviser og lignende værdipapirer. Lovens regler finder endvidere tilsvarende anvendelse på ejerandele i selskaber omfattet af selskabsskattelovens § 2 C samt andele i medarbejderinvesteringsselskaber omfattet af selskabsskattelovens § 1, stk. 1, nr. 2 b.",
+  "quality_score": 0.9,
+  "tags": [
+    "selskabsskat",
+    "medarbejderinvesteringsselskaber"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskat"
+    ],
+    "skattesubjekter": [
+      "medarbejderinvesteringsselskaber"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:24:52.559010",
+    "prompt_hash": "5c168a2b6b1f619042098506283fe517",
+    "version": "1.0"
+  }
+}

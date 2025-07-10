@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 96",
+  "subsection": "stk. 4",
+  "main_rule": "pkt., finder ikke anvendelse, såfremt indfrielsen..",
+  "conditions": [
+    "indfrielsen",
+    "indfrielsen sker efter krav fra kreditor(49)",
+    "den afdøde ægtefælle på tidspunktet for dødsfaldet var ejer af den faste ejendom",
+    "fra kreditor(49)"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 96",
+    "stk. 4",
+    "stk. 3",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Stk. 3, 1. pkt., finder ikke anvendelse, såfremt indfrielsen...",
+    "chunk_id": "461bb2e4-ac01-4f5a-bcfe-e5881b3be59f",
+    "structure_id": "22.3",
+    "summary": "Fallback chunk for Stk. 4. Stk. 3, 1. pkt., finder ikke anvendelse, såfremt indfrielsen...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Stk. 3, 1. pkt., finder ikke anvendelse, såfremt indfrielsen...\nStk. 4. Stk. 3, 1. pkt., finder ikke anvendelse, såfremt indfrielsen sker efter krav fra kreditor(49). Stk. 3, 1. pkt., finder endvidere ikke anvendelse ved indfrielse, som sker i forbindelse med en længstlevende ægtefælles overtagelse afen fast ejendom i forbindelse med skifte af et dødsbo eller ved udlevering til ægtefællen, herunder til hensidden i uskiftet bo(50). 2. pkt. finder kun anvendelse, såfremt den afdøde ægtefælle på tidspunktet for dødsfaldet var ejer af den faste ejendom. Stk. 3, 1. pkt., finder ikke anvendelse ved indfrielse, som sker, i forbindelse med at en efterladt samlever(51), jf. dødsboskattelovens § 96, stk. 5, overtager en fast ejendom i forbindelse med skifte af et dødsbo. 4. pkt. finder kun anvendelse, hvis den afdøde samlever på tidspunktet for dødsfaldet var ejer af den faste ejendom. Tidsfristerne i stk. 3, 2. pkt., for indfrielse eller opsigelse til indfrielse af gælden finder tilsvarende anvendelse, idet der ved afståelsestidspunktet eller anskaffelsestidspunktet i denne sammenhæng forstås henholdsvis udlodningstidspunktet eller tidspunktet for udlevering.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "til hensidden i uskiftet bo(50)"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.424561",
+    "prompt_hash": "0f23f0ce0b7c4381cdde1aee2a61b5fe",
+    "version": "1.0"
+  }
+}

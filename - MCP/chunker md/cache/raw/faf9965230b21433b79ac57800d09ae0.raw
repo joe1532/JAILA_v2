@@ -1,0 +1,99 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 41",
+  "subsection": "stk. 5",
+  "main_rule": "§§ 41-43 er ophævet og erstattet af reglerne i kapitel 13 a 'Fælles regler om klage'.",
+  "conditions": [
+    "klage til Landsskatteretten",
+    "formkrav til klagen"
+  ],
+  "exceptions": [
+    "særlige forhold for retsmøder"
+  ],
+  "related_sections": [
+    "§ 35 a",
+    "§ 35 c",
+    "§ 35 d",
+    "§ 35 e",
+    "§ 35 h",
+    "§ 44"
+  ],
+  "cross_references": [
+    "retsplejeloven § 343",
+    "Ligningsloven § 8 X"
+  ],
+  "legal_concepts": [
+    "klagefrist",
+    "retsmøde",
+    "syn og skøn",
+    "afledte ændringer"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2013,
+    "title": "§ 41. indeholdt en liste over forhold, der kan begrunde en klage til Landsskatteretten",
+    "chunk_id": "d3f4e5b6-7c8a-4f9b-9a3b-2e6f7a8b9c0d",
+    "structure_id": "5.25",
+    "summary": "§§ 41-43 i Skatteforvaltningsloven er ophævet og erstattet af kapitel 13 a, som indeholder fælles regler om klage. Tidligere bestemmelser om klage til Landsskatteretten, herunder klagegebyr og sagsfremstilling, er nu reguleret i §§ 35 a ff."
+  },
+  "embedding_text": "Med L 2013 649 er §§ 41-43 ophævet. Den tidligere regel i Skatteforvaltningslovens § 42 indeholdt reglerne for klage til Landsskatteretten om klagefrist, konsekvenserne af for sen klage, formkrav til klagen og konsekvenserne, hvis klagen er mangelfuld. Disse regler er erstattet af den nye bestemmelse i skatteforvaltningslovens § 35 a. Disse regler fra tidligere §§ 41-43 er erstattet af reglerne i lovens kapitel 13 a 'Fælles regler om klage', og dermed §§ 35 a ff.",
+  "quality_score": 0.9,
+  "practical_examples": [
+    "alene påkende den samlede ejendomsværdiansættelse",
+    "påklages alene med den begrundelse, at den ansatte ejendomsværdi er for høj, idet der ikke ved ejendomsværdiansættelsen er taget højde for, at der er et stort hul i taget på den pågældende ejendom, vil klagemyndigheden ikke ved sagens afgørelse kunne påkende grundværdiansættelsen eller ændre denne under henvisning til andre for denne relevante forhold",
+    "et anbringende om, at der ved ejendomsværdiansættelsen ikke er taget højde for betydningen af en jordforurening – skal klagemyndigheden efterprøve, om det anførte giver grundlag for at ændre den påklagede ejendomsværdiansættelse, og samtidig kan klagemyndigheden efterprøve, om grundværdiansættelsen skal ændres, når henses til alle for denne relevante forhold inkl",
+    "liebhaveri, ønske om hurtigt salg etc",
+    "være tilfældet, hvis en klage over en ansat ejendomsværdi på 1,5 mio",
+    "er grundlag for at ændre den ansatte grundværdi, men ikke samtidig er grundlag for at ændre den ansatte ejendomsværdi, uanset at f",
+    "i forhold til, hvilke forhold der kan anses at være af betydning for vurderingen af en ejendom - vil således ikke i sig selv føre til, at vurderingen kan ændres af klagemyndighederne",
+    "gør gældende, at den påklagede afgørelse er ugyldig grundet manglende høring, kan dette efterprøves af klagemyndigheden",
+    "i forhold til, hvilke forhold, der er af betydning for den konkrete ejendomsvurdering",
+    "vil en påklaget ejendomsværdi på 1,5 mio",
+    "anfører, at vurderingsmyndigheden ikke ved vurderingen har taget højde for et forhold, der ikke fremgår af de registrerede oplysninger om ejendommen, uanset at forholdet efter ejers opfattelse påvirker ejendommens og grundens værdi, skal klagemyndigheden således tage stilling til, om der under henvisning til alle de oplysninger, der er forelagt for klagemyndigheden, er grundlag for at nedsætte ejendomsværdien henholdsvis grundværdien med mere end 20 pct",
+    "at klagemyndighederne ved klage over en afgørelse efter ejendomsvurderingsloven kun kan ændre de enkelte ansættelser af ejendomsværdi og grundværdi for så vidt der er grundlag for at ændre den pågældende konkrete ansættelse med mere end 20 pct",
+    "kunne befinde sig inden for et vist spænd uden af denne grund at være forkert",
+    "indført nærværende lovbestemmelse, hvorefter klagemyndigheden kun kan ændre ejendomsværdien eller grundværdien, hvis klagemyndigheden finder grundlag for at ændre den pågældende værdi med mere end 20 pct",
+    "ikke er grundlag for at ændre de skønsmæssigt fastsatte værdier",
+    "kunne foretage sagsforberedelse og afgørelse på et mere begrænset grundlag - dog med respekt af officialmaksimen og den prøvelseskompetence som altid tilkommer en klage - og rekursinstans",
+    "ikke er fremført oplysninger eller andet i en klage, der umiddelbart peger i retning af eller er egnet til at danne grundlag for en ændring af den eller de pågældende værdier ud over spændet, så vil klagemyndigheden kunne begrænse sin prøvelse i overensstemmelse hermed",
+    "tage stilling til, om der under henvisning til alle de oplysninger, der er forelagt for klagemyndigheden, er grundlag for at nedsætte ejendomsværdien henholdsvis grundværdien med mere end 20 pct",
+    "ikke i sig selv føre til, at vurderingen kan ændres af klagemyndighederne",
+    "også i fremtiden have adgang til at genoptage egne vurderinger med henblik på ændringer, der ligger inden for denne margin",
+    "skabe en sammenhæng mellem reglerne for klagebehandling og genoptagelse, der vil motivere til, at sager, der kan og bør behandles og afsluttes som genoptagelsessager, i videst muligt omfang behandles og afgøres i forbindelse med ordinær genoptagelse",
+    "at 3 dommere medvirker i sagens behandling se som eksempel SKM2020 490",
+    "vil en påklaget ejendomsværdi på 1,5 mio",
+    "anfører, at vurderingsmyndigheden ikke ved vurderingen har taget højde for et forhold, der ikke fremgår af de registrerede oplysninger om ejendommen, uanset at forholdet efter ejers opfattelse påvirker ejendommens og grundens værdi, skal klagemyndigheden således tage stilling til, om der under henvisning til alle de oplysninger, der er forelagt for klagemyndigheden, er grundlag for at nedsætte ejendomsværdien henholdsvis grundværdien med mere end 20 pct",
+    "et mere sikkert grundlag for at afskære sager, hvor der ikke synes at være grund til at afholde et retsmøde, herunder bl",
+    "om værdiansættelsen ligger inden for det fastsatte spænd",
+    "grænserne for i medfør af SFL § 45, stk",
+    "fordelinger af ejendomsværdier og grundværdier m",
+    "reglerne om værneting og om modpartens muligheder for at protestere mod skønsforretningens afholdelse og reglerne om afhjemling i retten under vidneansvar",
+    "efter omstændighederne skifteretten, i tilfælde, hvor behandlingen i det skatteretlige klagesystem ikke er gennemført eller forsøgt gennemført, medmindre der foreligger ganske særlige omstændigheder",
+    "skattesager omfattende prøvelse af en central statslig myndigheds afgørelse - overført til byretterne som 1"
+  ],
+  "tags": [
+    "klagefrist",
+    "landsskatteretten",
+    "skatteforvaltningsloven",
+    "klagegebyr",
+    "procedure"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klagefrist",
+      "klagegebyr"
+    ],
+    "øvrige": [
+      "landsskatteretten",
+      "skatteforvaltningsloven",
+      "procedure"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:23:45.093263",
+    "prompt_hash": "faf9965230b21433b79ac57800d09ae0",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "law": "støttede private ungdomsboliger",
+  "section": "§ 13",
+  "subsection": "stk. 4",
+  "main_rule": "1 opgørelsen af en balancepost, kan opgørelsen primo indkomståret kun foretages eller ændres, hvis ansættelsen for det foregående indkomstår ændres tilsvarende vedrørende opgørelsen ultimo for dette indkomstår, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 13",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår",
+    "ansættelse"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "ansættelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "procedurer": [
+      "ansættelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "støttede_private_ungdomsboliger",
+    "year": 2025,
+    "title": "Stk. 4. (128)Vedrører en ansættelse efter stk. 1 opgørelsen af en ba...",
+    "chunk_id": "3a212510-ce7a-44d4-8506-bec9918b1e6f",
+    "structure_id": "3.14.3",
+    "summary": "Fallback chunk for Stk. 4. (128)Vedrører en ansættelse efter stk. 1 opgørelsen af en ba...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (128)Vedrører en ansættelse efter stk. 1 opgørelsen af en ba...\nStk. 4. (128)Vedrører en ansættelse efter stk. 1 opgørelsen af en balancepost, kan opgørelsen primo indkomståret kun foretages eller ændres, hvis ansættelsen for det foregående indkomstår ændres tilsvarende vedrørende opgørelsen ultimo for dette indkomstår, jf. dog 2.-4. pkt. Foretages eller ændres en ansættelse vedrørende en opgørelse af gevinst og tab efter aktieavancebeskatningsloven eller\nkursgevinstloven, hvor den skattepligtige har anvendt realisationsprincippet og en anden opgørelsesmetode skulle have været anvendt, anvendes henholdsvis værdipapirets anskaffelsessum og værdien ved gældens påtagelse med tillæg af gevinst og fradrag for tab medregnet i tidligere indkomstår som værdien primo indkomståret for det tidligste indkomstår inden for fristen efter stk. 1 eller 2. Har den skattepligtige anvendt en anden opgørelsesmetode end realisationsprincippet, og skulle realisationsprincippet have været anvendt, anvendes henholdsvis værdipapirets anskaffelsessum og gældens værdi ved påtagelsen med tillæg af gevinst og fradrag for tab medregnet i tidligere indkomstår som værdipapirets anskaffelsessum og gældens værdi ved påtagelsen. Foretages eller ændres en ansættelse vedrørende opgørelse af gevinst og tab efter selskabsskattelovens § 13 J, hvor den skattepligtige har anvendt realisationsprincippet og ikke lagerprincippet, anvendes ejendommens anskaffelsessum omregnet til kontantværdi fratrukket tilskud, der er ydet efter lov om støttede private ungdomsboliger, med tillæg af gevinst og fradrag for tab medregnet i tidligere indkomstår som værdien primo indkomståret for det tidligste indkomstår inden for fristen efter stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:32.196966",
+    "prompt_hash": "46c42f965d3384628077da60630599d4",
+    "version": "1.0"
+  }
+}

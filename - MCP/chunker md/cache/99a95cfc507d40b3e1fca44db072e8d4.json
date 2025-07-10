@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 22",
+  "subsection": "stk. 8",
+  "main_rule": "3, har virkning for kontantlån, der helt eller delvis indfries ekstraordinært den 1",
+  "conditions": [
+    "lånet er stiftet den 1",
+    "lånet er blevet udbetalt til den første debitor den 27"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 22",
+    "stk. 8",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1996,
+    "title": "Stk. 8. (154) § 22, stk. 3, har virkning for kontantlån, der helt el...",
+    "chunk_id": "c93f50cb-664f-4a4c-9b67-3cf208d7cb77",
+    "structure_id": "48.7",
+    "summary": "Fallback chunk for Stk. 8. (154) § 22, stk. 3, har virkning for kontantlån, der helt el...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (154) § 22, stk. 3, har virkning for kontantlån, der helt el...\nStk. 8. (154) § 22, stk. 3, har virkning for kontantlån, der helt eller delvis indfries ekstraordinært den 1. januar 1996 eller senere, når lånet er stiftet den 1. januar 1996 eller senere eller lånet er overtaget den 1. januar 1996 eller senere, dog kun såfremt lånet er blevet udbetalt til den første debitor den 27. juni 1993 eller senere.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.379323",
+    "prompt_hash": "99a95cfc507d40b3e1fca44db072e8d4",
+    "version": "1.0"
+  }
+}

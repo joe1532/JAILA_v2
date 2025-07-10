@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b885924f-a8e7-4eba-87d7-b650ee92b336",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., har bestemmelsen dog virkning for tab på fordringer og gevinst på gæld, der realiseres den 27. december 1990 eller senere, for så vidt angår fordringer og gæld i danske kroner, som ikke er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser.(126)",
+      "Stk. 2. (127) Den definition af koncernforbundne selskaber, der følger af § 4, stk. 2, nr. 1 og 3, har virkning for fordringer, som erhverves den 19. februar 1992 eller senere."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      395,
+      396
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:18:55.653982"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige se",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "127",
+      "char_offset": 8,
+      "context": "Stk. 2. (127) Den definition af k"
+    }
+  ],
+  "text_for_embedding": "§ 41.\t(125) § 4 har virkning for fordringer, som erhverves den 29. maj 1991 eller senere. For selskaber mv., der ikke opfyldte betingelsen i § 2, 2. pkt., som affattet ved lovbekendtgørelse nr. 627 af 29. september 1987, som ændret ved lov nr. 255 af 25. april 1990 og lov nr. 386 af 13. juni 1990, dvs. ikke-næringsskattepligtige selskaber mv., har bestemmelsen dog virkning for tab på fordringer og gevinst på gæld, der realiseres den 27. december 1990 eller senere, for så vidt angår fordringer og gæld i danske kroner, som ikke er erhvervet som skattepligtigt vederlag for leverede varer og andre aktiver samt tjenesteydelser.(126) → Stk. 2. (127) Den definition af koncernforbundne selskaber, der følger af § 4, stk. 2, nr. 1 og 3, har virkning for fordringer, som erhverves den 19. februar 1992 eller senere.: Stk. 2. (127) Den definition af koncernforbundne selskaber, der følger af § 4, stk. 2, nr. 1 og 3, har virkning for fordringer, som erhverves den 19. februar 1992 eller senere....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:18:55.654121",
+    "prompt_hash": "e45761333ba2eaaec62155406fb50d37",
+    "version": "1.0"
+  }
+}

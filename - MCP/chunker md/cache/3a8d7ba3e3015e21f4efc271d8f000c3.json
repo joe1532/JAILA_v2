@@ -1,0 +1,60 @@
+{
+  "law": "inddrivelse af gæld til det offentlige",
+  "section": "§ 40",
+  "subsection": "stk. 7",
+  "main_rule": "Når omstændighederne i det enkelte tilfælde taler derfor, så..",
+  "conditions": [
+    "omstændighederne i det enkelte tilfælde taler derfor, så",
+    "omstændighederne i det enkelte tilfælde taler derfor, således når det er åbenbart, at den skattepligtiges indkomst ikke vil blive så stor, at han skal svare de i § 40 nævnte skatter, bortset fra arbejdsmarkedsbidrag, kan told- og skatteforvaltningen med fremtidig virkning bestemme, at der ikke skal indeholdes skat i Aindkomst, som den skattepligtige oppebærer",
+    "sådan bestemmelse er truffet, udarbejder told- og skatteforvaltningen et frikort",
+    "særlige forhold taler derfor, bestemme, at indeholdelse af skat i en vis art af A-indkomst skal undlades uden anvendelse af frikort"
+  ],
+  "exceptions": [
+    "arbejdsmarkedsbidrag, kan told- og skatteforvaltningen med fremtidig virkning bestemme, at der ikke skal indeholdes skat i Aindkomst, som den skattepligtige oppebærer"
+  ],
+  "related_sections": [
+    "§ 40",
+    "§ 10",
+    "stk. 7",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "inddrivelse_af_gæld_til_det_offentlige",
+    "year": 2025,
+    "title": "Stk. 7. Når omstændighederne i det enkelte tilfælde taler derfor, så...",
+    "chunk_id": "3c025e4f-bb3b-4e28-b68d-351fe9e5f941",
+    "structure_id": "6.9.6",
+    "summary": "Fallback chunk for Stk. 7. Når omstændighederne i det enkelte tilfælde taler derfor, så...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Når omstændighederne i det enkelte tilfælde taler derfor, så...\nStk. 7. Når omstændighederne i det enkelte tilfælde taler derfor, således når det er åbenbart, at den skattepligtiges indkomst ikke vil blive så stor, at han skal svare de i § 40 nævnte skatter, bortset fra arbejdsmarkedsbidrag, kan told- og skatteforvaltningen med fremtidig virkning bestemme, at der ikke skal indeholdes skat i Aindkomst, som den skattepligtige oppebærer. Bestemmelsen kan begrænses til at angå en vis A-indkomst eller A-indkomst, som udbetales eller godskrives i en vis periode eller indtil et vist maksimalbeløb. Når sådan bestemmelse er truffet, udarbejder told- og skatteforvaltningen et frikort. Hvis der skal foretages lønindeholdelse efter reglerne i § 10 i lov om inddrivelse af gæld til det offentlige, udsteder told- og skatteforvaltningen dog i stedet skattekort og bikort uden fradragsbeløb og med en indeholdelsesprocent svarende til indeholdelsesprocenten efter § 10 i lov om inddrivelse af gæld til det offentlige. Skatteministeren kan fastsætte nærmere regler om opdatering af frikort og af skattekort og bikort efter 4. pkt.(171) Skatteministeren kan, når særlige forhold taler derfor, bestemme, at indeholdelse af skat i en vis art af A-indkomst skal undlades uden anvendelse af frikort. I så fald ses der ved beregningen af fradragsbeløb efter stk. 3 bort fra udgiftsfradrag, der er knyttet til den omhandlede art af A-indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "når det er åbenbart, at den skattepligtiges indkomst ikke vil blive så stor, at han skal svare de i § 40 nævnte skatter, bortset fra arbejdsmarkedsbidrag, kan told- og skatteforvaltningen med fremtidig virkning bestemme, at der ikke skal indeholdes skat i Aindkomst, som den skattepligtige oppebærer"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.180115",
+    "prompt_hash": "3a8d7ba3e3015e21f4efc271d8f000c3",
+    "version": "1.0"
+  }
+}

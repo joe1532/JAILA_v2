@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b20ab7f7-1d0d-49ee-a8a3-d62c7826e32f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7.",
+      "Stk. 4. Told- og skatteforvaltningen fastsætter nærmere regler om godkendelse af foreninger m.v., organisatoriske forhold og indsendelse af oplysninger om formue, indtægter, bidragydere, midlernes anvendelse m.v. Told- og skatteforvaltningen offentliggør hvert år en liste over de organisationer, som opfylder betingelserne for at kunne modtage fradragsberettigede ydelser. For at være berettiget hertil og blive optaget på listen, skal en organisations ansøgning m.v. herom for det pågældende og følgende kalenderår være modtaget hos told- og skatteforvaltningen senest den 1. oktober.(512) Told- og skatteforvaltningen kan videregive oplysninger om afslag på en ansøgning om godkendelse efter stk. 3 eller tilbagekaldelse af en godkendelse efter stk. 3 til andre offentlige myndigheder, hvis oplysningerne er af betydning for myndighedens virksomhed eller for en afgørelse, som myndigheden skal træffe.(513)"
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      830,
+      831
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:10:29.632897"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7. → Stk. 4. Told- og skatteforvaltningen fastsætter nærmere regler om godkendelse af foreninger m.v., organisatoriske forhold og indsendelse ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "512",
+      "char_offset": 586,
+      "context": "nest den 1. oktober.(512) Told- og skatteforv"
+    },
+    {
+      "note_number": "513",
+      "char_offset": 904,
+      "context": "igheden skal træffe.(513)"
+    }
+  ],
+  "text_for_embedding": "§ 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7. → Stk. 4. Told- og skatteforvaltningen fastsætter nærmere regler om godkendelse af foreninger m.v., organisatoriske forhold og indsendelse af oplysninger om formue, indtægter, bidragydere, midlernes anvendelse m.v. Told- og skatteforvaltningen offentliggør hvert år en liste over de organisationer, som opfylder betingelserne for at kunne modtage fradragsberettigede ydelser. For at være berettiget hertil og blive optaget på listen, skal en organisations ansøgning m.v. herom for det pågældende og følgende kalenderår være modtaget hos told- og skatteforvaltningen senest den 1. oktober.(512) Told- og skatteforvaltningen kan videregive oplysninger om afslag på en ansøgning om godkendelse efter stk. 3 eller tilbagekaldelse af en godkendelse efter stk. 3 til andre offentlige myndigheder, hvis oplysningerne er af betydning for myndighedens virksomhed eller for en afgørelse, som myndigheden skal træffe.(513): Stk. 4. Told- og skatteforvaltningen fastsætter nærmere regler om godkendelse af foreninger m.v., organisatoriske forhold og indsendelse af oplysninger om formue, indtægter, bidragydere, midlernes anvendelse m.v. Told- og skatteforvaltningen offentliggør hvert år en liste over de organisationer, som opfylder betingelserne for at kunne modtage fradragsberettigede ydelser. For at være berettiget hertil og blive optaget på listen, skal en organisations ansøgning m.v. herom for det pågældende og føl...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:10:29.633042",
+    "prompt_hash": "7cb9dc6cb70e09032c445309d5feedce",
+    "version": "1.0"
+  }
+}

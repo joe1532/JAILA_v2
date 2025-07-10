@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a6a59aa6-8170-416c-b4de-f9138161c9ca",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 11. Investeringsinstituttet skal senest 2 måneder efter instituttets godkendelse af regnskabet, dog senest den 30. juni i året efter det kalenderår, som minimumsindkomsten hidrører fra, indsende oplysning til told- og skatteforvaltningen om størrelsen af minimumsindkomsten og dens sammensætning og oplysning om en eventuel difference, hvis det beløb, der faktisk henføres til deltagerne, overstiger minimumsindkomsten. Endvidere skal instituttet inden den i 1. pkt. angivne tidsfrist indsende oplysning til told- og skatteforvaltningen om minimumsindkomsten og eventuelle merbeløbs sammenhæng med instituttets indkomst i det år, som minimumsindkomsten hidrører fra."
+    ],
+    "section_info": {
+      "stykke": "11"
+    },
+    "line_range": [
+      1148,
+      1149
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:05:12.379988"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 11. Investeringsinstituttet skal senest 2 måneder efter instituttets godkendelse af regnskabet, dog senest den 30. juni i året efter det kalenderår, som minimumsindkomsten hidrører f",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 11. Investeringsinstituttet skal senest 2 måneder efter instituttets godkendelse af regnskabet, dog senest den 30. juni i året efter det kalenderår, som minimumsindkomsten hidrører fra, indsende oplysning til told- og skatteforvaltningen om størrelsen af minimumsindkomsten og dens sammensætning og oplysning om en eventuel difference, hvis det beløb, der faktisk henføres til deltagerne, overstiger minimumsindkomsten. Endvidere skal instituttet inden den i 1. pkt. angivne tidsfrist indsende oplysning til told- og skatteforvaltningen om minimumsindkomsten og eventuelle merbeløbs sammenhæng med instituttets indkomst i det år, som minimumsindkomsten hidrører fra.: Stk. 11. Investeringsinstituttet skal senest 2 måneder efter instituttets godkendelse af regnskabet, dog senest den 30. juni i året efter det kalenderår, som minimumsindkomsten hidrører fra, indsende oplysning til told- og skatteforvaltningen om størrelsen af minimumsindkomsten og dens sammensætning og oplysning om en eventuel difference, hvis det beløb, der faktisk henføres til deltagerne, overstiger minimumsindkomsten. Endvidere skal instituttet inden den i 1. pkt. angivne tidsfrist indsende o...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:05:12.380084",
+    "prompt_hash": "9537d8725b9f91d75a40aaa225b783be",
+    "version": "1.0"
+  }
+}

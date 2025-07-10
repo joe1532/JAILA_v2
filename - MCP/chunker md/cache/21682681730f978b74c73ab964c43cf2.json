@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 67",
+  "subsection": "stk. 9",
+  "main_rule": "En ansat, der overføres efter § 67, har, når den ansatte har..",
+  "conditions": [
+    "den ansatte har",
+    "den ansatte har modtaget skriftlig orientering om overførslen, ret til aktindsigt efter reglerne om partsaktindsigt i forvaltningslovens §§ 9, 9 aog 10-16 i oplysningerne om overførslen"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 67",
+    "§ 9",
+    "stk. 9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 9. En ansat, der overføres efter § 67, har, når den ansatte har...",
+    "chunk_id": "6002b1dc-5867-4baf-97f4-74e4bfbae564",
+    "structure_id": "5.12.8",
+    "summary": "Fallback chunk for Stk. 9. En ansat, der overføres efter § 67, har, når den ansatte har...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. En ansat, der overføres efter § 67, har, når den ansatte har...\nStk. 9. En ansat, der overføres efter § 67, har, når den ansatte har modtaget skriftlig orientering om overførslen, ret til aktindsigt efter reglerne om partsaktindsigt i forvaltningslovens §§ 9, 9 aog 10-16 i oplysningerne om overførslen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:37.008235",
+    "prompt_hash": "21682681730f978b74c73ab964c43cf2",
+    "version": "1.0"
+  }
+}

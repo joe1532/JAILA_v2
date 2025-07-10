@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "555b8d53-1391-436a-b392-6261685fdb42",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst:",
+      "Stk. 2. (475)For indkomståret 2024 udgør procenten 10,65 og grundbeløbet 35.700 kr. (2010-niveau). For indkomståret 2025 udgør procenten 12,3, og grundbeløbet 42.400 kr. (2010-niveau). For indkomståret 2026 og efterfølgende indkomstår udgør procenten 12,75, og grundbeløbet 46.100 kr. (2010-niveau). Grundbeløbene reguleres efter personskattelovens § 20."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      775,
+      776
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:01:02.149549"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst: → Stk. 2. (475)For indkomståret 2024 udgør procenten 10,65 og grundbeløbet 35.700 kr. (2010-niveau). For indkomståret 2025 udgør procenten 12,3, og grundbeløbet 42.400 kr. (2010-niveau). For indkom",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "475",
+      "char_offset": 8,
+      "context": "Stk. 2. (475)For indkomståret 202"
+    }
+  ],
+  "text_for_embedding": "§\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst: → Stk. 2. (475)For indkomståret 2024 udgør procenten 10,65 og grundbeløbet 35.700 kr. (2010-niveau). For indkomståret 2025 udgør procenten 12,3, og grundbeløbet 42.400 kr. (2010-niveau). For indkomståret 2026 og efterfølgende indkomstår udgør procenten 12,75, og grundbeløbet 46.100 kr. (2010-niveau). Grundbeløbene reguleres efter personskattelovens § 20.: Stk. 2. (475)For indkomståret 2024 udgør procenten 10,65 og grundbeløbet 35.700 kr. (2010-niveau). For indkomståret 2025 udgør procenten 12,3, og grundbeløbet 42.400 kr. (2010-niveau). For indkomståret 2026 og efterfølgende indkomstår udgør procenten 12,75, og grundbeløbet 46.100 kr. (2010-niveau). Grundbeløbene reguleres efter personskattelovens § 20....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:01:02.149691",
+    "prompt_hash": "a205c1d45514efa31298202d24191ba0",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 3",
+  "main_rule": "1 og 2 skal anvendes af den skattepligtige ved indkomstopgørelsen",
+  "conditions": [],
+  "exceptions": [
+    "for afskrivningsgrundlag og afskrivningssatser, hvis den skattepligtige har afskrevet forskelligt fra de øvrige ejere"
+  ],
+  "related_sections": [
+    "§ 8",
+    "stk. 3",
+    "stk. 1",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Det fælles skatteregnskab opgjort efter stk. 1 og 2 skal anv...",
+    "chunk_id": "9224681c-0783-4877-a6ed-f4e764dc2998",
+    "structure_id": "159.2",
+    "summary": "Fallback chunk for Stk. 3. Det fælles skatteregnskab opgjort efter stk. 1 og 2 skal anv...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Det fælles skatteregnskab opgjort efter stk. 1 og 2 skal anv...\nStk. 3. Det fælles skatteregnskab opgjort efter stk. 1 og 2 skal anvendes af den skattepligtige ved indkomstopgørelsen. Det gælder dog ikke for afskrivningsgrundlag og afskrivningssatser, hvis den skattepligtige har afskrevet forskelligt fra de øvrige ejere.(745) Stk. 4. Ejere af vedvarende energi-anlæg, der anvender reglerne i § 8 P, stk. 2 og 3, medregnes ikke ved opgørelsen af antallet af ejere i stk. 1.(746)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.136477",
+    "prompt_hash": "6b5ca2515b32e8bd923c6c3a674a55f4",
+    "version": "1.0"
+  }
+}

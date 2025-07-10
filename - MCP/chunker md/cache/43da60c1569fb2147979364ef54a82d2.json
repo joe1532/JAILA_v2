@@ -1,0 +1,128 @@
+{
+  "law": "beskatning af søfolk",
+  "section": "§ 9",
+  "subsection": "stk. 2",
+  "main_rule": "Herefter kan skatteværdien af uudnyttet personfradrag alene modregnes i de skatter, der er nævnt i § 9",
+  "conditions": [
+    "virksomheden først bliver omfattet af anpartsreglerne i et senere indkomstår end de(t) indkomstår, hvori forskudsafskrivningerne foretages",
+    "blot der i de enkelte måneder er ydet en væsentlig arbejdsindsats",
+    "eneste kreditor giver tilsagn om at stemme for et senere fremsat rekonstruktionsforslag, kan dette efter en konkret vurdering sidestilles med en frivillig akkord, jf",
+    "overksudddet bliver overført til endelig beskatning hos den selvstændige, jf",
+    "der ikke er indgået en selskabsaftale, der regulerer selskabsdeltagernes indbyrdes forhold og forholdet til omverdenen",
+    "fordringen alene nedskrives til kursværdi for kreditor på tidspunktet for gældseftergivelsen",
+    "herfor, at underskuddet ikke kan modregnes i den skattepligtiges egen indkomst, samt at ægtefællerne er samlevende ved indkomstårets udgang, jf",
+    "holdes uden for ordningen"
+  ],
+  "exceptions": [
+    "fra og med det indkomstår, hvori der foretages forskudsafskrivninger, når virksomheden først bliver omfattet af anpartsreglerne i et senere indkomstår end de(t) indkomstår, hvori forskudsafskrivningerne foretages"
+  ],
+  "related_sections": [
+    "§ 9",
+    "§ 13",
+    "§ 11",
+    "§ 4",
+    "§ 6",
+    "§ 16",
+    "§ 33",
+    "§ 5",
+    "§ 8",
+    "§ 7",
+    "§ 24",
+    "§ 14",
+    "§ 2",
+    "§ 43",
+    "§ 20",
+    "stk. 2",
+    "stk. 1",
+    "stk. 5",
+    "stk. 6",
+    "stk. 7",
+    "stk. 4",
+    "nr. 9",
+    "nr. 11",
+    "nr. 5",
+    "nr. 3",
+    "nr. 6",
+    "nr. 2",
+    "nr. 1"
+  ],
+  "cross_references": [
+    "personskatteloven § 13, stk. 6",
+    "KSL § 2",
+    "KSL § 2, stk. 1, nr. 1",
+    "personskatteloven § 13"
+  ],
+  "legal_concepts": [
+    "skattepligtig",
+    "skattepligt",
+    "fradrag",
+    "fradragsret",
+    "beskatning",
+    "indkomst",
+    "indkomstår",
+    "ansættelse",
+    "genoptagelse"
+  ],
+  "tags": [
+    "indkomstskat",
+    "fradrag",
+    "underskud",
+    "tab",
+    "skattepligt",
+    "ansættelse",
+    "genoptagelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "underskud",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "procedurer": [
+      "ansættelse",
+      "genoptagelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "beskatning_af_søfolk",
+    "year": 2023,
+    "title": "Stk. 2. i bestemmelsen er ophævet ved L 2023 679. Herefter kan skatt...",
+    "chunk_id": "d5e998a4-2ec0-4829-acde-b722c068219d",
+    "structure_id": "40.1",
+    "summary": "Fallback chunk for Stk. 2. i bestemmelsen er ophævet ved L 2023 679. Herefter kan skatt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. i bestemmelsen er ophævet ved L 2023 679. Herefter kan skatt...\nStk. 2 i bestemmelsen er ophævet ved L 2023 679. Herefter kan skatteværdien af uudnyttet personfradrag alene modregnes i de skatter, der er nævnt i § 9. Med ophævelsen af stk. 2, er reglerne om modregning af uudnyttet personfradrag parallelle med reglerne vedrørende modregning af underskud i skattepligtig indkomst i § 13 og rentefradragskompensationen i § 11.\n(82)\tDer skal skelnes mellem underskud i hhv. den skattepligtige og den personlige indkomst, jf. hertil JV C.A.1.2.3.\nHvis personen er gift, modregnes underskuddet i ægtefællens skattepligtige indkomst og - efter omregning til skatteværdi - tillægsskatter, før et eventuelt resterende underskud fremføres. Se hertil SKM 2011 675 Ø, hvor en skatteyder fik forhøjet sin skattepligtige indkomst. Hustruen, der havde fået overført underskud og uudnyttet personfradrag fra sin mand for det pågældende indkomstår, fik ændret sin årsopgørelse som følge af forhøjelsen af mandens skattepligtige indkomst. Forhøjelsen indebar, at mandens indkomst ikke længere negativ, ligesom han selv kunne udnytte sit personfradrag. Der blev derfor udskrevet en ny årsopgørelse til hustruen, hvorved underskud og uudnyttet personfradrag blev tilbageført til manden. Retten anså ændringen for en ren konsekvensændring af beregningsmæssig karakter.\n(83)\tI det omfang den skattepligtige indkomst for et indkomstår således udviser et underskud, kan dette fremføres til fradrag i alle følgende indkomstår uden tidsbegrænsning. Om underskud i den skattepligtige indkomst, se nærmere JV C.A.1.2.3.2.1. Tilsvarende gælder for underskud i den personlige indkomst. Ligeledes vil et uudnyttet underskud kunne fremføres til fradrag hos en ægtefælle uden tidsbegrænsning. Det er en betingelse herfor, at underskuddet ikke kan modregnes i den skattepligtiges egen indkomst, samt at ægtefællerne er samlevende ved indkomstårets udgang, jf. hertil kildeskattelovens § 4. Skatteværdien af underskuddet modr...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "får fradrag for sine danske prioritetsrenter ved beregningen af udenlandsk skat, kan personen ikke overføre fradraget for de samme prioritetsrenteudgifter til en samlevende ægtefælle, der i så fald ville kunne få fradrag for de samme renteudgifter ved den danske skatteberegning",
+    "selskabslovens regler om partnerselskaber (kommanditaktieselskaber) eller af en selskabsaftale, hvilket vil være situationen for interessentskaber",
+    "forud for sin tilflytning til Danmark har haft en ganske beskeden indkomst",
+    "på anvendelse af reglerne TfS 1992 466 LSR og TfS 1994 770 LSR",
+    "udviser et underskud, kan dette fremføres til fradrag i alle følgende indkomstår uden tidsbegrænsning",
+    "ingen betydning for beskatningen, hos hvem af ægtefællerne kapitalindkomsten placeres",
+    "at maskinerne blev stillet til rådighed for maskinstationen af udlejningsvirksomheden",
+    "være reguleret af selskabslovgivningen, f",
+    "at gældsnedsættelsen anses for skattepligtig for skyldneren",
+    "at retten til at fremføre det gamle underskud genopstod",
+    "det underskud eller fradragsberettigede kapitaltab efter kapitalgevinstbeskatningslovgivningen, der kan fremføres, med samme beløb, som gældseftergivelsen udgør",
+    "skatter af den faktiske helårsindkomst",
+    "at det for indkomståret 2022 og frem udgjorde 52,07 pct",
+    "deltagelsen i den daglige drift"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:07.915506",
+    "prompt_hash": "43da60c1569fb2147979364ef54a82d2",
+    "version": "1.0"
+  }
+}

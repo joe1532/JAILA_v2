@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "64d41f84-9ab7-47b8-ac54-f4cb555741a6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 5. Told- og skatteforvaltningen kan se bort fra overskridelse af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, og fristen for afgivelse af beholdningsoversigt som nævnt i stk. 2, jf. stk. 4."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      351,
+      353
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:11:06.709322"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 5. Told- og skatteforvaltningen kan se bort fra overskridelse af oplysningsfristen efter skattekontrollovens §§ 10 og ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "115",
+      "char_offset": 225,
+      "context": "jf. stk. 4.\n§ 38 a. (115) Ved henstand efter "
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 5. Told- og skatteforvaltningen kan se bort fra overskridelse af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, og fristen for afgivelse af beholdningsoversigt som nævnt i stk. 2, jf. stk. 4.: Stk. 5. Told- og skatteforvaltningen kan se bort fra overskridelse af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, og fristen for afgivelse af beholdningsoversigt som nævnt i stk. 2, jf. stk. 4.\n§ 38 a. (115) Ved henstand efter § 38 skal der udarbejdes en beholdningsoversigt over de fordringer og kontrakter med opgørelse efter realisationsprincippet, som personen er ejer af på fraflytningstidspunktet. Fordringer i danske kroner, der er erhvervet før den 27. januar 2010, og ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:11:06.709760",
+    "prompt_hash": "98ee72f12de0628a19ed0e37deba209d",
+    "version": "1.0"
+  }
+}

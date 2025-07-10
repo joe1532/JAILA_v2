@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "stk. 2",
+  "main_rule": "I det omfang en gift person, der er samlevende med ægtefælle..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. I det omfang en gift person, der er samlevende med ægtefælle...",
+    "chunk_id": "6b9f63d2-2e21-48b5-bdcc-2e1ef0d7f1fd",
+    "structure_id": "16.1",
+    "summary": "Fallback chunk for Stk. 2. I det omfang en gift person, der er samlevende med ægtefælle...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. I det omfang en gift person, der er samlevende med ægtefælle...\nStk. 2. I det omfang en gift person, der er samlevende med ægtefællen ved indkomstårets udløb, ikke kan udnytte skatteværdien af personfradragene, benyttes den ikke udnyttede del af skatteværdien til nedsættelse efter § 9 af den anden ægtefælles skatter.(77)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.807470",
+    "prompt_hash": "5cdbed7af508c36271aeb3f2db4df160",
+    "version": "1.0"
+  }
+}

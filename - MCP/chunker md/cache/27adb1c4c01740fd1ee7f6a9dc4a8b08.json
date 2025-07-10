@@ -1,0 +1,70 @@
+{
+  "law": "",
+  "section": "§ 7O",
+  "subsection": "stk. 8",
+  "main_rule": "Skattepligtige personer skal ved opgørelsen af den skattepligtige indkomst medre..",
+  "conditions": [
+    "gaven eller legatet udelukkende har karakter af en anerkendelse af modtagerens fortjenester, jf",
+    "denne i sin skattepligtige indkomst har fradraget de af arbejdsgiveren præsterede tilskud til ordningen, medmindre beløbet beskattes efter pensionsbeskatningslovens § 24"
+  ],
+  "exceptions": [
+    "ske med virksomhedsindkomst, som i et af de tre år er overført til skattepligtig indkomst",
+    "med henlæggelser, der er hævet i et af de tre år"
+  ],
+  "related_sections": [
+    "§ 7O",
+    "§ 7",
+    "§ 16",
+    "§ 24",
+    "§ 40",
+    "§ 6",
+    "§ 22b",
+    "§ 22",
+    "stk. 8",
+    "stk. 3",
+    "nr. 19"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 7O. Skattepligtige personer skal ved opgørelsen af den skattepligtige indkomst medre...",
+    "chunk_id": "deee0c37-3920-4e22-b327-cd9169ae5576",
+    "structure_id": "38",
+    "summary": "Fallback chunk for § 7O. Skattepligtige personer skal ved opgørelsen af den skattepligtige indkomst medre...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 7O. Skattepligtige personer skal ved opgørelsen af den skattepligtige indkomst medre...\n1)\tGave- og legatbeløb, der er ydet som et engangsbeløb af offentlige midler, legater, kulturelle fonds og lignende her i landet eller i udlandet, når gaven eller legatet udelukkende har karakter af en anerkendelse af modtagerens fortjenester, jf. dog § 7, nr. 19.(172)\n2)\t(173) Beløb efter § 16 G, der ved en pensionsordnings opløs\nning eller bortfald tilfalder arbejdsgiveren, når denne i sin skattepligtige indkomst har fradraget de af arbejdsgiveren præsterede tilskud til ordningen, medmindre beløbet beskattes efter pensionsbeskatningslovens § 24.\n3)\tVederlag for afløsning af pensionstilsagn, der ikke er afdækket i et pensionsinstitut, jf. afskrivningslovens § 40, stk. 8, jf. stk. 3.\n4)\tDen skattepligtiges indkomst i et indkomstår fra et af den skattepligtige udført opfinderarbejde, arbejde af litterær karakter, skabende kunstnerisk eller videnskabelig karak- ter,(174) som efter at være nedsat med arbejdsmarkedsbidrag overstiger(175) et sammenligningsbeløb. Arbejdet må ikke være udført i ansættelsesforhold(176). Indkomsten må ikke hidrøre fra stipendier eller legater. Sammenligningsbeløbet opgøres som 25 pct. af gennemsnittet af den pågældendes indkomst, jf. 6.-10. pkt., i de 3 år, der ligger umiddelbart forud for det år, hvori de i 1. pkt. nævnte indtægter erhverves. Hvis den øvrige indkomst i det år, hvori den i 1. pkt. nævnte indkomst erhverves, er mindre end det anførte gennemsnit, forhøjes sammenligningsbeløbet med forskellen. Indkomsten i hvert af de tre år, der indgår i gennemsnitsberegningen, opgøres som indkomstårets skattepligtige indkomst. Hvis den skattepligtige anvender virksomhedsordningen, forhøjes den skattepligtige indkomst med virksomhedsindkomsten, jf. virksomhedsskattelovens § 6, hvis denne er positiv, eller nedsættes, hvis denne er negativ. Forhøjelsen skal dog ikke ske med virksomhedsindkomst, som i et af de tre år er overført til skattepligtig indkomst. H...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.720624",
+    "prompt_hash": "27adb1c4c01740fd1ee7f6a9dc4a8b08",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d3408431-d50b-4b7f-b189-3f1a920bbfe8",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST",
+      "§ 24\tA. (94) Ved opgørelsen af en ægtefælles skattepligtige indkomst og kapitalindkomst medregnes kapitalindkomst, jf. personskattelovens § 4, hos den af ægtefællerne, der efter ægteskabslovgivningen har rådighed over kapitalgodet eller, for så vidt angår kapitaludgifter, hæfter for betalingen. Kan det ikke afgøres, hvem af ægtefællerne et kapitalindkomstskattepligtigt beløb vedrører, medregner hver ægtefælle halvdelen.(95) Kapitalindkomst vedrørende erhvervsvirksomhed, der drives af en af ægtefællerne eller af begge i forening, behandles efter § 25 A."
+    ],
+    "section_info": {
+      "paragraf": "24"
+    },
+    "line_range": [
+      262,
+      263
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T16:00:34.979085"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 24\tA. (94) Ved opgørelsen af en ægtefælles skattepligtige indkomst og kapitalindkomst medregnes kapitalindkomst, jf. personskattelovens § 4, hos den af ægtefællerne, der efter ægteskabslovgivningen har rådighed over kapitalgodet eller, for så vidt angår kapitaludgifter, hæfter for betaling",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "94",
+      "char_offset": 8,
+      "context": "§ 24\tA. (94) Ved opgørelsen af e"
+    },
+    {
+      "note_number": "95",
+      "char_offset": 423,
+      "context": "ægtefælle halvdelen.(95) Kapitalindkomst ved"
+    }
+  ],
+  "text_for_embedding": "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 24\tA. (94) Ved opgørelsen af en ægtefælles skattepligtige indkomst og kapitalindkomst medregnes kapitalindkomst, jf. personskattelovens § 4, hos den af ægtefællerne, der efter ægteskabslovgivningen har rådighed over kapitalgodet eller, for så vidt angår kapitaludgifter, hæfter for betalingen. Kan det ikke afgøres, hvem af ægtefællerne et kapitalindkomstskattepligtigt beløb vedrører, medregner hver ægtefælle halvdelen.(95) Kapitalindkomst vedrørende erhvervsvirksomhed, der drives af en af ægtefællerne eller af begge i forening, behandles efter § 25 A.: § 24\tA. (94) Ved opgørelsen af en ægtefælles skattepligtige indkomst og kapitalindkomst medregnes kapitalindkomst, jf. personskattelovens § 4, hos den af ægtefællerne, der efter ægteskabslovgivningen har rådighed over kapitalgodet eller, for så vidt angår kapitaludgifter, hæfter for betalingen. Kan det ikke afgøres, hvem af ægtefællerne et kapitalindkomstskattepligtigt beløb vedrører, medregner hver ægtefælle halvdelen.(95) Kapitalindkomst vedrørende erhvervsvirksomhed, der drives af en af ægtef...",
+  "_cache_metadata": {
+    "created": "2025-07-10T16:00:34.983510",
+    "prompt_hash": "2e3f0d4eb1a85c57b192897732242114",
+    "version": "1.0"
+  }
+}

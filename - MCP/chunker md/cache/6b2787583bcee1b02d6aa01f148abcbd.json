@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "6 opgøres merafkastet som det afkast, som selskabet har oppebåret af den kapital, som selskabet har investeret via kapital-, venture- eller infrastrukturfonden, med fradrag af standardafkastet, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 6",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. For skattepligtige omfattet af stk. 6 opgøres merafkastet so...",
+    "chunk_id": "61ff0f78-6ac1-4a11-912a-4ad0e81987ce",
+    "structure_id": "129.5",
+    "summary": "Fallback chunk for Stk. 7. For skattepligtige omfattet af stk. 6 opgøres merafkastet so...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. For skattepligtige omfattet af stk. 6 opgøres merafkastet so...\nStk. 7. For skattepligtige omfattet af stk. 6 opgøres merafkastet som det afkast, som selskabet har oppebåret af den kapital, som selskabet har investeret via kapital-, venture- eller infrastrukturfonden, med fradrag af standardafkastet, jf. stk. 2, 2. pkt. Ved opgørelsen af den skattepligtige indkomst medregnes den andel af selskabets positive merafkast, som den skattepligtige direkte eller indirekte har ret til. Kan der i et indkomstår opgøres et negativt merafkast, kan det negative merafkast fradrages ved opgørelsen af merafkastet i senere indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.523887",
+    "prompt_hash": "6b2787583bcee1b02d6aa01f148abcbd",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "law": "Ejendomsvurderingsloven",
+  "section": "§ 35 a",
+  "subsection": "stk. 4",
+  "main_rule": "Bestemmelserne i stk. 1-3 finder tilsvarende anvendelse, hvis told- og skatteforvaltningen agter at ændre en ejendomsvurdering eller agter at foretage en ejendomsvurdering, der med urette ikke er foretaget som led i den almindelige vurdering.",
+  "conditions": [
+    "ændring af ejendomsvurdering",
+    "foretagelse af ejendomsvurdering"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35 a, stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ejendomsvurdering",
+    "told- og skatteforvaltning",
+    "skatteopkrævning"
+  ],
+  "metadata": {
+    "law_id": "ejendomsvurderingsloven",
+    "year": 2023,
+    "title": "Frist for afgørelse om vurdering, deklaration og afgørelsesperiode",
+    "chunk_id": "d3f9c5b2-8f4e-4b8f-9a3f-2b7c8e9f6a1d",
+    "structure_id": "3.2.3",
+    "summary": "Stk. 4 fastslår, at bestemmelserne i stk. 1-3 også gælder ved ændring eller manglende foretagelse af ejendomsvurdering, med rettigheder til ejeren og skattehæftende parter."
+  },
+  "embedding_text": "Stk. 4. Bestemmelserne i stk. 1-3 finder tilsvarende anvendelse, hvis told- og skatteforvaltningen agter at ændre en ejendomsvurdering eller agter at foretage en ejendomsvurdering, der med urette ikke er foretaget som led i den almindelige vurdering. Rettighederne i stk. 1-3 tilkommer ejendommens ejer og andre, der hæfter for skatter, jf. § 35 a, stk. 2.",
+  "quality_score": 0.95,
+  "tags": [
+    "ejendomsvurdering",
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.925,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "ejendomsvurdering",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:51:18.953932",
+    "prompt_hash": "ed4589e709beaf0b5f3d2edcfc2d980b",
+    "version": "1.0"
+  }
+}

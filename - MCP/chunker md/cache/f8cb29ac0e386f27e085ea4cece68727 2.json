@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Bliver et aktiv, der er omfattet af en henstand efter § 73 B...",
+    "chunk_id": "013ee767-1e4f-47f2-b011-c25442dbdd11",
+    "structure_id": "9.24.4",
+    "summary": "Fallback chunk for Stk. 3. Bliver et aktiv, der er omfattet af en henstand efter § 73 B...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Bliver et aktiv, der er omfattet af en henstand efter § 73 B...\nStk. 3. Bliver et aktiv, der er omfattet af en henstand efter § 73 B, på ny omfattet af dansk beskatning, og er der på dette tidspunkt fortsat en henstandssaldo, eller er alle de aktiver, som en henstandssaldo vedrører, afstået, og henstår der herefter fortsat en saldo, skal det resterende henstandsbeløb afdrages efter reglerne i stk. 2, idet stk. 4-8 finder tilsvarende anvendelse.(329)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.421594",
+    "prompt_hash": "f8cb29ac0e386f27e085ea4cece68727",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 26",
+  "subsection": "stk. 17",
+  "main_rule": "(144) Ved opgørelsen af gevinst og tab på fordringer og gæld..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 26",
+    "stk. 17",
+    "stk. 2",
+    "nr. 532"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1986,
+    "title": "Stk. 17. (144) Ved opgørelsen af gevinst og tab på fordringer og gæld...",
+    "chunk_id": "c12e360b-4afa-482a-a23d-2ec87e7ca619",
+    "structure_id": "47.16",
+    "summary": "Fallback chunk for Stk. 17. (144) Ved opgørelsen af gevinst og tab på fordringer og gæld...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 17. (144) Ved opgørelsen af gevinst og tab på fordringer og gæld...\nStk. 17. (144) Ved opgørelsen af gevinst og tab på fordringer og gæld i fremmed valuta, der er erhvervet henholdsvis påtaget før indkomståret 1986, kan selskaber mv., der ikke var skattepligtige af sådanne gevinster og tab før gennemførelsen af lov nr. 532 af 13. december 1985, ved anvendelsen af reglerne i § 26, stk. 2 og 3, i stedet for anskaffelsessummen henholdsvis værdien ved forpligtelsens påtagelse benytte værdien ved begyndelsen af indkomståret 1986 eller værdien pr. 31. december 1985. Skattepligtige omfattet af fondsbeskatningsloven kan i de i 1. pkt. nævnte tilfælde i stedet for anskaffelsessummen henholdsvis værdien ved forpligtelsens påtagelse benytte værdien ved begyndelsen af indkomståret 1987 eller værdien pr. 31. december 1986.(145)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.335099",
+    "prompt_hash": "52c6e44f63ec68868ed07e8261959ccb",
+    "version": "1.0"
+  }
+}

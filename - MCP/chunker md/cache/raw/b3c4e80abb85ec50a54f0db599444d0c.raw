@@ -1,0 +1,59 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 35 b",
+  "subsection": "stk. 3",
+  "main_rule": "Skatteankeforvaltningen kan udarbejde en sagsfremstilling i sager omfattet af regler udstedt i medfør af § 35 b, stk. 3.",
+  "conditions": [
+    "sager omfattet af regler udstedt i medfør af § 35 b, stk. 3"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4 a",
+    "§ 6",
+    "§ 6 b",
+    "§ 19"
+  ],
+  "cross_references": [
+    "§ 35 b, stk. 3, 2. pkt.",
+    "§ 4 a, stk. 1",
+    "§ 4 a, stk. 2",
+    "§ 19, stk. 2",
+    "§ 19, stk. 3, 1. pkt."
+  ],
+  "legal_concepts": [
+    "sagsfremstilling",
+    "skatteankeforvaltning",
+    "Landsskatteretten"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Stk. 4. (216) I sager omfattet af regler udstedt i medfør af § 35 b",
+    "chunk_id": "d3b5f8c4-8f4b-4b9e-9c3f-2f5b8e9c4f3a",
+    "structure_id": "4.4.3",
+    "summary": "Skatteankeforvaltningen kan udarbejde en sagsfremstilling i sager omfattet af regler udstedt i medfør af § 35 b, stk. 3, og skal gøre det, hvis Landsskatteretten anmoder herom."
+  },
+  "embedding_text": "I sager omfattet af regler udstedt i medfør af § 35 b, stk. 3, kan skatteankeforvaltningen udarbejde en sagsfremstilling, og skatteankeforvaltningen skal udarbejde sagsfremstilling, hvis Landsskatteretten anmoder om dette og sagen skal afgøres af Landsskatteretten efter § 35 b, stk. 3, 2. pkt. Skatteankeforvaltningen kan tilsvarende udarbejde en sagsfremstilling i sager, der efter § 4 a, stk. 1, jf. §§ 6 og 6 b, § 4 a, stk. 2, eller § 6 skal behandles af skatteankeforvaltningen eller et vurderingsankenævn. Stk. 3 og § 19, stk. 2 og stk. 3, 1. pkt., finder tilsvarende anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "sagsfremstilling",
+    "landsskatteretten",
+    "skatteankeforvaltningen",
+    "vurderingsankenævn"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "sagsfremstilling",
+      "landsskatteretten",
+      "skatteankeforvaltningen",
+      "vurderingsankenævn"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:31.305561",
+    "prompt_hash": "b3c4e80abb85ec50a54f0db599444d0c",
+    "version": "1.0"
+  }
+}

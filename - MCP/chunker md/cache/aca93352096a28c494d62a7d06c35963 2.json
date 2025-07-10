@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "1. årsopgørelsen for det andet indkomstår forud for det indkomst",
+    "chunk_id": "33082dba-76dc-4494-8163-81e55e312d6b",
+    "structure_id": "7.50.1",
+    "summary": "Fallback chunk for 1. årsopgørelsen for det andet indkomstår forud for det indkomst",
+    "status": "fallback"
+  },
+  "embedding_text": "1. årsopgørelsen for det andet indkomstår forud for det indkomst\n\n1)\tårsopgørelsen for det andet indkomstår forud for det indkomst\når, forskudsopgørelsen vedrører,",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.399431",
+    "prompt_hash": "aca93352096a28c494d62a7d06c35963",
+    "version": "1.0"
+  }
+}

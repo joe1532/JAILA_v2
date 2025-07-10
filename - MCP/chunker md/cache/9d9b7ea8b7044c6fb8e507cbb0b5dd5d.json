@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "§ 63",
+  "subsection": "stk. 5",
+  "main_rule": "Betales henstandsbeløb ikke rettidigt, finder § 63, 1",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 63",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Betales henstandsbeløb ikke rettidigt, finder § 63, 1. pkt.,...",
+    "chunk_id": "8b1a12a4-f387-4a36-8282-af4b218dc3bb",
+    "structure_id": "8.13.3",
+    "summary": "Fallback chunk for Stk. 5. Betales henstandsbeløb ikke rettidigt, finder § 63, 1. pkt.,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Betales henstandsbeløb ikke rettidigt, finder § 63, 1. pkt.,...\nStk. 5. Betales henstandsbeløb ikke rettidigt, finder § 63, 1. pkt., anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:10.758617",
+    "prompt_hash": "9d9b7ea8b7044c6fb8e507cbb0b5dd5d",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "vedrørende indkomstskat, ejendomsværdiskat, grundskyld og dækningsafgift(102)\nSkatteforbehold",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "indkomstskat",
+    "ejendomsskat"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat",
+      "ejendomsskat"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (129)Bestemmelsen omfatter ikke gaveafgift.",
+    "chunk_id": "35cb87d0-0260-4084-990e-6fb4093da188",
+    "structure_id": "3.14.4",
+    "summary": "Fallback chunk for Stk. 5. (129)Bestemmelsen omfatter ikke gaveafgift.",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (129)Bestemmelsen omfatter ikke gaveafgift.\nStk. 5. (129)Bestemmelsen omfatter ikke gaveafgift.\nKapitel 10\nOmgørelse og lign. vedrørende indkomstskat, ejendomsværdiskat, grundskyld og dækningsafgift(102)\nSkatteforbehold",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:32.232723",
+    "prompt_hash": "591911b35e8c72e6242a1dba7e4a7ee2",
+    "version": "1.0"
+  }
+}

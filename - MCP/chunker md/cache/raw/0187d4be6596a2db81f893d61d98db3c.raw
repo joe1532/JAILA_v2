@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "fceadc17-c0a0-4f0f-9c24-9eb9bf45f382",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 33.\t(166)Hvis en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, eller et investeringsselskab, jf. § 19, skifter skattemæssig status, uden at selskabet m.v. opløses, skal deltagernes andele af selskabet m.v. anses for afstået og anskaffet igen til handelsværdien på det tidspunkt, som ændringen har virkning fra, jf. dog § 23, stk. 9. For danske selskaber m.v. følger virkningstidspunktet for ændringen af selskabsskattelovens § 5 F. For et udenlandsk selskab m.v., der hverken er omfattet af selskabsskattelovens §§ 1 eller 2, har ændringen virkning fra den 1. januar i året efter det kalenderår, hvori den handling, som indebærer, at selskabet skifter skattemæssig status, er indtrådt.(167) Ved skift af skattemæssig status forstås, at gevinst og tab på den skattepligtiges aktier og andele m.v. i selskabet m.v. efter det tidspunkt, hvor skiftet har virkning fra, beskattes efter andre regler end de regler, der fandt anvendelse indtil dette tidspunkt, jf. dog stk. 3. Stk. 2. Stk. 1 finder ligeledes anvendelse, når et selskab omfattet af selskabsskattelovens øvrige skattepligtsbestemmelser skifter skattemæssig status til et investeringsselskab omfattet af selskabsskattelovens § 3, stk. 1, nr. 19.(168)"
+    ],
+    "section_info": {
+      "paragraf": "33"
+    },
+    "line_range": [
+      423,
+      424
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:01:06.915375"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 33.\t(166)Hvis en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, eller et investeringsselskab, jf. § 19, skifter skattemæssig status, uden at selskabet m.v. opløses, skal deltagernes andele af selskabet m.v. ans",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "166",
+      "char_offset": 6,
+      "context": "§ 33.\t(166)Hvis en akkumulerend"
+    },
+    {
+      "note_number": "167",
+      "char_offset": 799,
+      "context": "status, er indtrådt.(167) Ved skift af skatte"
+    },
+    {
+      "note_number": "168",
+      "char_offset": 1316,
+      "context": "§ 3, stk. 1, nr. 19.(168)"
+    }
+  ],
+  "text_for_embedding": "§ 33.\t(166)Hvis en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, eller et investeringsselskab, jf. § 19, skifter skattemæssig status, uden at selskabet m.v. opløses, skal deltagernes andele af selskabet m.v. anses for afstået og anskaffet igen til handelsværdien på det tidspunkt, som ændringen har virkning fra, jf. dog § 23, stk. 9. For danske selskaber m.v. følger virkningstidspunktet for ændringen af selskabsskattelovens § 5 F. For et udenlandsk selskab m.v., der hverken er omfattet af selskabsskattelovens §§ 1 eller 2, har ændringen virkning fra den 1. januar i året efter det kalenderår, hvori den handling, som indebærer, at selskabet skifter skattemæssig status, er indtrådt.(167) Ved skift af skattemæssig status forstås, at gevinst og tab på den skattepligtiges aktier og andele m.v. i selskabet m.v. efter det tidspunkt, hvor skiftet har virkning fra, beskattes efter andre regler end de regler, der fandt anvendelse indtil dette tidspunkt, jf. dog stk. 3. Stk. 2. Stk. 1 finder ligeledes anvendelse, når et selskab omfattet af selskabsskattelovens øvrige skattepligtsbestemmelser skifter skattemæssig status til et investeringsselskab omfattet af selskabsskattelovens § 3, stk. 1, nr. 19.(168): § 33.\t(166)Hvis en akkumulerende investeringsforening, jf. selskabsskattelovens § 1, stk. 1, nr. 5 a, et investeringsinstitut med minimumsbeskatning, jf. ligningslovens § 16 C, eller et investeringsselskab, jf. § 19, skifter skattemæssig status, uden at selskabet m.v. opløses, skal deltagernes andele af selskabet m.v. anses for afstået og anskaffet igen til handelsværdien på det tidspunkt, som ændringen har virkning fra, jf. dog § 23, stk. 9. For danske selskaber m.v. følger virkningstidspunktet...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:01:06.919110",
+    "prompt_hash": "0187d4be6596a2db81f893d61d98db3c",
+    "version": "1.0"
+  }
+}

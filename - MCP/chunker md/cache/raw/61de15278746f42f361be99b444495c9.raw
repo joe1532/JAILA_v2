@@ -1,0 +1,54 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 6",
+  "subsection": "stk. 5",
+  "main_rule": "Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen afgør klager omfattet af § 6, stk. 1.",
+  "conditions": [
+    "bemyndigelse fra vurderingsankenævnet"
+  ],
+  "exceptions": [
+    "jf. § 6, stk. 2",
+    "jf. § 6 a, stk. 1",
+    "§ 6 b, stk. 1"
+  ],
+  "related_sections": [
+    "§ 6",
+    "§ 6 a",
+    "§ 6 b"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "vurderingsankenævn",
+    "skatteankeforvaltning",
+    "klagebehandling"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2025,
+    "title": "Afgørelse af klager i vurderingsankenævnet",
+    "chunk_id": "d4f5e6a7-8b9c-4f3e-9c2d-7f8e9a6b5c4d",
+    "structure_id": "2.14.4",
+    "summary": "Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen kan afgøre visse klager, når de er bemyndiget hertil."
+  },
+  "embedding_text": "Stk. 5. (40) Uanset stk. 3 afgør formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. stk. 2, klager omfattet af § 6, stk. 1, jf. dog § 6, stk. 2, jf. § 6 a, stk. 1, og § 6 b, stk. 1, når vurderingsankenævnet bemyndiger den pågældende hertil.",
+  "quality_score": 0.9,
+  "tags": [
+    "vurderingsankenævn",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "vurderingsankenævn",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:46:32.953395",
+    "prompt_hash": "61de15278746f42f361be99b444495c9",
+    "version": "1.0"
+  }
+}

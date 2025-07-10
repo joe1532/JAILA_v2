@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 5",
+  "main_rule": "### 11) (27) Erhverver indkomst her fra landet i form af udbetaling\naf pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 53",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "11) (27) Erhverver indkomst her fra landet i form af udbetaling",
+    "chunk_id": "034dee1f-6747-4b7d-b8a0-ad38e65ea1e2",
+    "structure_id": "1.2.11",
+    "summary": "Fallback chunk for 11) (27) Erhverver indkomst her fra landet i form af udbetaling",
+    "status": "fallback"
+  },
+  "embedding_text": "11) (27) Erhverver indkomst her fra landet i form af udbetaling\naf pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1. 1. pkt. gælder ikke for udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5.(28)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:11:10.821102",
+    "prompt_hash": "19e69239e66886228ee9ba169f88cf2e",
+    "version": "1.0"
+  }
+}

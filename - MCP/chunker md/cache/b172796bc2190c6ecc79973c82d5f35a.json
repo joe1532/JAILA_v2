@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 22",
+  "subsection": "stk. 2",
+  "main_rule": "(110) Ved skattepligtens indtræden anses gæld, der er stifte..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 22",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (110) Ved skattepligtens indtræden anses gæld, der er stifte...",
+    "chunk_id": "25cc51cc-b11a-49a4-b03a-28bed97a4dde",
+    "structure_id": "41.1",
+    "summary": "Fallback chunk for Stk. 2. (110) Ved skattepligtens indtræden anses gæld, der er stifte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (110) Ved skattepligtens indtræden anses gæld, der er stifte...\nStk. 2. (110) Ved skattepligtens indtræden anses gæld, der er stiftet på de vilkår, som er nævnt i § 22, stk. 1, for stiftet eller overtaget på tidspunktet for skattepligtens indtræden. I disse tilfælde opgøres den skattepligtige gevinst ved skattepligtens indtræden som forskel-\nlen mellem gældens værdi på tidspunktet for skattepligtens indtræden og det beløb, som debitor skal indfri.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.691660",
+    "prompt_hash": "b172796bc2190c6ecc79973c82d5f35a",
+    "version": "1.0"
+  }
+}

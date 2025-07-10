@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 52",
+  "subsection": "",
+  "main_rule": "Hvor der ifølge foranstående bestemmelser skal tages hensyn til den skattepligti..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 52"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 52. Hvor der ifølge foranstående bestemmelser skal tages hensyn til den skattepligti...",
+    "chunk_id": "75f61736-bc56-4d9c-bbb9-0ee04c41598b",
+    "structure_id": "6.25",
+    "summary": "Fallback chunk for § 52. Hvor der ifølge foranstående bestemmelser skal tages hensyn til den skattepligti...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 52. Hvor der ifølge foranstående bestemmelser skal tages hensyn til den skattepligti...\n1)\tårsopgørelsen for det andet indkomstår forud for det indkomst\når, forskudsopgørelsen vedrører,\n2)\tændringer af forskudsopgørelsen for indkomståret forud for det indkomstår, forskudsopgørelsen vedrører,\n3)\tløbende oplysninger fra indberetningspligtige efter skatteindberetningsloven for året forud for det indkomstår, forskudsopgørelsen vedrører, og\n4)\toplysninger fra indkomstregisteret og andre registre, som told- og skatteforvaltningen modtager oplysninger fra, for året forud for det indkomstår, som forskudsopgørelsen vedrører.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.695856",
+    "prompt_hash": "9b53be5cf3376be68ace1fa1bca7e9a9",
+    "version": "1.0"
+  }
+}

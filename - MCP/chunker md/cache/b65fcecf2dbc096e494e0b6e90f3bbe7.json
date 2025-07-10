@@ -1,0 +1,69 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 2",
+  "main_rule": "1 anses for opfyldt, hvis told- og skatteforvaltningen uanset tidsfristen i stk",
+  "conditions": [
+    "den skattepligtige kan påvise, at de indberetninger, der er foretaget på dennes vegne, er ukorrekte"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "§ 17",
+    "§ 19",
+    "§ 10",
+    "§ 13",
+    "§ 39",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3",
+    "stk. 4"
+  ],
+  "cross_references": [
+    "har modtaget oplysninger om besiddelsen ved indberetning efter skatteindberetningsloven § 17, stk. 1",
+    "har modtaget oplysninger om besiddelsen ved indberetning efter skatteindberetningsloven § 17"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattepligt",
+    "selvangivelse",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "selvangivelse",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Betingelsen i stk. 1 anses for opfyldt, hvis told- og skatte...",
+    "chunk_id": "c67ba0f6-1734-45cd-8a61-b13ba8a3e854",
+    "structure_id": "20.1",
+    "summary": "Fallback chunk for Stk. 2. Betingelsen i stk. 1 anses for opfyldt, hvis told- og skatte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Betingelsen i stk. 1 anses for opfyldt, hvis told- og skatte...\nStk. 2. Betingelsen i stk. 1 anses for opfyldt, hvis told- og skatteforvaltningen uanset tidsfristen i stk. 1 har modtaget oplysninger om erhvervelsen ved indberetning fra andre indberetningspligtige end den skattepligtige efter skatteindberetningslovens § 8, § 17, stk. 3, eller §§ 19 eller 20. Betingelsen i stk. 1 anses uanset tidsfristen ligeledes for opfyldt, såfremt den skattepligtige kan påvise, at de indberetninger, der er foretaget på dennes vegne, er ukorrekte.(56) Stk. 3. For aktier erhvervet forud for indtræden af skattepligt her til landet anses betingelsen i stk. 1 for opfyldt, hvis den skattepligtige har indsendt oplysninger til told- og skatteforvaltningen om beholdningen af aktier ved indtræden af skattepligt her til landet. Oplysningerne efter 1. pkt. skal være indsendt til told- og skatteforvaltningen inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, for det indkomstår, hvor skattepligt\nher til landet indtræder. For aktier, der indgår i en beholdningsoversigt, jf. § 39 A, anses betingelsen i stk. 1 ligeledes for opfyldt.(57) Stk. 4. (58)For aktier, som i den skattepligtiges ejertid optages til handel på et reguleret marked eller en multilateral handelsfacilitet uden i forvejen at være optaget til handel, anses betingelsen i stk. 1 for opfyldt, hvis told- og skatteforvaltningen har modtaget oplysninger om erhvervelsen af aktien inden udløbet af oplysningsfristen efter skattekontrollovens §§ 10 og 11, jf. § 13, for det indkomstår, hvor aktien optages til handel på et reguleret marked eller en multilateral handelsfacilitet. Betingelsen i 1. pkt. anses for opfyldt, hvis told- og skatteforvaltningen uanset tidsfristen i 1. pkt. har modtaget oplysninger om besiddelsen ved indberetning efter skatteindberetningsloven § 17, stk. 1 og 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:42.615708",
+    "prompt_hash": "b65fcecf2dbc096e494e0b6e90f3bbe7",
+    "version": "1.0"
+  }
+}

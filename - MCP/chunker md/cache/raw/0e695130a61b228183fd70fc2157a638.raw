@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5453d447-359e-47eb-ab17-3ab67ad1c8fb",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018.",
+      "Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves.",
+      "1.\tpkt., kunne varsle ændring af en foretaget vurdering, der medfører forhøjelse af vurderingen, og at en sådan ændring også skal være foretaget senest 3 måneder efter varslingen."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      2785,
+      2851
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:58:43.747889"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 1.\tpkt., kunne varsle ændring af en foretaget vurdering, der medfører forhøjelse af vurderin",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "168",
+      "char_offset": 1544,
+      "context": "nlignelige forhold.\n(168)\tMed stk. 5 præciser"
+    },
+    {
+      "note_number": "169",
+      "char_offset": 1687,
+      "context": "etagne vurderinger.\n(169)\tUnder henvisning ti"
+    },
+    {
+      "note_number": "170",
+      "char_offset": 2083,
+      "context": "r er blevet ændret.\n(170)\tMed stk. 7, følger "
+    },
+    {
+      "note_number": "171",
+      "char_offset": 7115,
+      "context": "fter de nye regler.\n(171)\tBestemmelsen er ind"
+    },
+    {
+      "note_number": "172",
+      "char_offset": 9949,
+      "context": " disse vurderinger.\n(172)\tAfskæringen af adga"
+    },
+    {
+      "note_number": "173",
+      "char_offset": 10903,
+      "context": " er ansat for lavt.\n(173)\tVurderingsstyrelsen"
+    },
+    {
+      "note_number": "174",
+      "char_offset": 14305,
+      "context": " disse vurderinger.\n(174)\t**Baggrund **\nVedL "
+    },
+    {
+      "note_number": "175",
+      "char_offset": 17415,
+      "context": "rne i SFL§§33og33a.\n(175)\tDer er som ovenfor "
+    },
+    {
+      "note_number": "176",
+      "char_offset": 18902,
+      "context": "tidligere SFL § 34.\n(176)\tI stk. 2 og 3 er in"
+    },
+    {
+      "note_number": "177",
+      "char_offset": 19998,
+      "context": ", jf. § 34, stk. 2.\n(177)\tNedsættelse af vurd"
+    },
+    {
+      "note_number": "178",
+      "char_offset": 20451,
+      "context": ". SFL § 34, stk. 3.\n(178)\tForhøjelse af vurde"
+    },
+    {
+      "note_number": "179",
+      "char_offset": 21690,
+      "context": ". SFL § 34, stk. 5.\n(179)\tÆndring af nyere vu"
+    },
+    {
+      "note_number": "180",
+      "char_offset": 21885,
+      "context": "jf. stk. 5, 1. pkt.\n(180)\tÆndring af nyere vu"
+    },
+    {
+      "note_number": "181",
+      "char_offset": 22426,
+      "context": "k. 5, 2. og 3. pkt.\n(181)\tFristreglerne i lov"
+    },
+    {
+      "note_number": "182",
+      "char_offset": 24696,
+      "context": "forvaltningsloven«.\n(182)\tReglerne er \"koblin"
+    }
+  ],
+  "text_for_embedding": "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 1.\tpkt., kunne varsle ændring af en foretaget vurdering, der medfører forhøjelse af vurderingen, og at en sådan ændring også skal være foretaget senest 3 måneder efter varslingen.: 1.\tpkt., kunne varsle ændring af en foretaget vurdering, der medfører forhøjelse af vurderingen, og at en sådan ændring også skal være foretaget senest 3 måneder efter varslingen.\nSidste punktum er indsat ved L 2019 1580, dvs. med virkning fra 2020-0101 er i skatteforvaltningslovens § 33 a, stk. 1, stk. 2 og stk. 4, indsat et nyt afsluttende punktum i bestemmelserne, hvorefter Skatteforvaltningens revisionsadgang vil være begrænset i de tilfælde, hvor en klagemyndighed eller en domstol har ændre...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:58:43.749331",
+    "prompt_hash": "0e695130a61b228183fd70fc2157a638",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "Finansloven",
+  "section": "§ 5",
+  "subsection": "stk. 5",
+  "main_rule": "Finansministeren træffer afgørelse om tvivlsspørgsmål.",
+  "conditions": [
+    "henhold til stk. 3",
+    "henhold til stk. 4"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgørelse",
+    "tvivlsspørgsmål"
+  ],
+  "metadata": {
+    "law_id": "finansloven",
+    "year": 2023,
+    "title": "Afgørelse om tvivlsspørgsmål",
+    "chunk_id": "d3f4e2b1-8f9b-4c3e-9b2a-1f2e3d4c5b6a",
+    "structure_id": "5.8.3",
+    "summary": "Finansministeren har kompetence til at afgøre tvivlsspørgsmål i henhold til tidligere stykker."
+  },
+  "embedding_text": "Stk. 5. (350) Finansministeren træffer afgørelse om tvivlsspørgsmål i henhold til stk. 3 og 4.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:18:17.707140",
+    "prompt_hash": "d961b2dd8c5ecfc443ebe251dc492386",
+    "version": "1.0"
+  }
+}

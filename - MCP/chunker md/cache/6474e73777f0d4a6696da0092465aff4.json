@@ -1,0 +1,49 @@
+{
+  "law": "Forvaltningsloven",
+  "section": "§ 70",
+  "subsection": "stk. 2",
+  "main_rule": "Den myndighed, hvorfra der overføres ansatte, skal forud for indgåelsen af aftale gøre den ansatte bekendt med den del af aftaleudkastet, der vedrører den pågældende.",
+  "conditions": [
+    "aftaleudkast vedrørende den ansatte",
+    "oplysninger af væsentlig betydning"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 67"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "overførsel af ansatte",
+    "aftaleudkast",
+    "faktiske omstændigheder"
+  ],
+  "metadata": {
+    "law_id": "forvaltningsloven",
+    "year": 2023,
+    "title": "Overførsel af ansatte",
+    "chunk_id": "d3b07384-d9a1-4f5b-9f3b-2a7f8e3c9f3a",
+    "structure_id": "5.12.1",
+    "summary": "Myndigheden skal informere ansatte om relevante aftaleudkast og give mulighed for udtalelse før overførsel."
+  },
+  "embedding_text": "Stk. 2. Den myndighed, hvorfra der overføres ansatte, skal forud for indgåelsen af aftale efter § 70, jf. § 67, gøre den ansatte bekendt med den del af aftaleudkastet, der vedrører den pågældende, og give lejlighed til udtalelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.9,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:18:56.559062",
+    "prompt_hash": "6474e73777f0d4a6696da0092465aff4",
+    "version": "1.0"
+  }
+}

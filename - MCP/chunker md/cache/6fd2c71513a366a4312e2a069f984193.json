@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 gælder også for sommerhusejendomme og lign., som ejeren eller dennes husstand har benyttet til privat formål i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har opfyldt betingelserne for at kunne afstås skattefrit efter nærværende stykke.(79)",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Reglerne i stk. 1 gælder også for sommerhusejendomme og lign...",
+    "chunk_id": "f59edcc4-5850-4b3e-ae21-0cce0361bb9c",
+    "structure_id": "16.1",
+    "summary": "Fallback chunk for Stk. 2. Reglerne i stk. 1 gælder også for sommerhusejendomme og lign...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Reglerne i stk. 1 gælder også for sommerhusejendomme og lign...\nStk. 2. Reglerne i stk. 1 gælder også for sommerhusejendomme og lign., som ejeren eller dennes husstand har benyttet til privat formål i en del af eller hele den periode, hvori denne har ejet ejendommen, og hvor ejendommen har opfyldt betingelserne for at kunne afstås skattefrit efter nærværende stykke.(79)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:55.315837",
+    "prompt_hash": "6fd2c71513a366a4312e2a069f984193",
+    "version": "1.0"
+  }
+}

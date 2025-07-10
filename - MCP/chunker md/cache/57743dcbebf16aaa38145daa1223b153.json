@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 30",
+  "subsection": "stk. 2",
+  "main_rule": "Udlodning af aktier og tegningsret til aktier fra en aktiesp..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 30",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Udlodning af aktier og tegningsret til aktier fra en aktiesp...",
+    "chunk_id": "e303d9dd-9050-4342-9fde-a49e12d92ce8",
+    "structure_id": "46.1",
+    "summary": "Fallback chunk for Stk. 2. Udlodning af aktier og tegningsret til aktier fra en aktiesp...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Udlodning af aktier og tegningsret til aktier fra en aktiesp...\nStk. 2. Udlodning af aktier og tegningsret til aktier fra en aktiesparekonto omfattet af aktiesparekontoloven(163) eller fra en ordning som nævnt i stk. 1 sidestilles med anskaffelse. Som anskaffelsessum anses værdien på udlodningstidspunktet. Er der betalt et beløb efter pensionsbeskatningslovens § 30 B, stk. 1 og 6, anvendes dog dette som anskaffelsessum.(164)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.762313",
+    "prompt_hash": "57743dcbebf16aaa38145daa1223b153",
+    "version": "1.0"
+  }
+}

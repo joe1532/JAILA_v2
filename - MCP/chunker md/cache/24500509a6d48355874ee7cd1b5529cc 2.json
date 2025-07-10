@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 9. Af de skattebeløb, der opkræves eller inddrives for et indko...",
+    "chunk_id": "66e8e2bc-4d7e-46fe-9798-858333e8dce0",
+    "structure_id": "7.80.14",
+    "summary": "Fallback chunk for Stk. 9. Af de skattebeløb, der opkræves eller inddrives for et indko...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 9. Af de skattebeløb, der opkræves eller inddrives for et indko...\nStk. 9. Af de skattebeløb, der opkræves eller inddrives for et indkomstår, dækkes indkomstskat forud for ejendomsværdiskat og grundskyld som nævnt i ejendomsskattelovens § 31, stk. 1, og renter, der forfalder til betaling efter ejendomsskattelovens § 59, stk. 5, og arbejdsmarkedsbidrag dækkes forud for A-skat og B- skat.(241)",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.409649",
+    "prompt_hash": "24500509a6d48355874ee7cd1b5529cc",
+    "version": "1.0"
+  }
+}

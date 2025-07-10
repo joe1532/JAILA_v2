@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a3eeaf3b-d8f4-436d-97ee-11cfc6bef30a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 2. Den i stk. 1, nr. 2, nævnte samlede nettogevinst opgøres, ved at der for hver fordring og kontrakt, som fortsat indgår på beholdningsoversigten, foretages en opgørelse af gevinst eller tab, idet opgjorte tab fragår i opgjorte gevinster. Hvis nettoopgørelsen efter 1. pkt. fører til en samlet gevinst på 0 kr. eller et samlet nettotab, skal der ikke ske en regulering af handelsværdien."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      376,
+      377
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:15:07.399393"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 2. Den i stk. 1, nr. 2, nævnte samlede nettogevinst opgøres, ved at der for hver fordring og kontrakt, som fortsat ind",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 2. Den i stk. 1, nr. 2, nævnte samlede nettogevinst opgøres, ved at der for hver fordring og kontrakt, som fortsat indgår på beholdningsoversigten, foretages en opgørelse af gevinst eller tab, idet opgjorte tab fragår i opgjorte gevinster. Hvis nettoopgørelsen efter 1. pkt. fører til en samlet gevinst på 0 kr. eller et samlet nettotab, skal der ikke ske en regulering af handelsværdien.: Stk. 2. Den i stk. 1, nr. 2, nævnte samlede nettogevinst opgøres, ved at der for hver fordring og kontrakt, som fortsat indgår på beholdningsoversigten, foretages en opgørelse af gevinst eller tab, idet opgjorte tab fragår i opgjorte gevinster. Hvis nettoopgørelsen efter 1. pkt. fører til en samlet gevinst på 0 kr. eller et samlet nettotab, skal der ikke ske en regulering af handelsværdien....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:07.399615",
+    "prompt_hash": "9e1041d53e05fa548c20d1eefb443df8",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "1 kan alene vælges for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i overdragerens eller dennes samlevende ægtefælles erhvervsvirksomhed, og som anvendes erhvervsmæssigt i erhververens eller dennes samlevende ægtefælles erhvervsvirksomhed i den periode, som beskatningen af den udskudte fortjeneste er valgt fordelt over",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "erhvervsindkomst",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Beskatning efter stk. 1 kan alene vælges for fortjeneste, de...",
+    "chunk_id": "a14b5da9-8c0f-4b74-b147-b5f96882d19a",
+    "structure_id": "14.4",
+    "summary": "Fallback chunk for Stk. 5. Beskatning efter stk. 1 kan alene vælges for fortjeneste, de...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Beskatning efter stk. 1 kan alene vælges for fortjeneste, de...\nStk. 5. Beskatning efter stk. 1 kan alene vælges for fortjeneste, der vedrører den del af den afståede ejendom, som blev anvendt erhvervsmæssigt i overdragerens eller dennes samlevende ægtefælles erhvervsvirksomhed, og som anvendes erhvervsmæssigt i erhververens eller dennes samlevende ægtefælles erhvervsvirksomhed i den periode, som beskatningen af den udskudte fortjeneste er valgt fordelt over. Udlejning af fast ejendom anses ikke for erhvervsvirksomhed som nævnt i 1. pkt., jf. dog stk. 6. Endvidere anses den del af den afståede ejendom, som udgør boligdel, ikke for anvendt erhvervsmæssigt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.960369",
+    "prompt_hash": "6d44dde7346acbe4f84a300d6bd897eb",
+    "version": "1.0"
+  }
+}

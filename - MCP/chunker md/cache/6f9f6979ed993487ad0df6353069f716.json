@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "16796e0b-db5d-4c28-859a-0ca318a5924e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "1.\tog 2. pkt., således at praksis herom vil kunne finde anvendelse også i forhold til nærværende bestemmelse."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      1249,
+      1280
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:56:05.934654"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tog 2. pkt., således at praksis herom vil kunne finde anvendelse også i forhold til nærværende bestemmelse.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - head",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "234",
+      "char_offset": 436,
+      "context": "ed i Liechtenstein.\n(234)\tIfølge § 35 B, stk."
+    },
+    {
+      "note_number": "235",
+      "char_offset": 1755,
+      "context": " erhvervsfondslove.\n(235)\tI nogle tilfælde ge"
+    },
+    {
+      "note_number": "236",
+      "char_offset": 3774,
+      "context": "stemmelsens stk. 4.\n(236)\tEfter bestemmelsen "
+    },
+    {
+      "note_number": "237",
+      "char_offset": 6705,
+      "context": "r aktieombytningen.\n(237)\tDet er som udgangsp"
+    },
+    {
+      "note_number": "4",
+      "char_offset": 9390,
+      "context": " som et hovedformål (4) - skarpere konturer"
+    },
+    {
+      "note_number": "238",
+      "char_offset": 12763,
+      "context": " modsatte resultat.\n(238)\tDefinitionen svarer"
+    },
+    {
+      "note_number": "239",
+      "char_offset": 12884,
+      "context": " formueforskydning.\n(239)\tDenne tidligere ulo"
+    },
+    {
+      "note_number": "240",
+      "char_offset": 12958,
+      "context": "tet med L 2004 458.\n(240)\tStk. 3 kan anvendes"
+    },
+    {
+      "note_number": "241",
+      "char_offset": 14514,
+      "context": "l succession gives.\n(241)\tOverskrides fristen"
+    },
+    {
+      "note_number": "242",
+      "char_offset": 14620,
+      "context": " som skattepligtig.\n(242)\tHerefter kan andele"
+    },
+    {
+      "note_number": "243",
+      "char_offset": 15847,
+      "context": "k. 5, 2. og 3. pkt.\n(243)\tIndsat ved L 2009 5"
+    },
+    {
+      "note_number": "244",
+      "char_offset": 16972,
+      "context": "ses til JV C.D.7.4.\n(244)\tDen anførte betinge"
+    },
+    {
+      "note_number": "245",
+      "char_offset": 19177,
+      "context": "il SKM 2012.504 SR.\n(245)\tDet erhvervende sel"
+    }
+  ],
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 1.\tog 2. pkt., således at praksis herom vil kunne finde anvendelse også i forhold til nærværende bestemmelse.: 1.\tog 2. pkt., således at praksis herom vil kunne finde anvendelse også i forhold til nærværende bestemmelse.\nDa anvendelsen af reglerne om overdragelse af aktier til erhvervsdrivende fonde med succession er betinget af, at fonden er hjemmehørende her i landet, på Færøerne, i Grønland eller i et land, der er medlem af EU eller EØS, har reglerne i stk. 2, 1.-3. pkt., alene betydning i relation til fonde med hjemsted i Liechtenstein.\n(234)\tIfølge § 35 B, stk. 5, finder successionsreglerne tilsvare...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:05.941603",
+    "prompt_hash": "6f9f6979ed993487ad0df6353069f716",
+    "version": "1.0"
+  }
+}

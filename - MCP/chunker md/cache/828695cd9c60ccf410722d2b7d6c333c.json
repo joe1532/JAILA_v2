@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(225)I sager om vurdering af fast ejendom kan skatteanke- fo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (225)I sager om vurdering af fast ejendom kan skatteanke- fo...",
+    "chunk_id": "0173891f-7609-4097-83f6-f916e5eede6b",
+    "structure_id": "4.8.2",
+    "summary": "Fallback chunk for Stk. 3. (225)I sager om vurdering af fast ejendom kan skatteanke- fo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (225)I sager om vurdering af fast ejendom kan skatteanke- fo...\nStk. 3. (225)I sager om vurdering af fast ejendom kan skatteanke- forvaltningen besigtige den pågældende ejendom. Skatteankefor- valtningen kan tillige tilkalde sagkyndige til at yde bistand i sager om vurdering af fast ejendom.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.548748",
+    "prompt_hash": "828695cd9c60ccf410722d2b7d6c333c",
+    "version": "1.0"
+  }
+}

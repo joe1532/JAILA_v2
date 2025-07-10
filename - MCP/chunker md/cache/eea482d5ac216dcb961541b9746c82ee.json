@@ -1,0 +1,68 @@
+{
+  "law": "",
+  "section": "§ 27",
+  "subsection": "stk. 6",
+  "main_rule": "(115) Uanset fristerne i § 26 kan en ansættelse af indkomstskat, ejendomsværdisk..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 27",
+    "§ 26",
+    "§ 4",
+    "§ 12",
+    "§ 45",
+    "§ 2",
+    "stk. 6",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomstår",
+    "ansættelse",
+    "genoptagelse"
+  ],
+  "tags": [
+    "indkomstskat",
+    "skattepligt",
+    "ansættelse",
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "procedurer": [
+      "ansættelse",
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 27. (115) Uanset fristerne i § 26 kan en ansættelse af indkomstskat, ejendomsværdisk...",
+    "chunk_id": "8d0a6202-a72a-46ed-9f95-6b2b54cd7166",
+    "structure_id": "3.14",
+    "summary": "Fallback chunk for § 27. (115) Uanset fristerne i § 26 kan en ansættelse af indkomstskat, ejendomsværdisk...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 27. (115) Uanset fristerne i § 26 kan en ansættelse af indkomstskat, ejendomsværdisk...\n1)\tDer er indtrådt en ændring i det privatretlige eller offentligretlige grundlag for ansættelsen.(116)\n2)\tAnsættelsen er en direkte følge af en ansættelse vedrørende den skattepligtige for et andet indkomstår. Tilsvarende gælder, hvis ansættelsen er en direkte følge af en ansættelse for det samme eller et andet indkomstår vedrørende den skattepligtiges ægtefælle, med hvilken den skattepligtige var samlevende ved indkomstårets udløb, jf. kildeskattelovens § 4, eller vedrørende et selskab, hvormed den skattepligtige var sambeskattet.(117)\n3)\tEn ansættelse af overdragelsessummen for et aktiv, jf. ligningslovens § 12 B, ejendomsavancebeskatningslovens § 4, stk. 6, eller afskrivningslovens § 45, stk. 3, vedrørende en anden skattepligtig er ændret.(118)\n4)\tEn udenlandsk skattemyndighed har truffet en afgørelse, der har betydning for beskatningen af den skattepligtige. Det er en betingelse, at den danske skattemyndighed anerkender afgørelsen.(119)\n5)\tDen skattepligtige eller nogen på dennes vegne forsætligt eller groft uagtsomt har bevirket, at skattemyndighederne har foretaget en ansættelse på et urigtigt eller ufuldstændigt grundlag.(120)\n6)\tSkatterådet udnytter sin kompetence efter § 2, stk. 3, til at ændre en skatteankenævnsafgørelse. Det er dog en betingelse, at den skattepligtige senest 3 måneder efter skatteankenævnets afgørelse er underrettet om, at afgørelsen er udtaget til ændring.(121)\n7)\tHidtidig praksis er endeligt underkendt ved en dom, en afgørelse fra skatteankeforvaltningen, et skatteankenævn eller Landsskatteretten eller ved en praksisændring offentliggjort af Skatteministeriet. I disse tilfælde kan genoptagelse foretages til gunst for den skattepligtige fra og med det indkomstår, der har været til prøvelse i den første sag, der resulterede i en underkendelse af praksis, eller fra og med det indkomstår, der er påbegyndt, men endnu ikke udløbet 3 år forud for underke...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:32.044310",
+    "prompt_hash": "eea482d5ac216dcb961541b9746c82ee",
+    "version": "1.0"
+  }
+}

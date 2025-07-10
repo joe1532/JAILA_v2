@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "3, fradrages i de følgende indkomstårs gevinster på realisationsbeskattede aktier efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Tab, der ikke kan fradrages efter stk. 3, fradrages i de føl...",
+    "chunk_id": "b0dc9e85-d231-41d7-81ec-c880f6f68e2c",
+    "structure_id": "13.3",
+    "summary": "Fallback chunk for Stk. 4. Tab, der ikke kan fradrages efter stk. 3, fradrages i de føl...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Tab, der ikke kan fradrages efter stk. 3, fradrages i de føl...\nStk. 4. Tab, der ikke kan fradrages efter stk. 3, fradrages i de følgende indkomstårs gevinster på realisationsbeskattede aktier efter stk. 1. Tab kan kun overføres til fradrag i senere indkomstår, hvis det ikke kan rummes i nettogevinster på realisationsbeskattede aktier omfattet af stk. 1 i et tidligere indkomstår. Ved skifte til lagerprincippet kan fremførte tab fradrages i nettogevinster omfattet af stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:42.335708",
+    "prompt_hash": "3b643d8020472b220c4b39a92793e157",
+    "version": "1.0"
+  }
+}

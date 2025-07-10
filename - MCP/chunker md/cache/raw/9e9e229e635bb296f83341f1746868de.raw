@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "dcac74f7-a33b-465d-a26f-e91b388e9fc8",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til danske aktie- eller anpartsselskaber, men som er hjemmehørende i lande uden for EU.(236) Som fusionsdato anses i denne sammenhæng datoen for aktieombytningen. Anvendelse af reglerne i 1. pkt. er betinget af, at der er opnået tilladelse hertil fra told- og skatteforvaltningen. Told- og skatteforvaltningen kan fastsætte særlige vilkår for tilladelsen.(237) 1.-4. pkt. finder ikke anvendelse, når det erhvervede eller det erhvervende selskab ved beskatningen her i landet anses for at være en transparent enhed.",
+      "Stk. 4. Det er en betingelse, at transaktioner som nævnt i stk. 1 og 3 gennemføres inden for en periode på højst 6 måneder regnet fra den første ombytningsdag.(241) Told- og skatteforvaltningen kan forlænge fristen i 1. pkt. Ombytning af aktier kan ikke ske med tilbagevirkende kraft."
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      554,
+      555
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:25:06.194010"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til da",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "241",
+      "char_offset": 159,
+      "context": "ørste ombytningsdag.(241) Told- og skatteforv"
+    }
+  ],
+  "text_for_embedding": "§ 36.\t(235)Ved ombytning af aktier har aktionærerne i det erhvervede selskab adgang til beskatning efter reglerne i fusionsskattelovens §§ 9 og 11, når såvel det erhvervende som det erhvervede selskab er omfattet af begrebet selskab i en medlemsstat i artikel 3 i direktiv 2009/133/EF, eller er selskaber, som svarer til danske aktie- eller anpartsselskaber, men som er hjemmehørende i lande uden for EU.(236) Som fusionsdato anses i denne sammenhæng datoen for aktieombytningen. Anvendelse af reglerne i 1. pkt. er betinget af, at der er opnået tilladelse hertil fra told- og skatteforvaltningen. Told- og skatteforvaltningen kan fastsætte særlige vilkår for tilladelsen.(237) 1.-4. pkt. finder ikke anvendelse, når det erhvervede eller det erhvervende selskab ved beskatningen her i landet anses for at være en transparent enhed. → Stk. 4. Det er en betingelse, at transaktioner som nævnt i stk. 1 og 3 gennemføres inden for en periode på højst 6 måneder regnet fra den første ombytningsdag.(241) Told- og skatteforvaltningen kan forlænge fristen i 1. pkt. Ombytning af aktier kan ikke ske med tilbagevirkende kraft.: Stk. 4. Det er en betingelse, at transaktioner som nævnt i stk. 1 og 3 gennemføres inden for en periode på højst 6 måneder regnet fra den første ombytningsdag.(241) Told- og skatteforvaltningen kan forlænge fristen i 1. pkt. Ombytning af aktier kan ikke ske med tilbagevirkende kraft....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:25:06.194109",
+    "prompt_hash": "9e9e229e635bb296f83341f1746868de",
+    "version": "1.0"
+  }
+}

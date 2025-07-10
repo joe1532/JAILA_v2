@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 finder alene anvendelse på foreløbigt udbetalte beløb..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Stk. 1 finder alene anvendelse på foreløbigt udbetalte beløb...",
+    "chunk_id": "888aa54d-9e11-4689-8519-f9c6944e48ab",
+    "structure_id": "68.1",
+    "summary": "Fallback chunk for Stk. 2. Stk. 1 finder alene anvendelse på foreløbigt udbetalte beløb...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Stk. 1 finder alene anvendelse på foreløbigt udbetalte beløb...\nStk. 2. Stk. 1 finder alene anvendelse på foreløbigt udbetalte beløb, hvor der efterfølgende skal træffes administrativ afgørelse om retten til beløbet(334).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.819116",
+    "prompt_hash": "50fe493df8abc2854b116b3a4cf018a8",
+    "version": "1.0"
+  }
+}

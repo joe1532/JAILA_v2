@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 16",
+  "subsection": "stk. 5",
+  "main_rule": "ligningslovens § 16 A, der indgår på beholdningsoversigten, beregnes der skat heraf efter reglerne i personskattelovens § 8 a",
+  "conditions": [
+    "det er betalt"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 16",
+    "§ 8",
+    "§ 33",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Ved modtagelse af udbytte af aktier, jf. ligningslovens § 16...",
+    "chunk_id": "ded68284-45de-4c0e-a0ae-25b6ead9d5c7",
+    "structure_id": "62.4",
+    "summary": "Fallback chunk for Stk. 5. Ved modtagelse af udbytte af aktier, jf. ligningslovens § 16...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Ved modtagelse af udbytte af aktier, jf. ligningslovens § 16...\nStk. 5. Ved modtagelse af udbytte af aktier, jf. ligningslovens § 16 A, der indgår på beholdningsoversigten, beregnes der skat heraf efter reglerne i personskattelovens § 8 a. I den beregnede skat gives der fradrag for skat, der er betalt til Danmark, og fradrag efter reglerne i ligningslovens § 33, stk. 1, for skat, der er betalt til fremmed stat, Færøerne eller Grønland. Overstiger den beregnede skat summen af de danske og udenlandske betalte skatter, forfalder det overskydende beløb til betaling.(275) Henstandssaldoen nedskrives med beløbet, når det er betalt. Endvidere nedskrives henstandssaldoen med skat, der er betalt til Danmark.(276)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:18.973113",
+    "prompt_hash": "582a0f3133e4101f481421528f97eca1",
+    "version": "1.0"
+  }
+}

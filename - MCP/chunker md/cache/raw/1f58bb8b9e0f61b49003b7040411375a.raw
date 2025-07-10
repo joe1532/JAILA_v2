@@ -1,0 +1,56 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Stk. 1 finder også anvendelse på vurderinger foretaget efter tidligere gældende lov.",
+  "conditions": [
+    "vurderinger efter tidligere lov"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 2",
+    "stk. 1",
+    "nr. 1067",
+    "nr. 1635",
+    "nr. 1535",
+    "nr. 61"
+  ],
+  "cross_references": [
+    "lovbekendtgørelse nr. 1067 af 30. august 2013",
+    "lov nr. 1635 af 26. december 2013",
+    "lov nr. 1535 af 27. december 2014",
+    "lov nr. 61 af 16. januar 2017"
+  ],
+  "legal_concepts": [
+    "vurdering",
+    "faste ejendomme"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2017,
+    "title": "Anvendelse af tidligere vurderingslov",
+    "chunk_id": "d3b5f9e2-8c4b-4f0e-9b2d-3f9e5d1a2c4f",
+    "structure_id": "3.22.1",
+    "summary": "Stk. 1 anvendes også på vurderinger efter tidligere lovgivning om faste ejendomme."
+  },
+  "embedding_text": "Stk. 2. (172)Stk. 1 finder også anvendelse, for så vidt angår vurderinger foretaget efter den tidligere gældende lov om vurdering af landets faste ejendomme, jf. lovbekendtgørelse nr. 1067 af 30. august 2013 som ændret ved § 1 i lov nr. 1635 af 26. december 2013, § 1 i lov nr. 1535 af 27. december 2014 og § 1 i lov nr. 61 af 16. januar 2017.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:00:51.675736",
+    "prompt_hash": "1f58bb8b9e0f61b49003b7040411375a",
+    "version": "1.0"
+  }
+}

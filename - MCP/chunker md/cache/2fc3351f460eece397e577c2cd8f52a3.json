@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (204)Øvrige klager afgøres af Landsskatteretten.",
+    "chunk_id": "9f8cf3fb-64af-4f4d-83d3-14cd88c40da7",
+    "structure_id": "4.2.1",
+    "summary": "Fallback chunk for Stk. 2. (204)Øvrige klager afgøres af Landsskatteretten.",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (204)Øvrige klager afgøres af Landsskatteretten.\nStk. 2. (204)Øvrige klager afgøres af Landsskatteretten.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.662818",
+    "prompt_hash": "2fc3351f460eece397e577c2cd8f52a3",
+    "version": "1.0"
+  }
+}

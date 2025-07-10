@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 6",
+  "main_rule": "Bortfalder skattepligten efter § 1 for en af ægtefællerne el..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Bortfalder skattepligten efter § 1 for en af ægtefællerne el...",
+    "chunk_id": "1e0fa381-912e-4265-858a-d17f8d9d48e8",
+    "structure_id": "1.4.4",
+    "summary": "Fallback chunk for Stk. 6. Bortfalder skattepligten efter § 1 for en af ægtefællerne el...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Bortfalder skattepligten efter § 1 for en af ægtefællerne el...\nStk. 6. Bortfalder skattepligten efter § 1 for en af ægtefællerne eller for begge, anses samlivet i skattemæssig henseende for ophævet på tidspunktet for skattepligtens bortfald.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.508119",
+    "prompt_hash": "66679c19ee214d45d3f9393114747045",
+    "version": "1.0"
+  }
+}

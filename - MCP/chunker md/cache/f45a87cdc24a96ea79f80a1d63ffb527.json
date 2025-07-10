@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 8",
+  "main_rule": "(240)Det skal fremgå af vurderingsankenævnets afgørelse, hvo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "§ 10",
+    "stk. 8",
+    "stk. 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. (240)Det skal fremgå af vurderingsankenævnets afgørelse, hvo...",
+    "chunk_id": "5bde4181-5cc3-46a7-9a00-2953824eae04",
+    "structure_id": "4.11.7",
+    "summary": "Fallback chunk for Stk. 8. (240)Det skal fremgå af vurderingsankenævnets afgørelse, hvo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (240)Det skal fremgå af vurderingsankenævnets afgørelse, hvo...\nStk. 8. (240)Det skal fremgå af vurderingsankenævnets afgørelse, hvorvidt afgørelsen er truffet med deltagelse af vurderingsankenævnsmedlemmer, jf. § 8, stk. 4. Har vurderingsankenævnsmedlemmer deltaget, skal afgørelsen indeholde oplysninger om forskellige meninger under afstemningen, både vedrørende resultatet og begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse, og det skal fremgå, om formanden eller en ansat, der har deltaget i afgørelsen i formandens sted, jf. § 10 a, stk. 2, har afgivet dissens. Afgørelsen skal angive navn på den eller de personer, der har truffet afgørelsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.608478",
+    "prompt_hash": "f45a87cdc24a96ea79f80a1d63ffb527",
+    "version": "1.0"
+  }
+}

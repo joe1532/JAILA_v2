@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e1e51701-61bc-496b-a70e-99df8b9774fb",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer.",
+      "Stk. 2. Ved merafkast efter stk. 1 forstås afkast, der overstiger et standardafkast af den samlede deltagerkapital. Ved standardafkast forstås det afkast, som de andre deltagere i fonden uden fortrinsstilling opnår."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      1198,
+      1199
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:14:22.229458"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og ta",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 16D. (689)Bestemmelserne i §§ 16A og 16 B finder anvendelse på indtægter, der erhverves, og tab, der konstateres den 1. januar 1962 eller senere, og bestemmelserne træder fra nævnte dato i stedet for bestemmelserne i statsskattelovens § 4 e og § 5 a om udbytte af aktier, andelsbeviser og lignende værdipapirer samt om fortjeneste og tab på de nævnte værdipapirer. → Stk. 2. Ved merafkast efter stk. 1 forstås afkast, der overstiger et standardafkast af den samlede deltagerkapital. Ved standardafkast forstås det afkast, som de andre deltagere i fonden uden fortrinsstilling opnår.: Stk. 2. Ved merafkast efter stk. 1 forstås afkast, der overstiger et standardafkast af den samlede deltagerkapital. Ved standardafkast forstås det afkast, som de andre deltagere i fonden uden fortrinsstilling opnår....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:14:22.229527",
+    "prompt_hash": "f1d6cc6abe99b07b3cb81de8c444c5b5",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "1 og 3, hvis andelsforeningen er stiftet før den 22",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1987,
+    "title": "Stk. 4. Gevinst ved afståelse af andelsbeviser m.v. omfattes ikke af...",
+    "chunk_id": "c5951593-dd4d-4623-ad1c-910266257e47",
+    "structure_id": "25.2",
+    "summary": "Fallback chunk for Stk. 4. Gevinst ved afståelse af andelsbeviser m.v. omfattes ikke af...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Gevinst ved afståelse af andelsbeviser m.v. omfattes ikke af...\nStk. 4. Gevinst ved afståelse af andelsbeviser m.v. omfattes ikke af stk. 1 og 3, hvis andelsforeningen er stiftet før den 22. maj 1987 og afståelsen ikke er sket for at undgå beskatning efter stk. 2.(69)\nKapitel 5\nAktier og investeringsbeviser i finansielle selskaber Investeringsbeviser og aktier i investeringsselskaber Definition af investeringsselskab",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.538803",
+    "prompt_hash": "023af69076acebd21f6d385060a7b2f7",
+    "version": "1.0"
+  }
+}

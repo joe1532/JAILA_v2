@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "c9cd559b-b256-48ea-9504-773eded86be7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 8. (118) Der skal afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for hvert indkomstår, hvor der er en positiv henstandssaldo. Samtidig med afgivelsen af disse oplysninger skal der gives oplysning om adressen på indsendelsestidspunktet. Oplysningsfristen efter skattekontrollovens § 10, stk. 2, og § 11, jf. § 13, er den 1. juli i året efter indkomstårets udløb. Udløber oplysningsfristen dagen før eller på en lørdag, søndag eller helligdag, anses oplysningerne til told- og skatteforvaltningen for rettidigt afgivet, hvis den skattepligtige giver told- og skatteforvaltningen oplysningerne senest den førstkommende hverdag kl. 9.00, jf. skattekontrollovens § 13. Afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelse af oplysningsfristen efter skattekontrollovens § 11, jf. § 13."
+    ],
+    "section_info": {
+      "stykke": "8"
+    },
+    "line_range": [
+      367,
+      368
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:13:52.174263"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 8. (118) Der skal afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for hvert indkoms",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "118",
+      "char_offset": 8,
+      "context": "Stk. 8. (118) Der skal afgives op"
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 8. (118) Der skal afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for hvert indkomstår, hvor der er en positiv henstandssaldo. Samtidig med afgivelsen af disse oplysninger skal der gives oplysning om adressen på indsendelsestidspunktet. Oplysningsfristen efter skattekontrollovens § 10, stk. 2, og § 11, jf. § 13, er den 1. juli i året efter indkomstårets udløb. Udløber oplysningsfristen dagen før eller på en lørdag, søndag eller helligdag, anses oplysningerne til told- og skatteforvaltningen for rettidigt afgivet, hvis den skattepligtige giver told- og skatteforvaltningen oplysningerne senest den førstkommende hverdag kl. 9.00, jf. skattekontrollovens § 13. Afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 ikke rettidigt, bortfalder henstanden, og det beløb, der står på henstandssaldoen, forfalder til betaling. Told- og skatteforvaltningen kan se bort fra overskridelse af oplysningsfristen efter skattekontrollovens § 11, jf. § 13.: Stk. 8. (118) Der skal afgives oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for hvert indkomstår, hvor der er en positiv henstandssaldo. Samtidig med afgivelsen af disse oplysninger skal der gives oplysning om adressen på indsendelsestidspunktet. Oplysningsfristen efter skattekontrollovens § 10, stk. 2, og § 11, jf. § 13, er den 1. juli i året efter indkomstårets udløb. Udløber oplysningsfristen dagen før eller på en lørdag, søndag eller helligdag, anses oplysninger...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:13:52.174528",
+    "prompt_hash": "4eb4f889e6d64b01bec586bd5e0332eb",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "794f934e-3334-4126-9be4-e6256285d618",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 14.\t(101)Hvis en person bliver skattepligtig, eller hvis en person ophører med at være skattepligtig, jf. kildeskattelovens § 1, omregnes såvel den skattepligtige indkomst som den personlige indkomst og kapitalindkomsten for det år, hvor skattepligten indtræder eller ophører, således at beløbene kommer til at svare til et helt års indkomster. På grundlag af de opgjorte helårsindkomster beregnes helårsskat efter §§ 6-9. Den beregnede helårsskat nedsættes efter forholdet mellem delårsbeløbene og helårsbeløbene.",
+      "Stk. 2. En person kan vælge, at der ikke skal ske helårsomregning efter stk. 1. I så fald skal personen opgøre sin skattepligtige indkomst, personlige indkomst og kapitalindkomst for det pågældende år, som om vedkommende var skattepligtig efter kildeskattelovens § 1 for hele året(102). Den samlede indkomstskat nedsættes med det beløb, som forholdsmæssigt falder på den del af indkomsten, som vedrører den periode, hvor personen ikke var skattepligtig. Valget skal træffes ved afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det år, hvor skattepligten ophører. Valget kan omgøres, hvis tilkendegivelse herom sker til told- og skatteforvaltningen senest den 30. juni i det andet kalenderår efter udløbet af det pågældende indkomstår."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      231,
+      232
+    ],
+    "source_file": "Personskatteloven (2025-01-01 nr. 1284)_empty_headers.md",
+    "processed_at": "2025-07-10T14:01:11.957534"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Personskatteloven (2025-01-01 nr. 1284)_empty_headers.md\n**HIERARKI:** § 14.\t(101)Hvis en person bliver skattepligtig, eller hvis en person ophører med at være skattepligtig, jf. kildeskattelovens § 1, omregnes såvel den skattepligtige indkomst som den personlige indkomst og kapitalindkomsten for det år, hvor skattepligten indtræder eller ophører, således at beløbene kommer til at svare til et helt å",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "102",
+      "char_offset": 280,
+      "context": "ns § 1 for hele året(102). Den samlede indkom"
+    }
+  ],
+  "text_for_embedding": "§ 14.\t(101)Hvis en person bliver skattepligtig, eller hvis en person ophører med at være skattepligtig, jf. kildeskattelovens § 1, omregnes såvel den skattepligtige indkomst som den personlige indkomst og kapitalindkomsten for det år, hvor skattepligten indtræder eller ophører, således at beløbene kommer til at svare til et helt års indkomster. På grundlag af de opgjorte helårsindkomster beregnes helårsskat efter §§ 6-9. Den beregnede helårsskat nedsættes efter forholdet mellem delårsbeløbene og helårsbeløbene. → Stk. 2. En person kan vælge, at der ikke skal ske helårsomregning efter stk. 1. I så fald skal personen opgøre sin skattepligtige indkomst, personlige indkomst og kapitalindkomst for det pågældende år, som om vedkommende var skattepligtig efter kildeskattelovens § 1 for hele året(102). Den samlede indkomstskat nedsættes med det beløb, som forholdsmæssigt falder på den del af indkomsten, som vedrører den periode, hvor personen ikke var skattepligtig. Valget skal træffes ved afgivelse af oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2 for det år, hvor skattepligten ophører. Valget kan omgøres, hvis tilkendegivelse herom sker til told- og skatteforvaltningen senest den 30. juni i det andet kalenderår efter udløbet af det pågældende indkomstår.: Stk. 2. En person kan vælge, at der ikke skal ske helårsomregning efter stk. 1. I så fald skal personen opgøre sin skattepligtige indkomst, personlige indkomst og kapitalindkomst for det pågældende år, som om vedkommende var skattepligtig efter kildeskattelovens § 1 for hele året(102). Den samlede indkomstskat nedsættes med det beløb, som forholdsmæssigt falder på den del af indkomsten, som vedrører den periode, hvor personen ikke var skattepligtig. Valget skal træffes ved afgivelse af oplysning...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:01:11.965382",
+    "prompt_hash": "13ba8d3fc5eb2d4cb663328d276a0f75",
+    "version": "1.0"
+  }
+}

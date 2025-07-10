@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Finder forvaltningen, at der er nærliggende risiko for, at d..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Finder forvaltningen, at der er nærliggende risiko for, at d...",
+    "chunk_id": "1b274c1e-490e-4dbc-a1d8-9960e2942f6d",
+    "structure_id": "6.27.1",
+    "summary": "Fallback chunk for Stk. 2. Finder forvaltningen, at der er nærliggende risiko for, at d...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Finder forvaltningen, at der er nærliggende risiko for, at d...\nStk. 2. Finder forvaltningen, at der er nærliggende risiko for, at den skattepligtige også vil begå væsentlige fejl ved anvendelse af\nTastSelv for det efterfølgende indkomstår, kan forvaltningen tillige afskære den skattepligtige fra at anvende TastSelv for dette ind- komstår(220).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.903337",
+    "prompt_hash": "bc1e7234230ef35cacf16c5571c7ac2a",
+    "version": "1.0"
+  }
+}

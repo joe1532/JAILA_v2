@@ -1,0 +1,51 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 62",
+  "subsection": "stk. 3",
+  "main_rule": "Er godtgørelsesbeløbet større end det beløb, som efter stk. 1 er udbetalt forskudsvis, udbetales restbeløbet med en rente.",
+  "conditions": [
+    "godtgørelsesbeløb større end forskudsvis udbetalt beløb"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [
+    "Kildeskatteloven § 62, stk. 3"
+  ],
+  "legal_concepts": [
+    "godtgørelse",
+    "rente"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2023,
+    "title": "Godtgørelsesbeløb og rente",
+    "chunk_id": "d3f4b5c6-7e8f-4a9b-9c2d-1e2f3b4c5d6e",
+    "structure_id": "4.34.1",
+    "summary": "Hvis godtgørelsesbeløbet overstiger det forskudsvis udbetalte beløb, udbetales restbeløbet med rente beregnet efter kildeskattelovens § 62, stk. 3."
+  },
+  "embedding_text": "Stk. 2. Er godtgørelsesbeløbet større end det beløb, som efter stk. 1 er udbetalt forskudsvis, udbetales restbeløbet med en rente. Renten beregnes med rentesatsen i kildeskattelovens § 62, stk. 3, pr. påbegyndt måned regnet fra dagen for modtagelsen af ansøgningen om omkostningsgodtgørelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "omkostningsgodtgørelse",
+    "rentesats",
+    "kildeskatteloven"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "lovområder": [
+      "kildeskatteloven"
+    ],
+    "øvrige": [
+      "omkostningsgodtgørelse",
+      "rentesats"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:14:12.681188",
+    "prompt_hash": "e9831718ffed5ca25fb68dc658b77ccf",
+    "version": "1.0"
+  }
+}

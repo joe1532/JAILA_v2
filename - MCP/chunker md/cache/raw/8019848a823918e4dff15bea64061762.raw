@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "86a7cb95-e663-4303-93c6-067504e911ea",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 3. Følgende udlodninger behandles efter reglerne om beskatning af gevinst og tab ved afståelse af aktier m.v.:",
+      "3)\tUdlodning som nævnt i nr. 2, hvor aktierne i det udbyttegivende selskab er omfattet af aktieavancebeskatningslovens § 17 og det modtagende selskab opfylder betingelserne for at modtage skattefrit udbytte efter selskabsskattelovens § 2, stk. 1, litra c, eller § 13, stk. 1, nr. 2."
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      1046,
+      1047
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:47:07.883346"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 3. Følgende udlodninger behandles efter reglerne om beskatning af gevinst og tab ved afståelse af aktier m.v.: → 3)\tUdlodning som nævnt i nr. 2, hvor aktierne i det udbyttegivende se",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 3. Følgende udlodninger behandles efter reglerne om beskatning af gevinst og tab ved afståelse af aktier m.v.: → 3)\tUdlodning som nævnt i nr. 2, hvor aktierne i det udbyttegivende selskab er omfattet af aktieavancebeskatningslovens § 17 og det modtagende selskab opfylder betingelserne for at modtage skattefrit udbytte efter selskabsskattelovens § 2, stk. 1, litra c, eller § 13, stk. 1, nr. 2.: 3)\tUdlodning som nævnt i nr. 2, hvor aktierne i det udbyttegivende selskab er omfattet af aktieavancebeskatningslovens § 17 og det modtagende selskab opfylder betingelserne for at modtage skattefrit udbytte efter selskabsskattelovens § 2, stk. 1, litra c, eller § 13, stk. 1, nr. 2....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:47:07.883477",
+    "prompt_hash": "8019848a823918e4dff15bea64061762",
+    "version": "1.0"
+  }
+}

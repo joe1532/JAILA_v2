@@ -1,0 +1,54 @@
+{
+  "law": "Kursgevinstloven",
+  "section": "§ 4",
+  "subsection": "stk. 2",
+  "main_rule": "For investeringsinstitutter med mindre end otte deltagere er det en betingelse for fradrag af tab, at instituttet ikke investerer i fordringer på selskaber, som en deltager er koncernforbundet med.",
+  "conditions": [
+    "mindre end otte deltagere",
+    "ikke investere i fordringer på koncernforbundne selskaber"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "stk. 2"
+  ],
+  "cross_references": [
+    "Kursgevinstloven § 4, stk. 2"
+  ],
+  "legal_concepts": [
+    "investeringsinstitutter",
+    "fradrag",
+    "koncernforbundet"
+  ],
+  "metadata": {
+    "law_id": "kursgevinstloven",
+    "year": 2025,
+    "title": "Investeringsinstitutter med mindre end otte deltagere",
+    "chunk_id": "d3f9c8e4-9b45-4a6b-86cc-f87d9c9688eb",
+    "structure_id": "32.1",
+    "summary": "Regler for fradrag af tab i investeringsinstitutter med færre end otte deltagere, herunder betingelser for investeringer i koncernforbundne selskaber."
+  },
+  "embedding_text": "Stk. 2. For de investeringsinstitutter, der har mindre end otte deltagere, er det en betingelse for at kunne fradrage tab, at investeringsinstituttet ikke investerer i fordringer på selskaber, som en deltager i investeringsinstituttet er koncernforbundet med efter kursgevinstlovens § 4, stk. 2.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsinstitutter",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "investeringsinstitutter",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:33:52.266678",
+    "prompt_hash": "a9dd1f22d21818c08f477b2ae722fd1b",
+    "version": "1.0"
+  }
+}

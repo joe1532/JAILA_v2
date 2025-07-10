@@ -1,0 +1,61 @@
+{
+  "law": "",
+  "section": "§ 31",
+  "subsection": "stk. 4",
+  "main_rule": "Ved opgørelse af selskabets CFC-indkomst og selskabets samle..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 31",
+    "stk. 4",
+    "stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "fradrag",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattepligt",
+    "CFC-regler",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "CFC-regler",
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Ved opgørelse af selskabets CFC-indkomst og selskabets samle...",
+    "chunk_id": "fd866e45-8b7b-43f3-a92f-01eaf2746540",
+    "structure_id": "128.3",
+    "summary": "Fallback chunk for Stk. 4. Ved opgørelse af selskabets CFC-indkomst og selskabets samle...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Ved opgørelse af selskabets CFC-indkomst og selskabets samle...\nStk. 4. Ved opgørelse af selskabets CFC-indkomst og selskabets samlede skattepligtige indkomst skal skattepligtig fortjeneste og fradragsberettiget tab beregnes på grundlag af de faktiske anskaffelsessummer og det faktiske anskaffelsestidspunkt, medmindre lagerprincippet skal anvendes. Afskrivningsberettigede aktiver anses for erhvervet til den faktiske anskaffelsessum og afskrevet med de samlede udenlandske skattemæssige afskrivninger. Vælger selskabet i et indkomstår med positiv udenlandsk indkomst ikke at nedbringe denne i størst muligt omfang ved udnyttelse af udenlandske afskrivningsmuligheder, eller kan et udenlandsk afskrivningsgrundlag ikke opgøres, anvendes selskabsskattelovens § 31 A, stk. 8. Afskrivninger og andre udgifter, som efter skatteyderens valg efter danske regler kan fradrages i det pågældende indkomstår, skal fradrages, hvis selskabet ved opgørelsen af den skattepligtige indkomst efter udenlandske regler foretager tilsvarende fradrag i samme indkomstår. 1.-4. pkt. finder ikke anvendelse, hvis der i forvejen er fastsat en dansk skattemæssig værdi for de pågældende aktiver og passiver. Hvis selskabet ved indkomstopgørelsen efter udenlandske regler er indtrådt i et indskydende selskabs anskaffelsessummer og anskaffelsestidspunkter, indtrædes også i anskaffelsessummerne og anskaffelsestidspunkterne ved den danske indkomstopgørelse. Sker der en overdragelse til et andet selskab, hvor det modtagende selskab efter udenlandske regler indtræder i selskabets anskaffelsessummer og anskaffelsestidspunkter, og den skattepligtige efter overdragelsen kontrollerer det modtagende selskab, medregnes fortjeneste og tab ikke ved den danske indkomstopgørelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.297270",
+    "prompt_hash": "9d9197f23a23fd7c4e792c27c11c595c",
+    "version": "1.0"
+  }
+}

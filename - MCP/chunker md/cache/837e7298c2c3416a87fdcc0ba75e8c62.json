@@ -1,0 +1,68 @@
+{
+  "law": "",
+  "section": "§ 12",
+  "subsection": "stk. 3",
+  "main_rule": "Tab, som konstateres ved overdragelse af aktiver, fradrages ..",
+  "conditions": [
+    "overdragelsen finder sted dagen efter dette indkomstårs udløb(131)"
+  ],
+  "exceptions": [
+    "fordringer erhvervet ved salg af varer og tjenesteydelser i forbindelse hermed (varedebitorer m",
+    "fordringer erhvervet ved salg af varer og tjenesteydelser i forbindelse hermed (varedebitorer m"
+  ],
+  "related_sections": [
+    "§ 12",
+    "§ 2",
+    "§ 8",
+    "stk. 3",
+    "stk. 4",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "indkomstskat",
+    "underskud",
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "underskud",
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Tab, som konstateres ved overdragelse af aktiver, fradrages ...",
+    "chunk_id": "f69d1fb4-2f4c-4a07-a2bf-885e6a288279",
+    "structure_id": "4.21.2",
+    "summary": "Fallback chunk for Stk. 3. Tab, som konstateres ved overdragelse af aktiver, fradrages ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Tab, som konstateres ved overdragelse af aktiver, fradrages ...\nStk. 3. Tab, som konstateres ved overdragelse af aktiver, fradrages i overdragerens skattepligtige indkomst i samme omfang som ved salg til andre personer. Som salgssum betragtes den værdi, der er lagt til grund ved beregning af gaveafgift eller indkomstskat af erhvervelsen. Har erhvervelsen ikke været afgifts- eller indkomstskattepligtig, eller er værdiansættelsen foretaget efter boafgiftslovens § 12 a, anvendes det pågældende aktivs værdi i handel og vandel på overdragelsestidspunktet(129). Erhververen skal herefter anvende disse værdier som skattemæssig anskaffelsessum og indtræder ikke i overdragerens skattemæssige stilling med hensyn til disse aktiver. Stk. 4. Erhververen kan ikke fratrække underskud fra indkomstår før erhvervelsen i fortjeneste ved overdragelse af virksomheden. Stk. 5. (130)Anvender overdrageren ved udgangen af indkomståret forud for overdragelsen virksomhedsordningen, jf. virksomhedsskattelovens afsnit I, kan den, til hvem virksomheden overdrages, overtage indestående på konto for opsparet overskud ved udløbet af indkomståret forud for overdragelsen, såfremt overdragelsen finder sted dagen efter dette indkomstårs udløb(131). Indgår der finansielle aktiver i overdragerens virksomhedsordning, skal værdien af de finansielle aktiver bortset fra fordringer erhvervet ved salg af varer og tjenesteydelser i forbindelse hermed (varedebitorer m.v.), forudbetalinger af husleje og deposita og periodeafgrænsningsposter fragå ved opgørelsen af det indestående på konto for opsparet overskud, der kan overdrages med virksomheden efter 1. pkt.(132) Den, til hvem en del af virksomheden eller en af flere virksomheder, jf. virksomhedsskattelovens § 2, stk. 3, overdrages, kan overtage den del af indestående på konto for opsparet overskud, der svarer til den pågældende del af virksomheden eller den pågæl-\ndende virksomhed. Denne del beregnes som forholdet mellem den del af kapitalafkastgrundlag...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.011528",
+    "prompt_hash": "837e7298c2c3416a87fdcc0ba75e8c62",
+    "version": "1.0"
+  }
+}

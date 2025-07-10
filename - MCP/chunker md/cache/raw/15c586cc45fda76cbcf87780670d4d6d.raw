@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "df98d088-4fd2-4671-a20d-1a8d4fd47519",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klagen, for vurderingsankenævnet, der påkender disse afgørelser i forbindelse med klagen.",
+      "Stk. 2. (234)Vurderingsankenævnet kan uanset klagens udformning foretage ændringer i andre ansættelser og dele af ejendomsvurderingen, hvis ændringerne er en følge af faktiske eller retlige forhold, der indgår i prøvelsen af det påklagede."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      681,
+      682
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:20:04.996943"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klage",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "234",
+      "char_offset": 8,
+      "context": "Stk. 2. (234)Vurderingsankenævnet"
+    }
+  ],
+  "text_for_embedding": "§ 38.\t(233) Er der klaget over en afgørelse som nævnt i § 6, stk. 1, nr. 1 eller 3, og skal vurderingsankenævnet træffe afgørelse i sagen, kan told- og skatteforvaltningen indbringe andre afgørelser efter lov om vurdering af landets faste ejendomme eller ejendomsvurderingsloven vedrørende ejendommen, der er en følge af klagen, for vurderingsankenævnet, der påkender disse afgørelser i forbindelse med klagen. → Stk. 2. (234)Vurderingsankenævnet kan uanset klagens udformning foretage ændringer i andre ansættelser og dele af ejendomsvurderingen, hvis ændringerne er en følge af faktiske eller retlige forhold, der indgår i prøvelsen af det påklagede.: Stk. 2. (234)Vurderingsankenævnet kan uanset klagens udformning foretage ændringer i andre ansættelser og dele af ejendomsvurderingen, hvis ændringerne er en følge af faktiske eller retlige forhold, der indgår i prøvelsen af det påklagede....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:20:04.997062",
+    "prompt_hash": "15c586cc45fda76cbcf87780670d4d6d",
+    "version": "1.0"
+  }
+}

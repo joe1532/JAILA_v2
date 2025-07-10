@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d8b76020-fa17-4ebe-b9fd-4430848d25c3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 47.\tRetsplejelovens § 343 om adgang til at kræve syn og skøn(263) udmeldt ved de almindelige domstoles foranstaltning finder tilsvarende anvendelse, når sagen er påklaget og skal afgøres af skatteankeforvaltningen, et skatteankenævn eller Landsskatteretten, eller når Skatterådet efter § 4, stk. 3, har tilladt, at der afholdes syn og skøn i en sag, der forelægges for rådet til afgørelse. Der kan dog ikke afholdes syn og skøn i følgende sager:",
+      "Stk. 3. Hvis en part begærer syn og skøn, udsætter skatteankefor- valtningen, skatteankenævnet, Landsskatteretten eller Skatterådet behandlingen af sagen, indtil klageren efter modtagelsen af skønserklæringen meddeler vedkommende myndighed, hvorvidt sagen opretholdes.(264)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      749,
+      750
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:31:07.182364"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 47.\tRetsplejelovens § 343 om adgang til at kræve syn og skøn(263) udmeldt ved de almindelige domstoles foranstaltning finder tilsvarende anvendelse, når sagen er påklaget og skal afgøres af skatteankeforvaltningen, et skatteankenævn eller Landsskatteretten, eller når Skatterådet efter § 4, stk. 3, har tilladt, at der afhol",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "264",
+      "char_offset": 268,
+      "context": "t sagen opretholdes.(264)"
+    }
+  ],
+  "text_for_embedding": "§ 47.\tRetsplejelovens § 343 om adgang til at kræve syn og skøn(263) udmeldt ved de almindelige domstoles foranstaltning finder tilsvarende anvendelse, når sagen er påklaget og skal afgøres af skatteankeforvaltningen, et skatteankenævn eller Landsskatteretten, eller når Skatterådet efter § 4, stk. 3, har tilladt, at der afholdes syn og skøn i en sag, der forelægges for rådet til afgørelse. Der kan dog ikke afholdes syn og skøn i følgende sager: → Stk. 3. Hvis en part begærer syn og skøn, udsætter skatteankefor- valtningen, skatteankenævnet, Landsskatteretten eller Skatterådet behandlingen af sagen, indtil klageren efter modtagelsen af skønserklæringen meddeler vedkommende myndighed, hvorvidt sagen opretholdes.(264): Stk. 3. Hvis en part begærer syn og skøn, udsætter skatteankefor- valtningen, skatteankenævnet, Landsskatteretten eller Skatterådet behandlingen af sagen, indtil klageren efter modtagelsen af skønserklæringen meddeler vedkommende myndighed, hvorvidt sagen opretholdes.(264)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:31:07.182599",
+    "prompt_hash": "6d2fed756138a71dec5111dda23e4981",
+    "version": "1.0"
+  }
+}

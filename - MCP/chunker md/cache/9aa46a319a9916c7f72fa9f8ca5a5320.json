@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "0b639660-8884-4c10-89a6-c717a6131490",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt:",
+      "4)\tMindst 50 pct. af værdien af de aktiver bortset fra aktier, som fonden indirekte bliver ejer eller medejer af som følge af overdragelsen, ejes af selskaber, som fonden direkte eller indirekte har bestemmende indflydelse over(204). Ved opgørelsen efter 1. pkt. medregnes ikke aktiverne i et selskab, som fonden indirekte bliver medejer af, når overdrageren godtgør, at denne ikke på overdragelsestidspunktet råder over mere end 50 pct. af stemmerettighederne i selska- bet(205). Ved afgørelsen af, om overdrageren råder over mere end 50 pct. af stemmerettighederne i selskabet, medregnes aktier, der tilhører overdragerens ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer. Stedbarns- og adoptivforhold sidestilles med naturligt slægtskabsforhold. Endvidere medregnes aktier, som tilhører selskaber m.v., hvorover den nævnte personkreds på grund af aktiebesiddelse, vedtægtsbestemmelse, aftale eller fælles ledelse har en bestemmende indflydelse. Bestemmende indflydelse på grund af aktiebesiddelse foreligger, når en eller flere personer i den i 3. pkt. nævnte personkreds på grund af ejerskab eller rådighed over stemmerettigheder direkte eller indirekte ejer mere end 50 pct. af aktiekapitalen eller råder over mere end 50 pct. af stemmerne i selskabet(206)."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      508,
+      509
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:15:25.911483"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → 4)\tMindst 50 pct. af værdien af de aktiver bortset fra aktier, som fonden indirekte bliver ejer eller medejer af som følge af o",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "204",
+      "char_offset": 227,
+      "context": "nde indflydelse over(204). Ved opgørelsen eft"
+    },
+    {
+      "note_number": "205",
+      "char_offset": 474,
+      "context": "ederne i selska- bet(205). Ved afgørelsen af,"
+    },
+    {
+      "note_number": "206",
+      "char_offset": 1329,
+      "context": "temmerne i selskabet(206)."
+    }
+  ],
+  "text_for_embedding": "§\t35 B. (200) Ved overdragelse af aktier til en fond omfattet af lov om erhvervsdrivende fonde kan parterne i overdragelsen anvende reglerne i §§ 35 C-35 F, når følgende betingelser er opfyldt: → 4)\tMindst 50 pct. af værdien af de aktiver bortset fra aktier, som fonden indirekte bliver ejer eller medejer af som følge af overdragelsen, ejes af selskaber, som fonden direkte eller indirekte har bestemmende indflydelse over(204). Ved opgørelsen efter 1. pkt. medregnes ikke aktiverne i et selskab, som fonden indirekte bliver medejer af, når overdrageren godtgør, at denne ikke på overdragelsestidspunktet råder over mere end 50 pct. af stemmerettighederne i selska- bet(205). Ved afgørelsen af, om overdrageren råder over mere end 50 pct. af stemmerettighederne i selskabet, medregnes aktier, der tilhører overdragerens ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer. Stedbarns- og adoptivforhold sidestilles med naturligt slægtskabsforhold. Endvidere medregnes aktier, som tilhører selskaber m.v., hvorover den nævnte personkreds på grund af aktiebesiddelse, vedtægtsbestemmelse, aftale eller fælles ledelse har en bestemmende indflydelse. Bestemmende indflydelse på grund af aktiebesiddelse foreligger, når en eller flere personer i den i 3. pkt. nævnte personkreds på grund af ejerskab eller rådighed over stemmerettigheder direkte eller indirekte ejer mere end 50 pct. af aktiekapitalen eller råder over mere end 50 pct. af stemmerne i selskabet(206).: 4)\tMindst 50 pct. af værdien af de aktiver bortset fra aktier, som fonden indirekte bliver ejer eller medejer af som følge af overdragelsen, ejes af selskaber, som fonden direkte eller indirekte har bestemmende indflydelse over(204). Ved opgørelsen efter 1. pkt. medregnes ikke aktiverne i et selskab, som fonden indirekte bliver medejer af, når overdrageren godtgør, at denne ikke på overdragelsestidspunktet råder over mere end 50 pct. af stemmerettighederne i selska- bet(205). Ved afgørelsen af, ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:15:25.911613",
+    "prompt_hash": "9aa46a319a9916c7f72fa9f8ca5a5320",
+    "version": "1.0"
+  }
+}

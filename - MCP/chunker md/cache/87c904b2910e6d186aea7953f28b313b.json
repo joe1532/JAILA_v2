@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 3",
+  "main_rule": "(17) Datterselskabsaktierne anses for ejet direkte af de af ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 2",
+    "§ 31",
+    "§ 16",
+    "§ 4",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (17) Datterselskabsaktierne anses for ejet direkte af de af ...",
+    "chunk_id": "26f7d18c-49c9-4d5e-a1ff-bf2fbb98b1b2",
+    "structure_id": "5.2",
+    "summary": "Fallback chunk for Stk. 3. (17) Datterselskabsaktierne anses for ejet direkte af de af ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (17) Datterselskabsaktierne anses for ejet direkte af de af ...\nStk. 3. (17) Datterselskabsaktierne anses for ejet direkte af de af moderselskabets (mellemholdingselskabets) direkte og indirekte aktionærer, som er omfattet af selskabsskattelovens § 1, § 2, stk. 1, litra a, eller §§ 31 A eller 32, fondsbeskatningslovens § 1 eller ligningslovens § 16 H,(18) og somi ethvert led mellem aktionæren og mellemholdingselskabet ejer mindst 10 pct. af aktiekapitalen i det underliggende selskab.(19) Det gælder dog kun, hvis følgende betingelser alle er opfyldt:\n1)\tMellemholdingselskabets primære funktion er ejerskab af datterselskabsaktier og koncernselskabsaktier, jf. § 4 B.(20)\n2)\tMellemholdingselskabet udøver ikke reel økonomisk virksomhed vedrørende aktiebesiddelsen.(21)\n3)\tMellemholdingselskabet ejer ikke hele aktiekapitalen i datterselskabet, eller mellemholdingselskabet ejer hele aktiekapitalen i et datterselskab, som ikke er selskabsskattepligtigt eller er fritaget for selskabsskattepligt i Danmark eller udlandet, eller som er hjemmehørende i en stat, hvor den kompetente myndighed ikke skal udveksle oplysninger med de danske skattemyndigheder efter en dobbeltbeskatningsoverenskomst, en anden international overenskomst eller konvention eller en administrativt indgået aftale om bistand i skattesager.\n4)\tAktierne i mellemholdingselskabet er ikke optaget til handel\npå et reguleret marked eller en multilateral handelsfacilitet.\n5)\tMere end 50 pct. af aktiekapitalen i mellemholdingselskabet ejes direkte eller indirekte af selskaber m.v. som nævnt i 1. pkt., som ikke ville kunne modtage udbytter skattefrit ved direkte ejerskab af aktierne i det enkelte datterselskab.(22)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:15.805648",
+    "prompt_hash": "87c904b2910e6d186aea7953f28b313b",
+    "version": "1.0"
+  }
+}

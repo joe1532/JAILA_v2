@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f7787a76-545f-41c8-bb7e-2a31478486f9",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 48.\tLoven gælder ikke for Færøerne og Grønland.",
+      "1)\tdet erhvervende selskab efterfølgende ved en ny skattefri aktieombytning ombytter aktierne i det erhvervede selskab med aktier i et mellemliggende holdingselskab,"
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      1281,
+      1282
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:56:53.107500"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 48.\tLoven gælder ikke for Færøerne og Grønland. → 1)\tdet erhvervende selskab efterfølgende ved en ny skattefri aktieombytning ombytter aktierne i det erhvervede selskab med aktier i et mellemliggende holdingselskab,\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 48.\tLoven gælder ikke for Færøerne og Grønland. → 1)\tdet erhvervende selskab efterfølgende ved en ny skattefri aktieombytning ombytter aktierne i det erhvervede selskab med aktier i et mellemliggende holdingselskab,: 1)\tdet erhvervende selskab efterfølgende ved en ny skattefri aktieombytning ombytter aktierne i det erhvervede selskab med aktier i et mellemliggende holdingselskab,...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:53.113667",
+    "prompt_hash": "479148bbb29f8b96ab53b1de6a856983",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 60",
+  "subsection": "stk. 2",
+  "main_rule": "Henstandsbeløbet beregnes som forskellen mellem formueskatte..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 60",
+    "§ 62",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Henstandsbeløbet beregnes som forskellen mellem formueskatte...",
+    "chunk_id": "893a2a82-5009-440e-8829-c203b5207c09",
+    "structure_id": "10.14.1",
+    "summary": "Fallback chunk for Stk. 2. Henstandsbeløbet beregnes som forskellen mellem formueskatte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Henstandsbeløbet beregnes som forskellen mellem formueskatte...\nStk. 2. Henstandsbeløbet beregnes som forskellen mellem formueskatten af den samlede formue og en formueskat beregnet af den samlede formue med fradrag af den del af formuen, der vedrører ejerboligen. Henstandsbeløbet fragår i den slutskat, der indgår i årsopgørelsen efter §§ 60-62, jf. § 62 A.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.531918",
+    "prompt_hash": "50c643d6b3cc3ba9531e6b64a8d0bf3c",
+    "version": "1.0"
+  }
+}

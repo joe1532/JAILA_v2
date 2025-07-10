@@ -1,0 +1,47 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 35",
+  "subsection": "stk. 3",
+  "main_rule": "Betales beløbet ikke rettidigt, betragtes klagen som bortfaldet.",
+  "conditions": [
+    "betaling af klagegebyr",
+    "rettidig betaling"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage",
+    "bortfald",
+    "klagegebyr"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Betaling af klagegebyr",
+    "chunk_id": "d3b07384-d9a0-4f5b-8e2b-9f1e9f1a2b3c",
+    "structure_id": "4.3.2",
+    "summary": "Hvis klagegebyret ikke betales rettidigt, bortfalder klagen."
+  },
+  "embedding_text": "Stk. 3. (209)Betales beløbet ikke rettidigt, betragtes klagen som bortfaldet. Dette gælder også i situationer, hvor klagegebyret efter regler fastsat i medfør af stk. 6 skal betales i forbindelse med indgivelsen af klagen.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.6000000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:05:35.790553",
+    "prompt_hash": "97bba28940eb32e9bfc44c275d48ed41",
+    "version": "1.0"
+  }
+}

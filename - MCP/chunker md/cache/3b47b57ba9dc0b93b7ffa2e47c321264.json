@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "(113)Overdrages en virksomhed fra en ægtefælle til den anden..",
+  "conditions": [
+    "overdragelsen finder sted dagen efter dette indkomstårs udløb"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (113)Overdrages en virksomhed fra en ægtefælle til den anden...",
+    "chunk_id": "ea768692-738d-4183-a2e0-6cbb569e350b",
+    "structure_id": "4.10.3",
+    "summary": "Fallback chunk for Stk. 4. (113)Overdrages en virksomhed fra en ægtefælle til den anden...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (113)Overdrages en virksomhed fra en ægtefælle til den anden...\nStk. 4. (113)Overdrages en virksomhed fra en ægtefælle til den anden ægtefælle, og anvender overdrageren ved udgangen af indkomståret forud for overdragelsen virksomhedsordningen, jf. virksomhedsskattelovens afsnit I, kan den ægtefælle, som virksomheden overdrages til, indtræde i overdragerens virksomhedsordning, herunder overtage indestående på konto for opsparet overskud, indskudskontoen samt mellemregningskontoen, ved udløbet af indkomståret forud for overdragelsen, såfremt overdragelsen finder sted dagen efter dette indkomstårs udløb.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "overtage indestående på konto for opsparet overskud, indskudskontoen samt mellemregningskontoen, ved udløbet af indkomståret forud for overdragelsen, såfremt overdragelsen finder sted dagen efter dette indkomstårs udløb"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.856293",
+    "prompt_hash": "3b47b57ba9dc0b93b7ffa2e47c321264",
+    "version": "1.0"
+  }
+}

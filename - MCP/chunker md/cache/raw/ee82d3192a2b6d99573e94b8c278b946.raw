@@ -1,0 +1,59 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 25",
+  "subsection": "stk. 2",
+  "main_rule": "Et bindende svar er bindende for skattemyndighederne i forhold til spørgeren i 5 år fra modtagelse.",
+  "conditions": [
+    "angår svaret afgifter",
+    "aktivs værdi",
+    "aktier eller virksomhed"
+  ],
+  "exceptions": [
+    "bindingsperiode kan være kortere",
+    "efterfølgende omstændigheder"
+  ],
+  "related_sections": [
+    "§ 21, stk. 2"
+  ],
+  "cross_references": [
+    "boafgiftslovens § 36, stk. 1"
+  ],
+  "legal_concepts": [
+    "bindende svar",
+    "skattemyndigheder",
+    "bindingsperiode"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Bindende svar",
+    "chunk_id": "d3b5f8e2-9c4b-4f8b-8b3e-5f3c9f7e8a1d",
+    "structure_id": "3.12",
+    "summary": "Bindende svar er bindende for skattemyndighederne i 5 år fra modtagelse, med undtagelser for afgifter og aktivs værdi."
+  },
+  "embedding_text": "§ 25. Et bindende svar er bindende for skattemyndighederne i forhold til spørgeren i 5 år fra modtagelse, jf. dog 3. og 4. pkt. Angår svaret afgifter, regnes de 5 år fra starten af den afgiftsperiode, hvori spørgeren modtager svaret. Et bindende svar om et aktivs værdi er bindende i 6 måneder fra modtagelse. Ved bindende svar om aktier eller virksomhed, hvor betingelserne for afdragsvis betaling efter boafgiftslovens § 36, stk. 1, er opfyldt, er svaret bindende i 12 måneder fra modtagelse. Begrænsningen af bindingsperioden gælder ikke, når der er taget stilling til skattemæssige virkninger af efterfølgende omstændigheder.",
+  "quality_score": 0.9,
+  "tags": [
+    "bindende svar",
+    "afgiftsperiode",
+    "boafgiftslov",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.96,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "bindende svar",
+      "afgiftsperiode",
+      "boafgiftslov",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:05.025440",
+    "prompt_hash": "ee82d3192a2b6d99573e94b8c278b946",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "1-4 finder tilsvarende anvendelse på befordringsgodtgørelser, der udbetales til medlemmer af eller medhjælpere for bestyrelser, udvalg, kommissioner, råd og lignende",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Reglerne i stk. 1-4 finder tilsvarende anvendelse på befordr...",
+    "chunk_id": "b6c473bc-5954-407a-ba88-6b3c43da77b4",
+    "structure_id": "78.4",
+    "summary": "Fallback chunk for Stk. 5. Reglerne i stk. 1-4 finder tilsvarende anvendelse på befordr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Reglerne i stk. 1-4 finder tilsvarende anvendelse på befordr...\nStk. 5. Reglerne i stk. 1-4 finder tilsvarende anvendelse på befordringsgodtgørelser, der udbetales til medlemmer af eller medhjælpere for bestyrelser, udvalg, kommissioner, råd og lignende.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.405402",
+    "prompt_hash": "bf7fc6cc57448ade7d43d26db79ebef7",
+    "version": "1.0"
+  }
+}

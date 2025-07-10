@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "§ 69. A. (316) Hvis en indeholdelsespligtig udbetaler rejse- eller befordringsgodtgøre...",
+    "chunk_id": "ee351cb5-2861-4cb4-9c2f-1687618703c0",
+    "structure_id": "9.6",
+    "summary": "Fallback chunk for § 69. A. (316) Hvis en indeholdelsespligtig udbetaler rejse- eller befordringsgodtgøre...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 69. A. (316) Hvis en indeholdelsespligtig udbetaler rejse- eller befordringsgodtgøre...\nat den indeholdelsespligtige betaler et beløb svarende til 56 pct. af de pågældende godtgørelser. Anmodningen skal være begrundet og indeholde en opgørelse af de pågældende godtgørelser, oplysninger om identiteten af modtagerne samt om størrelsen af de godtgørelser, de enkelte modtagere har modtaget.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.419943",
+    "prompt_hash": "58806006facb05427f15f844069e82dd",
+    "version": "1.0"
+  }
+}

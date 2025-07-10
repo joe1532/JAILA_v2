@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 47",
+  "subsection": "stk. 4",
+  "main_rule": "4, fastslog, at hvis aktierne var erhvervet på forskellige tidspunkter, b..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 47",
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2020,
+    "title": "§ 47. , stk. 4, fastslog, at hvis aktierne var erhvervet på forskellige tidspunkter, b...",
+    "chunk_id": "27c7e239-faaa-4e07-bd45-73db9844e97b",
+    "structure_id": "74",
+    "summary": "Fallback chunk for § 47. , stk. 4, fastslog, at hvis aktierne var erhvervet på forskellige tidspunkter, b...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 47. , stk. 4, fastslog, at hvis aktierne var erhvervet på forskellige tidspunkter, b...\nL 2020 92 ophævede bestemmelsen i aktieavancebeskatningslovens § 47. Efter denne ophævelse af hovedaktionærnedslaget vil fremtidige gevinster blive beskattet fuldt ud, og forskellige aktionærer vil fremover blive beskattet ens. Der vil således ikke længere være en skattemæssig fordel for de aktionærer, der har erhvervet deres aktier før den 1993-05-19.\nOphævelsen indebærer, at personer, der fortsat ejer hovedaktionæraktier, som er anskaffet før den 1993-05-19, og personer, der efterfølgende har erhvervet sådanne aktier med succession, ved afståelse af aktierne den 202002-01 eller senere ikke er berettiget til hovedaktionærnedslag ved opgørelse af aktieavancen, jf. § 47, stk. 3, 2. pkt.\nDer henvises til lovforslag 91A for eksempler på anvendelsen af hovedaktionærnedslaget.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "ikke længere være en skattemæssig fordel for de aktionærer, der har erhvervet deres aktier før den 1993-05-19"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:40.658131",
+    "prompt_hash": "e0b9bfbc79a6ece4ce8075e45502f956",
+    "version": "1.0"
+  }
+}

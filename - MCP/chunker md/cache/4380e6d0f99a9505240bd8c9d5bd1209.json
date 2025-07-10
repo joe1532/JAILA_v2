@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "1-5 finder ikke anvendelse i det omfang, kurstabet efte..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Stk. 1-5 finder ikke anvendelse i det omfang, kurstabet efte...",
+    "chunk_id": "53258bfd-0a7e-4ff7-b226-67382861724a",
+    "structure_id": "21.4",
+    "summary": "Fallback chunk for Stk. 6. Stk. 1-5 finder ikke anvendelse i det omfang, kurstabet efte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Stk. 1-5 finder ikke anvendelse i det omfang, kurstabet efte...\nStk. 6. Stk. 1-5 finder ikke anvendelse i det omfang, kurstabet efter stk. 2 medregnes ved opgørelsen af den skattepligtige indkomst efter kursgevinstloven.(86)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.217229",
+    "prompt_hash": "4380e6d0f99a9505240bd8c9d5bd1209",
+    "version": "1.0"
+  }
+}

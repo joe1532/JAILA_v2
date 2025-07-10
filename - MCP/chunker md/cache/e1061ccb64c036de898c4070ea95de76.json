@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 5",
+  "subsection": "stk. 3",
+  "main_rule": "Såfremt en eksportør yder lån til sin aftager i forbindelse ..",
+  "conditions": [
+    "en eksportør yder lån til sin aftager i forbindelse",
+    "en eksportør yder lån til sin aftager i forbindelse med kreditsalg af varer mv"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Såfremt en eksportør yder lån til sin aftager i forbindelse ...",
+    "chunk_id": "66a3ead5-c6bf-4bc9-8d2a-766532334907",
+    "structure_id": "176.2",
+    "summary": "Fallback chunk for Stk. 3. Såfremt en eksportør yder lån til sin aftager i forbindelse ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Såfremt en eksportør yder lån til sin aftager i forbindelse ...\nStk. 3. Såfremt en eksportør yder lån til sin aftager i forbindelse med kreditsalg af varer mv., skal renteudgifter mv. som nævnt i § 5, stk. 1, i forbindelse hermed ikke fragå ved opgørelsen af den udenlandske indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.656314",
+    "prompt_hash": "e1061ccb64c036de898c4070ea95de76",
+    "version": "1.0"
+  }
+}

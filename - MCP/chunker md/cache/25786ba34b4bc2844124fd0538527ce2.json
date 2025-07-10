@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "2 eller stillet garanti, der kan føre til udbetaling af beløb omfattet af stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "fradrag",
+    "underskud",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "underskud"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Er der udbetalt beløb omfattet af stk. 2 eller stillet garan...",
+    "chunk_id": "ae88957d-de6e-49b3-b8a0-01f2159b14af",
+    "structure_id": "26.2",
+    "summary": "Fallback chunk for Stk. 3. Er der udbetalt beløb omfattet af stk. 2 eller stillet garan...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Er der udbetalt beløb omfattet af stk. 2 eller stillet garan...\nStk. 3. Er der udbetalt beløb omfattet af stk. 2 eller stillet garanti, der kan føre til udbetaling af beløb omfattet af stk. 2, og det nødlidende institut omfattet af stk. 2 påbegynder ny aktivitet, kan et underskud for tidligere indkomstår ikke føres til fradrag i den skattepligtige indkomst for det pågældende indkomstår eller senere indkomstår, ligesom underskud for det pågældende indkomstår ikke kan føres til fradrag i den skattepligtige indkomst for senere indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.405764",
+    "prompt_hash": "25786ba34b4bc2844124fd0538527ce2",
+    "version": "1.0"
+  }
+}

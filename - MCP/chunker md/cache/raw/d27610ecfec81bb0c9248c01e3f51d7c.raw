@@ -1,0 +1,47 @@
+{
+  "law": "Ukendt lov",
+  "section": "§ Ukendt",
+  "subsection": "stk. 2",
+  "main_rule": "Den ordinære funktionsperiode er på 6 år.",
+  "conditions": [
+    "ingen fast funktionsperiode for formanden",
+    "ingen fast funktionsperiode for næstformand"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "funktionsperiode"
+  ],
+  "metadata": {
+    "law_id": "ukendt_lov",
+    "year": 2005,
+    "title": "Funktionsperiode",
+    "chunk_id": "d3b07384-d9a0-4f1b-8f3d-3f6f0b2e4c8f",
+    "structure_id": "2.3.1",
+    "summary": "Den ordinære funktionsperiode er fastsat til 6 år, begyndende fra 1. november 2005, uden fast periode for formand eller næstformand."
+  },
+  "embedding_text": "Stk. 2. Den ordinære funktionsperiode er på 6 år. Den første funktionsperiode begynder den 1. november 2005. Der gælder ingen fast funktionsperiode for formanden eller en eventuel næstformand.",
+  "quality_score": 0.9,
+  "tags": [
+    "funktionsperiode",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "funktionsperiode",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:47.251619",
+    "prompt_hash": "d27610ecfec81bb0c9248c01e3f51d7c",
+    "version": "1.0"
+  }
+}

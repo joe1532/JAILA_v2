@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "800e2393-24b6-4415-bd99-050b7a668064",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 17\tA. Ved opgørelsen af den skattepligtige indkomst kan udgifter til renter af skatter samt told- og forbrugsafgifter ikke fradrages bortset fra renter ved henstand efter § 36 i lov om afgift af dødsboer og gaver og § 12 i lov om beskatning af fortjeneste ved afståelse af fast ejendom."
+    ],
+    "section_info": {
+      "paragraf": "17"
+    },
+    "line_range": [
+      1262,
+      1263
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:26:03.069443"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 17\tA. Ved opgørelsen af den skattepligtige indkomst kan udgifter til renter af skatter samt told- og forbrugsafgifter ikke fradrages bortset fra renter ved henstand efter § 36 i lov om afgift af dødsboer og gaver og § 12 i lov om beskatning af fortjeneste ved afståelse af fast ejendom.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 17\tA. Ved opgørelsen af den skattepligtige indkomst kan udgifter til renter af skatter samt told- og forbrugsafgifter ikke fradrages bortset fra renter ved henstand efter § 36 i lov om afgift af dødsboer og gaver og § 12 i lov om beskatning af fortjeneste ved afståelse af fast ejendom.: § 17\tA. Ved opgørelsen af den skattepligtige indkomst kan udgifter til renter af skatter samt told- og forbrugsafgifter ikke fradrages bortset fra renter ved henstand efter § 36 i lov om afgift af dødsboer og gaver og § 12 i lov om beskatning af fortjeneste ved afståelse af fast ejendom....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:26:03.082475",
+    "prompt_hash": "85c1446c8b7e45239719db14550512a7",
+    "version": "1.0"
+  }
+}

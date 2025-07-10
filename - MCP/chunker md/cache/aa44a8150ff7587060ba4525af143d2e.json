@@ -1,0 +1,50 @@
+{
+  "law": "finansi",
+  "section": "§ 5",
+  "subsection": "stk. 5",
+  "main_rule": "(66)Realkreditinstitutter, der er omfattet af lov om finansi..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "stk. 5",
+    "stk. 7",
+    "stk. 1",
+    "nr. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "finansi",
+    "year": 2025,
+    "title": "Stk. 5. (66)Realkreditinstitutter, der er omfattet af lov om finansi...",
+    "chunk_id": "aa99fe21-8c9a-40be-bffe-ee4dad5961f3",
+    "structure_id": "27.3",
+    "summary": "Fallback chunk for Stk. 5. (66)Realkreditinstitutter, der er omfattet af lov om finansi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (66)Realkreditinstitutter, der er omfattet af lov om finansi...\nStk. 5. (66)Realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal anvende lagerprincippet for samtlige fordringer og gæld, jf. dog stk. 7. Endvidere skal selskaber mv., der er koncernforbundet\nmed et af de i 1. pkt. nævnte institutter, jf. lov om finansiel virksomhed § 5, stk. 1, nr. 7 anvende lagerprincippet for samtlige fordringer og gæld. Institutter, der udøver virksomhed gennem samme selskab mv., anses i relation til lov om finansiel virksomhed § 5, stk. 1, nr.\n7,\tfor at udgøre ét institut.(67)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:28.869244",
+    "prompt_hash": "aa44a8150ff7587060ba4525af143d2e",
+    "version": "1.0"
+  }
+}

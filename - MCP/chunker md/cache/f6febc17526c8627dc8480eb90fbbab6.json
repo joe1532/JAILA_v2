@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 4",
+  "main_rule": "(167)Told- og skatteforvaltningen kan efter udløbet af frist..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 3",
+    "§ 4",
+    "stk. 4",
+    "stk. 1",
+    "nr. 4",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (167)Told- og skatteforvaltningen kan efter udløbet af frist...",
+    "chunk_id": "e98fd7bd-9cba-4c92-b031-2628abec32f0",
+    "structure_id": "3.21.3",
+    "summary": "Fallback chunk for Stk. 4. (167)Told- og skatteforvaltningen kan efter udløbet af frist...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (167)Told- og skatteforvaltningen kan efter udløbet af frist...\nStk. 4. (167)Told- og skatteforvaltningen kan efter udløbet af fristen i stk. 1, 1. pkt., varsle ændring af en foretaget vurdering, der medfører forhøjelse af vurderingen. Ændringen skal være gennemført senest 3 måneder efter varslingen. Har et vurderingsankenævn, skatteankeforvaltningen, Landsskatteretten eller en domstol ændret grundværdiansættelsen for ejendomme som nævnt i ejendomsvurderingslovens § 3, stk. 1, nr. 4, eller i ejendomsvurderingslovens § 4, stk. 1, nr. 1-4, 6, 7 eller 8, kan told- og skatteforvaltningen på dette grundlag kun varsle og foretage ændring af en foretaget vurdering for andre ejendomme som nævnt i ejendomsvurderingslovens § 3, stk. 1, nr. 4, eller som nævnt i ejendomsvurderingslovens § 4, stk. 1, nr. 1-4, 6, 7 eller 8, hvis helt sammenlignelige forhold vil resultere i en ændring af grundværdiansættelsen med mere end 20 pct.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.428113",
+    "prompt_hash": "f6febc17526c8627dc8480eb90fbbab6",
+    "version": "1.0"
+  }
+}

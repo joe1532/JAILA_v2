@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e8175517-25fc-4e6c-87d1-687c5e051ef4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 17\tA. Ved opgørelsen af den skattepligtige indkomst kan udgifter til renter af skatter samt told- og forbrugsafgifter ikke fradrages bortset fra renter ved henstand efter § 36 i lov om afgift af dødsboer og gaver og § 12 i lov om beskatning af fortjeneste ved afståelse af fast ejendom.",
+      "Stk. 2. Renter af lån, der er ydet i henhold til lov om lån til betaling af kommunale ejendomsbidrag m.v., kan ikke fradrages ved opgørelsen af den skattepligtige indkomst. Det samme gælder renter af lån ydet efter § 33 i lov om forurenet jord. Endvidere kan renter af lån, jf. ejendomsskattelovens § 61, ikke fradrages ved opgørelsen af den skattepligtige indkomst(714)."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      1264,
+      1265
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:26:22.505588"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 17\tA. Ved opgørelsen af den skattepligtige indkomst kan udgifter til renter af skatter samt told- og forbrugsafgifter ikke fradrages bortset fra renter ved henstand efter § 36 i lov om afgift af dødsboer og gaver og § 12 i lov om beskatning af fortjeneste ved afståelse af fast ejendom. → Stk. 2. Renter af lån, der er ydet i henhold ti",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "714",
+      "char_offset": 365,
+      "context": "ttepligtige indkomst(714)."
+    }
+  ],
+  "text_for_embedding": "§ 17\tA. Ved opgørelsen af den skattepligtige indkomst kan udgifter til renter af skatter samt told- og forbrugsafgifter ikke fradrages bortset fra renter ved henstand efter § 36 i lov om afgift af dødsboer og gaver og § 12 i lov om beskatning af fortjeneste ved afståelse af fast ejendom. → Stk. 2. Renter af lån, der er ydet i henhold til lov om lån til betaling af kommunale ejendomsbidrag m.v., kan ikke fradrages ved opgørelsen af den skattepligtige indkomst. Det samme gælder renter af lån ydet efter § 33 i lov om forurenet jord. Endvidere kan renter af lån, jf. ejendomsskattelovens § 61, ikke fradrages ved opgørelsen af den skattepligtige indkomst(714).: Stk. 2. Renter af lån, der er ydet i henhold til lov om lån til betaling af kommunale ejendomsbidrag m.v., kan ikke fradrages ved opgørelsen af den skattepligtige indkomst. Det samme gælder renter af lån ydet efter § 33 i lov om forurenet jord. Endvidere kan renter af lån, jf. ejendomsskattelovens § 61, ikke fradrages ved opgørelsen af den skattepligtige indkomst(714)....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:26:22.524084",
+    "prompt_hash": "60105a1b667b2efa598aea72c75f64a8",
+    "version": "1.0"
+  }
+}

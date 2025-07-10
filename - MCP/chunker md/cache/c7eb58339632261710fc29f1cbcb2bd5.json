@@ -1,0 +1,64 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 2",
+  "main_rule": "Anskaffelsessummen forhøjes endvidere med afholdte udgifter ..",
+  "conditions": [
+    "ejendommen er vurderet efter den dagældende bestemmelse i vurderingslovens § 4 B eller er omfattet af § 4, stk",
+    "den skattepligtige kun afstår en del af en fast ejendom, medregnes kun udgifter til vedligeholdelse og forbedring, der vedrører den afståede del af ejendommen",
+    "den skattepligtige ejede ejendommen i sameje med andre, medregnes kun udgifter til vedligeholdelse og forbedring, som den skattepligtige har afholdt"
+  ],
+  "exceptions": [
+    "for forbedringer foretaget efter det tidspunkt, hvor ejendommen senest har været omfattet af ligningslovens § 16, stk",
+    "anvendelse for vedligeholdelses- og forbedringsudgifter på bygninger, der er undergivet fredning i henhold til bygningsfredningsloven, og som ikke kan fradrages ved indkomstopgørelsen"
+  ],
+  "related_sections": [
+    "§ 4",
+    "§ 21",
+    "§ 15",
+    "§ 16",
+    "stk. 2",
+    "stk. 3",
+    "stk. 1",
+    "stk. 9",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1993,
+    "title": "Stk. 2. Anskaffelsessummen forhøjes endvidere med afholdte udgifter ...",
+    "chunk_id": "50710a0f-52ba-48f9-8465-d079f3ddc1e4",
+    "structure_id": "8.1",
+    "summary": "Fallback chunk for Stk. 2. Anskaffelsessummen forhøjes endvidere med afholdte udgifter ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Anskaffelsessummen forhøjes endvidere med afholdte udgifter ...\nStk. 2. Anskaffelsessummen forhøjes endvidere med afholdte udgifter til vedligeholdelse eller forbedring, i det omfang disse har oversteget 10.000 kr. pr. kalenderår.(22) For ejendomme, som er omfattet af § 4, stk. 3, medtages alene udgifter, der er afholdt den 1. januar 1993 eller senere. Såfremt ejendommen er vurderet efter den dagældende bestemmelse i vurderingslovens § 4 B eller er omfattet af § 4, stk. 3, 5. pkt., medtages alene udgifter, der er afholdt efter 19. maj 1993. Vedligeholdelses- og forbedringsudgifter, der\nhar kunnet fradrages ved opgørelsen af den skattepligtige indkomst, samt udgifter, der er straksfradraget eller straksafskrevet, og som ikke er omfattet af afskrivningslovens § 21, stk. 2, samt forbedringsudgifter på fredede bygninger, der kan fradrages i efterfølgende indkomstår,(23) kan ikke medregnes. Ved afgørelsen af, om udgifter har kunnet fradrages ved opgørelsen af den skattepligtige indkomst, ses der bort fra standardfradrag, der er foretaget frem til og med indkomståret 1999 efter den dagældende bestemmelse i ligningslovens § 15 J. Udgifter, der modsvares af tilskud m.v., der er skattefrie, kan heller ikke medregnes. Tilsvarende gælder udgifter, der er fradraget i 1992 og 1993 efter den dagældende bestemmelse i ligningslovens § 15 N. Såfremt den skattepligtige kun afstår en del af en fast ejendom, medregnes kun udgifter til vedligeholdelse og forbedring, der vedrører den afståede del af ejendommen. Udgifterne medregnes i disse tilfælde i det omfang, de i det enkelte kalenderår overstiger tillægget efter stk. 1, 4. pkt. Reglerne i 4.-7. pkt. gælder tilsvarende. Såfremt den skattepligtige ejede ejendommen i sameje med andre, medregnes kun udgifter til vedligeholdelse og forbedring, som den skattepligtige har afholdt. Udgifterne medregnes i disse tilfælde i det omfang, de i det enkelte kalenderår overstiger tillægget efter stk. 1, 5. pkt. Reglerne i 4.-7. pkt. gælder ti...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:01.843420",
+    "prompt_hash": "c7eb58339632261710fc29f1cbcb2bd5",
+    "version": "1.0"
+  }
+}

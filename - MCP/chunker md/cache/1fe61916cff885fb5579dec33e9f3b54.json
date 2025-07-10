@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "stk. 2",
+  "main_rule": "Et investeringsinstitut med minimumsbeskatning er aktiebaser..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "§ 22",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Et investeringsinstitut med minimumsbeskatning er aktiebaser...",
+    "chunk_id": "1d4ecd0f-80e8-4910-a33b-a7edcb88e2e0",
+    "structure_id": "33.1",
+    "summary": "Fallback chunk for Stk. 2. Et investeringsinstitut med minimumsbeskatning er aktiebaser...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Et investeringsinstitut med minimumsbeskatning er aktiebaser...\nStk. 2. Et investeringsinstitut med minimumsbeskatning er aktiebaseret, hvis 50 pct. eller mere af instituttets aktivmasse i løbet af hvert kalenderår gennemsnitligt er placeret i værdipapirer m.v. omfattet af denne lov, bortset fra aktier m.v. omfattet af § 19 C og investeringsbeviser omfattet af § 22.(104) Værdien af investeringsbeviser i et andet aktiebaseret investeringsinstitut med minimumsbeskatning, hvori investeringsinstituttet ejer mindst 25 pct. af kapitalen, og værdien af aktier og investeringsbeviser i et aktiebaseret investeringsselskab, jf. § 19 B, hvori investeringsinstituttet ejer mindst 25 pct. af kapitalen, medregnes ikke. I stedet medregnes den del af dette investeringsinstituts eller investeringsselskabs aktiver, som svarer til ejerforholdet.(105)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.245199",
+    "prompt_hash": "1fe61916cff885fb5579dec33e9f3b54",
+    "version": "1.0"
+  }
+}

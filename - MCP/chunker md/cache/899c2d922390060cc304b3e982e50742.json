@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "2-4 finder tilsvarende anvendelse ved varsling og gennemførelse af ændring af dele af foretagne vurderinger",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (168)Bestemmelserne i stk. 2-4 finder tilsvarende anvendelse...",
+    "chunk_id": "47fd7585-eb45-4e5e-8a4d-7e3d960a900f",
+    "structure_id": "3.21.4",
+    "summary": "Fallback chunk for Stk. 5. (168)Bestemmelserne i stk. 2-4 finder tilsvarende anvendelse...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (168)Bestemmelserne i stk. 2-4 finder tilsvarende anvendelse...\nStk. 5. (168)Bestemmelserne i stk. 2-4 finder tilsvarende anvendelse ved varsling og gennemførelse af ændring af dele af foretagne vurderinger.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.432846",
+    "prompt_hash": "899c2d922390060cc304b3e982e50742",
+    "version": "1.0"
+  }
+}

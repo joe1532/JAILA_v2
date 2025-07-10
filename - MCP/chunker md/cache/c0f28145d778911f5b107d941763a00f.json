@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(45) I fortjeneste, der i et givet indkomstår er skattepligt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1",
+    "stk. 4",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "skattepligtig",
+    "fradrag",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (45) I fortjeneste, der i et givet indkomstår er skattepligt...",
+    "chunk_id": "e0527e23-2406-4789-9368-b17fe5d67731",
+    "structure_id": "10.2",
+    "summary": "Fallback chunk for Stk. 3. (45) I fortjeneste, der i et givet indkomstår er skattepligt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (45) I fortjeneste, der i et givet indkomstår er skattepligt...\nStk. 3. (45) I fortjeneste, der i et givet indkomstår er skattepligtig efter stk. 1, kan den skattepligtige fradrage indkomstårets tab ved afståelse af fast ejendom, jf. dog stk. 4. Overstiger årets tab årets fortjenester, kan det overskydende tab fradrages i fortjeneste efter stk. 1 i de følgende indkomstår, jf. dog stk. 6. Tabet kan kun overføres til fradrag i et senere indkomstår, i det omfang det ikke kan rummes i nettofortjenesten ved afståelse af fast ejendom i et tidligere indkomstår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.662014",
+    "prompt_hash": "c0f28145d778911f5b107d941763a00f",
+    "version": "1.0"
+  }
+}

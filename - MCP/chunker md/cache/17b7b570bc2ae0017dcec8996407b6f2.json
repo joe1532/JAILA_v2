@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 10",
+  "main_rule": "Der kan ikke foretages fradrag efter statsskattelovens § 6, ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "stk. 10",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. Der kan ikke foretages fradrag efter statsskattelovens § 6, ...",
+    "chunk_id": "12b0d8d6-7616-4c0f-a895-ae09a13a3361",
+    "structure_id": "39.8",
+    "summary": "Fallback chunk for Stk. 10. Der kan ikke foretages fradrag efter statsskattelovens § 6, ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. Der kan ikke foretages fradrag efter statsskattelovens § 6, ...\nStk. 10. Der kan ikke foretages fradrag efter statsskattelovens § 6, stk. 1, litra a, af værdien af de aktier eller købe- eller tegningsretter, der er skattefri efter stk. 1. Ved afståelse af aktier eller købe- og tegningsretter til aktier, der er skattefri for den ansatte efter stk. 1, og afståelse af aktier til opfyldelse af tildelte køberetter, der er\nskattefri for den ansatte efter stk. 1, skal aktierne og købe- og tegningsretterne ved opgørelse af gevinst og tab efter aktieavancebeskatningsloven henholdsvis kursgevinstloven anses for afstået til handelsværdien på afståelsestidspunktet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.259814",
+    "prompt_hash": "17b7b570bc2ae0017dcec8996407b6f2",
+    "version": "1.0"
+  }
+}

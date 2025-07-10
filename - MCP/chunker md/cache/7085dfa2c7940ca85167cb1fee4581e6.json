@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "af vedkommendes personlige indkomst, i det omfang den personlige indkomst overstiger bundfradraget anført i stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. For hver ægtefælle beregnes skat med 7,5 pct. af vedkommende...",
+    "chunk_id": "a07c696c-6a08-4bd7-a4cc-593c735e7e00",
+    "structure_id": "9.5",
+    "summary": "Fallback chunk for Stk. 7. For hver ægtefælle beregnes skat med 7,5 pct. af vedkommende...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. For hver ægtefælle beregnes skat med 7,5 pct. af vedkommende...\nStk. 7. For hver ægtefælle beregnes skat med 7,5 pct. af vedkommendes personlige indkomst, i det omfang den personlige indkomst overstiger bundfradraget anført i stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:20.815762",
+    "prompt_hash": "7085dfa2c7940ca85167cb1fee4581e6",
+    "version": "1.0"
+  }
+}

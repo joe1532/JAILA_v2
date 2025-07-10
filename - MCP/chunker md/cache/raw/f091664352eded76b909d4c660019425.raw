@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "45528af7-5a69-4219-b080-1c3daf0eddf4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018.",
+      "Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves.",
+      "2.\tTold- og skatteforvaltningen træffer i afgørelsesperioden, jf. stk. 1, afgørelse på grundlag af de oplysninger, der foreligger ved afgørelsesperiodens indtræden.«"
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      1779,
+      1825
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:52:19.496862"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 2.\tTold- og skatteforvaltningen træffer i afgørelsesperioden, jf. stk. 1, afgørelse på grund",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "78",
+      "char_offset": 1959,
+      "context": "istrationsopgaver\".\n(78)\tDet vil, jf. stk. 2"
+    },
+    {
+      "note_number": "79",
+      "char_offset": 5439,
+      "context": "nsekvensændringer.\"\n(79)\tVurderingsstyrelsen"
+    },
+    {
+      "note_number": "80",
+      "char_offset": 6683,
+      "context": "mgår af SFL § 20 c.\n(80)\tIndsat ved L 2018 2"
+    },
+    {
+      "note_number": "81",
+      "char_offset": 6711,
+      "context": "sat ved L 2018 278.\n(81)\tEfter § 20 d skal p"
+    },
+    {
+      "note_number": "82",
+      "char_offset": 13116,
+      "context": " er \"uvedkommende\".\n(82)\tVurderingsmyndighed"
+    },
+    {
+      "note_number": "83",
+      "char_offset": 13926,
+      "context": "ng af fast ejendom.\n(83)\tI lovens systematik"
+    },
+    {
+      "note_number": "84",
+      "char_offset": 16423,
+      "context": "g ved genoptagelse.\n(84)\t**Indledning om kap"
+    },
+    {
+      "note_number": "85",
+      "char_offset": 21382,
+      "context": "ation/genoptagelse.\n(85)\t§ 20 e, stk. 1, reg"
+    }
+  ],
+  "text_for_embedding": "§ 5.\tBekendtgørelsen træder i kraft den 1. juli 2018. → Stk. 2. Bekendtgørelse nr. 1514 af 13. december 2013 om klage, herunder i personalesager, og delegering af udnævnelses- og afskedigelseskompetence i Skatteministeriet ophæves. → 2.\tTold- og skatteforvaltningen træffer i afgørelsesperioden, jf. stk. 1, afgørelse på grundlag af de oplysninger, der foreligger ved afgørelsesperiodens indtræden.«: 2.\tTold- og skatteforvaltningen træffer i afgørelsesperioden, jf. stk. 1, afgørelse på grundlag af de oplysninger, der foreligger ved afgørelsesperiodens indtræden.«\nMed disse ændringer i L 2020 1061, jf. ændringslovens § 5, nr. 2, så er reglerne for, hvilke oplysninger der skal danne grundlag for vurderingen ændret væsentligt. Det blev i forarbejderne anført, at når de tidligere bestemmelser i stk. 2-5 er ophævet, så er der herefter ikke grundlag for myndighedens beslutning om at genoptage vurd...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:52:19.497309",
+    "prompt_hash": "f091664352eded76b909d4c660019425",
+    "version": "1.0"
+  }
+}

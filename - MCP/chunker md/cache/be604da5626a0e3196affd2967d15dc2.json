@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Minimumsindkomsten udgør summen af kalenderårets indtægter s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 4",
+    "stk. 5",
+    "stk. 6",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Minimumsindkomsten udgør summen af kalenderårets indtægter s...",
+    "chunk_id": "17df2672-e6e1-4aa3-a899-cadb8b04472c",
+    "structure_id": "123.2",
+    "summary": "Fallback chunk for Stk. 3. Minimumsindkomsten udgør summen af kalenderårets indtægter s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Minimumsindkomsten udgør summen af kalenderårets indtægter s...\nStk. 3. Minimumsindkomsten udgør summen af kalenderårets indtægter som nævnt i stk. 4 med fradrag for tab efter stk. 5 og udgifter efter stk. 6.(677) Hvis et investeringsinstitut med minimumsbeskatning ophører eller vælger at ændre skattemæssig status, opgøres minimumsindkomsten fra den 1. januar indtil henholdsvis ophørstidspunktet eller overgangen til anden skattemæssig status. Ved opgørelse af minimumsindkomsten ved ophør finder stk. 7, 1. pkt., ikke anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.225922",
+    "prompt_hash": "be604da5626a0e3196affd2967d15dc2",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 35",
+  "subsection": "stk. 6",
+  "main_rule": "Klagen afvises af skatteankeforvaltningen, hvis den indgives efter udløbet af fristen i stk. 3, eller hvis klagen ikke er indgivet som anvist i regler fastsat af skatteministeren.",
+  "conditions": [
+    "indgivet efter fristen i stk. 3",
+    "ikke indgivet som anvist i regler fastsat af skatteministeren"
+  ],
+  "exceptions": [
+    "særlige omstændigheder"
+  ],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [
+    "§ 35"
+  ],
+  "legal_concepts": [
+    "klage",
+    "fristoverskridelse",
+    "særlige omstændigheder"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Klageafvisning",
+    "chunk_id": "b7f3c5d2-8f4e-4c9b-9f6e-3d2f4e5b6a7c",
+    "structure_id": "4.1.4",
+    "summary": "Klagen afvises, hvis den indgives efter fristen eller ikke følger reglerne, med undtagelse for særlige omstændigheder."
+  },
+  "embedding_text": "Stk. 6. Klagen afvises af skatteankeforvaltningen, hvis den indgives efter udløbet af fristen i stk. 3, eller hvis klagen ikke er indgivet som anvist i regler fastsat af skatteministeren efter § 35. Skatteankeforvaltningen kan se bort fra en fristoverskridelse eller at klagen ikke er indgivet som anvist i regler, der er fastsat af skatteministeren efter § 35, hvis særlige omstændigheder taler derfor.",
+  "quality_score": 0.9,
+  "tags": [
+    "klage",
+    "fristoverskridelse",
+    "særlige omstændigheder"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ],
+    "øvrige": [
+      "fristoverskridelse",
+      "særlige omstændigheder"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:04:49.505149",
+    "prompt_hash": "dea46d203ab55cc570cf5ff30e7b0402",
+    "version": "1.0"
+  }
+}

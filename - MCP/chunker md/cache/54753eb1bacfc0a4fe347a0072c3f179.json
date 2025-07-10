@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "på en anden ejendom, overføres til denne anden ejendom den del af anskaffelsessummen for den oprindelige ejendom, der kan henføres til det skaderamte",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. Ved genopførelse af bygninger m.v. på en anden ejendom, over...",
+    "chunk_id": "18551992-e84a-488a-a4c3-510b6062f855",
+    "structure_id": "18.7",
+    "summary": "Fallback chunk for Stk. 8. Ved genopførelse af bygninger m.v. på en anden ejendom, over...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Ved genopførelse af bygninger m.v. på en anden ejendom, over...\nStk. 8. Ved genopførelse af bygninger m.v. på en anden ejendom, overføres til denne anden ejendom den del af anskaffelsessummen for den oprindelige ejendom, der kan henføres til det skaderamte. Sker genopførelse på flere ejendomme, fordeles den del af anskaffelsessummen for den oprindelige ejendom, der kan henføres til det skaderamte, efter andelen af de samlede udgifter til genopførelse på de enkelte ejendomme.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:56.471892",
+    "prompt_hash": "54753eb1bacfc0a4fe347a0072c3f179",
+    "version": "1.0"
+  }
+}

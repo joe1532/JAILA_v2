@@ -1,0 +1,51 @@
+{
+  "law": "Registreringsafgiftsloven",
+  "section": "§ 13",
+  "subsection": "stk. 4",
+  "main_rule": "For at Landsskatteretten kan træffe en afgørelse, skal mindst 3 retsmedlemmer deltage.",
+  "conditions": [
+    "mindst 3 retsmedlemmer",
+    "mindst 1 retsformand",
+    "mindst 2 motorsagkyndige medlemmer"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 12, stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "Landsskatteretten",
+    "retsmedlemmer",
+    "retsformand",
+    "motorsagkyndige"
+  ],
+  "metadata": {
+    "law_id": "registreringsafgiftsloven",
+    "year": 2025,
+    "title": "§ 13. (48) For at Landsskatteretten kan træffe en afgørelse",
+    "chunk_id": "d3b07384-d9a1-4c3b-9f3b-1f2e4b8f9a6e",
+    "structure_id": "2.17",
+    "summary": "Landsskatteretten kræver deltagelse af mindst 3 retsmedlemmer, herunder en retsformand og to motorsagkyndige, for at træffe afgørelser i sager vedrørende registreringsafgiftsloven."
+  },
+  "embedding_text": "§ 13. For at Landsskatteretten kan træffe en afgørelse, skal mindst 3 retsmedlemmer deltage, den efter udnævnelse ældstes stemme afgørende. I sager, som vedrører registreringsafgiftsloven, skal mindst 3 retsmedlemmer deltage, og heraf skal mindst 1 være en retsformand, mens mindst 2 skal være særligt motorsagkyndige medlemmer, der er udnævnt af skatteministeren efter § 12, stk. 4.",
+  "quality_score": 0.9,
+  "tags": [
+    "landsskatteretten",
+    "registreringsafgift",
+    "retsmedlemmer"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "landsskatteretten",
+      "registreringsafgift",
+      "retsmedlemmer"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:01.151225",
+    "prompt_hash": "c39887466c852b2aa5a1fbd384517fdc",
+    "version": "1.0"
+  }
+}

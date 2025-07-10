@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Skatterådet kan efter indstilling fra told- og skatteforvalt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Skatterådet kan efter indstilling fra told- og skatteforvalt...",
+    "chunk_id": "89d75f52-89f8-4bcc-a162-c32c333de23a",
+    "structure_id": "2.2.2",
+    "summary": "Fallback chunk for Stk. 3. Skatterådet kan efter indstilling fra told- og skatteforvalt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Skatterådet kan efter indstilling fra told- og skatteforvalt...\nStk. 3. Skatterådet kan efter indstilling fra told- og skatteforvaltningen ændre en åbenbart ulovlig afgørelse, der er truffet af et skatteankenævn, et vurderingsankenævn eller et motorankenævn. Skatterådet har i den forbindelse ret til at indkalde materialet i en sag fra et skatte-, vurderings- eller motorankenævn.(6)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:28.648098",
+    "prompt_hash": "d8ce56e902e10f50123e54a1dcad7068",
+    "version": "1.0"
+  }
+}

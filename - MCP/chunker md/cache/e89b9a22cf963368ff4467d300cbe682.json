@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "Der kan i henstandsbevillingen tages forbehold for modregnin..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Der kan i henstandsbevillingen tages forbehold for modregnin...",
+    "chunk_id": "aa81538d-0db9-4c57-b1c4-e8dfd82c45a5",
+    "structure_id": "4.27.3",
+    "summary": "Fallback chunk for Stk. 5. Der kan i henstandsbevillingen tages forbehold for modregnin...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Der kan i henstandsbevillingen tages forbehold for modregnin...\nStk. 5. Der kan i henstandsbevillingen tages forbehold for modregning i henstandsbeløbet for krav, som klageren måtte få mod det offentlige.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.727358",
+    "prompt_hash": "e89b9a22cf963368ff4467d300cbe682",
+    "version": "1.0"
+  }
+}

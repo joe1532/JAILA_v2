@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "50421a84-c41a-4fd8-8cce-63405fa3b6d5",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 39.\t(Ophævet).(241)",
+      "Stk. 3. (245)Motorankenævnets afgørelse skal indeholde oplysninger om forskellige opfattelser under afstemningen både vedrørende resultatet og vedrørende begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse. Afgørelsen skal angive navn på de personer, der har truffet afgørelsen."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      702,
+      706
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:24:02.255755"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 39.\t(Ophævet).(241) → Stk. 3. (245)Motorankenævnets afgørelse skal indeholde oplysninger om forskellige opfattelser under afstemningen både vedrørende resultatet og vedrørende begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse. Afgørelsen skal angive navn på de personer, der har truffet afgørelsen.\n**CHU",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "245",
+      "char_offset": 8,
+      "context": "Stk. 3. (245)Motorankenævnets afg"
+    },
+    {
+      "note_number": "246",
+      "char_offset": 315,
+      "context": ".\n§ 39\tb. (Ophævet).(246)\nKapitel 16\nKlage, h"
+    },
+    {
+      "note_number": "247",
+      "char_offset": 379,
+      "context": "en træffer afgørelse(247)"
+    }
+  ],
+  "text_for_embedding": "§ 39.\t(Ophævet).(241) → Stk. 3. (245)Motorankenævnets afgørelse skal indeholde oplysninger om forskellige opfattelser under afstemningen både vedrørende resultatet og vedrørende begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse. Afgørelsen skal angive navn på de personer, der har truffet afgørelsen.: Stk. 3. (245)Motorankenævnets afgørelse skal indeholde oplysninger om forskellige opfattelser under afstemningen både vedrørende resultatet og vedrørende begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse. Afgørelsen skal angive navn på de personer, der har truffet afgørelsen.\n§ 39\tb. (Ophævet).(246)\nKapitel 16\nKlage, hvor Landsskatteretten træffer afgørelse(247)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:24:02.256035",
+    "prompt_hash": "bfdf82a5a5b27249357809611c0abce8",
+    "version": "1.0"
+  }
+}

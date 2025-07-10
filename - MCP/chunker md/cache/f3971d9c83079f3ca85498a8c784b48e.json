@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "Udgifter til løbende ydelser, som den skattepligtige ifølge ..",
+  "conditions": [
+    "yderen er forpligtet til at udrede dem til selvejende institutioner, stiftelser, fonde mv"
+  ],
+  "exceptions": [
+    "fradrages, når yderen er forpligtet til at udrede dem til selvejende institutioner, stiftelser, fonde mv"
+  ],
+  "related_sections": [
+    "stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1999,
+    "title": "Stk. 8. Udgifter til løbende ydelser, som den skattepligtige ifølge ...",
+    "chunk_id": "9f93cccd-d3ad-4776-942d-9ea6a3a308c7",
+    "structure_id": "89.7",
+    "summary": "Fallback chunk for Stk. 8. Udgifter til løbende ydelser, som den skattepligtige ifølge ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Udgifter til løbende ydelser, som den skattepligtige ifølge ...\nStk. 8. Udgifter til løbende ydelser, som den skattepligtige ifølge en gensidigt bebyrdende aftale indgået før den 1. juli 1999 har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst. Udgifter til sådanne ydelser kan dog ikke\nfradrages, når yderen er forpligtet til at udrede dem til selvejende institutioner, stiftelser, fonde mv., som er stiftet af den skattepligtige. Det samme gælder, hvis institutionen mv. er stiftet af den skattepligtiges ægtefælle, af disses forældre eller livsarvinger, eller hvis disse personer har en indflydelse, der er egnet til at påvirke de beslutninger, institutionen m.v. træffer.(517) Stedbørn og plejebørn sidestilles med livsarvinger.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.957192",
+    "prompt_hash": "f3971d9c83079f3ca85498a8c784b48e",
+    "version": "1.0"
+  }
+}

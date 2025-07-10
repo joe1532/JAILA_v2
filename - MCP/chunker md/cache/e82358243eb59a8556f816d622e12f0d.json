@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2dc0177c-34d2-4bf7-834d-0179240fbe7e",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A- 4 C, og kontrakter, der indeholder ret eller pligt til at afstå aktier i det selskab, der er udsteder eller erhverver af kontrakten. 1. pkt. gælder dog ikke for kontrakter som nævnt i 2. pkt. vedrørende aktier, hvor den skattepligtige skal opgøre gevinst og tab efter reglerne i aktieavancebeskatningslovens § 23, stk. 5. 1. pkt. gælder endvidere ikke for livsforsikringsselskaber omfattet af selskabsskattelovens § 13, stk. 4-9.",
+      "Stk. 2. (96)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakten, hvori der ikke i"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      279,
+      281
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:59:02.490602"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "96",
+      "char_offset": 8,
+      "context": "Stk. 2. (96)Tab på en kontrakt s"
+    }
+  ],
+  "text_for_embedding": "§ 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A- 4 C, og kontrakter, der indeholder ret eller pligt til at afstå aktier i det selskab, der er udsteder eller erhverver af kontrakten. 1. pkt. gælder dog ikke for kontrakter som nævnt i 2. pkt. vedrørende aktier, hvor den skattepligtige skal opgøre gevinst og tab efter reglerne i aktieavancebeskatningslovens § 23, stk. 5. 1. pkt. gælder endvidere ikke for livsforsikringsselskaber omfattet af selskabsskattelovens § 13, stk. 4-9. → Stk. 2. (96)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakten, hvori der ikke i: Stk. 2. (96)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakten, hvori der ikke i\ngevinsten er fradraget tab på andre kontrakter som nævnt i stk. 1, dog ikke et tidligere indkomstår end 2002....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:59:02.492857",
+    "prompt_hash": "e82358243eb59a8556f816d622e12f0d",
+    "version": "1.0"
+  }
+}

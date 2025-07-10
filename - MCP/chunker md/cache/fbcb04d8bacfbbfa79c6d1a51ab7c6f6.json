@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 13",
+  "main_rule": "Værdien af privat benyttelse afen computer med tilbehør, der..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 13"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 13. Værdien af privat benyttelse afen computer med tilbehør, der...",
+    "chunk_id": "2723d357-fe4e-4315-aa63-de357bff420d",
+    "structure_id": "121.12",
+    "summary": "Fallback chunk for Stk. 13. Værdien af privat benyttelse afen computer med tilbehør, der...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 13. Værdien af privat benyttelse afen computer med tilbehør, der...\nStk. 13. Værdien af privat benyttelse afen computer med tilbehør, der er stillet til rådighed til brug ved arbejdet, beskattes ikke. Skattefriheden efter 1. pkt. gælder dog ikke, hvis arbejdstageren ved lønomlægning har kompenseret arbejdsgiveren m.v. for at få stillet udstyret til rådighed. Har arbejdstageren kompenseret arbejdsgiveren som nævnt i 2. pkt., medregnes et beløb svarende til 50 pct. af udstyrets nypris ved opgørelsen af den skattepligtige indkomst i det eller de indkomstår, hvor udstyret er til rådighed. Har udstyret kun været til rådighed en del af året, nedsættes den skattepligtige værdi svarende til det antal hele måneder, hvori udstyret ikke har været til rådighed.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:26.889315",
+    "prompt_hash": "fbcb04d8bacfbbfa79c6d1a51ab7c6f6",
+    "version": "1.0"
+  }
+}

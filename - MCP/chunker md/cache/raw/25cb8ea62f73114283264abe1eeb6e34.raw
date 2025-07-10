@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "dbe89f05-7681-4455-8de2-c81203766c6d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer:",
+      "7)\tErhverver indkomst i form af vederlag, der ikke er omfattet af nr. 2, fra en virksomhed som rådgiver, konsulent eller anden lignende medhjælp for virksomheden, jf. dog stk. 13.(24) Det er uden betydning for skattepligten, hvilken form vederlaget udbetales i."
+    ],
+    "section_info": {
+      "nummer": "7"
+    },
+    "line_range": [
+      43,
+      44
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:04:10.291809"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 7)\tErhverver indkomst i form af vederlag, der ikke er omfattet af nr. ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "24",
+      "char_offset": 179,
+      "context": "en, jf. dog stk. 13.(24) Det er uden betydni"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → §\t2. (8) Pligt til at svare indkomstskat til staten påhviler endvidere personer, der ikke er omfattet af § 1, og dødsboer, der behandles i udlandet, jf. dødsboskattelovens § 1, stk. 3, for så vidt de pågældende personer eller dødsboer: → 7)\tErhverver indkomst i form af vederlag, der ikke er omfattet af nr. 2, fra en virksomhed som rådgiver, konsulent eller anden lignende medhjælp for virksomheden, jf. dog stk. 13.(24) Det er uden betydning for skattepligten, hvilken form vederlaget udbetales i.: 7)\tErhverver indkomst i form af vederlag, der ikke er omfattet af nr. 2, fra en virksomhed som rådgiver, konsulent eller anden lignende medhjælp for virksomheden, jf. dog stk. 13.(24) Det er uden betydning for skattepligten, hvilken form vederlaget udbetales i....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:04:10.291960",
+    "prompt_hash": "25cb8ea62f73114283264abe1eeb6e34",
+    "version": "1.0"
+  }
+}

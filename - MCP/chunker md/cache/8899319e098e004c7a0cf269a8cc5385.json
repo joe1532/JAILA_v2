@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "For indkomståret 2019 og efterfølgende indkomstår udgør procenten 8",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2012,
+    "title": "Stk. 2. For indkomståret 2012 udgør procenten 1. For indkomståret 20...",
+    "chunk_id": "074a59ae-15cb-4ae8-9975-cbd8c4fd17dc",
+    "structure_id": "17.1",
+    "summary": "Fallback chunk for Stk. 2. For indkomståret 2012 udgør procenten 1. For indkomståret 20...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For indkomståret 2012 udgør procenten 1. For indkomståret 20...\nStk. 2. For indkomståret 2012 udgør procenten 1. For indkomståret 2013 udgør procenten 2. For indkomståret 2014 udgør procenten\n3. F\tor indkomståret 2015 udgør procenten 4. For indkomståret 2016 udgør procenten 5. For indkomståret 2017 udgør procenten\n6. F\tor indkomståret 2018 udgør procenten 7. For indkomståret 2019 og efterfølgende indkomstår udgør procenten 8.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.859065",
+    "prompt_hash": "8899319e098e004c7a0cf269a8cc5385",
+    "version": "1.0"
+  }
+}

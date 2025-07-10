@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "d382b155-e648-4f10-9d31-73cb0865d848",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 20.\t(106) Ved regulering af beløb efter denne bestemmelse anvendes et årligt beregnet reguleringstal. Reguleringstallet beregnes som det foregående års reguleringstal forhøjet med 2,0 pct. tillagt eller fratrukket den af finansministeren bekendtgjorte tilpasnings-",
+      "Stk. 3. Reguleringstallet udgør 100,0 for indkomstårene 2009- 2013.(107)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      257,
+      259
+    ],
+    "source_file": "Personskatteloven (2025-01-01 nr. 1284)_empty_headers.md",
+    "processed_at": "2025-07-10T14:04:37.240220"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Personskatteloven (2025-01-01 nr. 1284)_empty_headers.md\n**HIERARKI:** § 20.\t(106) Ved regulering af beløb efter denne bestemmelse anvendes et årligt beregnet reguleringstal. Reguleringstallet beregnes som det foregående års reguleringstal forhøjet med 2,0 pct. tillagt eller fratrukket den af finansministeren bekendtgjorte tilpasnings- → Stk. 3. Reguleringstallet udgør 100,0 for indkomstårene 2009- 2",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "107",
+      "char_offset": 67,
+      "context": "mstårene 2009- 2013.(107)\nFælles bestemmelser"
+    }
+  ],
+  "text_for_embedding": "§ 20.\t(106) Ved regulering af beløb efter denne bestemmelse anvendes et årligt beregnet reguleringstal. Reguleringstallet beregnes som det foregående års reguleringstal forhøjet med 2,0 pct. tillagt eller fratrukket den af finansministeren bekendtgjorte tilpasnings- → Stk. 3. Reguleringstallet udgør 100,0 for indkomstårene 2009- 2013.(107): Stk. 3. Reguleringstallet udgør 100,0 for indkomstårene 2009- 2013.(107)\nFælles bestemmelser...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:04:37.240591",
+    "prompt_hash": "ed3ecaac4a7dd22a14e40facafa2117c",
+    "version": "1.0"
+  }
+}

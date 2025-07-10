@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 24",
+  "subsection": "",
+  "main_rule": "(60) Gevinst og tab på fordringer og gæld vedrørende ikke indbetalt selskabsk..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 24"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 24. a. (60) Gevinst og tab på fordringer og gæld vedrørende ikke indbetalt selskabsk...",
+    "chunk_id": "777f6a24-0053-4d3f-8b26-9274505ea2e3",
+    "structure_id": "26",
+    "summary": "Fallback chunk for § 24. a. (60) Gevinst og tab på fordringer og gæld vedrørende ikke indbetalt selskabsk...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 24. a. (60) Gevinst og tab på fordringer og gæld vedrørende ikke indbetalt selskabsk...\nKap. 5. Opgørelse af gevinst og tab på fordringer og gæld",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.481685",
+    "prompt_hash": "ad541c93bbc6abbb778afe5e336349e4",
+    "version": "1.0"
+  }
+}

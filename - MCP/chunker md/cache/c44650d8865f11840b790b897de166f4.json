@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "pkt., kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakten, hvori der ikke i\ngevinsten er fradraget tab på andre kontrakter som nævnt i stk",
+  "conditions": [],
+  "exceptions": [
+    "et tidligere indkomstår end 2002"
+  ],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2002,
+    "title": "Stk. 2. (96)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan frad...",
+    "chunk_id": "e074850e-5239-41ba-93fa-5504911f9bec",
+    "structure_id": "34.1",
+    "summary": "Fallback chunk for Stk. 2. (96)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan frad...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (96)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan frad...\nStk. 2. (96)Tab på en kontrakt som nævnt i stk. 1, 1. pkt., kan fradrages, i det omfang tabet ikke overstiger forudgående indkomstårs skattepligtige nettogevinster på kontrakten, hvori der ikke i\ngevinsten er fradraget tab på andre kontrakter som nævnt i stk. 1, dog ikke et tidligere indkomstår end 2002.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.484176",
+    "prompt_hash": "c44650d8865f11840b790b897de166f4",
+    "version": "1.0"
+  }
+}

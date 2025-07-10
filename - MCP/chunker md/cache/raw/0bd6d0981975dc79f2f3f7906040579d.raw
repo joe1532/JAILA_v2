@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "48b70f48-e564-4fb7-87d7-5eda16081c44",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for",
+      "Stk. 8. En ansat, der overføres efter § 67, kan, medmindre den ansattes ønsker fuldt ud imødekommes, forlange at få en skriftlig begrundelse for overførslen til Skatteministeriet. Begrundelsen skal gives af den myndighed, hvorfra der overføres ansatte, i overensstemmelse med reglerne i forvaltningslovens § 24. En begæring herom skal fremsættes inden 14 dage efter, at den ansatte har modtaget skriftlig orientering om overførslen. Begæringen skal behandles i overensstemmelse med reglerne i forvaltningslovens § 23, stk. 2."
+    ],
+    "section_info": {
+      "stykke": "8"
+    },
+    "line_range": [
+      989,
+      990
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:16:10.508407"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for → Stk. 8. En ansat, der overføres efter § 67, kan, medmindre den ansattes ønsker fuldt ud imødekommes, forlange at få en skriftlig begrundelse for overførslen til Skatteministeriet. Begrundelse",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for → Stk. 8. En ansat, der overføres efter § 67, kan, medmindre den ansattes ønsker fuldt ud imødekommes, forlange at få en skriftlig begrundelse for overførslen til Skatteministeriet. Begrundelsen skal gives af den myndighed, hvorfra der overføres ansatte, i overensstemmelse med reglerne i forvaltningslovens § 24. En begæring herom skal fremsættes inden 14 dage efter, at den ansatte har modtaget skriftlig orientering om overførslen. Begæringen skal behandles i overensstemmelse med reglerne i forvaltningslovens § 23, stk. 2.: Stk. 8. En ansat, der overføres efter § 67, kan, medmindre den ansattes ønsker fuldt ud imødekommes, forlange at få en skriftlig begrundelse for overførslen til Skatteministeriet. Begrundelsen skal gives af den myndighed, hvorfra der overføres ansatte, i overensstemmelse med reglerne i forvaltningslovens § 24. En begæring herom skal fremsættes inden 14 dage efter, at den ansatte har modtaget skriftlig orientering om overførslen. Begæringen skal behandles i overensstemmelse med reglerne i forvalt...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:10.508685",
+    "prompt_hash": "0bd6d0981975dc79f2f3f7906040579d",
+    "version": "1.0"
+  }
+}

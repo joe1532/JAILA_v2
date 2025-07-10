@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "af alle de fordringer og kontrakter, der indgår på beholdningsoversigten",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Personens død sidestilles med en afståelse m.v. af alle de f...",
+    "chunk_id": "700cf7ff-0dbc-485d-9757-cb8c06cf5bba",
+    "structure_id": "44.5",
+    "summary": "Fallback chunk for Stk. 6. Personens død sidestilles med en afståelse m.v. af alle de f...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Personens død sidestilles med en afståelse m.v. af alle de f...\nStk. 6. Personens død sidestilles med en afståelse m.v. af alle de fordringer og kontrakter, der indgår på beholdningsoversigten. Reglerne i stk. 2-4 og 7-9 finder tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:28.007284",
+    "prompt_hash": "c6effa19788388e18048c8f1555e6675",
+    "version": "1.0"
+  }
+}

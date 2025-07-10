@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "En administrativ afgørelse kan ikke indbringes for domstolen..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. En administrativ afgørelse kan ikke indbringes for domstolen...",
+    "chunk_id": "ad387ab8-6391-427e-b604-031c80719b46",
+    "structure_id": "4.25.2",
+    "summary": "Fallback chunk for Stk. 3. En administrativ afgørelse kan ikke indbringes for domstolen...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. En administrativ afgørelse kan ikke indbringes for domstolen...\nStk. 3. En administrativ afgørelse kan ikke indbringes for domstolene senere end 3 måneder efter, at afgørelsen er truffet, jf. dog stk. 4.(268) Har klageinstansen afvist at behandle sagen, kan afvisningen ikke indbringes for domstolene senere end 3 måneder efter, at afvisningen er sket.(269)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.705055",
+    "prompt_hash": "e5a6f70b69b1d04f11daac0de2624b05",
+    "version": "1.0"
+  }
+}

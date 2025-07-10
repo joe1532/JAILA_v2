@@ -1,0 +1,63 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Ved afgørelsen af, om den skattepligtige eller dødsboet efter den skattepligtige ejer eller har ejet mindst 25 pct. af aktiekapitalen i et selskab eller råder eller har rådet over mere end 50 pct. af den samlede stemmeværdi, medregnes aktier, der samtidig tilhører eller har tilhørt den skattepligtiges nærmeste familie.",
+  "conditions": [
+    "ejerskab af mindst 25 pct. af aktiekapitalen",
+    "råderet over mere end 50 pct. af stemmeværdien"
+  ],
+  "exceptions": [
+    "aktier tilhørende tidligere ægtefælle",
+    "aktier afstået før ægteskabets indgåelse"
+  ],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "aktiekapital",
+    "stemmeværdi",
+    "bestemmende indflydelse"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Afgørelse af ejerskab og indflydelse",
+    "chunk_id": "f3b0c4e2-8f6b-4b6e-9f3e-1a2b3c4d5e6f",
+    "structure_id": "4.1",
+    "summary": "Bestemmelsen fastlægger kriterierne for, hvornår en skattepligtig eller et dødsbo anses for at have bestemmende indflydelse i et selskab baseret på aktiebesiddelse og stemmerettigheder."
+  },
+  "embedding_text": "Stk. 2. Ved afgørelsen af, om den skattepligtige eller dødsboet efter den skattepligtige ejer eller har ejet mindst 25 pct. af aktiekapitalen i et selskab eller råder eller har rådet over mere end 50 pct. af den samlede stemmeværdi, medregnes aktier, der samtidig tilhører eller har tilhørt den skattepligtiges ægtefælle, forældre og bedsteforældre samt børn og børnebørn og disses ægtefæller eller dødsboer efter de nævnte personer.",
+  "quality_score": 0.9,
+  "tags": [
+    "aktiebesiddelse",
+    "slægtskabsforhold",
+    "skattepligt",
+    "dødsbo",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.9571428571428572,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "aktiebesiddelse",
+      "slægtskabsforhold",
+      "dødsbo",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:26:00.401269",
+    "prompt_hash": "99a12ca4e16eca067a1c3d0400e7fde3",
+    "version": "1.0"
+  }
+}

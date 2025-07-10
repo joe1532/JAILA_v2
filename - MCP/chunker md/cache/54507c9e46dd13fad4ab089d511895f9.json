@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "november 2005 igangværende klagesager i ToldSkat overgår til behandling i Landsskatteretten, hvis klagens afgørelse ligger inden for Landsskatterettens kompetence pr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2005,
+    "title": "Stk. 5. (330)De pr. 1. november 2005 igangværende klagesager i ToldS...",
+    "chunk_id": "98d58171-dbbe-4399-bb8e-37b354fe3684",
+    "structure_id": "5.1.4",
+    "summary": "Fallback chunk for Stk. 5. (330)De pr. 1. november 2005 igangværende klagesager i ToldS...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (330)De pr. 1. november 2005 igangværende klagesager i ToldS...\nStk. 5. (330)De pr. 1. november 2005 igangværende klagesager i ToldSkat overgår til behandling i Landsskatteretten, hvis klagens afgørelse ligger inden for Landsskatterettens kompetence pr. 1. november 2005.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.915812",
+    "prompt_hash": "54507c9e46dd13fad4ab089d511895f9",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Der ydes kun omkostningsgodtgørelse for udgifter til sagkynd..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Der ydes kun omkostningsgodtgørelse for udgifter til sagkynd...",
+    "chunk_id": "bc579f40-d2b3-452c-8c2b-61cbb026aed5",
+    "structure_id": "4.31.2",
+    "summary": "Fallback chunk for Stk. 3. Der ydes kun omkostningsgodtgørelse for udgifter til sagkynd...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Der ydes kun omkostningsgodtgørelse for udgifter til sagkynd...\nStk. 3. Der ydes kun omkostningsgodtgørelse for udgifter til sagkyndig bistand m.v. efter stk. 1, nr. 1-5, som er ydet den skatteeller afgiftspligtige i forbindelse med påklage eller indbringelse af en sag for domstolene.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.796727",
+    "prompt_hash": "a2ac42b670fcadbe1e2cdc1e32fbae8c",
+    "version": "1.0"
+  }
+}

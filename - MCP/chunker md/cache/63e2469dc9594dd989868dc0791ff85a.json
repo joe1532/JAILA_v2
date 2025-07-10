@@ -1,0 +1,56 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "stk. 3",
+  "main_rule": "5, omregnes såvel den skattepligtige indkomst som den personlige indkomst og kapitalindkomsten for det år, hvor den begrænsede skattepligt indtræder eller ophører, således at beløbene kommer til at svare til et helt års indkomster",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10",
+    "§ 6",
+    "stk. 3",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomst"
+  ],
+  "tags": [
+    "skattepligt",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (103)For en person omfattet af § 10, stk. 5, omregnes såvel ...",
+    "chunk_id": "f6681991-b685-40ab-840f-7582b5baf86b",
+    "structure_id": "21.2",
+    "summary": "Fallback chunk for Stk. 3. (103)For en person omfattet af § 10, stk. 5, omregnes såvel ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (103)For en person omfattet af § 10, stk. 5, omregnes såvel ...\nStk. 3. (103)For en person omfattet af § 10, stk. 5, omregnes såvel den skattepligtige indkomst som den personlige indkomst og kapitalindkomsten for det år, hvor den begrænsede skattepligt indtræder eller ophører, således at beløbene kommer til at svare til et helt års indkomster. På grundlag af de opgjorte helårsindkomster beregnes helårsskat efter §§ 6-9. Den beregnede helårsskat nedsættes efter forholdet mellem delårsbeløbene og helårsbeløbene.\nDødsboer",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "at beløbene kommer til at svare til et helt års indkomster"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:06.973486",
+    "prompt_hash": "63e2469dc9594dd989868dc0791ff85a",
+    "version": "1.0"
+  }
+}

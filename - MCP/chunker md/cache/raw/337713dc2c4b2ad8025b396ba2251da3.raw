@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a46a3af5-4207-4ab7-b22e-5ad858d02b82",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 27.\t(76) Realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal værdiansætte fordringer, som indgår i instituttets udlånsvirksomhed, til det beløb, hvormed fordringen kan indfries. For konverterbare lån skal værdiansættelsen dog ske uden hensyntagen til, at debitor altid kan indfri til gældens indfrielseskurs.",
+      "Stk. 2. (77) Ved refinansiering eller hel eller delvis indfrielse af fordringer som nævnt i stk. 1 skal den del af instituttets gæld, der modsvarer indfrielsen eller refinansieringen, ved indkomstårets udløb værdiansættes til gældens indfrielseskurs henholdsvis gældens dagskurs, hvis der sker annullation."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      235,
+      236
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:50:14.242705"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 27.\t(76) Realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal værdiansætte fordringer, som indgår i instituttets udlånsvirksomhed, til det beløb, hvormed fordringen kan indfries. Fo",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "77",
+      "char_offset": 8,
+      "context": "Stk. 2. (77) Ved refinansiering "
+    }
+  ],
+  "text_for_embedding": "§ 27.\t(76) Realkreditinstitutter, der er omfattet af lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal værdiansætte fordringer, som indgår i instituttets udlånsvirksomhed, til det beløb, hvormed fordringen kan indfries. For konverterbare lån skal værdiansættelsen dog ske uden hensyntagen til, at debitor altid kan indfri til gældens indfrielseskurs. → Stk. 2. (77) Ved refinansiering eller hel eller delvis indfrielse af fordringer som nævnt i stk. 1 skal den del af instituttets gæld, der modsvarer indfrielsen eller refinansieringen, ved indkomstårets udløb værdiansættes til gældens indfrielseskurs henholdsvis gældens dagskurs, hvis der sker annullation.: Stk. 2. (77) Ved refinansiering eller hel eller delvis indfrielse af fordringer som nævnt i stk. 1 skal den del af instituttets gæld, der modsvarer indfrielsen eller refinansieringen, ved indkomstårets udløb værdiansættes til gældens indfrielseskurs henholdsvis gældens dagskurs, hvis der sker annullation....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:50:14.242784",
+    "prompt_hash": "337713dc2c4b2ad8025b396ba2251da3",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "law": "",
+  "section": "§ 34",
+  "subsection": "stk. 5",
+  "main_rule": "Så længe saldoen er positiv, kan yderen ikke foretage fradra..",
+  "conditions": [],
+  "exceptions": [
+    "medregnes i det omfang, det svarer til et beløb, der er fastsat som vederlag for et aktiv, hvis anskaffelsessum yderen hverken kan afskrive, fradrage eller lade indgå i opgørelsen af skattepligtig avance ved en afståelse af aktivet, eller til et beløb, der er fastsat som vederlag for et aktiv, der er overdraget med skattemæssig succession efter reglerne i aktieavancebeskatningslovens §§ 34, 35 og 35 A eller kildeskattelovens § 33 C"
+  ],
+  "related_sections": [
+    "§ 34",
+    "§ 33",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "fradrag",
+    "indkomstår",
+    "indkomst"
+  ],
+  "tags": [
+    "fradrag",
+    "skattepligt",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Så længe saldoen er positiv, kan yderen ikke foretage fradra...",
+    "chunk_id": "343af108-9da5-42fb-aa82-2798a7854819",
+    "structure_id": "91.3",
+    "summary": "Fallback chunk for Stk. 5. Så længe saldoen er positiv, kan yderen ikke foretage fradra...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Så længe saldoen er positiv, kan yderen ikke foretage fradra...\nStk. 5. Så længe saldoen er positiv, kan yderen ikke foretage fradrag for de betalte ydelser. I det indkomstår, hvori saldoen bliver negativ, kan yderen fradrage det negative beløb i den skattepligtige indkomst. I efterfølgende indkomstår kan de i det pågældende indkomstår betalte ydelser fradrages i den skattepligtige indkomst. Hvis den løbende ydelse endeligt ophører, inden saldoen bliver nul eller negativ, skal et beløb svarende til saldoen medregnes ved opgørelsen af yderens skattepligtige indkomst i det indkomstår, hvori den løbende ydelse er ophørt. Beløbet skal dog ikke medregnes i det omfang, det svarer til et beløb, der er fastsat som vederlag for et aktiv, hvis anskaffelsessum yderen hverken kan afskrive, fradrage eller lade indgå i opgørelsen af skattepligtig avance ved en afståelse af aktivet, eller til et beløb, der er fastsat som vederlag for et aktiv, der er overdraget med skattemæssig succession efter reglerne i aktieavancebeskatningslovens §§ 34, 35 og 35 A eller kildeskattelovens § 33 C.(527) I det omfang beløbet er fastsat som vederlag for et aktiv, hvis anskaffelsessum yderen ikke kan afskrive eller fradrage, men som vil kunne indgå i opgørelsen af skattepligtig avance ved en afståelse af aktivet,(528) og yderen ikke har afstået aktivet på tidspunktet for den løbende ydelses ophør, medregnes beløbet ikke efter 4. pkt., men nedsætter i stedet anskaffelsessummen for aktivet til det faktisk betalte beløb.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.909389",
+    "prompt_hash": "9f6198d15515ffd29e7a904c6a233dcd",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "law": "Skattekontrolloven",
+  "section": "§ 71",
+  "subsection": "stk. 3",
+  "main_rule": "Skatteministeren kan bestemme, at told- og skatteforvaltningens behandling af andre spørgsmål ikke kan påklages til anden administrativ myndighed.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "habilitet",
+    "administrativ klage"
+  ],
+  "metadata": {
+    "law_id": "skattekontrolloven",
+    "year": 2023,
+    "title": "Stk. 3. (55) Skatteministeren kan endvidere bestemme, at told- og sk...",
+    "chunk_id": "d3b07384-d9a0-4f3b-8f0b-5e7f5b7c3b5e",
+    "structure_id": "2.18.2",
+    "summary": "Skatteministeren har bemyndigelse til at afgøre, at visse spørgsmål behandlet af told- og skatteforvaltningen ikke kan påklages til en anden administrativ myndighed."
+  },
+  "embedding_text": "Stk. 3. (55) Skatteministeren kan bestemme, at told- og skatteforvaltningens behandling af andre spørgsmål ikke kan påklages til anden administrativ myndighed. Habilitet",
+  "quality_score": 0.9,
+  "tags": [
+    "administrativ myndighed",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "administrativ myndighed",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:49.166430",
+    "prompt_hash": "0b86ca7c0ec6cadf8321dfd947e3de7a",
+    "version": "1.0"
+  }
+}

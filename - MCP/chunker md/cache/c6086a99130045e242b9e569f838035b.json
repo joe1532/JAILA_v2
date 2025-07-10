@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 5",
+  "main_rule": "1-4 finder tilsvarende anvendelse på dødsboer omfa..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "stk. 5",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (809)Stk. 1-4 finder tilsvarende anvendelse på dødsboer omfa...",
+    "chunk_id": "bb4f62c6-c706-42d9-9ae5-5b46f4d2cddb",
+    "structure_id": "171.4",
+    "summary": "Fallback chunk for Stk. 5. (809)Stk. 1-4 finder tilsvarende anvendelse på dødsboer omfa...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (809)Stk. 1-4 finder tilsvarende anvendelse på dødsboer omfa...\nStk. 5. (809)Stk. 1-4 finder tilsvarende anvendelse på dødsboer omfattet af dødsboskattelovens § 1, stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.481341",
+    "prompt_hash": "c6086a99130045e242b9e569f838035b",
+    "version": "1.0"
+  }
+}

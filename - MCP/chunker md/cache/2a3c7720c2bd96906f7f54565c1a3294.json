@@ -1,0 +1,51 @@
+{
+  "law": "trossamfund uden for folkekirken eller tilsvarende regler i et andet EU",
+  "section": "§ 8",
+  "subsection": "stk. 3",
+  "main_rule": "2 er betinget af, at foreningen eller det religiøse samfund m.v",
+  "conditions": [],
+  "exceptions": [
+    "for valgmenigheder, som er anerkendt efter lov om valgmenigheder"
+  ],
+  "related_sections": [
+    "§ 8",
+    "stk. 3",
+    "stk. 2",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "trossamfund_uden_for_folkekirken_eller_tilsvarende_regler_i_et_andet_eu",
+    "year": 2025,
+    "title": "Stk. 3. Fradragsretten efter stk. 2 er betinget af, at foreningen el...",
+    "chunk_id": "2597e22f-8655-48bf-8dc7-9a451f7ca3c6",
+    "structure_id": "89.2",
+    "summary": "Fallback chunk for Stk. 3. Fradragsretten efter stk. 2 er betinget af, at foreningen el...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Fradragsretten efter stk. 2 er betinget af, at foreningen el...\nStk. 3. Fradragsretten efter stk. 2 er betinget af, at foreningen eller det religiøse samfund m.v. er godkendt her i landet eller i et andet EU/EØS-land, hvor det er hjemmehørende. Det skal af vedtægter, fundats el.lign. fremgå, at formålet er almenvelgørende eller almennyttigt, eller at der er tale om et religiøst samfund(509), jf. § 8 A, stk. 2. Det skal tilsvarende fremgå, at et likvidationsprovenu eller overskud ved opløsning skal tilfalde en anden velgørende forening m.v. Endvidere må midlerne kun anvendes til humanitære formål, til forskning, til beskyttelse af naturmiljøet eller til et religiøst samfund(510). For trossamfund, som søger om godkendelse, jf. stk. 4, på baggrund af det religiøse virke, er det endvidere en betingelse, at de er registreret som anerkendt trossamfund efter lov om trossamfund uden for folkekirken eller tilsvarende regler i et andet EU- eller EØS-land. For menigheder, forsamlinger og kredse m.v., som søger om godkendelse, jf. stk. 4, på baggrund af det religiøse virke, er det en betingelse, at de er anerkendt som en del af et trossamfunds anerkendelse efter lov om trossamfund uden for folkekirken eller tilsvarende regler i et andet EU- eller EØS-land. 6. pkt. gælder dog ikke for valgmenigheder, som er anerkendt efter lov om valgmenigheder.(511)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.900581",
+    "prompt_hash": "2a3c7720c2bd96906f7f54565c1a3294",
+    "version": "1.0"
+  }
+}

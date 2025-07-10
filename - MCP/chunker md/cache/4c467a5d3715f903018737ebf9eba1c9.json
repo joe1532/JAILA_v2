@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 15",
+  "subsection": "stk. 8",
+  "main_rule": "1, hvorefter ansatte i told- og skatteforvaltningen ikke kan være medlemmer af bl.a",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 15",
+    "stk. 8",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2006,
+    "title": "Stk. 8. (333)Forbuddet i § 15, stk. 1, hvorefter ansatte i told- og ...",
+    "chunk_id": "4a3f9f91-8671-42df-9a0e-2013e04bc766",
+    "structure_id": "5.1.7",
+    "summary": "Fallback chunk for Stk. 8. (333)Forbuddet i § 15, stk. 1, hvorefter ansatte i told- og ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (333)Forbuddet i § 15, stk. 1, hvorefter ansatte i told- og ...\nStk. 8. (333)Forbuddet i § 15, stk. 1, hvorefter ansatte i told- og skatteforvaltningen ikke kan være medlemmer af bl.a. skatte- eller vurderingsankenævn, finder først anvendelse på medlemmer af skatte- eller vurderingsankenævn fra den 1. juli 2006.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.352400",
+    "prompt_hash": "4c467a5d3715f903018737ebf9eba1c9",
+    "version": "1.0"
+  }
+}

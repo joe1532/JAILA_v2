@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "De ordinære funktionsperioder for retsmedlemmer som nævnt i ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2004,
+    "title": "Stk. 5. De ordinære funktionsperioder for retsmedlemmer som nævnt i ...",
+    "chunk_id": "85bb6287-017f-4e84-b895-0ddc989a12da",
+    "structure_id": "2.16.3",
+    "summary": "Fallback chunk for Stk. 5. De ordinære funktionsperioder for retsmedlemmer som nævnt i ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. De ordinære funktionsperioder for retsmedlemmer som nævnt i ...\nStk. 5. De ordinære funktionsperioder for retsmedlemmer som nævnt i stk. 3 og 4 er på 6 år. Funktionsperioderne udmåles fra den 1. juni 2004.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.359255",
+    "prompt_hash": "f888d1bab559b4892008766bc8fdc557",
+    "version": "1.0"
+  }
+}

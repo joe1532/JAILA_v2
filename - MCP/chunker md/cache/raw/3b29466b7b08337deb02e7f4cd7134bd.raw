@@ -1,0 +1,52 @@
+{
+  "law": "Lov om kommunernes styrelse",
+  "section": "§ 60",
+  "subsection": "stk. 10",
+  "main_rule": "De kontrakter, der er indgået mellem ToldSkat og kommuner, respektive kommunale fællesskaber, bortfalder den 1. november 2005.",
+  "conditions": [
+    "kontrakter indgået mellem ToldSkat og kommuner",
+    "oprettet efter § 60"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 60i",
+    "stk. 10"
+  ],
+  "cross_references": [
+    "Lov om kommunernes styrelse § 60"
+  ],
+  "legal_concepts": [
+    "kontrakter",
+    "kommunale fællesskaber",
+    "selskabsligning"
+  ],
+  "metadata": {
+    "law_id": "lov_om_kommunernes_styrelse",
+    "year": 2005,
+    "title": "Stk. 10. (335)",
+    "chunk_id": "d3f9c5b4-8f3b-4f9a-9b8e-2f5c9e8a7e2f",
+    "structure_id": "5.1.9",
+    "summary": "Kontrakter mellem ToldSkat og kommuner bortfalder pr. 1. november 2005."
+  },
+  "embedding_text": "Stk. 10. (335) De kontrakter, der er indgået mellem ToldSkat og kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, om udførelse af selskabsligning, sekretariatsbetjening af skatteankenævn og Grænsegængercenteret i Øresundsområdet, bortfalder den 1. november 2005.",
+  "quality_score": 0.9,
+  "tags": [
+    "selskabsligning",
+    "skatteankenævn",
+    "kommunale fællesskaber"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "selskabsligning",
+      "skatteankenævn",
+      "kommunale fællesskaber"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:16:58.858198",
+    "prompt_hash": "3b29466b7b08337deb02e7f4cd7134bd",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. For indeholdelsespligtige, der er omfattet af opkrævningslov...",
+    "chunk_id": "4a8db291-a1d5-464e-b190-8635aff9ee35",
+    "structure_id": "7.66.2",
+    "summary": "Fallback chunk for Stk. 2. For indeholdelsespligtige, der er omfattet af opkrævningslov...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For indeholdelsespligtige, der er omfattet af opkrævningslov...\nStk. 2. For indeholdelsespligtige, der er omfattet af opkrævningslovens § 2, stk. 6, gælder stk. 1 alene forudlønnede.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.405064",
+    "prompt_hash": "32c4b8801e37563bb26d01b0c9f9a44a",
+    "version": "1.0"
+  }
+}

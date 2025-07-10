@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 29",
+  "subsection": "",
+  "main_rule": "(131) I det omfang en ansættelse af indkomstskat, ejendomsværdiskat, grundskyld ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 29"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse"
+  ],
+  "tags": [
+    "indkomstskat",
+    "ejendomsskat",
+    "ansættelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat",
+      "ejendomsskat"
+    ],
+    "procedurer": [
+      "ansættelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 29. (131) I det omfang en ansættelse af indkomstskat, ejendomsværdiskat, grundskyld ...",
+    "chunk_id": "7f463715-f7ac-4266-b93a-93f399992e9d",
+    "structure_id": "3.16",
+    "summary": "Fallback chunk for § 29. (131) I det omfang en ansættelse af indkomstskat, ejendomsværdiskat, grundskyld ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 29. (131) I det omfang en ansættelse af indkomstskat, ejendomsværdiskat, grundskyld ...\n1)\tDispositionen må ikke i overvejende grad have været båret af hensyn til at spare eller udskyde skatter.(132)\n2)\tDispositionen skal utvivlsomt have haft utilsigtede skattemæssige virkninger, der er væsentlige.(133)\n3)\tDispositionen skal have været lagt klart frem for myndighe- derne.(134)\n4)\tDe privatretlige virkninger af den ændring af dispositionen, der ønskes tillagt skattemæssig virkning, skal være enkle og overskuelige.\n5)\tAlle, der skatteretligt vil blive berørt af en tilladelse til omgørelse, skal tiltræde omgørelsesanmodningen.(135)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:32.297448",
+    "prompt_hash": "017dac2522a5f92a737252e661bfd64e",
+    "version": "1.0"
+  }
+}

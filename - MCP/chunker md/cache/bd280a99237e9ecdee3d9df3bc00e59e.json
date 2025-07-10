@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Afskrivningsberettigede aktiver anses for erhvervet på det f..",
+  "conditions": [
+    "denne værdi er mindre end værdien beregnet efter 1"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Afskrivningsberettigede aktiver anses for erhvervet på det f...",
+    "chunk_id": "f615459c-7ef5-4416-97f6-9600ff473927",
+    "structure_id": "3.5.1",
+    "summary": "Fallback chunk for Stk. 2. Afskrivningsberettigede aktiver anses for erhvervet på det f...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Afskrivningsberettigede aktiver anses for erhvervet på det f...\nStk. 2. Afskrivningsberettigede aktiver anses for erhvervet på det faktiske anskaffelsestidspunkt, og de anses for erhvervet til den faktiske anskaffelsessum afskrevet maksimalt efter danske regler indtil tilflytningstidspunktet. Ved denne beregning anvendes reglerne på tilflytningstidspunktet. Dog skal aktiverne anses for erhvervet til handelsværdien på tilflytningstidspunktet, såfremt denne værdi er mindre end værdien beregnet efter 1. og 2. pkt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:08.644535",
+    "prompt_hash": "bd280a99237e9ecdee3d9df3bc00e59e",
+    "version": "1.0"
+  }
+}

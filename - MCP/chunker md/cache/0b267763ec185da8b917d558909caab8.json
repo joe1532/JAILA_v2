@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 10",
+  "main_rule": "(156) Personer og dødsboer, der efter tidligere gældende reg..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. (156) Personer og dødsboer, der efter tidligere gældende reg...",
+    "chunk_id": "75ac74a5-5a3b-4fcf-8abf-80301c706afd",
+    "structure_id": "48.9",
+    "summary": "Fallback chunk for Stk. 10. (156) Personer og dødsboer, der efter tidligere gældende reg...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. (156) Personer og dødsboer, der efter tidligere gældende reg...\nStk. 10. (156) Personer og dødsboer, der efter tidligere gældende regler har fået tilladelse til at anvende en anden opgørelsesmåde end realisationsprincippet ved opgørelsen af gevinst og tab på fordringer og gæld, bevarer denne tilladelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.388143",
+    "prompt_hash": "0b267763ec185da8b917d558909caab8",
+    "version": "1.0"
+  }
+}

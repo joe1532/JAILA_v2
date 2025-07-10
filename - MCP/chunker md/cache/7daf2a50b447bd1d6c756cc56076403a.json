@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 60",
+  "subsection": "stk. 2",
+  "main_rule": "1 ikke efterkommes af den sagkyndige eller en tredjemand, som har regnskab m.v",
+  "conditions": [
+    "anmodningen efter stk",
+    "anmodningen efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 60",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Såfremt anmodningen efter stk. 1 ikke efterkommes af den sag...",
+    "chunk_id": "5fc3b076-7020-45e6-aeed-54fd95554b8d",
+    "structure_id": "4.36.1",
+    "summary": "Fallback chunk for Stk. 2. Såfremt anmodningen efter stk. 1 ikke efterkommes af den sag...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Såfremt anmodningen efter stk. 1 ikke efterkommes af den sag...\nStk. 2. Såfremt anmodningen efter stk. 1 ikke efterkommes af den sagkyndige eller en tredjemand, som har regnskab m.v. i sin besiddelse, kan told- og skatteforvaltningen give påbud om, at materialet skal indsendes inden en fastsat frist, og give påbud om betaling af tvangsbøder fra fristens overskridelse, og indtil påbuddet efterkommes eller der udstedes et bødeforelæg for overtrædelse af § 60 a, stk. 1 eller 2, som følge af at påbuddet ikke efterkommes.(319) Stk. 3. Der er udpantningsret for tvangsbøder efter stk. 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.268940",
+    "prompt_hash": "7daf2a50b447bd1d6c756cc56076403a",
+    "version": "1.0"
+  }
+}

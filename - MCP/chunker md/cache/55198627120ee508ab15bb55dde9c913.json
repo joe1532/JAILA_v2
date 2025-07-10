@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "48597c57-e9f6-4cf3-a835-a83be74474e2",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.:",
+      "5)\tTab på aktier m.v. omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. Tabet opgøres efter aktieavancebeskatningslovens § 23, stk. 8."
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      1123,
+      1124
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:01:03.947308"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.: → 5)\tTab på aktier m.v. omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. Tabet opgøres ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 5. I det samlede beløb efter stk. 4, nr. 1-10, fratrækkes følgende tab m.v.: → 5)\tTab på aktier m.v. omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. Tabet opgøres efter aktieavancebeskatningslovens § 23, stk. 8.: 5)\tTab på aktier m.v. omfattet af aktieavancebeskatningslovens §§ 19 A, 19 B eller 19 C. Tabet opgøres efter aktieavancebeskatningslovens § 23, stk. 8....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:01:03.948002",
+    "prompt_hash": "55198627120ee508ab15bb55dde9c913",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "53f03158-e0d1-4304-9036-d615f317e993",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST",
+      "§ 25.\t(97) Indkomst i et fast driftssted i en fremmed stat, på Færøerne eller i Grønland opgøres som den indkomst, som driftsstedet kunne have opnået, herunder ved dets interne transaktioner med det foretagende, som driftsstedet er en del af, hvis det havde været et særskilt og uafhængigt foretagende, der var beskæftiget med samme eller lignende virksomhed under samme eller lignende vilkår, under hensyn til de funktioner, der udføres, de aktiver, der anvendes, og de risici, der påtages af personen eller dødsboet gennem det faste driftssted. Hvis der er indgået en dobbeltbeskatningsoverenskomst med den fremmede stat, Færøerne eller Grønland, hvor driftsstedet er beliggende, og denne overenskomsts artikel om fortjeneste ved erhvervsvirksomhed ikke er formuleret i overensstemmelse med 1. pkt., opgøres indkomsten i driftsstedet dog i overensstemmelse med den pågældende artikel."
+    ],
+    "section_info": {
+      "paragraf": "25"
+    },
+    "line_range": [
+      266,
+      267
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T16:00:46.184186"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 25.\t(97) Indkomst i et fast driftssted i en fremmed stat, på Færøerne eller i Grønland opgøres som den indkomst, som driftsstedet kunne have opnået, herunder ved dets interne transaktioner med det foretagende, som driftsstedet er en del af, hvis det havde været et særskilt og uafhængigt fo",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "97",
+      "char_offset": 6,
+      "context": "§ 25.\t(97) Indkomst i et fast "
+    }
+  ],
+  "text_for_embedding": "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 25.\t(97) Indkomst i et fast driftssted i en fremmed stat, på Færøerne eller i Grønland opgøres som den indkomst, som driftsstedet kunne have opnået, herunder ved dets interne transaktioner med det foretagende, som driftsstedet er en del af, hvis det havde været et særskilt og uafhængigt foretagende, der var beskæftiget med samme eller lignende virksomhed under samme eller lignende vilkår, under hensyn til de funktioner, der udføres, de aktiver, der anvendes, og de risici, der påtages af personen eller dødsboet gennem det faste driftssted. Hvis der er indgået en dobbeltbeskatningsoverenskomst med den fremmede stat, Færøerne eller Grønland, hvor driftsstedet er beliggende, og denne overenskomsts artikel om fortjeneste ved erhvervsvirksomhed ikke er formuleret i overensstemmelse med 1. pkt., opgøres indkomsten i driftsstedet dog i overensstemmelse med den pågældende artikel.: § 25.\t(97) Indkomst i et fast driftssted i en fremmed stat, på Færøerne eller i Grønland opgøres som den indkomst, som driftsstedet kunne have opnået, herunder ved dets interne transaktioner med det foretagende, som driftsstedet er en del af, hvis det havde været et særskilt og uafhængigt foretagende, der var beskæftiget med samme eller lignende virksomhed under samme eller lignende vilkår, under hensyn til de funktioner, der udføres, de aktiver, der anvendes, og de risici, der påtages af person...",
+  "_cache_metadata": {
+    "created": "2025-07-10T16:00:46.184372",
+    "prompt_hash": "9048b09d5ea8887093594474d5c17610",
+    "version": "1.0"
+  }
+}

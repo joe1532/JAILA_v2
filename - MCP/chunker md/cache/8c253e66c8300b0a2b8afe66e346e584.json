@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Skatterådet afgør sager, som told- og skatteforvaltningen fo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen fo...",
+    "chunk_id": "a4e3c8cd-2007-48bd-bbfd-158983bba0f9",
+    "structure_id": "2.2.1",
+    "summary": "Fallback chunk for Stk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen fo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen fo...\nStk. 2. Skatterådet afgør sager, som told- og skatteforvaltningen forelægger for Skatterådet til afgørelse, jf. stk. 1.(5)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.669439",
+    "prompt_hash": "8c253e66c8300b0a2b8afe66e346e584",
+    "version": "1.0"
+  }
+}

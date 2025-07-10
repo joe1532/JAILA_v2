@@ -1,0 +1,53 @@
+{
+  "law": "Told- og Skatteforvaltningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Told- og skatteforvaltningens afgørelse skal ledsages af sagens faktiske oplysninger, og parten skal gøres bekendt med adgangen til at fremkomme med bemærkninger inden for en frist på mindst 15 dage.",
+  "conditions": [
+    "afgørelse ledsages af faktiske oplysninger",
+    "bemærkninger inden for 15 dage"
+  ],
+  "exceptions": [
+    "muligheden for ny afgørelse bortfalder ved klage"
+  ],
+  "related_sections": [
+    "stk. 1",
+    "stk. 3",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgørelse",
+    "bemærkninger",
+    "frist"
+  ],
+  "metadata": {
+    "law_id": "told_og_skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Afgørelse og bemærkninger",
+    "chunk_id": "d3f9c5e2-8f4b-4f5b-9b0e-1c3e5f6a7b8c",
+    "structure_id": "3.7.1",
+    "summary": "Told- og skatteforvaltningens afgørelse skal ledsages af faktiske oplysninger, og parten skal have mulighed for at kommentere inden for 15 dage. Muligheden for ny afgørelse bortfalder ved klage."
+  },
+  "embedding_text": "Stk. 2. Træffer told- og skatteforvaltningen afgørelse, jf. stk. 1, skal afgørelsen ledsages af sagens faktiske oplysninger, og parten skal gøres bekendt med adgangen til at fremkomme med bemærkninger inden for en frist på mindst 15 dage fra afgørelsens datering. Muligheden for ny afgørelse bortfalder efter stk. 4, hvis parten klager.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.9,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:27.852647",
+    "prompt_hash": "36993f36580dc9d28d22d9747d71f5f1",
+    "version": "1.0"
+  }
+}

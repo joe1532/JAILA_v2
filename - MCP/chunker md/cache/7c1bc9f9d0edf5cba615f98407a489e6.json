@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "a05f2f56-6498-4495-8225-2af48e9de9ba",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t55. Godtgørelse ydes i følgende tilfælde:(297)",
+      "Stk. 5. Endelig ydes godtgørelse for godtgørelsesberettigede udgifter, som afholdes ved anmodning om henstand efter § 51, og godtgørelsesberettigede udgifter, som afholdes, efter at der er truffet afgørelse i en klage- eller retssag, hvortil udgifterne er godtgørelsesberettigede, når udgifterne direkte knytter sig til udfaldet af den trufne afgørelse og er nødvendige for at gennemføre den.(309) Hjemvises en sag som følge af nye oplysninger, som den skatte- eller afgiftspligtige fremlægger i sagen, ydes der dog ikke omkostningsgodtgørelse til behandlingen ved hjemvisningsinstansen, medmindre klageinstansen eller domstolen har taget stilling til det spørgsmål i klagen eller retssagen, som de nye oplysninger angår, og der efter de almindelige regler ydes omkostningsgodtgørelse ved denne hjemvisningsinstans."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      863,
+      864
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:52:14.935352"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** §\t55. Godtgørelse ydes i følgende tilfælde:(297) → Stk. 5. Endelig ydes godtgørelse for godtgørelsesberettigede udgifter, som afholdes ved anmodning om henstand efter § 51, og godtgørelsesberettigede udgifter, som afholdes, efter at der er truffet afgørelse i en klage- eller retssag, hvortil udgifterne er godtgørelsesberetti",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "309",
+      "char_offset": 392,
+      "context": "r at gennemføre den.(309) Hjemvises en sag so"
+    }
+  ],
+  "text_for_embedding": "§\t55. Godtgørelse ydes i følgende tilfælde:(297) → Stk. 5. Endelig ydes godtgørelse for godtgørelsesberettigede udgifter, som afholdes ved anmodning om henstand efter § 51, og godtgørelsesberettigede udgifter, som afholdes, efter at der er truffet afgørelse i en klage- eller retssag, hvortil udgifterne er godtgørelsesberettigede, når udgifterne direkte knytter sig til udfaldet af den trufne afgørelse og er nødvendige for at gennemføre den.(309) Hjemvises en sag som følge af nye oplysninger, som den skatte- eller afgiftspligtige fremlægger i sagen, ydes der dog ikke omkostningsgodtgørelse til behandlingen ved hjemvisningsinstansen, medmindre klageinstansen eller domstolen har taget stilling til det spørgsmål i klagen eller retssagen, som de nye oplysninger angår, og der efter de almindelige regler ydes omkostningsgodtgørelse ved denne hjemvisningsinstans.: Stk. 5. Endelig ydes godtgørelse for godtgørelsesberettigede udgifter, som afholdes ved anmodning om henstand efter § 51, og godtgørelsesberettigede udgifter, som afholdes, efter at der er truffet afgørelse i en klage- eller retssag, hvortil udgifterne er godtgørelsesberettigede, når udgifterne direkte knytter sig til udfaldet af den trufne afgørelse og er nødvendige for at gennemføre den.(309) Hjemvises en sag som følge af nye oplysninger, som den skatte- eller afgiftspligtige fremlægger i sage...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:14.937212",
+    "prompt_hash": "7c1bc9f9d0edf5cba615f98407a489e6",
+    "version": "1.0"
+  }
+}

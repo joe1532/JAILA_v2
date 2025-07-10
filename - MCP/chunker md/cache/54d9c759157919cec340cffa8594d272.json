@@ -1,0 +1,61 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 3",
+  "main_rule": "maj 1993, opgøres den skattepligtiges anskaffelsessum som enten 1) ejendomsværdien pr",
+  "conditions": [
+    "lånet er stiftet eller overtaget til en kurs på 100 eller derunder"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "§ 5",
+    "§ 16",
+    "stk. 3",
+    "stk. 2",
+    "stk. 9",
+    "stk. 5",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse"
+  ],
+  "tags": [
+    "ansættelse",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1993,
+    "title": "Stk. 3. (12) Er den afståede ejendom erhvervet før den 19. maj 1993,...",
+    "chunk_id": "27fb1d7f-d252-4ee7-9414-d8bafe34c11e",
+    "structure_id": "6.1",
+    "summary": "Fallback chunk for Stk. 3. (12) Er den afståede ejendom erhvervet før den 19. maj 1993,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (12) Er den afståede ejendom erhvervet før den 19. maj 1993,...\nStk. 3. (12) Er den afståede ejendom erhvervet før den 19. maj 1993, opgøres den skattepligtiges anskaffelsessum som enten 1) ejendomsværdien pr. 1. januar 1993 med et tillæg på 10 pct. eller\n2) ejendomsværdien pr. 1. januar 1993 med et tillæg på 10 pct. og med tillæg af et beløb opgjort som halvdelen af forskellen mellem denne værdi og ejendomsværdien pr. 1. januar 1996.\nDen skattepligtige kan i stedet for opgørelse af anskaffelsessummen efter 1. pkt. vælge at anvende en ansættelse af værdien af den faste ejendom pr. 19. maj 1993, der er foretaget efter den dagældende bestemmelse i vurderingslovens § 4 B. Uanset 1. og 2. pkt. kan den skattepligtige, hvis den faktiske anskaffelsessum omregnet til kontantværdi efter stk. 2 og reguleret efter § 4 A samt tillagt vedligeholdelses- og forbedringsudgifter afholdt inden den 1. januar 1993 er højere end værdien efter 1. og 2. pkt., i stedet vælge at benytte denne anskaffelsessum. Udgifter, som nævnt i § 5, stk. 2, 4.7. pkt., medregnes ikke. Anskaffelsessummen for ejendomme, der er beliggende i udlandet, er værdien i handel og vandel den 19. maj 1993. Den i 3. og 4. pkt. nævnte faktiske anskaffelsessum kan dog anvendes, hvis denne er højere end værdien i handel og vandel den 19. maj 1993. For ejendomme, der er eller har været omfattet af ligningslovens § 16, stk. 9, eller § 16 A, stk. 5, skal den skattepligtige ved opgørelse af fortjenesten efter denne lov benytte den anskaffelsessum, som anvendes eller har været anvendt ved opgørelsen af beregningsgrundlaget efter ligningslovens § 16, stk. 9.(13) Stk. 4. (14) Afståelsessummen omregnes til kontantværdi, der beregnes ved, at den kontante del af afståelsessummen lægges sammen med kursværdien af de overdragne gældsposter på afståelsestidspunktet. Medmindre kursen på afståelsestidspunktet er under 100, omregnes inkonverterbare lån, der af sælger er stiftet eller overtaget før den 19. maj 1993, til kurs 100, ...",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:01.716874",
+    "prompt_hash": "54d9c759157919cec340cffa8594d272",
+    "version": "1.0"
+  }
+}

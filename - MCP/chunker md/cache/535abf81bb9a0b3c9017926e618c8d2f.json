@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(209)Betales beløbet ikke rettidigt, betragtes klagen som bo..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (209)Betales beløbet ikke rettidigt, betragtes klagen som bo...",
+    "chunk_id": "9fbd5b11-8fee-48bd-b42d-413c6631be69",
+    "structure_id": "4.3.2",
+    "summary": "Fallback chunk for Stk. 3. (209)Betales beløbet ikke rettidigt, betragtes klagen som bo...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (209)Betales beløbet ikke rettidigt, betragtes klagen som bo...\nStk. 3. (209)Betales beløbet ikke rettidigt, betragtes klagen som bortfaldet. Dette gælder også i situationer, hvor klagegebyret efter regler fastsat i medfør af stk. 6 skal betales i forbindelse med indgivelsen af klagen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.686695",
+    "prompt_hash": "535abf81bb9a0b3c9017926e618c8d2f",
+    "version": "1.0"
+  }
+}

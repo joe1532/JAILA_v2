@@ -1,0 +1,53 @@
+{
+  "law": "Skattelovgivningen",
+  "section": "§ 2",
+  "subsection": "stk. 3",
+  "main_rule": "Et medlem ophører med at være medlem af Skatterådet, hvis fravær overstiger 6 måneder uden meddelt orlov.",
+  "conditions": [
+    "fravær over 6 måneder",
+    "ingen meddelt orlov"
+  ],
+  "exceptions": [
+    "meddelt orlov op til 12 måneder"
+  ],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "medlemskab",
+    "orlov",
+    "Skatterådet"
+  ],
+  "metadata": {
+    "law_id": "skattelovgivningen",
+    "year": 2023,
+    "title": "Medlemskab og orlov i Skatterådet",
+    "chunk_id": "d4f7c3a2-9b6e-4f3e-8b2d-3f9f5b8c9a1e",
+    "structure_id": "2.3.2",
+    "summary": "Regler for ophør af medlemskab i Skatterådet ved fravær over 6 måneder uden orlov og mulighed for midlertidigt medlemskab ved meddelt orlov."
+  },
+  "embedding_text": "Stk. 3. Er et medlem fraværende fra Skatterådets møder i en sammenhængende periode på over 6 måneder, uden at der er meddelt medlemmet orlov efter 3. pkt., ophører den pågældende med at være medlem af rådet, og der vælges eller udnævnes i så fald i overensstemmelse med reglerne i stk. 1 et nyt medlem af rådet for den resterende del af funktionsperioden. Skatteministeren kan efter anmodning meddele et medlem orlov fra rådet i en periode i indtil 12 måneder regnet fra skatteministerens meddelelse af orlov.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatterådet",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.925,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatterådet",
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:41:25.389069",
+    "prompt_hash": "d57042c4e8d26ac6be4e1c8f31c8d09c",
+    "version": "1.0"
+  }
+}

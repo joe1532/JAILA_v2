@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 6",
+  "main_rule": "5 gælder dog kun, såfremt den skattepligtige inden for de i stk",
+  "conditions": [
+    "den skatteplig",
+    "den skattepligtige inden for de i stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 6",
+    "stk. 5",
+    "stk. 1",
+    "stk. 2",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse"
+  ],
+  "tags": [
+    "ansættelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Bestemmelsen i stk. 5 gælder dog kun, såfremt den skatteplig...",
+    "chunk_id": "9bfd3949-0729-4b50-b5e4-96e38e89e442",
+    "structure_id": "18.5",
+    "summary": "Fallback chunk for Stk. 6. Bestemmelsen i stk. 5 gælder dog kun, såfremt den skatteplig...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Bestemmelsen i stk. 5 gælder dog kun, såfremt den skatteplig...\nStk. 6. Bestemmelsen i stk. 5 gælder dog kun, såfremt den skattepligtige inden for de i stk. 1, nr. 2, og stk. 2 nævnte frister foretager genopførelse på en anden ejendom, der mindst svarer til erstatningseller forsikringssummen. Den skattepligtige skal efter genopførelse indgive meddelelse herom sammen med oplysninger efter skatte-\nkontrollovens § 2. Hvis skattemyndighederne ændrer ansættelse vedrørende afståelse af en fast ejendom, kan ejeren begære reglen anvendt, dog senest 3 måneder efter, at meddelelsen om ansættelsesændringen er modtaget.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:03.394889",
+    "prompt_hash": "b1f64a8b6d57e00ba20e744af0eca303",
+    "version": "1.0"
+  }
+}

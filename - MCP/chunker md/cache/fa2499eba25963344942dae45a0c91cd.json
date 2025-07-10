@@ -1,0 +1,67 @@
+{
+  "law": "",
+  "section": "§ 24",
+  "subsection": "stk. 4",
+  "main_rule": "Anskaffelsessummen nedsættes i afståelsesåret på samme ejend..",
+  "conditions": [
+    "de nævnte afskrivninger m"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 24",
+    "§ 23",
+    "§ 22",
+    "§ 21",
+    "§ 38",
+    "§ 27",
+    "§ 40",
+    "stk. 4",
+    "stk. 5",
+    "nr. 1152",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1152,
+    "title": "Stk. 4. Anskaffelsessummen nedsættes i afståelsesåret på samme ejend...",
+    "chunk_id": "d35a4702-7ae5-41a1-aa4d-5fb9e4dd0234",
+    "structure_id": "8.3",
+    "summary": "Fallback chunk for Stk. 4. Anskaffelsessummen nedsættes i afståelsesåret på samme ejend...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Anskaffelsessummen nedsættes i afståelsesåret på samme ejend...\nStk. 4. Anskaffelsessummen nedsættes i afståelsesåret på samme ejendom med(26)\n1)\tforetagne afskrivninger, herunder forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk. 5, 1. og 2. pkt., og forlods afskrivninger efter etableringskontoloven eller dagældende investeringsfondslov, jf. lovbekendtgørelse nr. 1152 af7. oktober 2014, på bygninger og installationer, såfremt de nævnte afskrivninger m.v. ikke er beskattet som genvundne afskrivninger,(27)\n2)\tforetagne afskrivninger, herunder forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk. 5, 1. og 2. pkt., og forlods afskrivninger efter etableringskontoloven eller dagældende investeringsfondslov, jf. lovbekendtgørelse nr. 1152 af7. oktober 2014, og værdiforringelser fradraget efter afskrivningslovens § 23, på nedrevne\nbygninger og installationer samt nedrivningsfradrag efter afskrivningslovens § 22,(28)\n3)\ttab efter afskrivningslovens § 21 og værdiforringelser fradraget efter afskrivningslovens § 23, der ikke er omfattet af nr. 2,(29)\n4)\tbeløb, som er fradraget ved opgørelsen af den skattepligtige indkomst som værdiforringelse af ejendommen som følge af udnyttelse af forekomster af grus, ler og kalk m.v. på ejendommen, jf. afskrivningslovens § 38, eller som følge af nedgang i jordens landbrugsmæssige værdi ved den nævnte udnyttelse,(30)\n5)\tudgifter afskrevet efter afskrivningslovens § 27,(31)\n6)\tvederlag, der modtages for afståelsen af en mælkekvote, der ikke er omfattet af afskrivningslovens § 40 C, og(32)\n7)\tværdien nul for en udløbet mælkekvote, der ikke er omfattet af afskrivningslovens § 40 C, idet vederlag for en sådan kvote anses for modtaget på tidspunktet for kvotens udløb med et beløb på nul.(33)",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk",
+    "forskudsafskrivninger efter afskrivningsloven, fradragsbeløb efter afskrivningslovens § 24, stk"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:02.090394",
+    "prompt_hash": "fa2499eba25963344942dae45a0c91cd",
+    "version": "1.0"
+  }
+}

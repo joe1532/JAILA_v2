@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 7",
+  "main_rule": "4 og 5, medregnes udbetalinger og fortjenester vedrørende andele i medarbejderinvesteringsselskaber, jf",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "stk. 7",
+    "stk. 1",
+    "stk. 3",
+    "nr. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. (39)Uanset stk. 1, nr. 4 og 5, medregnes udbetalinger og for...",
+    "chunk_id": "fc29a6c0-e4fd-48fa-a725-9d2336564082",
+    "structure_id": "4.5",
+    "summary": "Fallback chunk for Stk. 7. (39)Uanset stk. 1, nr. 4 og 5, medregnes udbetalinger og for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (39)Uanset stk. 1, nr. 4 og 5, medregnes udbetalinger og for...\nStk. 7. (39)Uanset stk. 1, nr. 4 og 5, medregnes udbetalinger og fortjenester vedrørende andele i medarbejderinvesteringsselskaber, jf. ligningslovens § 7 N, stk. 1, og andele i medarbejderinvesterings- selskabslignende selskaber, jf. ligningslovens § 7 N, stk. 3, til den personlige indkomst.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:19.963796",
+    "prompt_hash": "3b44e3d272d22f0a845be4052c6a6ca3",
+    "version": "1.0"
+  }
+}

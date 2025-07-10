@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 10",
+  "main_rule": "8 er betinget af, at\n1)\tselskabet er et aktie- eller anpartsselskab eller en herværende filial af et udenlandsk finansieringsselskab, der er hjemmehørende i et land inden for EU/EØS,\n2)\tselskabet som hovedvirksomhed erhverver kapitalinteresser eller udøver en eller flere af aktiviteterne, som er nævnt i litra a til k i følgende liste:\na)\tUdlånsvirksomhed",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 10",
+    "stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at",
+    "chunk_id": "a4798fe7-3f77-48c4-af37-111e8f8a13e7",
+    "structure_id": "27.8",
+    "summary": "Fallback chunk for Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at\nStk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at\n1)\tselskabet er et aktie- eller anpartsselskab eller en herværende filial af et udenlandsk finansieringsselskab, der er hjemmehørende i et land inden for EU/EØS,\n2)\tselskabet som hovedvirksomhed erhverver kapitalinteresser eller udøver en eller flere af aktiviteterne, som er nævnt i litra a til k i følgende liste:\na)\tUdlånsvirksomhed.\nb)\tFinansiel leasing.\nc)\tBetalingsformidling.\nd)\tUdstedelse og administration af betalingsmidler (kreditkort, rejsechecks, bankveksler).\ne)\tSikkerhedsstillelse og garantier.\nf)\tTransaktioner for egen eller kunders regning vedrøren\nde\n1)\tpengemarkedsinstrumenter (checks, veksler, indskudsbeviser m.v.),\n2)\tvalutamarkedet,\n3)\tfinansielle futures og options,\n4)\tvaluta- og renteinstrumenter og\n5)\tværdipapirer.\ng)\tMedvirken ved emission af værdipapirer og tjenesteydelser i forbindelse hermed.\nh)\tRådgivning til virksomheder vedrørende kapitalstruktur, industristrategi og dermed beslægtede spørgsmål og rådgivning samt tjenesteydelser vedrørende sammenslutning og opkøb af virksomheder.\ni)\tPengeformidling (money broking).\nj)\tPorteføljeadministration og -rådgivning.\nk)\tOpbevaring og forvaltning af værdipapirer.\nl)\tKreditoplysninger.\nm)\tBoksudlejning.\n3)\tselskabet anvender kalenderåret som regnskabsår og\n4)\tselskabet ved udarbejdelse af årsrapporten anvender reglerne\ni årsregnskabslovens afsnit V, og at årsrapporten revideres af en statsautoriseret revisor.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:29.083861",
+    "prompt_hash": "38352b76359847eab00f51dbc6194769",
+    "version": "1.0"
+  }
+}

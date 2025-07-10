@@ -1,0 +1,43 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 10",
+  "subsection": "",
+  "main_rule": "Gevinst og tab på egne aktier medregnes ikke ved opgørelsen af den skattepligtige indkomst.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "gevinst",
+    "tab",
+    "egne aktier",
+    "skattepligtig indkomst"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Gevinst og tab på egne aktier",
+    "chunk_id": "d3b07384-d9a0-4f5b-8f3b-9c9f5b8f3b9f",
+    "structure_id": "15",
+    "summary": "§ 10 fastslår, at gevinst og tab på egne aktier ikke medregnes ved opgørelsen af den skattepligtige indkomst."
+  },
+  "embedding_text": "§ 10. Gevinst og tab på egne aktier medregnes ikke ved opgørelsen af den skattepligtige indkomst. Fusion mellem andelsforeninger og selskaber m.v. Selskaber m.v.",
+  "quality_score": 0.9,
+  "tags": [
+    "fusion"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "fusion"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:23.847054",
+    "prompt_hash": "326c0530c52f3d7a06e5831f547f16e1",
+    "version": "1.0"
+  }
+}

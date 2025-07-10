@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 1",
+  "main_rule": "(17) Skattepligtige, som har stiftet en trust(18), eller som indskyder aktive..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 2. A. (17) Skattepligtige, som har stiftet en trust(18), eller som indskyder aktive...",
+    "chunk_id": "f7c6d4d6-7a30-423a-9918-61ab78fd93da",
+    "structure_id": "3",
+    "summary": "Fallback chunk for § 2. A. (17) Skattepligtige, som har stiftet en trust(18), eller som indskyder aktive...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 2. A. (17) Skattepligtige, som har stiftet en trust(18), eller som indskyder aktive...\nmæssige eller økonomiske transaktioner som omhandlet i § 2, stk. 1, med stifter eller indskyder, i overensstemmelse med hvad der kunne være opnået, hvis transaktionerne var afsluttet mellem uafhængige parter(22).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:38.225836",
+    "prompt_hash": "cc6f3b28d510c1d5fe8dd893f77d5b51",
+    "version": "1.0"
+  }
+}

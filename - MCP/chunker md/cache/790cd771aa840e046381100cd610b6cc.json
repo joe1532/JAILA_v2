@@ -1,0 +1,60 @@
+{
+  "law": "",
+  "section": "§ 11",
+  "subsection": "stk. 2",
+  "main_rule": "Ved afståelse af aktier, der indgår på beholdningsoversigten..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 11",
+    "§ 33",
+    "§ 16",
+    "stk. 2",
+    "stk. 4",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "tab",
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Ved afståelse af aktier, der indgår på beholdningsoversigten...",
+    "chunk_id": "1c72229e-73f9-4fae-ba03-c2ca38227a36",
+    "structure_id": "54.1",
+    "summary": "Fallback chunk for Stk. 2. Ved afståelse af aktier, der indgår på beholdningsoversigten...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Ved afståelse af aktier, der indgår på beholdningsoversigten...\nStk. 2. Ved afståelse af aktier, der indgår på beholdningsoversigten, foretages der en opgørelse af gevinst eller tab ved afståelsen, jf. dog stk. 4(219). Opgørelsen skal ske pr. afstået aktie og foretages\npå grundlag af aktiens anskaffelsessum og afståelsessum(220). Det beløb, der følger af stk. 1, 4. pkt., anvendes som aktiens anskaffel- sessum(221). De først erhvervede aktier anses for de først afståede. Stk. 3. Medfører en opgørelse efter stk. 2 en gevinst, forfalder et beløb beregnet som fondens gevinst ved afståelsen ganget med skattesatsen i fondsbeskatningslovens § 11, stk. 1(222). I den beregnede skat gives der fradrag for anden skat, der er betalt af gevin- sten(223). For skat betalt til fremmed stat, Færøerne eller Grønland opgøres fradrag efter 2. pkt. efter reglerne i ligningslovens § 33, stk. 1. Overstiger den beregnede skat den skat, der er betalt her til landet og til udlandet, forfalder det overskydende beløb til betaling. Stk. 4. Ved modtagelse af udbytter på aktier, jf. ligningslovens § 16 A, der indgår på beholdningsoversigten, forfalder et beløb, der beregnes med skattesatsen i fondsbeskatningslovens § 11, stk. 1, af udbytterne. I den beregnede skat gives der fradrag for skat, der er betalt af udbyttet, og fradrag efter reglerne i ligningslovens § 33, stk. 1, for skat betalt til fremmed stat, Færøerne eller Grøn- land(224). Overstiger den beregnede skat den skat, der er betalt her til landet eller til udlandet, forfalder det overskydende beløb til betaling. 1. pkt. omfatter ikke udbytte, der udloddes til dækning af fondens udgifter direkte forbundet med ejerskabet til de overdragne aktier(225).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.505621",
+    "prompt_hash": "790cd771aa840e046381100cd610b6cc",
+    "version": "1.0"
+  }
+}

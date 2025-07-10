@@ -1,0 +1,45 @@
+{
+  "law": "Kulbrinteskatteloven",
+  "section": "§ 2",
+  "subsection": "stk. 3",
+  "main_rule": "For selskaber m.v. omfattet af kulbrinteskatteloven omfatter stk. 2, nr. 1-3, tillige oplysninger vedrørende selskabets kulbrinteindkomst m.v.",
+  "conditions": [
+    "omfattet af kulbrinteskatteloven"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2, nr. 1-3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "kulbrinteindkomst",
+    "selskaber"
+  ],
+  "metadata": {
+    "law_id": "kulbrinteskatteloven",
+    "year": 2025,
+    "title": "Stk. 3. For selskaber m.v. omfattet af kulbrinteskatteloven",
+    "chunk_id": "d3f8e9b2-5c4b-4f8e-9a3b-2f8e9b2c4b5f",
+    "structure_id": "2.22.2",
+    "summary": "Bestemmelsen beskriver, at selskaber omfattet af kulbrinteskatteloven skal inkludere oplysninger om kulbrinteindkomst i henhold til stk. 2, nr. 1-3."
+  },
+  "embedding_text": "Stk. 3. For selskaber m.v. omfattet af kulbrinteskatteloven omfatter stk. 2, nr. 1-3, tillige oplysninger vedrørende selskabets kulbrinteindkomst m.v.",
+  "quality_score": 0.9,
+  "tags": [
+    "kulbrinteskatteloven",
+    "kulbrinteindkomst"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "kulbrinteskatteloven",
+      "kulbrinteindkomst"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:47.206324",
+    "prompt_hash": "4a2c02f928669e4ea6e87f2cabb7ef86",
+    "version": "1.0"
+  }
+}

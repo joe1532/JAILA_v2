@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 10",
+  "main_rule": "7-9 kan ikke overstige den skattepligtiges andel af selskabets samlede skattepligtige indkomst efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 10",
+    "stk. 7",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "CFC-regler",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "CFC-regler",
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. CFC-indkomsten efter stk. 7-9 kan ikke overstige den skattep...",
+    "chunk_id": "39c82baf-0996-4407-a1f1-8d3c0ed2b006",
+    "structure_id": "128.9",
+    "summary": "Fallback chunk for Stk. 10. CFC-indkomsten efter stk. 7-9 kan ikke overstige den skattep...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. CFC-indkomsten efter stk. 7-9 kan ikke overstige den skattep...\nStk. 10. CFC-indkomsten efter stk. 7-9 kan ikke overstige den skattepligtiges andel af selskabets samlede skattepligtige indkomst efter stk. 4 og 5.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.411572",
+    "prompt_hash": "57ee09a13022c48bbb8fc0608444b474",
+    "version": "1.0"
+  }
+}

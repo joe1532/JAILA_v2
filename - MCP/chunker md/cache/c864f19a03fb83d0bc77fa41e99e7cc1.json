@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(141) En afgiftspligtig, der ønsker afgiftstilsvaret ændret,..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (141) En afgiftspligtig, der ønsker afgiftstilsvaret ændret,...",
+    "chunk_id": "af14780b-4626-4e2f-b357-90b643d19067",
+    "structure_id": "3.18.1",
+    "summary": "Fallback chunk for Stk. 2. (141) En afgiftspligtig, der ønsker afgiftstilsvaret ændret,...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (141) En afgiftspligtig, der ønsker afgiftstilsvaret ændret,...\nStk. 2. (141) En afgiftspligtig, der ønsker afgiftstilsvaret ændret, skal senest 3 år efter angivelsesfristens udløb fremlægge oplysninger af faktisk eller retlig karakter, der kan begrunde ændringen. Tilsvarende skal en virksomhed eller en person, der ønsker godtgørelse af afgift, senest 3 år efter det tidspunkt, hvor kravet om godtgørelse tidligst kunne gøres gældende, fremlægge oplysninger af faktisk eller retlig karakter, der kan begrunde godtgørelse af afgiften.\nEkstraordinær fastsættelse af afgiftstilsvar og godtgørelse af afgift",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.069298",
+    "prompt_hash": "c864f19a03fb83d0bc77fa41e99e7cc1",
+    "version": "1.0"
+  }
+}

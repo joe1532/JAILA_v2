@@ -1,0 +1,59 @@
+{
+  "law": "Ligningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 4",
+  "main_rule": "Aktier er omfattet af stk. 1, hvis værdien af porteføljeselskabets beholdning af aktier, der er optaget til handel på et reguleret marked eller en multilateral handelsfacilitet, ikke overstiger 85 pct. af porteføljeselskabets egenkapital ved udgangen af regnskabsåret.",
+  "conditions": [
+    "Værdien af aktier opgjort gennemsnitligt over det forudgående regnskabsår",
+    "Porteføljeselskabets egenkapital ved udgangen af regnskabsåret"
+  ],
+  "exceptions": [
+    "Porteføljeselskabets første regnskabsår anvender det førstkommende regnskab",
+    "Bestemmende indflydelse over selskaber uden aktier på reguleret marked"
+  ],
+  "related_sections": [
+    "§ 2",
+    "stk. 4",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [
+    "Ligningslovens § 2, stk. 2"
+  ],
+  "legal_concepts": [
+    "porteføljeselskab",
+    "egenkapital",
+    "bestemmende indflydelse"
+  ],
+  "metadata": {
+    "law_id": "ligningsloven",
+    "year": 2025,
+    "title": "Stk. 4. Det er en betingelse for, at aktier er omfattet af stk. 1",
+    "chunk_id": "d3f4b6e2-8c4b-4f9b-9f3b-2c4f5a6e7b8c",
+    "structure_id": "7.3",
+    "summary": "Stk. 4 fastsætter betingelser for, hvornår aktier i et porteføljeselskab er omfattet af stk. 1, herunder krav til aktiernes værdi i forhold til egenkapitalen og undtagelser for selskaber med bestemmende indflydelse."
+  },
+  "embedding_text": "Stk. 4. Det er en betingelse for, at aktier er omfattet af stk. 1, at værdien af porteføljeselskabets beholdning af aktier, der er optaget til handel på et reguleret marked eller en multilateral handelsfacilitet, opgjort gennemsnitligt over det forudgående regnskabsår for porteføljeselskabet ikke overstiger 85 pct. af porteføljeselskabets egenkapital ved udgangen af samme regnskabsår. Hvis porteføljeselskabet har bestemmende indflydelse, jf. ligningslovens § 2, stk. 2, over et andet selskab, ses der bort fra disse aktier.",
+  "quality_score": 0.9,
+  "tags": [
+    "porteføljeselskab",
+    "egenkapital",
+    "reguleret marked",
+    "bestemmende indflydelse"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "porteføljeselskab",
+      "egenkapital",
+      "reguleret marked",
+      "bestemmende indflydelse"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:27:43.080400",
+    "prompt_hash": "6537f5e3736684407b6d98a09f1ad550",
+    "version": "1.0"
+  }
+}

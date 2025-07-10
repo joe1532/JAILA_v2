@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 6",
+  "main_rule": "Skattepligtige omfattet af kildeskattelovens § 1 eller dødsb..",
+  "conditions": [
+    "enten betingelserne i § 16 H, stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 16",
+    "stk. 6",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "CFC-regler",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "CFC-regler",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Skattepligtige omfattet af kildeskattelovens § 1 eller dødsb...",
+    "chunk_id": "a33de0c7-e6ad-4f83-8988-eb991e87321c",
+    "structure_id": "129.4",
+    "summary": "Fallback chunk for Stk. 6. Skattepligtige omfattet af kildeskattelovens § 1 eller dødsb...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Skattepligtige omfattet af kildeskattelovens § 1 eller dødsb...\nStk. 6. Skattepligtige omfattet af kildeskattelovens § 1 eller dødsboskattelovens § 1, stk. 2, der direkte eller indirekte kontrollerer et dansk eller et udenlandsk selskab eller forening m.v. (selskabet), som har en fortrinsstilling, jf. stk. 1, 2. pkt., i en kapital-, venture- eller infrastrukturfond, skal ved opgørelsen af den skattepligtige indkomst medregne selskabets merafkast af investeringer foretaget via fonden som CFC-indkomst. Den skattepligtige anses for at have kontrol over selskabet m.v., når enten betingelserne i § 16 H, stk. 6, er opfyldt eller den skattepligtige eller dennes nærtstående som omhandlet i § 16 H, stk. 6, 3. og 4. pkt., er medstifter af fonden eller er eller har været deltager i ledelsen eller driften af fonden eller i virksomheder ejet af denne.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:42.514330",
+    "prompt_hash": "845dcc144adc594fc92e0b621993c29c",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "4ef75b0a-ee0c-497b-ad0f-3fc8ed0977de",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10.",
+      "Stk. 3. Der beregnes skat af den opgjorte gevinst efter reglerne i personskattelovens § 8 a.(269) I den beregnede skat gives der"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      592,
+      594
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:31:09.885686"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "269",
+      "char_offset": 92,
+      "context": "nskattelovens § 8 a.(269) I den beregnede ska"
+    },
+    {
+      "note_number": "270",
+      "char_offset": 248,
+      "context": "lovens § 33, stk. 1.(270) Overstiger den bere"
+    },
+    {
+      "note_number": "271",
+      "char_offset": 759,
+      "context": "onskattelovens § 8 a(271). I det omfang perso"
+    },
+    {
+      "note_number": "272",
+      "char_offset": 932,
+      "context": "v skatteværdi heraf.(272) Et beløb svarende t"
+    }
+  ],
+  "text_for_embedding": "§ 39\tA. (265) Ved henstand skal der udarbejdes en beholdningsoversigt over de aktier, som personen er ejer af på fraflytningstidspunktet. Aktier, hvor den beregnede skat, jf. § 38, stk. 5, er betalt, skal dog ikke medtages i beholdningsoversigten.(266) Ved en efterfølgende skattefri aktieombytning, fusion eller spaltning skal de aktier, der erhverves med succession, indgå på beholdningsoversigten. Endvidere etableres der en henstandssaldo, der udgøres af den beregnede skat (henstandsbeløbet).(267) Henstandsbeløbet forfalder til betaling efter reglerne i stk. 2-10. → Stk. 3. Der beregnes skat af den opgjorte gevinst efter reglerne i personskattelovens § 8 a.(269) I den beregnede skat gives der: Stk. 3. Der beregnes skat af den opgjorte gevinst efter reglerne i personskattelovens § 8 a.(269) I den beregnede skat gives der\nfradrag for skat, der er betalt til fremmed stat, Færøerne eller Grønland efter reglerne i ligningslovens § 33, stk. 1.(270) Overstiger den beregnede skat den skat, der er betalt i udlandet, forfalder det overskydende beløb til betaling. Henstandssaldoen nedskrives med beløbet, når det er betalt. Hvis opgørelsen efter stk. 2 i stedet ville have resulteret i et tab, hvi...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:31:09.885797",
+    "prompt_hash": "03255b355b22a4b2b38828bdc90e2b16",
+    "version": "1.0"
+  }
+}

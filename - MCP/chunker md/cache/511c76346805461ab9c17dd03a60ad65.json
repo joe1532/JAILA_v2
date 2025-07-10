@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Henstand kan gøres betinget af sikkerhedsstillelse for henst..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Henstand kan gøres betinget af sikkerhedsstillelse for henst...",
+    "chunk_id": "e1765353-52c6-42f4-8efc-84252cdaac9b",
+    "structure_id": "4.27.2",
+    "summary": "Fallback chunk for Stk. 4. Henstand kan gøres betinget af sikkerhedsstillelse for henst...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Henstand kan gøres betinget af sikkerhedsstillelse for henst...\nStk. 4. Henstand kan gøres betinget af sikkerhedsstillelse for henstandsbeløbet, hvis det skønnes, at meddelelse af henstand vil indebære, at muligheden for senere at inddrive kravet forringes.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.723623",
+    "prompt_hash": "511c76346805461ab9c17dd03a60ad65",
+    "version": "1.0"
+  }
+}

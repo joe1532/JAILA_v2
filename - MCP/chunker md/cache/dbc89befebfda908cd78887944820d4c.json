@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 10",
+  "subsection": "stk. 6",
+  "main_rule": "5 nævnte ydelser kan ikke fradrages i det om- fang..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 10",
+    "stk. 6",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. De i stk. 5 nævnte ydelser kan ikke fradrages i det om- fang...",
+    "chunk_id": "aa167449-9815-4b9f-80cb-6b4da7ba50ec",
+    "structure_id": "89.5",
+    "summary": "Fallback chunk for Stk. 6. De i stk. 5 nævnte ydelser kan ikke fradrages i det om- fang...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. De i stk. 5 nævnte ydelser kan ikke fradrages i det om- fang...\nStk. 6. De i stk. 5 nævnte ydelser kan ikke fradrages i det om- fang,(515) yderen som gave eller arveforskud har forpligtet sig til at udrede dem til livsarvinger eller disses ægtefæller.(516) Stedbørn og plejebørn sidestilles med livsarvinger. Bestemmelserne i 1. og 2. pkt. medfører ingen begrænsning i adgangen til at fradrage de i §§ 10 og 11 nævnte underholdsbidrag.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.927019",
+    "prompt_hash": "dbc89befebfda908cd78887944820d4c",
+    "version": "1.0"
+  }
+}

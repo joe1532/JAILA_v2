@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 2",
+  "main_rule": "1 finder ikke anvendelse i de tilfælde, der er nævnt i§ 10,§ 16, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "§ 10",
+    "§ 16",
+    "§ 18",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. I tilfælde omfattet af stk. 1 finder §§ 8, 9 og 17 ikke anve...",
+    "chunk_id": "66a65011-f0c5-4e5f-8a55-bc01a534d935",
+    "structure_id": "27.1",
+    "summary": "Fallback chunk for Stk. 2. I tilfælde omfattet af stk. 1 finder §§ 8, 9 og 17 ikke anve...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. I tilfælde omfattet af stk. 1 finder §§ 8, 9 og 17 ikke anve...\nStk. 2. I tilfælde omfattet af stk. 1 finder §§ 8, 9 og 17 ikke anven- delse.(77) Stk. 1 finder ikke anvendelse i de tilfælde, der er nævnt i§ 10,§ 16, stk. 1,og§ 18.(78)\nAktier og investeringsbeviser i aktiebaserede investeringsselskaber\nPersoner",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:42.932904",
+    "prompt_hash": "4a99647c549d4b48bdd1b2f993331961",
+    "version": "1.0"
+  }
+}

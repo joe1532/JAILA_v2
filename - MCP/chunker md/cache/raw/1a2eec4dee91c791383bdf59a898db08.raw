@@ -1,0 +1,46 @@
+{
+  "law": "Skatteloven",
+  "section": "§ 35c",
+  "subsection": "stk. 4",
+  "main_rule": "Reglerne om betaling og tilbagebetaling finder tilsvarende anvendelse.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 35",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "betaling",
+    "tilbagebetaling"
+  ],
+  "metadata": {
+    "law_id": "skatteloven",
+    "year": 2023,
+    "title": "Regler om betaling og tilbagebetaling",
+    "chunk_id": "d3f8c9a1-5b6e-4f8b-9a3e-2f5b6c9d8a1e",
+    "structure_id": "4.7.3",
+    "summary": "Reglerne om betaling og tilbagebetaling i § 35c anvendes også i sager behandlet af skatteankeforvaltningen."
+  },
+  "embedding_text": "Stk. 4. (222) Reglerne om betaling og tilbagebetaling i § 35c finder tilsvarende anvendelse i disse sager. Kapitel 13 b Klager, som behandles af skatteankeforvaltningen.",
+  "quality_score": 0.9,
+  "tags": [
+    "tilbagebetaling",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "tilbagebetaling",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:59.757699",
+    "prompt_hash": "1a2eec4dee91c791383bdf59a898db08",
+    "version": "1.0"
+  }
+}

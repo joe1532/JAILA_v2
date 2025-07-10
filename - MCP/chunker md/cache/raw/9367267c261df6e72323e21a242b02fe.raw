@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "89e8b918-d917-4e7a-a1af-e58de0454d36",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§\t35 A. § 34, bortset fra stk. 1, nr. 1, finder tilsvarende anvendelse ved overdragelse af aktier til en tidligere ejer, når overdragelsen til den tidligere ejer sker, inden for de første 5 år efter at overdrageren har erhvervet aktierne. Det er en betingelse, at overdrageren erhvervede aktierne fra den tidligere ejer, og at overdrageren indtrådte i den tidligere ejers skattemæssige stilling ved erhvervelsen. 1. og 2. pkt. finder tilsvarende anvendelse ved en tidligere ejers erhvervelse af aktier fra et dødsbo.(199)"
+    ],
+    "section_info": {
+      "paragraf": "35"
+    },
+    "line_range": [
+      496,
+      499
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:14:08.229483"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t35 A. § 34, bortset fra stk. 1, nr. 1, finder tilsvarende anvendelse ved overdragelse af aktier til en tidligere ejer, når overdragelsen til den tidligere ejer sker, inden for de første 5 år efter at overdrageren har erhvervet aktierne. Det er en betingelse, at overdrageren erhvervede aktierne fra den tidligere ejer, og",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "199",
+      "char_offset": 516,
+      "context": "ktier fra et dødsbo.(199)\nOverdragelse til er"
+    }
+  ],
+  "text_for_embedding": "§\t35 A. § 34, bortset fra stk. 1, nr. 1, finder tilsvarende anvendelse ved overdragelse af aktier til en tidligere ejer, når overdragelsen til den tidligere ejer sker, inden for de første 5 år efter at overdrageren har erhvervet aktierne. Det er en betingelse, at overdrageren erhvervede aktierne fra den tidligere ejer, og at overdrageren indtrådte i den tidligere ejers skattemæssige stilling ved erhvervelsen. 1. og 2. pkt. finder tilsvarende anvendelse ved en tidligere ejers erhvervelse af aktier fra et dødsbo.(199): §\t35 A. § 34, bortset fra stk. 1, nr. 1, finder tilsvarende anvendelse ved overdragelse af aktier til en tidligere ejer, når overdragelsen til den tidligere ejer sker, inden for de første 5 år efter at overdrageren har erhvervet aktierne. Det er en betingelse, at overdrageren erhvervede aktierne fra den tidligere ejer, og at overdrageren indtrådte i den tidligere ejers skattemæssige stilling ved erhvervelsen. 1. og 2. pkt. finder tilsvarende anvendelse ved en tidligere ejers erhvervelse af aktie...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:14:08.229841",
+    "prompt_hash": "9367267c261df6e72323e21a242b02fe",
+    "version": "1.0"
+  }
+}

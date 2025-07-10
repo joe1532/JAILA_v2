@@ -1,0 +1,62 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 1",
+  "subsection": "stk. 1",
+  "main_rule": "Told- og skatteforvaltningen kan offentliggøre oplysninger om skattepligtige.",
+  "conditions": [
+    "skattepligtig efter selskabsskattelovens § 1, stk. 1",
+    "fondsbeskatningslovens § 1"
+  ],
+  "exceptions": [
+    "fritaget for oplysningspligt efter skattekontrollovens § 4, stk. 1, nr. 3 eller 4",
+    "fondsbeskatningsloven § 15, stk. 2 eller 3"
+  ],
+  "related_sections": [
+    "§ 2, stk. 1, litra a og b",
+    "§ 17 A"
+  ],
+  "cross_references": [
+    "Skattekontrolloven § 4",
+    "Fondsbeskatningsloven § 15"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "offentliggørelse",
+    "oplysningspligt"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2025,
+    "title": "Offentliggørelse af skatteoplysninger",
+    "chunk_id": "f3a2b1c4-9d7e-4b8f-8c3d-2f5e6a7b9c8d",
+    "structure_id": "2.22.1",
+    "summary": "Told- og skatteforvaltningen kan offentliggøre visse skatteoplysninger om skattepligtige selskaber, med undtagelser for dem fritaget for oplysningspligt."
+  },
+  "embedding_text": "Stk. 2. (62) Uanset bestemmelsen i stk. 1 kan told- og skatteforvaltningen offentliggøre følgende oplysninger om skattepligtige efter selskabsskattelovens § 1, stk. 1, og § 2, stk. 1, litra a og b, og fondsbeskatningslovens § 1, medmindre de pågældende er fritaget for oplysningspligt efter skattekontrollovens § 4, stk. 1, nr. 3 eller 4, eller fondsbeskatningsloven § 15, stk. 2 eller 3.",
+  "quality_score": 0.9,
+  "tags": [
+    "selskabsskat",
+    "oplysningspligt",
+    "fradrag",
+    "underskud"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskat"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "underskud"
+    ],
+    "øvrige": [
+      "oplysningspligt"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:49:39.659472",
+    "prompt_hash": "2e28645b4d084e3762b8941e319e213e",
+    "version": "1.0"
+  }
+}

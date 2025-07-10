@@ -1,0 +1,95 @@
+{
+  "law": "kommunernes styrelse",
+  "section": "§ 4",
+  "subsection": "stk. 6",
+  "main_rule": "7 og § 10\n•\tFastsættelse af godtgørelse efter REGAL § 7 b\n•\tAfslag på anmodning om genoptagelse af afgørelser som nævnt i SFL §\n7, nr",
+  "conditions": [
+    "man er valgbar og ikke-valgbar",
+    "det skal besluttes, hvem i den relevante kreds af personer, der har kendskab til ejendomsvurdering, der skal indstilles udpeget",
+    "om, at indstillingen skal være ledsaget af en angivelse af den indstilledes kvalifikationer, er ikke videreført i det nye regelsæt"
+  ],
+  "exceptions": [
+    "bemyndiget til at kunne tilbagekalde udnævnelse af nævnsmedlemmer og suppleanter"
+  ],
+  "related_sections": [
+    "§ 4",
+    "§ 5",
+    "§ 10",
+    "§ 7",
+    "§ 35",
+    "§ 8",
+    "§ 25",
+    "§ 24",
+    "§ 2",
+    "§ 9",
+    "§ 12",
+    "stk. 6",
+    "stk. 7",
+    "stk. 2",
+    "stk. 1",
+    "stk. 8",
+    "stk. 3",
+    "stk. 5",
+    "stk. 4",
+    "nr. 1",
+    "nr. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomstår",
+    "bopæl",
+    "selvangivelse",
+    "klage",
+    "genoptagelse"
+  ],
+  "tags": [
+    "bopæl",
+    "hjemsted",
+    "skattepligt",
+    "klage",
+    "genoptagelse",
+    "selvangivelse"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl",
+      "hjemsted",
+      "skattepligt"
+    ],
+    "procedurer": [
+      "klage",
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "selvangivelse"
+    ]
+  },
+  "metadata": {
+    "law_id": "kommunernes_styrelse",
+    "year": 2021,
+    "title": "§ 4. , stk. 6, § 5, stk. 7 og § 10",
+    "chunk_id": "5896e2e4-2e95-4020-b43c-eafbd5b89540",
+    "structure_id": "5.14",
+    "summary": "Fallback chunk for § 4. , stk. 6, § 5, stk. 7 og § 10",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 4. , stk. 6, § 5, stk. 7 og § 10\n•\tFastsættelse af godtgørelse efter REGAL § 7 b\n•\tAfslag på anmodning om genoptagelse af afgørelser som nævnt i SFL §\n7, nr. 1-3\n•\tBindende svar, hvis nævnet i øvrigt har kompetence til at træffe afgørelse\nom spørgsmålet.\nUndtagelse 1 (Principielle sager)\nPrincipielle sager skal afgøres af Landsskatteretten. En sag anses for at være principiel, hvis et eller flere af følgende kriterier er opfyldt:\n•\tklagen ville kunne få konsekvenser for et større antal skattepligtige.\n•\tklagen vedrører større økonomiske værdier.\n•\tklagen angår fortolkning af væsentlig betydning for ny lovgivning eller væsentlig fortolkning af lovgivning i øvrigt.\n•\tder i sagen skal tages stilling til et EU-retligt spørgsmål af væsentlig rækkevidde.\n•\tklagen har påkaldt sig eller skønnes at ville påkalde sig større offentlig interesse.\n•\tVisiteringem foretages af Skatteankestyrelsen.\nUndtagelse 2\nKlagen udspringer af samme forhold som en sag, der allerede verserer ved Landsskatteretten. En klage kan afgøres af Landsskatteretten, hvis klagen udspringer af samme forhold som en sag, der allerede verserer ved Landsskatteretten. Visiteringen foretages af Skatteankestyrelsen, jf. SFL § 7, stk. 2.\n(28)\tVed L 2021 2193 blev foretaget en \"fejlretning\", hvor § 7, stk. 1, nr. 2, blev ændret fra »§ 4, stk. 7, § 5, stk. 8« til: »§ 4, stk. 6, § 5, stk. 7«. Henvisningen, der var indsat var forkert. Ved L 2021 203 blev registreringsafgiftslovens §§ 4 og 5 ændret, hvilket betød, at § 4, stk. 7, blev ændret til § 4, stk.\n6,\tog § 5, stk. 8, blev ændret til § 5, stk. 7.\n(29)\tEfter stk. 2 skal sager, der er omfattet af opremsningen i skatteforvaltningslovens § 7, stk. 1, af sager, der skal afgøres af motorankenævnene, i stedet for afgøres af Landsskatteretten, hvis det følger af bestemmelserne i skatteforvaltningslovens § 35 b, stk. 1, 2. eller 3. pkt. Efter disse bestemmelser skal sager, der ellers er af en type, som efter skatteforvaltningslovens § 7, stk. 1, skal afgøres af et motor...",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "juridisk kandidateksamen, cand",
+    "bestå i en uddannelse med en vis relevans for ejendomsvurdering og/eller praktisk erfaring med ejendomsvurdering",
+    "at fordelingen af pladserne fremover kommer til at fremgå af kredsinddelingsbekendtgørelsen",
+    "at nævnene som helhed får en styrket skattefaglighed",
+    "digitale løsninger i forhold til votering, som ikke mindst i lyset af det forventede store antal klager er centralt for arbejdet med at afgøre klagerne"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:39.274793",
+    "prompt_hash": "3737b378efe14ff5917531c36efede1a",
+    "version": "1.0"
+  }
+}

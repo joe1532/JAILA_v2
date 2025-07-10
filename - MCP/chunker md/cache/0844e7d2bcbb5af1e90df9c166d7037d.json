@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "",
+  "main_rule": "(1) Told- og skatteforvaltningen udøver forvaltningen af lovgivning om skatter o..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 1. (1) Told- og skatteforvaltningen udøver forvaltningen af lovgivning om skatter o...",
+    "chunk_id": "1d252526-275e-440e-b866-76eeb33793ad",
+    "structure_id": "2.1",
+    "summary": "Fallback chunk for § 1. (1) Told- og skatteforvaltningen udøver forvaltningen af lovgivning om skatter o...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 1. (1) Told- og skatteforvaltningen udøver forvaltningen af lovgivning om skatter o...\nKapitel 2\nSkatterådet",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.664693",
+    "prompt_hash": "0844e7d2bcbb5af1e90df9c166d7037d",
+    "version": "1.0"
+  }
+}

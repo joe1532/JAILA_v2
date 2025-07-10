@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3cb94fef-7628-4343-8d40-169499b36b86",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST",
+      "§ 22.\tDen skattepligtige indkomst opgøres på grundlag af indkomsten i indkomståret. Indkomståret er kalenderåret. Består skattepligten kun i en del af et år, er indkomståret det nævnte tidsrum. En selvstændigt erhvervsdrivende kan efter stk. 2 vælge et andet indkomstår end kalenderåret (forskudt indkomstår). Har den selvstændigt erhvervsdrivende et andet indkomstår end kalenderåret, opgøres den skattepligtige indkomst efter de regler, der gælder for det kalenderår, som det forskudte indkomstår træder i stedet for.(91) Et bagudforskudt indkomstår kan tidligst begynde den 1. marts i kalenderåret forud for det kalenderår, som det bagudforskudte indkomstår træder i stedet for. Et fremadforskudt indkomstår kan senest begynde den 1. februar i det kalenderår, som det fremadforskudte indkomstår træder i stedet for.",
+      "Stk. 2. (92) En selvstændigt erhvervsdrivende kan anvende et andet indkomstår end kalenderåret, hvis det er begrundet i de forhold, der gør sig gældende for den skattepligtige, såsom hensyn til sæson, brancheændring, personaleferie eller nye forretningsforbindelser. Omlægning af et indkomstår kan kun ske, såfremt alle indkomstperioder kommer til beskatning, og såfremt intet indkomstår overspringes eller dubleres. Et indkomstår, der afviger fra kalenderåret, skal begynde den første i en måned. Den selvstændigt erhvervsdrivende skal inden udløbet af det indkomstår, der ønskes omlagt, give meddelelse herom til told- og skatteforvaltningen. Ved valg af et andet indkomstår end kalenderåret skal en samlevende ægtefælle anvende samme indkomstår, jf. dog § 100, 1. pkt."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      248,
+      249
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:57:49.615207"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 22.\tDen skattepligtige indkomst opgøres på grundlag af indkomsten i indkomståret. Indkomståret er kalenderåret. Består skattepligten kun i en del af et år, er indkomståret det nævnte tidsrum. En selvstændigt erhvervsdrivende kan efter stk. 2 vælge et andet indkomstår end kalenderåret (fors",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "92",
+      "char_offset": 8,
+      "context": "Stk. 2. (92) En selvstændigt erh"
+    }
+  ],
+  "text_for_embedding": "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 22.\tDen skattepligtige indkomst opgøres på grundlag af indkomsten i indkomståret. Indkomståret er kalenderåret. Består skattepligten kun i en del af et år, er indkomståret det nævnte tidsrum. En selvstændigt erhvervsdrivende kan efter stk. 2 vælge et andet indkomstår end kalenderåret (forskudt indkomstår). Har den selvstændigt erhvervsdrivende et andet indkomstår end kalenderåret, opgøres den skattepligtige indkomst efter de regler, der gælder for det kalenderår, som det forskudte indkomstår træder i stedet for.(91) Et bagudforskudt indkomstår kan tidligst begynde den 1. marts i kalenderåret forud for det kalenderår, som det bagudforskudte indkomstår træder i stedet for. Et fremadforskudt indkomstår kan senest begynde den 1. februar i det kalenderår, som det fremadforskudte indkomstår træder i stedet for. → Stk. 2. (92) En selvstændigt erhvervsdrivende kan anvende et andet indkomstår end kalenderåret, hvis det er begrundet i de forhold, der gør sig gældende for den skattepligtige, såsom hensyn til sæson, brancheændring, personaleferie eller nye forretningsforbindelser. Omlægning af et indkomstår kan kun ske, såfremt alle indkomstperioder kommer til beskatning, og såfremt intet indkomstår overspringes eller dubleres. Et indkomstår, der afviger fra kalenderåret, skal begynde den første i en måned. Den selvstændigt erhvervsdrivende skal inden udløbet af det indkomstår, der ønskes omlagt, give meddelelse herom til told- og skatteforvaltningen. Ved valg af et andet indkomstår end kalenderåret skal en samlevende ægtefælle anvende samme indkomstår, jf. dog § 100, 1. pkt.: Stk. 2. (92) En selvstændigt erhvervsdrivende kan anvende et andet indkomstår end kalenderåret, hvis det er begrundet i de forhold, der gør sig gældende for den skattepligtige, såsom hensyn til sæson, brancheændring, personaleferie eller nye forretningsforbindelser. Omlægning af et indkomstår kan kun ske, såfremt alle indkomstperioder kommer til beskatning, og såfremt intet indkomstår overspringes eller dubleres. Et indkomstår, der afviger fra kalenderåret, skal begynde den første i en måned. De...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:57:49.615683",
+    "prompt_hash": "52bd9bd09110b972237fc77f98cd9328",
+    "version": "1.0"
+  }
+}

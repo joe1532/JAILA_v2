@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 96",
+  "subsection": "stk. 2",
+  "main_rule": "2, omhandlede tilfælde foretages indkomstansættelsen og skatteberegningen efter de regler, der gælder for det kalenderår, hvori indkomståret begynder",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 96",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. I det i § 96, stk. 2, omhandlede tilfælde foretages indkomst...",
+    "chunk_id": "e3f98b02-8ad8-407f-b83b-45dfef759e05",
+    "structure_id": "11.9.1",
+    "summary": "Fallback chunk for Stk. 2. I det i § 96, stk. 2, omhandlede tilfælde foretages indkomst...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. I det i § 96, stk. 2, omhandlede tilfælde foretages indkomst...\nStk. 2. I det i § 96, stk. 2, omhandlede tilfælde foretages indkomstansættelsen og skatteberegningen efter de regler, der gælder for det kalenderår, hvori indkomståret begynder. Den yderligere skat, der skal erlægges for det kalenderår, hvori skattepligten er ophørt, beregnes dog efter de for dette kalenderår gældende regler.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.738680",
+    "prompt_hash": "17d6509711a3a53774a38c161f3f3ccf",
+    "version": "1.0"
+  }
+}

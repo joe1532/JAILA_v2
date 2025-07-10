@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "ccac0e48-c90e-4d49-bc08-1ebd9740cf77",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651)",
+      "Stk. 4. I minimumsindkomsten indgår følgende indtægter:",
+      "4)\tGevinst på fordringer, jf. kursgevinstlovens § 14, stk. 1, i det omfang gevinsten ikke er omfattet af nr. 11. Gevinsten opgøres efter kursgevinstlovens § 26, stk. 5. Dog kan instituttet vælge at opgøre gevinst på alle konti i fremmed valuta efter gennemsnitsmetoden, jf. kursgevinstlovens § 26, stk. 4. Er gennemsnitsmetoden valgt, kan instituttet ikke senere vælge at opgøre gevinst efter kursgevinstlovens § 26, stk. 5."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      1096,
+      1097
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:55:09.745778"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 4. I minimumsindkomsten indgår følgende indtægter: → 4)\tGevinst på fordringer, jf. kursgevinstlovens § 14, stk. 1, i det omfang gevinsten ikke er omfattet af nr. 11. Gevinsten opgøre",
+  "quality_score": 0.1,
+  "text_for_embedding": "§\t16 A. (650)Ved opgørelsen af den skattepligtige indkomst medregnes udbytte af aktier, andelsbeviser og lignende værdipapirer, jf. dog stk. 4.(651) → Stk. 4. I minimumsindkomsten indgår følgende indtægter: → 4)\tGevinst på fordringer, jf. kursgevinstlovens § 14, stk. 1, i det omfang gevinsten ikke er omfattet af nr. 11. Gevinsten opgøres efter kursgevinstlovens § 26, stk. 5. Dog kan instituttet vælge at opgøre gevinst på alle konti i fremmed valuta efter gennemsnitsmetoden, jf. kursgevinstlovens § 26, stk. 4. Er gennemsnitsmetoden valgt, kan instituttet ikke senere vælge at opgøre gevinst efter kursgevinstlovens § 26, stk. 5.: 4)\tGevinst på fordringer, jf. kursgevinstlovens § 14, stk. 1, i det omfang gevinsten ikke er omfattet af nr. 11. Gevinsten opgøres efter kursgevinstlovens § 26, stk. 5. Dog kan instituttet vælge at opgøre gevinst på alle konti i fremmed valuta efter gennemsnitsmetoden, jf. kursgevinstlovens § 26, stk. 4. Er gennemsnitsmetoden valgt, kan instituttet ikke senere vælge at opgøre gevinst efter kursgevinstlovens § 26, stk. 5....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:09.745892",
+    "prompt_hash": "242bb0c0e4a23b1bebebd8e5c62338cb",
+    "version": "1.0"
+  }
+}

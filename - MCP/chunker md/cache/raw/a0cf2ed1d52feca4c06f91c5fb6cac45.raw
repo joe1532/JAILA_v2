@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "4688d73f-89c8-4e6d-9d19-d645be922747",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler:",
+      "4.\tpersoner, som af den danske stat, regioner, kommuner eller andre offentlige institutioner m.v. er udsendt til tjeneste uden for riget,(5) og som ikke er omfattet af bestemmelserne foran under nr. 1 og 2, samt de med disse personer samlevende ægtefæller og de hos dem hjemmeværende børn, der ikke er fyldt 18 år ved indkomstårets begyndelse, når de pågældende ægtefæller og børn ikke er undergivet indkomstbeskatning til fremmed stat efter reglerne for derboende personer."
+    ],
+    "section_info": {
+      "nummer": "4"
+    },
+    "line_range": [
+      20,
+      21
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:00:09.744607"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → 4.\tpersoner, som af den danske stat, regioner, kommuner eller andre offentlige institutioner m.v. er udsendt til tjeneste uden for riget,(5) og som ikke er omfattet af bestemmelserne foran under nr. 1",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "5",
+      "char_offset": 137,
+      "context": "este uden for riget,(5) og som ikke er omfa"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 1.\t(1) Pligt til at svare indkomstskat til staten i overensstemmelse med reglerne i denne lov påhviler: → 4.\tpersoner, som af den danske stat, regioner, kommuner eller andre offentlige institutioner m.v. er udsendt til tjeneste uden for riget,(5) og som ikke er omfattet af bestemmelserne foran under nr. 1 og 2, samt de med disse personer samlevende ægtefæller og de hos dem hjemmeværende børn, der ikke er fyldt 18 år ved indkomstårets begyndelse, når de pågældende ægtefæller og børn ikke er undergivet indkomstbeskatning til fremmed stat efter reglerne for derboende personer.: 4.\tpersoner, som af den danske stat, regioner, kommuner eller andre offentlige institutioner m.v. er udsendt til tjeneste uden for riget,(5) og som ikke er omfattet af bestemmelserne foran under nr. 1 og 2, samt de med disse personer samlevende ægtefæller og de hos dem hjemmeværende børn, der ikke er fyldt 18 år ved indkomstårets begyndelse, når de pågældende ægtefæller og børn ikke er undergivet indkomstbeskatning til fremmed stat efter reglerne for derboende personer....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:00:09.744701",
+    "prompt_hash": "a0cf2ed1d52feca4c06f91c5fb6cac45",
+    "version": "1.0"
+  }
+}

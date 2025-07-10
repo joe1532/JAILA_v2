@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "878af2c6-ea0e-4221-b10f-113de7a1036f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 46.\tVed opgørelsen af gevinst og tab på børsnoterede aktier, jf. § 3, nr. 1 og 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, omfattet af § 12 og § 13 A, der er erhvervet før den 1. januar 2006, og som pr. 31. december 2005 indgår i en beholdning af børsnoterede aktier med en samlet kursværdi over den grænse, der er nævnt i § 4, stk. 2, 3. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, kan personer for de aktier, som efter § 7, stk. 1, i lovbekendtgørelse nr. 835 af 29. august 2005 har fået tildelt en særlig indgangsværdi, vælge at anvende denne særlige indgangsværdi, dvs. aktiernes kursværdi på tidspunktet for overskridelsen af grænsen, i stedet for anskaffelsessummen. For skatteydere med forskudt indkomstår kan kursværdien pr. 31. december 2005 anvendes som særlig indgangsværdi for de børsnoterede aktier, som den skattepligtige har erhvervet 3 år eller mere forud for den 31. december 2005, hvis skatteyderen ikke har fået fastsat særlig indgangsværdi for aktierne efter § 7, stk. 1, i lovbekendtgørelse nr. 835 af 29. august 2005. Reglerne i § 44, stk. 1, 4.-6. pkt., finder tilsvarende anvendelse. Valget skal træffes samlet for alle aktier i hvert selskab.(305) Et fradragsberettiget eller et modregningsberettiget tab kan dog ikke overstige forskellen mellem afståelsessummen og den særligt tildelte indgangsværdi efter § 7, stk. 1, i lovbekendtgørelse nr. 835 af 29. august 2005 eller den særligt tildelte indgangsværdi efter 2. pkt.(306)",
+      "Stk. 12. For personer, der i forbindelse med ophør af skattepligt eller flytning af skattemæssigt hjemsted inden den 1. januar 2004 har fået henstand med betaling af den beregnede skat efter reglerne i § 13 a i lovbekendtgørelse nr. 2 af 4. januar 2004, er kravet om sikkerhedsstillelse og beregning af tillæg til henstandsbeløbet bortfaldet.(317) Kravet om sikkerhedsstillelse er dog kun bortfaldet for de personer, der ved skattepligtsophøret blev skattepligtige til et land, der er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 76/308/EØF af 15. marts 1976, som ændret ved Rådets direktiv 79/1071/EØF af 6. december 1979, Rådets direktiv 92/108/EØF af 14. december 1992 og Rådets direktiv 2001/44/EF af 15. juni 2001."
+    ],
+    "section_info": {
+      "stykke": "12"
+    },
+    "line_range": [
+      683,
+      684
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:46:10.685327"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 46.\tVed opgørelsen af gevinst og tab på børsnoterede aktier, jf. § 3, nr. 1 og 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, omfattet af § 12 og § 13 A, der er erhvervet før den 1. januar 2006, og som pr. 31. december 2005 indgår i en beholdning af børsnoterede aktier med en samlet kursværdi over den grænse, der er n",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "317",
+      "char_offset": 342,
+      "context": "sbeløbet bortfaldet.(317) Kravet om sikkerhed"
+    }
+  ],
+  "text_for_embedding": "§ 46.\tVed opgørelsen af gevinst og tab på børsnoterede aktier, jf. § 3, nr. 1 og 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, omfattet af § 12 og § 13 A, der er erhvervet før den 1. januar 2006, og som pr. 31. december 2005 indgår i en beholdning af børsnoterede aktier med en samlet kursværdi over den grænse, der er nævnt i § 4, stk. 2, 3. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, kan personer for de aktier, som efter § 7, stk. 1, i lovbekendtgørelse nr. 835 af 29. august 2005 har fået tildelt en særlig indgangsværdi, vælge at anvende denne særlige indgangsværdi, dvs. aktiernes kursværdi på tidspunktet for overskridelsen af grænsen, i stedet for anskaffelsessummen. For skatteydere med forskudt indkomstår kan kursværdien pr. 31. december 2005 anvendes som særlig indgangsværdi for de børsnoterede aktier, som den skattepligtige har erhvervet 3 år eller mere forud for den 31. december 2005, hvis skatteyderen ikke har fået fastsat særlig indgangsværdi for aktierne efter § 7, stk. 1, i lovbekendtgørelse nr. 835 af 29. august 2005. Reglerne i § 44, stk. 1, 4.-6. pkt., finder tilsvarende anvendelse. Valget skal træffes samlet for alle aktier i hvert selskab.(305) Et fradragsberettiget eller et modregningsberettiget tab kan dog ikke overstige forskellen mellem afståelsessummen og den særligt tildelte indgangsværdi efter § 7, stk. 1, i lovbekendtgørelse nr. 835 af 29. august 2005 eller den særligt tildelte indgangsværdi efter 2. pkt.(306) → Stk. 12. For personer, der i forbindelse med ophør af skattepligt eller flytning af skattemæssigt hjemsted inden den 1. januar 2004 har fået henstand med betaling af den beregnede skat efter reglerne i § 13 a i lovbekendtgørelse nr. 2 af 4. januar 2004, er kravet om sikkerhedsstillelse og beregning af tillæg til henstandsbeløbet bortfaldet.(317) Kravet om sikkerhedsstillelse er dog kun bortfaldet for de personer, der ved skattepligtsophøret blev skattepligtige til et land, der er omfattet af overenskomst af 7. december 1989 mellem de nordiske lande om bistand i skattesager eller Rådets direktiv 76/308/EØF af 15. marts 1976, som ændret ved Rådets direktiv 79/1071/EØF af 6. december 1979, Rådets direktiv 92/108/EØF af 14. december 1992 og Rådets direktiv 2001/44/EF af 15. juni 2001.: Stk. 12. For personer, der i forbindelse med ophør af skattepligt eller flytning af skattemæssigt hjemsted inden den 1. januar 2004 har fået henstand med betaling af den beregnede skat efter reglerne i § 13 a i lovbekendtgørelse nr. 2 af 4. januar 2004, er kravet om sikkerhedsstillelse og beregning af tillæg til henstandsbeløbet bortfaldet.(317) Kravet om sikkerhedsstillelse er dog kun bortfaldet for de personer, der ved skattepligtsophøret blev skattepligtige til et land, der er omfattet af ove...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:46:10.685549",
+    "prompt_hash": "1bbe8e5dc222a41410eb695219d99edb",
+    "version": "1.0"
+  }
+}

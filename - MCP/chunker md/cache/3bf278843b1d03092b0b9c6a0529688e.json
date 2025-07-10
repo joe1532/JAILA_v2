@@ -1,0 +1,70 @@
+{
+  "law": "skattenedslag for seniorer",
+  "section": "§ 5",
+  "subsection": "stk. 3",
+  "main_rule": "(16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelse..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "§ 13",
+    "§ 12",
+    "§ 33",
+    "§ 32",
+    "§ 34",
+    "§ 35",
+    "§ 29",
+    "§ 30",
+    "§ 14",
+    "stk. 3",
+    "stk. 2",
+    "stk. 4",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst",
+    "forskudsregistrering",
+    "ansættelse"
+  ],
+  "tags": [
+    "indkomstskat",
+    "moms",
+    "ejendomsskat",
+    "underskud",
+    "tab"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat",
+      "moms",
+      "ejendomsskat"
+    ],
+    "fradrag_afskrivninger": [
+      "underskud",
+      "tab"
+    ]
+  },
+  "metadata": {
+    "law_id": "skattenedslag_for_seniorer",
+    "year": 2025,
+    "title": "§ 5. (16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelse...",
+    "chunk_id": "2a1243df-1c77-4990-9ead-71f8584a6eb7",
+    "structure_id": "2.6",
+    "summary": "Fallback chunk for § 5. (16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelse...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 5. (16) Skatteankenævnene afgør klager over told- og skatteforvaltningens afgørelse...\n1)\tForskudsregistrering af indkomst.\n2)\tAnsættelse af indkomstskat.\n3)\tBindende svar efter kapitel 8, for så vidt angår spørgsmål som nævnt i nr. 1, 2 og 4-10.\n4)\tAnsættelse af underskud eller tab, der kun kan modregnes i skattepligtig indkomst fra kilder af samme art, som underskuddet eller tabet vedrører.\n5)\tAnsættelse af ejendomsværdiskat, grundskyld eller dæknings- afgift(17).\n6)\tBeregning af passivposter efter boafgiftslovens § 13 a, der ikke vedrører værdiansættelse efter boafgiftslovens §§ 12 og 12 a(18).\n7)\tBeregning af passivposter efter kildeskattelovens § 33 D.\n8)\tAnsættelse af anskaffelsessummer m.v. opgjort efter skattekontrollovens § 32, § 34, stk. 3-5, og § 35, stk. 2 og 3, for fysiske personer og dødsboer.\n9)\tBehandling af anmodninger efter skattekontrollovens § 29, stk. 4, 2. pkt., § 30, § 34, stk. 2, og § 35, stk. 2, for fysiske personer og dødsboer.\n10)\tAfgørelser efter § 14 i lov om skattenedslag for seniorer.\n11)\tSkønsmæssige ansættelser af moms efter opkrævningslovens § 5, stk. 2.\n12)\tBoafgiftslovens § 12 b, der ikke vedrører værdiansættelse efter boafgiftslovens §§ 12 og 12 a(19).",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.880043",
+    "prompt_hash": "3bf278843b1d03092b0b9c6a0529688e",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "24c180c6-1534-4215-a1ad-b195091432c2",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 44.\t(297)Gevinst og tab på børsnoterede aktier, jf. § 3, nr. 1 og 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, der er erhvervet før den 1. januar 2006, der indgår i en beholdning af børsnoterede aktier, jf. § 4, stk. 2, 2. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, og som pr. 31. december 2005 har en samlet kursværdi på eller under den grænse, der er nævnt i § 4, stk. 2, 3. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, medregnes ikke ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 3-5.(298) Ved opgørelsen af kursværdien pr. 31. december 2005 anses aktier, som kun omsættes på NASDAQ, for at være unoterede, medmindre den skattepligtige vælger, at aktierne skal anses for at være børsnoterede. Valget skal gælde hele den skattepligtiges beholdning af aktier, som pr. 31. december 2005 kun omsættes på NASDAQ, og valget skal skriftligt meddeles told- og skatteforvaltningen, inden disse aktier afstås, dog senest inden udløbet af fristen for indgivelse af selvangivelsen for indkomståret 2005. Har den skattepligtige for hele perioden fra og med indkomstårets begyndelse til og med den 31. december 2005 været samlevende med en ægtefælle, jf. kildeskattelovens § 4, medregnes ægtefællens beholdning af børsnoterede aktier, jf. § 4, stk. 2, 2. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005. Beløbsgrænsen udgør i dette tilfælde den grænse, der er nævnt i § 4, stk. 2, 5. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005.(299) Ved en samlevende ægtefælles dødsfald i perioden fra og med indkomstårets begyndelse til og med den 31. december 2005 anses samlivet i denne henseende for ophævet med udgangen af kalenderåret 2005."
+    ],
+    "section_info": {
+      "paragraf": "44"
+    },
+    "line_range": [
+      649,
+      650
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:40:06.602210"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** § 44.\t(297)Gevinst og tab på børsnoterede aktier, jf. § 3, nr. 1 og 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, der er erhvervet før den 1. januar 2006, der indgår i en beholdning af børsnoterede aktier, jf. § 4, stk. 2, 2. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, og som pr. 31. december 2005 har en saml",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "297",
+      "char_offset": 6,
+      "context": "§ 44.\t(297)Gevinst og tab på bø"
+    },
+    {
+      "note_number": "298",
+      "char_offset": 527,
+      "context": "t, jf. dog stk. 3-5.(298) Ved opgørelsen af k"
+    },
+    {
+      "note_number": "299",
+      "char_offset": 1471,
+      "context": " af 29. august 2005.(299) Ved en samlevende æ"
+    }
+  ],
+  "text_for_embedding": "§ 44.\t(297)Gevinst og tab på børsnoterede aktier, jf. § 3, nr. 1 og 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, der er erhvervet før den 1. januar 2006, der indgår i en beholdning af børsnoterede aktier, jf. § 4, stk. 2, 2. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, og som pr. 31. december 2005 har en samlet kursværdi på eller under den grænse, der er nævnt i § 4, stk. 2, 3. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, medregnes ikke ved opgørelsen af den skattepligtige indkomst, jf. dog stk. 3-5.(298) Ved opgørelsen af kursværdien pr. 31. december 2005 anses aktier, som kun omsættes på NASDAQ, for at være unoterede, medmindre den skattepligtige vælger, at aktierne skal anses for at være børsnoterede. Valget skal gælde hele den skattepligtiges beholdning af aktier, som pr. 31. december 2005 kun omsættes på NASDAQ, og valget skal skriftligt meddeles told- og skatteforvaltningen, inden disse aktier afstås, dog senest inden udløbet af fristen for indgivelse af selvangivelsen for indkomståret 2005. Har den skattepligtige for hele perioden fra og med indkomstårets begyndelse til og med den 31. december 2005 været samlevende med en ægtefælle, jf. kildeskattelovens § 4, medregnes ægtefællens beholdning af børsnoterede aktier, jf. § 4, stk. 2, 2. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005. Beløbsgrænsen udgør i dette tilfælde den grænse, der er nævnt i § 4, stk. 2, 5. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005.(299) Ved en samlevende ægtefælles dødsfald i perioden fra og med indkomstårets begyndelse til og med den 31. december 2005 anses samlivet i denne henseende for ophævet med udgangen af kalenderåret 2005.: § 44.\t(297)Gevinst og tab på børsnoterede aktier, jf. § 3, nr. 1 og 2, i lovbekendtgørelse nr. 171 af 6. marts 2009, der er erhvervet før den 1. januar 2006, der indgår i en beholdning af børsnoterede aktier, jf. § 4, stk. 2, 2. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, og som pr. 31. december 2005 har en samlet kursværdi på eller under den grænse, der er nævnt i § 4, stk. 2, 3. pkt., i lovbekendtgørelse nr. 835 af 29. august 2005, medregnes ikke ved opgørelsen af den skattepligtige ...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:40:06.603039",
+    "prompt_hash": "8bcb2d69572c5fc33c5947afce16b2a5",
+    "version": "1.0"
+  }
+}

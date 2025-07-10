@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 8",
+  "subsection": "stk. 2",
+  "main_rule": "(324)(325)Fysiske personer, der ejer vedvarende energianlæg omfattet af § 2, ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 8",
+    "§ 2",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2012,
+    "title": "§ 8. P. (324)(325)Fysiske personer, der ejer vedvarende energianlæg omfattet af § 2, ...",
+    "chunk_id": "9d978291-72d1-4ccf-bac0-c968445dcc50",
+    "structure_id": "67",
+    "summary": "Fallback chunk for § 8. P. (324)(325)Fysiske personer, der ejer vedvarende energianlæg omfattet af § 2, ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 8. P. (324)(325)Fysiske personer, der ejer vedvarende energianlæg omfattet af § 2, ...\ndog afgørende. Kravet i 2. pkt. om, at valget skal omfatte alle vedvarende energi-anlæg, omfatter ikke vedvarende energi-anlæg, hvor der den 20. november 2012 eller senere er indgået bindende aftale om køb af anlægget, og hvor ejeren senest den 19. november 2012 indgik bindende aftale om køb af et andet vedvarende energianlæg og for dette anlæg har valgt ikke at anvende stk. 2 og 3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.657988",
+    "prompt_hash": "a3d66e5de94fafcbe22c85a9aa8c345f",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "law": "Skattelovgivningen",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Ingen kan samtidig være medlem af eller stedfortræder i et skatteankenævn, et vurderingsankenævn, et motorankenævn, Skatterådet eller Landsskatteretten.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "medlem",
+    "stedfortræder",
+    "skatteankenævn",
+    "vurderingsankenævn",
+    "motorankenævn",
+    "Skatterådet",
+    "Landsskatteretten"
+  ],
+  "metadata": {
+    "law_id": "skattelovgivningen",
+    "year": 2023,
+    "title": "Stk. 2. Ingen kan samtidig være medlem af eller stedfortræder i et skatteankenævn...",
+    "chunk_id": "d3f9c5b2-8f3b-4b6e-9c5e-2f9b6e8c5b2d",
+    "structure_id": "2.19.1",
+    "summary": "Ingen kan samtidig være medlem af eller stedfortræder i flere skatteorganer."
+  },
+  "embedding_text": "Stk. 2. Ingen kan samtidig være medlem af eller stedfortræder i et skatteankenævn, et vurderingsankenævn, et motorankenævn, Skatterådet eller Landsskatteretten.",
+  "quality_score": 0.9,
+  "tags": [
+    "skatteankenævn",
+    "vurderingsankenævn",
+    "landsskatteretten"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteankenævn",
+      "vurderingsankenævn",
+      "landsskatteretten"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:48:59.776038",
+    "prompt_hash": "4a128c86cd456439fad441aa16cec2d9",
+    "version": "1.0"
+  }
+}

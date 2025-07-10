@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "",
+  "main_rule": "(81) Ved opgørelsen af den skattepligtige indkomst kan kurstab ved indfrielse af..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1996,
+    "title": "§ 6. (81) Ved opgørelsen af den skattepligtige indkomst kan kurstab ved indfrielse af...",
+    "chunk_id": "f51dfffe-6ba7-4347-acf2-a6e3d94c351c",
+    "structure_id": "21",
+    "summary": "Fallback chunk for § 6. (81) Ved opgørelsen af den skattepligtige indkomst kan kurstab ved indfrielse af...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 6. (81) Ved opgørelsen af den skattepligtige indkomst kan kurstab ved indfrielse af...\n1. pkt. er betinget af, at indfrielsen sker ved optagelse inden 1. januar 1996 af et realkreditlån med mindst samme løbetid som restløbetiden på det lån, der indfries. Indfries flere kontantlån optaget før 19. maj 1993 ved optagelse af ét realkreditlån, er fradragsretten efter 1. pkt. betinget af, at løbetiden på det nye lån mindst svarer til et vejet gennemsnit af restløbetiden på de lån, der indfries, sammenvejet efter størrelsen afde pågældende låns obligationsrestgæld på indfrielsestidspunktet. Endvidere er fradragsretten efter 1. pkt. betinget af, at der maksimalt forløber 1 år mellem de to transaktioner - indfrielse og optagelse - samt at der, hvor indfrielsen af kontantlånet sker før optagelsen af det nye realkreditlån, er afgivet et lånetilbud på det nye realkreditlån forinden indfrielsen.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.175074",
+    "prompt_hash": "6abb9c0079b8c867c7098999be3cea69",
+    "version": "1.0"
+  }
+}

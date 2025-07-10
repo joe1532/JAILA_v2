@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 47",
+  "subsection": "",
+  "main_rule": "Retsplejelovens § 343 om adgang til at kræve syn og skøn(263) udmeldt ved de alm..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 47",
+    "§ 343",
+    "§ 13"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "værdiansættelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "værdiansættelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 47. Retsplejelovens § 343 om adgang til at kræve syn og skøn(263) udmeldt ved de alm...",
+    "chunk_id": "60064bd4-fede-47ce-9b7c-7f2535e66387",
+    "structure_id": "4.24",
+    "summary": "Fallback chunk for § 47. Retsplejelovens § 343 om adgang til at kræve syn og skøn(263) udmeldt ved de alm...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 47. Retsplejelovens § 343 om adgang til at kræve syn og skøn(263) udmeldt ved de alm...\n1)\tSager om efterprøvelse af passivposter efter boafgiftslovens § 13 a.\n2)\tSager om vurdering af fast ejendom.\n3)\tSager om registrering af køretøjer.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.680535",
+    "prompt_hash": "68780aaba6a3fc0323f59407a7d2bd2c",
+    "version": "1.0"
+  }
+}

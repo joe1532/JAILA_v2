@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 2",
+  "main_rule": "For de investeringsinstitutter, der har mindre end otte delt..",
+  "conditions": [
+    "at kunne fradrage tab, at investeringsinstituttet ikke investerer i fordringer på selskaber, som en deltager i investeringsinstituttet er koncernforbundet med efter kursgevinstlovens § 4, stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. For de investeringsinstitutter, der har mindre end otte delt...",
+    "chunk_id": "e42913eb-4376-44c9-ab67-3023b3254355",
+    "structure_id": "32.1",
+    "summary": "Fallback chunk for Stk. 2. For de investeringsinstitutter, der har mindre end otte delt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. For de investeringsinstitutter, der har mindre end otte delt...\nStk. 2. For de investeringsinstitutter, der har mindre end otte deltagere, er det en betingelse for at kunne fradrage tab, at investeringsinstituttet ikke investerer i fordringer på selskaber, som en deltager i investeringsinstituttet er koncernforbundet med efter kursgevinstlovens § 4, stk. 2.\nInvesteringsbeviser i aktiebaserede investeringsinstitutter med minimumsbeskatning\nPersoner",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.755160",
+    "prompt_hash": "9db01145ad8234fd2834719565ec32ad",
+    "version": "1.0"
+  }
+}

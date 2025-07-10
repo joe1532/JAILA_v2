@@ -1,0 +1,52 @@
+{
+  "law": "",
+  "section": "§ 20",
+  "subsection": "stk. 1",
+  "main_rule": "### 9) Erhverver indkomst i form af udbetalinger som nævnt i pensionsbeskatningslovens § 20, stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "§ 46",
+    "§ 49",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "indkomstskat",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "9) Erhverver indkomst i form af udbetalinger som nævnt i pensionsbeskatningslovens § 20, stk. 1 og 2, indkomstskat",
+    "chunk_id": "47d731db-f822-4100-ae3f-f507e67ca05e",
+    "structure_id": "1.2.9",
+    "summary": "Fallback chunk for 9) Erhverver indkomst i form af udbetalinger som nævnt i pensionsbeskatningslovens § 20, stk. 1 og 2, indkomstskat",
+    "status": "fallback"
+  },
+  "embedding_text": "9) Erhverver indkomst i form af udbetalinger som nævnt i pensionsbeskatningslovens § 20, stk. 1 og 2, indkomstskat\ntepligtige udbetalinger omfattet af pensionsbeskatningslovens § 46, stk. 1, indkomst i form af kontante udbetalinger af efterlønsbidrag som nævnt i pensionsbeskatningslovens § 49 A, stk. 3 og 5, samt indkomst i form af kontante tilbagebetalinger af fleksydelsesbidrag som nævnt i pensionsbeskatningslovens § 49 B, stk. 3 og 5.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:29:30.012983",
+    "prompt_hash": "71706db3c679f0352b131219db2d6df2",
+    "version": "1.0"
+  }
+}

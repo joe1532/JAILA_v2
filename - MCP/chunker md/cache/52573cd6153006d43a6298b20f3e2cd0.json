@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "2, er bindende for både den skatte- eller afgiftspligtige og skattemyndighederne",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (189)En afgørelse, der træffes efter stk. 2, er bindende for...",
+    "chunk_id": "79ba3cee-c624-457a-8e5d-bc0967ccc385",
+    "structure_id": "3.26.5",
+    "summary": "Fallback chunk for Stk. 6. (189)En afgørelse, der træffes efter stk. 2, er bindende for...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (189)En afgørelse, der træffes efter stk. 2, er bindende for...\nStk. 6. (189)En afgørelse, der træffes efter stk. 2, er bindende for både den skatte- eller afgiftspligtige og skattemyndighederne.\nKapitel 13\nDigital kommunikation",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.290908",
+    "prompt_hash": "52573cd6153006d43a6298b20f3e2cd0",
+    "version": "1.0"
+  }
+}

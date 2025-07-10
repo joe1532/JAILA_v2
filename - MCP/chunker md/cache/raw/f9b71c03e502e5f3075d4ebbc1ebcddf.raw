@@ -1,0 +1,50 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2",
+  "subsection": "stk. 1",
+  "main_rule": "Personer, der er fuldt skattepligtige til Danmark, beskattes af deres samlede indkomst, uanset hvor i verden den er erhvervet.",
+  "conditions": [
+    "fuld skattepligt",
+    "samlet indkomst"
+  ],
+  "exceptions": [
+    "diplomatisk personale",
+    "EU-borgere"
+  ],
+  "related_sections": [
+    "§ 3",
+    "§ 4"
+  ],
+  "cross_references": [
+    "Ligningsloven § 16"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomstbeskatning"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "Kildeskatteloven",
+    "chunk_id": "d3f8c9b2-7e4f-4f9b-9b8e-2a5f3b6e9c4a",
+    "structure_id": "",
+    "summary": "Kildeskatteloven § 2, stk. 1 fastsætter, at personer med fuld skattepligt til Danmark beskattes af deres samlede indkomst globalt."
+  },
+  "embedding_text": "Kildeskatteloven § 2, stk. 1: Personer, der er fuldt skattepligtige til Danmark, beskattes af deres samlede indkomst, uanset hvor i verden den er erhvervet. Undtagelser inkluderer diplomatisk personale og EU-borgere. Relaterede paragraffer: § 3, § 4. Se også Ligningsloven § 16.",
+  "quality_score": 0.95,
+  "tags": [
+    "kildeskat"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "kildeskat"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:29.003259",
+    "prompt_hash": "f9b71c03e502e5f3075d4ebbc1ebcddf",
+    "version": "1.0"
+  }
+}

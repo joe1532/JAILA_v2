@@ -1,0 +1,51 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 2",
+  "subsection": "stk. 2",
+  "main_rule": "Gevinst og tab ved udlodning af likvidationsprovenu af aktier er skattefri.",
+  "conditions": [
+    "udlodning i kalenderåret for endelig opløsning",
+    "betingelser i stk. 1"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattefrihed",
+    "likvidationsprovenu",
+    "aktier"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Gevinst og tab ved udlodning af likvidationsprovenu",
+    "chunk_id": "b7f3c9d4-5e6b-4a2e-9f1f-3b8e9c2d7f4a",
+    "structure_id": "21.1",
+    "summary": "Gevinst og tab ved udlodning af likvidationsprovenu af aktier er skattefri under betingelserne i stk. 1, når udlodningen sker i opløsningsåret."
+  },
+  "embedding_text": "Stk. 2. Gevinst og tab ved udlodning af likvidationsprovenu af aktier m.v. som nævnt i stk. 1 er skattefri under samme betingelser som nævnt i stk. 1, når udlodningen finder sted i det kalenderår, hvori selskabet m.v. endeligt opløses.",
+  "quality_score": 0.9,
+  "tags": [
+    "likvidationsprovenu",
+    "tab",
+    "skattelov"
+  ],
+  "tag_confidence": 0.9666666666666667,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "likvidationsprovenu",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:30:19.145674",
+    "prompt_hash": "379e9bb3e87bf81c89103314f545e42d",
+    "version": "1.0"
+  }
+}

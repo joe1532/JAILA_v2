@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Er der flere stiftere eller indskydere i en trust, fordeles ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Er der flere stiftere eller indskydere i en trust, fordeles ...",
+    "chunk_id": "9886fc19-3210-4bbb-b3c8-f5cd2d2105bf",
+    "structure_id": "131.2",
+    "summary": "Fallback chunk for Stk. 3. Er der flere stiftere eller indskydere i en trust, fordeles ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Er der flere stiftere eller indskydere i en trust, fordeles ...\nStk. 3. Er der flere stiftere eller indskydere i en trust, fordeles indkomsten forholdsmæssigt efter handelsværdien af de indskudte aktiver på stiftelsestidspunktet. Ved efterfølgende indskud foretages en ny beregning af indkomstfordelingen baseret på stifteres og indskyderes andel af handelsværdien af aktiverne i trusten inden indskuddet og handelsværdien af aktiverne ved det efterfølgende indskud. I det indkomstår, hvor det efterfølgende indskud foretages, skal der alene fordeles en forholdsmæssig del til det efterfølgende indskud svarende til den andel, perioden fra indskuddet til udløbet af indkomståret udgør af indkomståret.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.810969",
+    "prompt_hash": "fe48aa93059d4a0467cd9d53628be851",
+    "version": "1.0"
+  }
+}

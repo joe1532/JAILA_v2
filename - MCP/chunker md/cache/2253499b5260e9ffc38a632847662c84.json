@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 3",
+  "main_rule": "For ejendomme, der har fået afløst jordrentepligt, opgøres a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "§ 5",
+    "stk. 3",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1993,
+    "title": "Stk. 3. For ejendomme, der har fået afløst jordrentepligt, opgøres a...",
+    "chunk_id": "d11012de-cb09-4f6a-9d5d-f3aa0a8f0a2e",
+    "structure_id": "15.2",
+    "summary": "Fallback chunk for Stk. 3. For ejendomme, der har fået afløst jordrentepligt, opgøres a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. For ejendomme, der har fået afløst jordrentepligt, opgøres a...\nStk. 3. For ejendomme, der har fået afløst jordrentepligt, opgøres anskaffelsessummen som afløsningssummen for jordrenten med et tillæg for bygningsværdien. Skatteministeren fastsætter regler om beregning af dette tillæg.(71) Anskaffelsessummen omregnes efter § 4, stk. 1, og reguleres efter § 5 og § 5 A.(72) For ejendomme, der har fået afløst jordrentepligt før den 19. maj 1993, opgøres anskaffelsessummen efter reglerne i § 4, stk. 3. Ved opgørelsen af anskaffelsessummen efter § 4, stk. 3, 3. pkt., benyttes afløsningssummen for jordrenten med et tillæg for bygningsværdien samt udgifter til vedligeholdelse og forbedring, der er afholdt inden den\n1. januar 1993. Udgifter som nævnt i § 5, stk. 2, 4.-7. pkt., medregnes ikke.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:55.250412",
+    "prompt_hash": "2253499b5260e9ffc38a632847662c84",
+    "version": "1.0"
+  }
+}

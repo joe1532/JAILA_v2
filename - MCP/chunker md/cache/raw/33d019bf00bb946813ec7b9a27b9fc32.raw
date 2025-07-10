@@ -1,0 +1,49 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 10 a",
+  "subsection": "stk. 2",
+  "main_rule": "Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen kan på vegne af vurderingsankenævnet henvise en klage til Landsskatteretten.",
+  "conditions": [
+    "henvisning af klage",
+    "på vegne af vurderingsankenævnet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [
+    "§ 10 a, stk. 2"
+  ],
+  "legal_concepts": [
+    "vurderingsankenævn",
+    "Landsskatteretten",
+    "klage"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2025,
+    "title": "Stk. 2. (24)Formanden for vurderingsankenævnet eller en ansat i skat...",
+    "chunk_id": "d3f7a9b2-5c3e-4f8b-9b7e-1c2f4a8e9b3d",
+    "structure_id": "2.8.1",
+    "summary": "Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen kan henvise klager til Landsskatteretten."
+  },
+  "embedding_text": "Stk. 2. (24)Formanden for vurderingsankenævnet eller en ansat i skatteankeforvaltningen, jf. § 10 a, stk. 2, kan på vegne af vurderingsankenævnet henvise en klage til Landsskatteretten efter stk. 1.",
+  "quality_score": 0.9,
+  "tags": [
+    "vurderingsankenævn",
+    "landsskatteretten"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "vurderingsankenævn",
+      "landsskatteretten"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:43:35.332970",
+    "prompt_hash": "33d019bf00bb946813ec7b9a27b9fc32",
+    "version": "1.0"
+  }
+}

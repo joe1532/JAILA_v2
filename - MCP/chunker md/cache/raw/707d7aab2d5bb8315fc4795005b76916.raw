@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "5e031ebb-f94a-452d-93b9-b0b94affdb1b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 39.\t(Ophævet).",
+      "Stk. 4. I lov om skattemæssig behandling af gevinst og tab på fordringer, gæld og finansielle kontrakter (kursgevinstloven), jf. lovbekendtgørelse nr. 660 af 4. juli 1996, som ændret ved § 12 i lov nr. 1219 af 27. december 1996 og § 22 i lov nr. 1223 af 27. december 1996, ophæves §§ 1-8 B og §§ 9-12 med virkning fra og med indkomståret 1998, og §§ 8 C-8 G med virkning fra den 1. januar 1997.(124)"
+    ],
+    "section_info": {
+      "stykke": "4"
+    },
+    "line_range": [
+      391,
+      392
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:18:05.876176"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 39.\t(Ophævet). → Stk. 4. I lov om skattemæssig behandling af gevinst og tab på fordringer, gæld og finansielle kontrakter (kursgevinstloven), jf. lovbekendtgørelse nr. 660 af 4. juli 1996, som ændret ved § 12 i lov nr. 1219 af 27. december 1996 og § 22 i lov nr. 1223 af 27. december 1996, ophæves §§ 1-8 B og §§ 9-12 med virkning ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "124",
+      "char_offset": 394,
+      "context": " den 1. januar 1997.(124)"
+    }
+  ],
+  "text_for_embedding": "§ 39.\t(Ophævet). → Stk. 4. I lov om skattemæssig behandling af gevinst og tab på fordringer, gæld og finansielle kontrakter (kursgevinstloven), jf. lovbekendtgørelse nr. 660 af 4. juli 1996, som ændret ved § 12 i lov nr. 1219 af 27. december 1996 og § 22 i lov nr. 1223 af 27. december 1996, ophæves §§ 1-8 B og §§ 9-12 med virkning fra og med indkomståret 1998, og §§ 8 C-8 G med virkning fra den 1. januar 1997.(124): Stk. 4. I lov om skattemæssig behandling af gevinst og tab på fordringer, gæld og finansielle kontrakter (kursgevinstloven), jf. lovbekendtgørelse nr. 660 af 4. juli 1996, som ændret ved § 12 i lov nr. 1219 af 27. december 1996 og § 22 i lov nr. 1223 af 27. december 1996, ophæves §§ 1-8 B og §§ 9-12 med virkning fra og med indkomståret 1998, og §§ 8 C-8 G med virkning fra den 1. januar 1997.(124)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:18:05.876439",
+    "prompt_hash": "707d7aab2d5bb8315fc4795005b76916",
+    "version": "1.0"
+  }
+}

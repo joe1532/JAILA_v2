@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 3. Betales bøden i rette tid, eller bliver den efter stedfunden...",
+    "chunk_id": "2e4b3f34-53ce-4bc8-9920-f6009545bca2",
+    "structure_id": "10.16.4",
+    "summary": "Fallback chunk for Stk. 3. Betales bøden i rette tid, eller bliver den efter stedfunden...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Betales bøden i rette tid, eller bliver den efter stedfunden...\nStk. 3. Betales bøden i rette tid, eller bliver den efter stedfunden vedtagelse inddrevet eller afsonet, bortfalder videre forfølgning.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.425507",
+    "prompt_hash": "4b08b1cf6ccef0cbd22696c2e76da668",
+    "version": "1.0"
+  }
+}

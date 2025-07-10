@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "3-7 kan saldoen ikke nedskrives til mindre end 0 kr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. Ved nedskrivning af henstandssaldoen efter stk. 3-7 kan sald...",
+    "chunk_id": "1d828663-a2e6-4df3-af47-d2785c84a157",
+    "structure_id": "62.7",
+    "summary": "Fallback chunk for Stk. 8. Ved nedskrivning af henstandssaldoen efter stk. 3-7 kan sald...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. Ved nedskrivning af henstandssaldoen efter stk. 3-7 kan sald...\nStk. 8. Ved nedskrivning af henstandssaldoen efter stk. 3-7 kan saldoen ikke nedskrives til mindre end 0 kr.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.534053",
+    "prompt_hash": "5d29e5028ea8c46fa347c39696c27f6a",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 23",
+  "subsection": "stk. 2",
+  "main_rule": "Skattefri porteføljeaktier omfatter ikke aktier, der er ejet af et livsforsikringsselskab.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattefri porteføljeaktier",
+    "livsforsikringsselskab"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Stk. 2. Skattefri porteføljeaktier omfatter ikke aktier, der er ejet...",
+    "chunk_id": "d3b07384-d9a0-4f1b-8c9d-0e5f3b2c9f1e",
+    "structure_id": "7.1",
+    "summary": "Stk. 2 beskriver, at skattefri porteføljeaktier ikke inkluderer aktier ejet af livsforsikringsselskaber."
+  },
+  "embedding_text": "Stk. 2. Skattefri porteføljeaktier omfatter ikke aktier, der er ejet af et livsforsikringsselskab.",
+  "quality_score": 0.9,
+  "tags": [
+    "skattefri porteføljeaktier"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skattefri porteføljeaktier"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:27:38.225162",
+    "prompt_hash": "78b3c3940b307b46da9c4957daa3de7a",
+    "version": "1.0"
+  }
+}

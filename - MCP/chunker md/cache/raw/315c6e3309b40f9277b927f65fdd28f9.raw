@@ -1,0 +1,57 @@
+{
+  "law": "Registreringsloven",
+  "section": "§ 3",
+  "subsection": "stk. 3",
+  "main_rule": "En afgørelse om registrering af et køretøj kan ændres af told- og skatteforvaltningen, hvis den, der har anmodet om registreringen, ikke udtaler sig imod ændringen.",
+  "conditions": [
+    "anmodning om registrering",
+    "ingen indsigelse mod ændring"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1"
+  ],
+  "cross_references": [
+    "Skatterådet",
+    "skatteankeforvaltningen",
+    "Landsskatteretten"
+  ],
+  "legal_concepts": [
+    "registrering",
+    "køretøj",
+    "ændring af afgørelse"
+  ],
+  "metadata": {
+    "law_id": "registreringsloven",
+    "year": 2023,
+    "title": "Afgørelse om registrering af køretøj",
+    "chunk_id": "d3f8e7b2-9c4b-4f2d-8b5e-1a2f3c4d5e6f",
+    "structure_id": "3.19.4",
+    "summary": "Afgørelse om registrering af et køretøj kan ændres af told- og skatteforvaltningen, hvis der ikke er indsigelse fra den, der har anmodet om registreringen."
+  },
+  "embedding_text": "Stk. 3. En afgørelse om registrering af et køretøj kan ændres af told- og skatteforvaltningen, hvis den, der har anmodet om registreringen, ikke udtaler sig imod ændringen, selv om Skatterådet, skatteankeforvaltningen eller Landsskatteretten tidligere har truffet afgørelse om forholdet.",
+  "quality_score": 0.9,
+  "tags": [
+    "genoptagelse",
+    "told- og skatteforvaltning",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "told- og skatteforvaltning",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:58:24.340342",
+    "prompt_hash": "315c6e3309b40f9277b927f65fdd28f9",
+    "version": "1.0"
+  }
+}

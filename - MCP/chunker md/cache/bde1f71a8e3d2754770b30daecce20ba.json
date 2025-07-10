@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "80700925-44b2-4b7b-883c-8da6f59e6ade",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147)",
+      "Stk. 6. (152) § 22, stk. 1, omfatter ikke gæld, der er stiftet før den 11. december 1985."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      439,
+      440
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:26:53.787549"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 6. (152) § 22, stk. 1, omfatter ikke gæld, der er stiftet før den 11. december 1985.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON O",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "152",
+      "char_offset": 8,
+      "context": "Stk. 6. (152) § 22, stk. 1, omfat"
+    }
+  ],
+  "text_for_embedding": "§ 42.\t(146) Fordringer, der er udstedt før den 2. oktober 1985, anses for udstedt med en pålydende rente, der er lig med eller højere end mindsterenten efter § 38, jf. § 14.(147) → Stk. 6. (152) § 22, stk. 1, omfatter ikke gæld, der er stiftet før den 11. december 1985.: Stk. 6. (152) § 22, stk. 1, omfatter ikke gæld, der er stiftet før den 11. december 1985....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:26:53.787944",
+    "prompt_hash": "bde1f71a8e3d2754770b30daecce20ba",
+    "version": "1.0"
+  }
+}

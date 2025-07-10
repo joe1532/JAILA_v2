@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 2. I øvrigt kan told- og skatteforvaltningen fastsætte grundlag...",
+    "chunk_id": "0eb77925-6957-4808-a658-8d25d8d48af2",
+    "structure_id": "7.52.2",
+    "summary": "Fallback chunk for Stk. 2. I øvrigt kan told- og skatteforvaltningen fastsætte grundlag...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. I øvrigt kan told- og skatteforvaltningen fastsætte grundlag...\nStk. 2. I øvrigt kan told- og skatteforvaltningen fastsætte grundlaget for forskudsskatten efter anslåede forventede indkomstforhold m.v., når forvaltningen efter foreliggende oplysninger finder nærliggende grund til at antage, at den skattepligtiges indkomstforhold i indkomståret vil afvige fra grundlaget efter § 52, stk. 1-4. Den skattepligtige underrettes samtidig med modtagelsen af forskudsopgørelsen om baggrunden for afvigelsen af grundlaget.(217) Har den skattepligtige forinden modtaget underretning om forskudsskatten efter de regler, som skatteministeren kan fastsætte efter § 52, stk. 4, finder stk. 5 tilsvarende anvendelse.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.402175",
+    "prompt_hash": "b3bda7f7c8cdf2cddc79798406205db3",
+    "version": "1.0"
+  }
+}

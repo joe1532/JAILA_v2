@@ -1,0 +1,52 @@
+{
+  "law": "leje",
+  "section": "§ 63",
+  "subsection": "stk. 2",
+  "main_rule": "Renter af beløb, der er bundet efter § 63 a i lov om leje, j..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 63",
+    "§ 212",
+    "§ 120",
+    "stk. 2",
+    "nr. 963"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "renter",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "sanktioner": [
+      "renter"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "leje",
+    "year": 2010,
+    "title": "Stk. 2. Renter af beløb, der er bundet efter § 63 a i lov om leje, j...",
+    "chunk_id": "b1dc2a90-879c-43b8-8bf7-191332252add",
+    "structure_id": "101.1",
+    "summary": "Fallback chunk for Stk. 2. Renter af beløb, der er bundet efter § 63 a i lov om leje, j...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Renter af beløb, der er bundet efter § 63 a i lov om leje, j...\nStk. 2. Renter af beløb, der er bundet efter § 63 a i lov om leje, jf. lovbekendtgørelse nr. 963 af 11. august 2010 med senere ændringer, jf. § 212 i lov om leje, eller § 120 i lov om leje, medregnes ikke ved opgørelsen af den skattepligtige indkomst.(548)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:41.026172",
+    "prompt_hash": "f63ed32a166e7baf933e8bbb3e85fb70",
+    "version": "1.0"
+  }
+}

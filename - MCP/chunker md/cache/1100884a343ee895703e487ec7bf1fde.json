@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "(35)Skatteministeren fastsætter regler om vederlæggelse af a..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. (35)Skatteministeren fastsætter regler om vederlæggelse af a...",
+    "chunk_id": "15e9792f-6227-4851-b341-734c3070f609",
+    "structure_id": "2.13.4",
+    "summary": "Fallback chunk for Stk. 6. (35)Skatteministeren fastsætter regler om vederlæggelse af a...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. (35)Skatteministeren fastsætter regler om vederlæggelse af a...\nStk. 6. (35)Skatteministeren fastsætter regler om vederlæggelse af ankenævnenes formænd, næstformænd og øvrige medlemmer.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:29.772796",
+    "prompt_hash": "1100884a343ee895703e487ec7bf1fde",
+    "version": "1.0"
+  }
+}

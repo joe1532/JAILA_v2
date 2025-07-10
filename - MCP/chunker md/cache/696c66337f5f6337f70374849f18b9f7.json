@@ -1,0 +1,50 @@
+{
+  "law": "Aktieavancebeskatningsloven",
+  "section": "§ 4",
+  "subsection": "stk. 3",
+  "main_rule": "Konvertible obligationer medregnes ikke ved afgørelsen af, om den skattepligtige ejer eller har ejet 25 pct. eller mere af aktiekapitalen eller råder eller har rådet over mere end 50 pct. af stemmeværdien af aktiekapitalen.",
+  "conditions": [
+    "ejer 25 pct. eller mere af aktiekapitalen",
+    "råder over mere end 50 pct. af stemmeværdien"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4, stk. 1",
+    "§ 4, stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "konvertible obligationer",
+    "aktiekapital",
+    "stemmeværdi"
+  ],
+  "metadata": {
+    "law_id": "aktieavancebeskatningsloven",
+    "year": 2023,
+    "title": "Konvertible obligationer og aktiekapital",
+    "chunk_id": "d3f4e5b6-7c8d-4f9a-b9e1-2f3d4e5b6c7d",
+    "structure_id": "4.2",
+    "summary": "Konvertible obligationer medregnes ikke ved vurdering af ejerandel og stemmeværdi i aktiekapitalen."
+  },
+  "embedding_text": "Stk. 3. Konvertible obligationer medregnes ikke ved afgørelsen af, om den skattepligtige efter stk. 1 og 2 ejer eller har ejet 25 pct. eller mere af aktiekapitalen eller råder eller har rådet over mere end 50 pct. af stemmeværdien af aktiekapitalen.",
+  "quality_score": 0.9,
+  "tags": [
+    "konvertible obligationer",
+    "aktiekapital",
+    "datterselskabsaktier"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "konvertible obligationer",
+      "aktiekapital",
+      "datterselskabsaktier"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-09T23:24:39.097122",
+    "prompt_hash": "696c66337f5f6337f70374849f18b9f7",
+    "version": "1.0"
+  }
+}

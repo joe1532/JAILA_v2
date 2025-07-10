@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "aa7ca6e7-28aa-4940-9b42-56eff913f9f3",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 45.\t(259) Landsskatteretten kan uanset klagens formulering foretage afledte ændringer. I sager om vurdering af fast ejendom kan"
+    ],
+    "section_info": {
+      "paragraf": "45"
+    },
+    "line_range": [
+      728,
+      730
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:28:01.664186"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 45.\t(259) Landsskatteretten kan uanset klagens formulering foretage afledte ændringer. I sager om vurdering af fast ejendom kan\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"paragraf\"\n   - header_level: 2\n   - hierarchy_pa",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "259",
+      "char_offset": 6,
+      "context": "§ 45.\t(259) Landsskatteretten k"
+    }
+  ],
+  "text_for_embedding": "§ 45.\t(259) Landsskatteretten kan uanset klagens formulering foretage afledte ændringer. I sager om vurdering af fast ejendom kan: § 45.\t(259) Landsskatteretten kan uanset klagens formulering foretage afledte ændringer. I sager om vurdering af fast ejendom kan\nLandsskatteretten uanset klagens formulering tillige foretage ændringer i andre ansættelser og dele af ejendomsvurderingen, hvis ændringerne eren følge af faktiske eller retlige forhold, der indgår i prøvelsen af det påklagede....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:28:01.664317",
+    "prompt_hash": "a61f7b4b94bfb6b77896f45da961bd74",
+    "version": "1.0"
+  }
+}

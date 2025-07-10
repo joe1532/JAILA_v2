@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 5",
+  "main_rule": "1 finder endvidere ikke anvendelse for skattepligti..",
+  "conditions": [
+    "koncernforbindelsen alene er etableret med henblik på kreditors midlertidige drift af debitors virksomhed til afvikling af tidligere ydede udlån eller til medvirken ved omstrukturering af erhvervsvirksomheder"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. (18)Stk. 1 finder endvidere ikke anvendelse for skattepligti...",
+    "chunk_id": "b077505f-2a21-4067-9815-3a02e5e78c67",
+    "structure_id": "4.4",
+    "summary": "Fallback chunk for Stk. 5. (18)Stk. 1 finder endvidere ikke anvendelse for skattepligti...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. (18)Stk. 1 finder endvidere ikke anvendelse for skattepligti...\nStk. 5. (18)Stk. 1 finder endvidere ikke anvendelse for skattepligtige, som udøver næring ved køb og salg af fordringer eller driver næringsvirksomhed ved finansiering, såfremt koncernforbindelsen alene er etableret med henblik på kreditors midlertidige drift af debitors virksomhed til afvikling af tidligere ydede udlån eller til medvirken ved omstrukturering af erhvervsvirksomheder.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.073675",
+    "prompt_hash": "06ec03cb62876754f73d16a848277178",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "underskud i fast driftssted i en fremmed stat, kan dette underskud kun fradrages ved opgørelsen af skattepligtig indkomst, i det omfang underskuddet overstiger overskud eller fortjeneste i det faste driftssted for tidligere indkomstår, som ikke er indgået ved beregningen efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligtig",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "underskud",
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "underskud"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (817) Har en person eller et selskab mv. underskud i fast dr...",
+    "chunk_id": "b121cd3d-01dd-4055-99a9-133cc5cba1e9",
+    "structure_id": "174.2",
+    "summary": "Fallback chunk for Stk. 3. (817) Har en person eller et selskab mv. underskud i fast dr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (817) Har en person eller et selskab mv. underskud i fast dr...\nStk. 3. (817) Har en person eller et selskab mv. underskud i fast driftssted i en fremmed stat, kan dette underskud kun fradrages ved opgørelsen af skattepligtig indkomst, i det omfang underskuddet overstiger overskud eller fortjeneste i det faste driftssted for tidligere indkomstår, som ikke er indgået ved beregningen efter stk. 2 eller dette stykke.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.594186",
+    "prompt_hash": "1e53903768916671210779335f23c2ab",
+    "version": "1.0"
+  }
+}

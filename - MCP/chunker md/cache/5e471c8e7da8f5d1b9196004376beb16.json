@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "be11b16b-d30d-4c7f-8341-cc2fb6d1fe18",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold:",
+      "Stk. 2. (72)Lønmodtagere omfattet af kildeskattelovens § 48 B, §"
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      184,
+      187
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:29:40.359461"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold: → Stk. 2. (72)Lønmodtagere omfattet af kildeskattelovens § ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "72",
+      "char_offset": 8,
+      "context": "Stk. 2. (72)Lønmodtagere omfatte"
+    },
+    {
+      "note_number": "73",
+      "char_offset": 220,
+      "context": "kom- sterhvervelsen.(73)\n§ 5\tC. (74) Skattep"
+    },
+    {
+      "note_number": "74",
+      "char_offset": 232,
+      "context": "rvelsen.(73)\n§ 5\tC. (74) Skattepligtige, der"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 5\tB. (65) Ved opgørelsen af den skattepligtige indkomst gives fradrag efter skattelovgivningens almindelige regler for skattepligtige efter § 1, stk. 1, for følgende udgifter, der vedrører den skattepligtiges familiemæssige og personlige forhold: → Stk. 2. (72)Lønmodtagere omfattet af kildeskattelovens § 48 B, §: Stk. 2. (72)Lønmodtagere omfattet af kildeskattelovens § 48 B, §\n9, s\ttk. 1, i lov om beskatning af søfolk, eller kulbrinteskattelovens § 21, stk. 2, kan endvidere fratrække udgifter, der vedrører indkom- sterhvervelsen.(73)\n§ 5\tC. (74) Skattepligtige, der er omfattet af kildeskattelovens § 2 eller kulbrinteskatteloven, får beregnet skatten på samme måde som skattepligtige omfattet af kildeskattelovens § 1....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:29:40.359605",
+    "prompt_hash": "5e471c8e7da8f5d1b9196004376beb16",
+    "version": "1.0"
+  }
+}

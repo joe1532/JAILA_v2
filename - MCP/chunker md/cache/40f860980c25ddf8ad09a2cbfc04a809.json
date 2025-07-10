@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 3",
+  "main_rule": "(14)Skatteankeforvaltningen henviser klager omfattet af stk...",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (14)Skatteankeforvaltningen henviser klager omfattet af stk....",
+    "chunk_id": "3dbd5529-c9c1-4674-85ee-9ce78dc16fb3",
+    "structure_id": "2.5.2",
+    "summary": "Fallback chunk for Stk. 3. (14)Skatteankeforvaltningen henviser klager omfattet af stk....",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (14)Skatteankeforvaltningen henviser klager omfattet af stk....\nStk. 3. (14)Skatteankeforvaltningen henviser klager omfattet af stk. 2 til afgørelse i Landsskatteretten, hvis klagen i overvejende grad angår retlige spørgsmål, og hvis der ikke tidligere hverken i domstolspraksis eller i Landsskatteretspraksis er taget stilling til det pågældende lovfortolkningsspørgsmål eller der er grundlag for at foretage en fornyet prøvelse af det pågældende lovfortolkningsspørgsmål. Skatteankeforvaltningen kan tillige henvise klager, der skal afgøres af skatteankeforvaltningen efter stk. 1, jf. §§ 6 og 6 b, eller efter stk. 2, til afgørelse i Landsskatteretten, hvis der foreligger ganske særlige omstændigheder.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:28.902740",
+    "prompt_hash": "40f860980c25ddf8ad09a2cbfc04a809",
+    "version": "1.0"
+  }
+}

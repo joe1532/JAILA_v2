@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f0d0eaca-fe24-47b1-907e-d311a15af225",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 5.\t(55) Børn ansættes selvstændigt til skat.",
+      "Stk. 3. (57) Hvis et barn, der ved begyndelsen af indkomståret ikke er fyldt 15 år, har arbejde i en erhvervsvirksomhed, der drives af dets forældre, stedforældre eller plejeforældre, kan disse ikke fradrage lønnen til barnet ved opgørelsen af den skattepligtige indkomst, og lønnen skal ikke medregnes ved opgørelsen af barnets skattepligtige indkomst."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      150,
+      151
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:23:32.741289"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 5.\t(55) Børn ansættes selvstændigt til skat. → Stk. 3. (57) Hvis et barn, der ved begyndelsen af indkomståret ikke er fyldt 15 år, har arbejde i en erhvervsvirksomhed, der drives af dets forældre, stedforældre eller plejeforældre, kan disse ikke fradrage lønnen til barnet ved opgørelsen af den skattepligt",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "57",
+      "char_offset": 8,
+      "context": "Stk. 3. (57) Hvis et barn, der v"
+    }
+  ],
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 5.\t(55) Børn ansættes selvstændigt til skat. → Stk. 3. (57) Hvis et barn, der ved begyndelsen af indkomståret ikke er fyldt 15 år, har arbejde i en erhvervsvirksomhed, der drives af dets forældre, stedforældre eller plejeforældre, kan disse ikke fradrage lønnen til barnet ved opgørelsen af den skattepligtige indkomst, og lønnen skal ikke medregnes ved opgørelsen af barnets skattepligtige indkomst.: Stk. 3. (57) Hvis et barn, der ved begyndelsen af indkomståret ikke er fyldt 15 år, har arbejde i en erhvervsvirksomhed, der drives af dets forældre, stedforældre eller plejeforældre, kan disse ikke fradrage lønnen til barnet ved opgørelsen af den skattepligtige indkomst, og lønnen skal ikke medregnes ved opgørelsen af barnets skattepligtige indkomst....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:23:32.742265",
+    "prompt_hash": "f434c3cd9a99559535dadf2640e7e71b",
+    "version": "1.0"
+  }
+}

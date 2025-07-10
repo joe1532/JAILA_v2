@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "452827b3-8b4e-485f-852b-089b54b68ad4",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 30.\t(81) § 29 anvendes ikke på",
+      "Stk. 6. Kontrakter, der efter stk. 1-5 ikke omfattes af § 29, behandles efter skattelovgivningens almindelige regler."
+    ],
+    "section_info": {
+      "stykke": "6"
+    },
+    "line_range": [
+      275,
+      276
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:58:06.007622"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 30.\t(81) § 29 anvendes ikke på → Stk. 6. Kontrakter, der efter stk. 1-5 ikke omfattes af § 29, behandles efter skattelovgivningens almindelige regler.\n**CHUNK TYPE:** stykke\n**HEADER NIVEAU:** 3\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"stykke\"\n   - header_level: 3\n   - ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 30.\t(81) § 29 anvendes ikke på → Stk. 6. Kontrakter, der efter stk. 1-5 ikke omfattes af § 29, behandles efter skattelovgivningens almindelige regler.: Stk. 6. Kontrakter, der efter stk. 1-5 ikke omfattes af § 29, behandles efter skattelovgivningens almindelige regler....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:58:06.007740",
+    "prompt_hash": "6991555a93621b325f2ece5e4985875a",
+    "version": "1.0"
+  }
+}

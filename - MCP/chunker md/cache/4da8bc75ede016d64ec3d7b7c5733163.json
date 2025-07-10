@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(87)Har parten bemærkninger til en afgørelse truffet efter s..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. (87)Har parten bemærkninger til en afgørelse truffet efter s...",
+    "chunk_id": "6913c992-99f7-449d-9a35-d7afdef263a5",
+    "structure_id": "3.7.2",
+    "summary": "Fallback chunk for Stk. 3. (87)Har parten bemærkninger til en afgørelse truffet efter s...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (87)Har parten bemærkninger til en afgørelse truffet efter s...\nStk. 3. (87)Har parten bemærkninger til en afgørelse truffet efter stk. 1, træffer told- og skatteforvaltningen en ny afgørelse på grundlag afde oplysninger, der foreligger ved høringsfristens udløb. (88)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.661568",
+    "prompt_hash": "4da8bc75ede016d64ec3d7b7c5733163",
+    "version": "1.0"
+  }
+}

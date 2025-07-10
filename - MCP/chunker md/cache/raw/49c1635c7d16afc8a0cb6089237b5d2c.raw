@@ -1,0 +1,46 @@
+{
+  "law": "Vurderingsloven",
+  "section": "§ 6",
+  "subsection": "stk. 6",
+  "main_rule": "Vurderinger, der er revideret efter stk. 1 og 2, tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget.",
+  "conditions": [
+    "revideret vurdering efter stk. 1 og 2"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattemæssig virkning",
+    "vurdering"
+  ],
+  "metadata": {
+    "law_id": "vurderingsloven",
+    "year": 2025,
+    "title": "Vurderingers skattemæssige virkning",
+    "chunk_id": "d3b07384-d9a1-4f3e-9c3f-2b8f9f8e8b7f",
+    "structure_id": "3.21.5",
+    "summary": "Reviderede vurderinger efter stk. 1 og 2 får skattemæssig virkning fra det oprindelige vurderingstidspunkt."
+  },
+  "embedding_text": "Stk. 6. Vurderinger, der er revideret efter stk. 1 og 2, tillægges skattemæssig virkning fra tidspunktet, hvor den vurdering, der ændres, blev foretaget.",
+  "quality_score": 0.95,
+  "tags": [
+    "vurdering",
+    "skattemæssig virkning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "vurdering",
+      "skattemæssig virkning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:00:35.129913",
+    "prompt_hash": "49c1635c7d16afc8a0cb6089237b5d2c",
+    "version": "1.0"
+  }
+}

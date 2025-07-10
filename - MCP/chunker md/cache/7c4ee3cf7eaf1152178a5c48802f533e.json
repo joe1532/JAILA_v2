@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "2526f8ca-84fe-446f-ab4f-73a866da3fa7",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 15\tB. (Ophævet).",
+      "Stk. 2. Aktiverne omfattet af bundfradraget i stk. 1, 1. pkt., er:",
+      "3) C\tampingvogne.(592)"
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      963,
+      964
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:33:08.609372"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 15\tB. (Ophævet). → Stk. 2. Aktiverne omfattet af bundfradraget i stk. 1, 1. pkt., er: → 3) C\tampingvogne.(592)\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chunk_type: \"punkt\"\n   - header_level: 4\n   - hierarchy_path: ['§ 15\\tB. (Ophævet).', 'Stk. 2",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "592",
+      "char_offset": 17,
+      "context": "3) C\tampingvogne.(592)"
+    }
+  ],
+  "text_for_embedding": "§ 15\tB. (Ophævet). → Stk. 2. Aktiverne omfattet af bundfradraget i stk. 1, 1. pkt., er: → 3) C\tampingvogne.(592): 3) C\tampingvogne.(592)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:33:08.609433",
+    "prompt_hash": "7c4ee3cf7eaf1152178a5c48802f533e",
+    "version": "1.0"
+  }
+}

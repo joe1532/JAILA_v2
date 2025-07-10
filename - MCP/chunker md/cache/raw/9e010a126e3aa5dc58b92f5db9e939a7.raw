@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f6eb85b9-6a79-43a3-aba4-97ee10e81bb5",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722)",
+      "Stk. 3. Er der ydet køberetter eller tegningsretter omfattet af stk. 1 eller 2, og er der i øvrigt efter reglerne i statsskattelovens § 6, stk. 1, litra a, fradragsret for de hermed forbundne udgifter, kan den del af den fradragsberettigede udgift, der svarer til køberettens henholdsvis tegningsrettens værdi på udnyttelsestidspunktet, først fradrages ved opgørelsen af den skattepligtige indkomst for det indkomstår, hvor køberetten henholdsvis tegningsretten udnyttes. Er køberetten eller tegningsretten ydet af et selskab, der er koncernforbundet med det selskab, hvor modtageren er ansat m.m., jf. kursgevinstlovens § 4, stk. 2, indtræder en eventuel beskatning af det selskab, hvor modtageren er ansat m.m., først i det indkomstår, hvor køberetten henholdsvis tegningsretten udnyttes.(732) Stk. 4. (733)Ophører den skattepligtiges skattepligt efter kildeskattelovens § 1, uden at der samtidig indtræder skattepligt efter kildeskattelovens § 2, stk. 1, nr. 1 eller 2, skal vederlag som nævnt i stk. 1, 1. og 2. pkt., medregnes ved opgørelsen af den skattepligtige indkomst for det indkomstår, hvori skattepligten ophører. Bliver den skattepligtige efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, Færøerne eller Grønland, sidestilles dette ved anvendelse af reglerne i 1. pkt. med ophør af skattepligt. Beskatningen sker på grundlag af køberettens"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      1322,
+      1324
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T15:35:22.441389"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, ",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "732",
+      "char_offset": 790,
+      "context": "ingsretten udnyttes.(732) Stk. 4. (733)Ophøre"
+    },
+    {
+      "note_number": "733",
+      "char_offset": 804,
+      "context": "yttes.(732) Stk. 4. (733)Ophører den skattepl"
+    },
+    {
+      "note_number": "734",
+      "char_offset": 1464,
+      "context": "ttepligtens op- hør.(734)"
+    }
+  ],
+  "text_for_embedding": "§ 27\tA. (720) Skattepligtige personer, der skal svare almindelig indkomstskat af vederlag for afhændelse af patentret, ophavsret til litterære og kunstneriske værker, ret til mønster eller varemærke eller lignende tidsbegrænsede rettigheder eller af vederlag for afhændelse af en særlig fremstillingsmetode eller lignende (knowhow), kan, hvis vederlaget efter aftalen ikke skal betales fuldt ud i afhændelsesåret, vælge i dette og senere år alene at indtægtsføre de vederlagsbeløb, som efter den oprindelige aftale kunne kræves betalt i det pågældende år.(721) Vederlagsbeløbene skal dog senest indtægtsføres i det år, hvori de betales. Det er en betingelse for anvendelse af reglerne i 1.-2. pkt., at den skattepligtige er ophavsmand til den afhændede rettighed eller knowhow eller at den pågældende rettighed eller knowhow er erhvervet som led i den skattepligtiges næringsvej eller i spekulationsøjemed.(722) → Stk. 3. Er der ydet køberetter eller tegningsretter omfattet af stk. 1 eller 2, og er der i øvrigt efter reglerne i statsskattelovens § 6, stk. 1, litra a, fradragsret for de hermed forbundne udgifter, kan den del af den fradragsberettigede udgift, der svarer til køberettens henholdsvis tegningsrettens værdi på udnyttelsestidspunktet, først fradrages ved opgørelsen af den skattepligtige indkomst for det indkomstår, hvor køberetten henholdsvis tegningsretten udnyttes. Er køberetten eller tegningsretten ydet af et selskab, der er koncernforbundet med det selskab, hvor modtageren er ansat m.m., jf. kursgevinstlovens § 4, stk. 2, indtræder en eventuel beskatning af det selskab, hvor modtageren er ansat m.m., først i det indkomstår, hvor køberetten henholdsvis tegningsretten udnyttes.(732) Stk. 4. (733)Ophører den skattepligtiges skattepligt efter kildeskattelovens § 1, uden at der samtidig indtræder skattepligt efter kildeskattelovens § 2, stk. 1, nr. 1 eller 2, skal vederlag som nævnt i stk. 1, 1. og 2. pkt., medregnes ved opgørelsen af den skattepligtige indkomst for det indkomstår, hvori skattepligten ophører. Bliver den skattepligtige efter bestemmelserne i en dobbeltbeskatningsoverenskomst hjemmehørende i en fremmed stat, Færøerne eller Grønland, sidestilles dette ved anvendelse af reglerne i 1. pkt. med ophør af skattepligt. Beskatningen sker på grundlag af køberettens: Stk. 3. Er der ydet køberetter eller tegningsretter omfattet af stk. 1 eller 2, og er der i øvrigt efter reglerne i statsskattelovens § 6, stk. 1, litra a, fradragsret for de hermed forbundne udgifter, kan den del af den fradragsberettigede udgift, der svarer til køberettens henholdsvis tegningsrettens værdi på udnyttelsestidspunktet, først fradrages ved opgørelsen af den skattepligtige indkomst for det indkomstår, hvor køberetten henholdsvis tegningsretten udnyttes. Er køberetten eller tegnings...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:35:22.441490",
+    "prompt_hash": "9e010a126e3aa5dc58b92f5db9e939a7",
+    "version": "1.0"
+  }
+}

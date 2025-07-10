@@ -1,0 +1,50 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 10",
+  "main_rule": "7 finder tilsvarende anvendelse for modtagere af t..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 10",
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "bopæl"
+  ],
+  "tags": [
+    "bopæl",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 10. (411)Stk. 7 finder tilsvarende anvendelse for modtagere af t...",
+    "chunk_id": "fe835dab-0323-4f42-b256-fa01b74208dd",
+    "structure_id": "77.8",
+    "summary": "Fallback chunk for Stk. 10. (411)Stk. 7 finder tilsvarende anvendelse for modtagere af t...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 10. (411)Stk. 7 finder tilsvarende anvendelse for modtagere af t...\nStk. 10. (411)Stk. 7 finder tilsvarende anvendelse for modtagere af tilskudsbevillinger til forskning, som er A-indkomst. Det er en betingelse, at den skattepligtige på grund af afstanden mellem bopæl og det sted, hvor den pågældende midlertidigt udfører et forsknings- projekt(412), ikke har mulighed for at overnatte på sin sædvanlige bopæl.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:25.334813",
+    "prompt_hash": "4b1e741a5a94156c8cb88ad72756afe4",
+    "version": "1.0"
+  }
+}

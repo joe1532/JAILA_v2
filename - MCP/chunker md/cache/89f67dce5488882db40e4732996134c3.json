@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "Overstiger de samlede udgifter ved en genopførelse på en and..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. Overstiger de samlede udgifter ved en genopførelse på en and...",
+    "chunk_id": "8b178023-f1cd-4bad-b09b-9684249fc3d6",
+    "structure_id": "18.6",
+    "summary": "Fallback chunk for Stk. 7. Overstiger de samlede udgifter ved en genopførelse på en and...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. Overstiger de samlede udgifter ved en genopførelse på en and...\nStk. 7. Overstiger de samlede udgifter ved en genopførelse på en anden ejendom erstatnings- eller forsikringssummen, tillægges det overskydende beløb anskaffelsessummen for den genopførte bygning m.v. Sker genopførelse på flere ejendomme, fordeles det overskydende beløb til anskaffelsessummerne for de pågældende ejendomme efter andelen af de samlede udgifter til genopførelse på de enkelte ejendomme.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:56.433389",
+    "prompt_hash": "89f67dce5488882db40e4732996134c3",
+    "version": "1.0"
+  }
+}

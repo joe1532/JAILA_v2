@@ -1,0 +1,49 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Skatteministeren kan fastsætte nærmere regler om registrene ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3",
+    "stk. 1",
+    "stk. 2",
+    "nr. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Skatteministeren kan fastsætte nærmere regler om registrene ...",
+    "chunk_id": "46342620-c9e6-4034-921e-e1922df85b96",
+    "structure_id": "10.6.2",
+    "summary": "Fallback chunk for Stk. 3. Skatteministeren kan fastsætte nærmere regler om registrene ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Skatteministeren kan fastsætte nærmere regler om registrene ...\nStk. 3. Skatteministeren kan fastsætte nærmere regler om registrene efter stk. 1 og om indsendelse af oplysninger hertil, herunder kan pligten efter stk. 2, nr. 3, lempes.",
+  "quality_score": 0.6,
+  "practical_examples": [
+    "kan pligten efter stk"
+  ],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.224115",
+    "prompt_hash": "45029a0dc3c038ed463e2158440effa4",
+    "version": "1.0"
+  }
+}

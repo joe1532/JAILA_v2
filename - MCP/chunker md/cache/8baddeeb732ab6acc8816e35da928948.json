@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 31",
+  "subsection": "stk. 4",
+  "main_rule": "1-3 finder ikke anvendelse på kontrakter, der er omfatt..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 31",
+    "stk. 4",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Stk. 1-3 finder ikke anvendelse på kontrakter, der er omfatt...",
+    "chunk_id": "f51b8a23-600c-4ef0-a9b0-24a6767bd902",
+    "structure_id": "35.3",
+    "summary": "Fallback chunk for Stk. 4. Stk. 1-3 finder ikke anvendelse på kontrakter, der er omfatt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Stk. 1-3 finder ikke anvendelse på kontrakter, der er omfatt...\nStk. 4. Stk. 1-3 finder ikke anvendelse på kontrakter, der er omfattet af § 31.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:27.788468",
+    "prompt_hash": "8baddeeb732ab6acc8816e35da928948",
+    "version": "1.0"
+  }
+}

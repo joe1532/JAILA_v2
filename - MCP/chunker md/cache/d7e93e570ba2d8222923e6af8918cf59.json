@@ -1,0 +1,58 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "(278)Ved opgørelsen af den skattepligtige indkomst kan fradr..",
+  "conditions": [
+    "omstændighederne taler derfor, kan told- og skatteforvaltningen desuden tillade, at udgifter som omhandlet i 3"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomst",
+    "indkomstår"
+  ],
+  "tags": [
+    "fradrag",
+    "afskrivninger",
+    "erhvervsindkomst",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "erhvervsindkomst"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "afskrivninger"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. (278)Ved opgørelsen af den skattepligtige indkomst kan fradr...",
+    "chunk_id": "d9c312a8-41e9-401b-96fd-dfd16092bba9",
+    "structure_id": "53.1",
+    "summary": "Fallback chunk for Stk. 2. (278)Ved opgørelsen af den skattepligtige indkomst kan fradr...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (278)Ved opgørelsen af den skattepligtige indkomst kan fradr...\nStk. 2. (278)Ved opgørelsen af den skattepligtige indkomst kan fradrages udgifter, som afholdes til efterforskning efter råstoffer i tilknytning til den skattepligtiges erhverv. Hvis udgifterne er afholdt, før den skattepligtige påbegyndte erhvervet, afskrives udgif- Copyright © Karnov Group Denmark A/S\nterne dog med lige store årlige beløb over 5 år fra og med det indkomstår, hvori erhvervet blev påbegyndt.(279) Det samme gælder, hvis udgifterne i det indkomstår, hvori de er afholdt, overstiger 30% af den skattepligtiges overskud ved selvstændig erhvervsvirksomhed, opgjort uden fradrag og afskrivning efter dette stykke, men med tillæg af renteudgifter og valutakurstab og med fradrag af rente- og udbytteindtægter, samt valutakursgevinst, som indgår i opgørelsen af overskuddet. Told- og skatteforvaltningen kan tillade, at udgifter som omhandlet i 2. pkt. fradrages eller afskrives før igangsættelsen af den erhvervsvirksomhed, hvorpå efterforskningen tager sigte. Når omstændighederne taler derfor, kan told- og skatteforvaltningen desuden tillade, at udgifter som omhandlet i 3. pkt. fradrages på én gang.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:24.402336",
+    "prompt_hash": "d7e93e570ba2d8222923e6af8918cf59",
+    "version": "1.0"
+  }
+}

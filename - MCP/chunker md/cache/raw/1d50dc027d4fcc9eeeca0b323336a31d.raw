@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "4cd06cd1-49b7-41f1-9fe1-9d426d20cf2f",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst:",
+      "Stk. 2. Indkomstskattepligtige pensionsudbetalinger omfattet af pensionsbeskatningslovens § 20, stk. 1, nr. 1-4, fragår i den efter stk. 1 beregnede sum af fradragsberettigede pensionsindbetalinger omfattet af pensionsbeskatningslovens § 18 og bortseelsesberetti- gede pensionsindbetalinger omfattet af pensionsbeskatningslovens § 19, når der i det foregående indkomstår er foretaget sådanne ud- betalinger(493). 1. pkt. gælder dog ikke:",
+      "7)\tUdbetaling af børnepension(496)."
+    ],
+    "section_info": {
+      "nummer": "7"
+    },
+    "line_range": [
+      806,
+      807
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:05:38.566852"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** §\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst: → Stk. 2. Indkomstskattepligtige pensionsudbetalinger omfattet af pensionsbeskatningslovens § 20, stk. 1, nr. 1-4, fragår i den efter stk. 1 beregnede sum af fradragsberettigede pensionsindbetaling",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "496",
+      "char_offset": 29,
+      "context": "ling af børnepension(496)."
+    }
+  ],
+  "text_for_embedding": "§\t9 B. (423) Følgende udgifter til befordring til og fra en arbejds- plads(424) kan fradrages ved opgørelsen af den skattepligtige indkomst: → Stk. 2. Indkomstskattepligtige pensionsudbetalinger omfattet af pensionsbeskatningslovens § 20, stk. 1, nr. 1-4, fragår i den efter stk. 1 beregnede sum af fradragsberettigede pensionsindbetalinger omfattet af pensionsbeskatningslovens § 18 og bortseelsesberetti- gede pensionsindbetalinger omfattet af pensionsbeskatningslovens § 19, når der i det foregående indkomstår er foretaget sådanne ud- betalinger(493). 1. pkt. gælder dog ikke: → 7)\tUdbetaling af børnepension(496).: 7)\tUdbetaling af børnepension(496)....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:05:38.569035",
+    "prompt_hash": "1d50dc027d4fcc9eeeca0b323336a31d",
+    "version": "1.0"
+  }
+}

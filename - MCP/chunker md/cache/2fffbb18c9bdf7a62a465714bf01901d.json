@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "2 varsles senest 6 måneder efter det tidspunkt, hvor vurderingsankenævnet, skatteankeforvaltningen, Landsskatteretten eller en domstol traf den afgørelse, der giver anledning til ændringen",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 1",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Forhøjelse af vurderinger, der foretages efter stk. 1, kan e...",
+    "chunk_id": "7c7bb3e8-6019-4a7e-91bb-5e9c7a65cfe9",
+    "structure_id": "3.23.2",
+    "summary": "Fallback chunk for Stk. 4. Forhøjelse af vurderinger, der foretages efter stk. 1, kan e...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Forhøjelse af vurderinger, der foretages efter stk. 1, kan e...\nStk. 4. Forhøjelse af vurderinger, der foretages efter stk. 1, kan efter udløbet af fristen i stk. 2 varsles senest 6 måneder efter det tidspunkt, hvor vurderingsankenævnet, skatteankeforvaltningen, Landsskatteretten eller en domstol traf den afgørelse, der giver anledning til ændringen. En varslet forhøjelse, jf. 1. pkt., skal være foretaget senest 3 måneder efter varslingen.(178)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.476764",
+    "prompt_hash": "2fffbb18c9bdf7a62a465714bf01901d",
+    "version": "1.0"
+  }
+}

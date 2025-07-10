@@ -1,0 +1,53 @@
+{
+  "law": "børnetilskud og forskudsvis udbetaling af børnebidrag",
+  "section": "§ 4",
+  "subsection": "stk. 2",
+  "main_rule": "pkt., er betinget af, at der påhviler den skattepligtige forsørger- eller bidragspligt over for det offentlige med hensyn til det pågældende barn, og af, at barnet ikke opholder sig hos den skattepligtige",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "§ 41",
+    "stk. 2",
+    "stk. 1",
+    "stk. 5",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomstår"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "børnetilskud_og_forskudsvis_udbetaling_af_børnebidrag",
+    "year": 2000,
+    "title": "Stk. 2. Fradragsretten efter stk. 1, 1. pkt., er betinget af, at der...",
+    "chunk_id": "5a9a0b2a-e16a-4b4c-8f18-75ff890a7b54",
+    "structure_id": "88.5",
+    "summary": "Fallback chunk for Stk. 2. Fradragsretten efter stk. 1, 1. pkt., er betinget af, at der...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Fradragsretten efter stk. 1, 1. pkt., er betinget af, at der...\nStk. 2. Fradragsretten efter stk. 1, 1. pkt., er betinget af, at der påhviler den skattepligtige forsørger- eller bidragspligt over for det offentlige med hensyn til det pågældende barn, og af, at barnet ikke opholder sig hos den skattepligtige. Bidrag for tiden efter barnets fyldte 18. år kan ikke fradrages. Bidrag for tiden indtil barnets fyldte 18. år kan fradrages, i det omfang de overstiger et beløb svarende til det tillæg, der er fastsat i § 4, stk. 5, i lov om børnetilskud og forskudsvis udbetaling af børnebidrag. Fradragsretten efter stk. 1, 1. pkt., er yderligere betinget af, at bidragsyderen oplyser om identiteten af modtageren af bidraget efter skatteindberetningslovens § 41, stk. 2, eller oplysningerne anses for afgivet efter skatteindberetningslovens § 41, stk. 3(505). Betaler en bidragsskyldig til det offentlige et beløb til dækning af forskudsvis udbetalte børnebidrag, anses beløbet fortrinsvis at vedrøre de først forskudsvis udbetalte børnebidrag. I det omfang beløbet herved anses at vedrøre perioder, der omfattes af den skattepligtiges indkomstår 2000 og senere indkomstår, finder 3. pkt. tilsvarende anvendelse.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.755965",
+    "prompt_hash": "d982d557c844f7b55abf687f2a163c76",
+    "version": "1.0"
+  }
+}

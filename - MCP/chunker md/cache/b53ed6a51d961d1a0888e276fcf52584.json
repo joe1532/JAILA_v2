@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "34131caa-cee1-48db-858e-95d63c310a2b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A- 4 C, og kontrakter, der indeholder ret eller pligt til at afstå aktier i det selskab, der er udsteder eller erhverver af kontrakten. 1. pkt. gælder dog ikke for kontrakter som nævnt i 2. pkt. vedrørende aktier, hvor den skattepligtige skal opgøre gevinst og tab efter reglerne i aktieavancebeskatningslovens § 23, stk. 5. 1. pkt. gælder endvidere ikke for livsforsikringsselskaber omfattet af selskabsskattelovens § 13, stk. 4-9.",
+      "Stk. 3. Tab, der ikke kan fradrages efter stk. 2, fremføres til fradrag i de følgende indkomstårs nettogevinster på alle kontrakter omfattet af § 29, der indeholder ret eller pligt til at afstå eller erhverve aktier, og derefter i følgende indkomstårs nettogevinster på realisationsbe- skattede porteføljeaktier, jf. aktieavancebeskatningslovens § 9, stk."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      293,
+      294
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:01:13.839610"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A- 4 C, og kontrakter, der indeholder ret eller pligt til at afstå aktier i det selskab, der er udsteder eller erhverver af kontrakten. 1. pkt. gælder dog ikke for kontrakter som nævnt i 2. pkt. vedrørende aktier, hvor den skattepligtige skal opgøre gevinst og tab efter reglerne i aktieavancebeskatningslovens § 23, stk. 5. 1. pkt. gælder endvidere ikke for livsforsikringsselskaber omfattet af selskabsskattelovens § 13, stk. 4-9. → Stk. 3. Tab, der ikke kan fradrages efter stk. 2, fremføres til fradrag i de følgende indkomstårs nettogevinster på alle kontrakter omfattet af § 29, der indeholder ret eller pligt til at afstå eller erhverve aktier, og derefter i følgende indkomstårs nettogevinster på realisationsbe- skattede porteføljeaktier, jf. aktieavancebeskatningslovens § 9, stk.: Stk. 3. Tab, der ikke kan fradrages efter stk. 2, fremføres til fradrag i de følgende indkomstårs nettogevinster på alle kontrakter omfattet af § 29, der indeholder ret eller pligt til at afstå eller erhverve aktier, og derefter i følgende indkomstårs nettogevinster på realisationsbe- skattede porteføljeaktier, jf. aktieavancebeskatningslovens § 9, stk....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:01:13.843080",
+    "prompt_hash": "b53ed6a51d961d1a0888e276fcf52584",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 2",
+  "subsection": "stk. 6",
+  "main_rule": "4 og 5 forudsætter, at modtageren opfylder kravene i virksomhedsskattelovens afsnit I",
+  "conditions": [
+    "den erhvervende ægtefælle ønsker at indtræde i overdragerens stilling med hensyn til beskatning efter virksomhedsordningen, skal beslutning herom senest meddeles i forbindelse med afgivelse af overdragerens oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2",
+    "overtagelse efter stk"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 6",
+    "stk. 4",
+    "stk. 5"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Overtagelse efter stk. 4 og 5 forudsætter, at modtageren opf...",
+    "chunk_id": "7bda1913-38d3-41ea-a587-d443bdb2a118",
+    "structure_id": "4.10.5",
+    "summary": "Fallback chunk for Stk. 6. Overtagelse efter stk. 4 og 5 forudsætter, at modtageren opf...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Overtagelse efter stk. 4 og 5 forudsætter, at modtageren opf...\nStk. 6. Overtagelse efter stk. 4 og 5 forudsætter, at modtageren opfylder kravene i virksomhedsskattelovens afsnit I. Det er endvidere en betingelse for overtagelse efter stk. 5, at overdragerens eventuelle negative indskudskonto er udlignet inden overtagelsen. Såfremt den erhvervende ægtefælle ønsker at indtræde i overdragerens stilling med hensyn til beskatning efter virksomhedsordningen, skal beslutning herom senest meddeles i forbindelse med afgivelse af overdragerens oplysninger til told- og skatteforvaltningen efter skattekontrollovens § 2.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:08.295704",
+    "prompt_hash": "a57d2e6f308cd04166d263441e9b7adb",
+    "version": "1.0"
+  }
+}

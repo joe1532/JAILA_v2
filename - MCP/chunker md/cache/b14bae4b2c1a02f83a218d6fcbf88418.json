@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "25e0d878-d260-45e9-858d-c419145acfc2",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "AFSNIT I. SKATTEPLIGTEN",
+      "§ 3.\tUndtaget fra skattepligten er:",
+      "2)\tMedlemmer af det kongelige hus, som er børn af danske konger, eller for hvem der i henhold til grundlovens § 11 er fastsat årpenge, samt deres ægtefæller."
+    ],
+    "section_info": {
+      "nummer": "2"
+    },
+    "line_range": [
+      128,
+      129
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:19:29.448768"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT I. SKATTEPLIGTEN → § 3.\tUndtaget fra skattepligten er: → 2)\tMedlemmer af det kongelige hus, som er børn af danske konger, eller for hvem der i henhold til grundlovens § 11 er fastsat årpenge, samt deres ægtefæller.\n**CHUNK TYPE:** punkt\n**HEADER NIVEAU:** 4\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT I. SKATTEPLIGTEN → § 3.\tUndtaget fra skattepligten er: → 2)\tMedlemmer af det kongelige hus, som er børn af danske konger, eller for hvem der i henhold til grundlovens § 11 er fastsat årpenge, samt deres ægtefæller.: 2)\tMedlemmer af det kongelige hus, som er børn af danske konger, eller for hvem der i henhold til grundlovens § 11 er fastsat årpenge, samt deres ægtefæller....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:19:29.449176",
+    "prompt_hash": "b14bae4b2c1a02f83a218d6fcbf88418",
+    "version": "1.0"
+  }
+}

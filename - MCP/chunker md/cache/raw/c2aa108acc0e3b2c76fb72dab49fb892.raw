@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b815beca-a249-4704-b53d-e0ebca4878ae",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A- 4 C, og kontrakter, der indeholder ret eller pligt til at afstå aktier i det selskab, der er udsteder eller erhverver af kontrakten. 1. pkt. gælder dog ikke for kontrakter som nævnt i 2. pkt. vedrørende aktier, hvor den skattepligtige skal opgøre gevinst og tab efter reglerne i aktieavancebeskatningslovens § 23, stk. 5. 1. pkt. gælder endvidere ikke for livsforsikringsselskaber omfattet af selskabsskattelovens § 13, stk. 4-9.",
+      "Stk. 4. Stk. 1-3 gælder tilsvarende kontrakter, som er baseret på:",
+      "1)\tEt aktieindeks, hvori indgår aktier i selskaber, hvor udsteder eller erhverver eller selskaber, der er koncernforbundne med udsteder eller erhverver, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A-4 C."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      286,
+      287
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:00:04.910356"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 31. (95)Skattepligtige omfattet af § 2, kan fradrage tab på kontrakter, der indeholder ret eller pligt til at afstå aktier i det omfang, det angives i stk. 2-4. 1. pkt. omfatter kun kontrakter, der indeholder ret eller pligt til at afstå aktier i selskaber, hvori den skattepligtige eller koncernforbundne selskaber, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A- 4 C, og kontrakter, der indeholder ret eller pligt til at afstå aktier i det selskab, der er udsteder eller erhverver af kontrakten. 1. pkt. gælder dog ikke for kontrakter som nævnt i 2. pkt. vedrørende aktier, hvor den skattepligtige skal opgøre gevinst og tab efter reglerne i aktieavancebeskatningslovens § 23, stk. 5. 1. pkt. gælder endvidere ikke for livsforsikringsselskaber omfattet af selskabsskattelovens § 13, stk. 4-9. → Stk. 4. Stk. 1-3 gælder tilsvarende kontrakter, som er baseret på: → 1)\tEt aktieindeks, hvori indgår aktier i selskaber, hvor udsteder eller erhverver eller selskaber, der er koncernforbundne med udsteder eller erhverver, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A-4 C.: 1)\tEt aktieindeks, hvori indgår aktier i selskaber, hvor udsteder eller erhverver eller selskaber, der er koncernforbundne med udsteder eller erhverver, jf. § 4, stk. 2, ejer aktier, der er omfattet af definitionerne i aktieavancebeskatningslovens §§ 4 A-4 C....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:00:04.910788",
+    "prompt_hash": "c2aa108acc0e3b2c76fb72dab49fb892",
+    "version": "1.0"
+  }
+}

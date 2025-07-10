@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "3, der vil blive afholdt, skal godtgøres fuldt ud, træffes af:\n1)\tTold- og skatteforvaltningen i en sag for Skatterådet",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. (283) Afgørelse af, om udgifter som nævnt i stk. 3, der vil ...",
+    "chunk_id": "31d5989b-84c2-44e9-8e4f-8bdb66619418",
+    "structure_id": "4.28.3",
+    "summary": "Fallback chunk for Stk. 4. (283) Afgørelse af, om udgifter som nævnt i stk. 3, der vil ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. (283) Afgørelse af, om udgifter som nævnt i stk. 3, der vil ...\nStk. 4. (283) Afgørelse af, om udgifter som nævnt i stk. 3, der vil blive afholdt, skal godtgøres fuldt ud, træffes af:\n1)\tTold- og skatteforvaltningen i en sag for Skatterådet.\n2)\tSkatteankeforvaltningen i en sag for skatteankeforvaltningen, et skatteankenævn eller Landsskatteretten.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:58.079359",
+    "prompt_hash": "8e59000eeb99a95ffffda31633be40e9",
+    "version": "1.0"
+  }
+}

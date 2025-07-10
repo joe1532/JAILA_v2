@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "b3d5b237-2dcd-4e3e-b2af-1a575254f6ed",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 10.\tRealkreditinstitutter, der har tilladelse i henhold til lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ikke medregne gevinst og tab på følgende fordringer og gæld ved opgørelsen af den skattepligtige indkomst: 1) Lån i danske kroner, der udbetales på grundlag af realkreditobligationer eller andre værdipapirer, og de herved udstedte værdipapirer, når instituttets kursgevinst på udlånet inden for hvert indkomstår vil svare til instituttets kurstab på de udstedte værdipapirer, idet der dog ses bort fra forskelle mellem indkomstårets kursgevinst og kurstab som følge af mindre tidsmæssige afvigelser mellem forfaldsterminer og mellem indfrielser og de dertil hørende udtrækninger,",
+      "5)\thenstandslån, der er ydet i henhold til lov nr. 481 af 5. november 1980, kollegielån, der er ydet i henhold til lov nr. 235 af 8. juni 1979, samt lån, der er ydet i henhold til § 4 b i lov om midlertidig offentlig støtte til almennyttigt boligbyggeri, jf. lovbekendtgørelse nr. 191 af4. maj 1977, som ændret ved lov nr. 261 af 8. juni 1978,"
+    ],
+    "section_info": {
+      "nummer": "5"
+    },
+    "line_range": [
+      74,
+      75
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:22:58.031572"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 10.\tRealkreditinstitutter, der har tilladelse i henhold til lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ikke medregne gevinst og tab på følgende fordringer og gæld ved opgørelsen af den skattepligtige indkomst: 1) ",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 10.\tRealkreditinstitutter, der har tilladelse i henhold til lov om finansiel virksomhed, Kreditforeningen af kommuner og regioner i Danmark og aktieselskaber, der er omfattet af lov om et skibsfinansieringsinstitut, skal ikke medregne gevinst og tab på følgende fordringer og gæld ved opgørelsen af den skattepligtige indkomst: 1) Lån i danske kroner, der udbetales på grundlag af realkreditobligationer eller andre værdipapirer, og de herved udstedte værdipapirer, når instituttets kursgevinst på udlånet inden for hvert indkomstår vil svare til instituttets kurstab på de udstedte værdipapirer, idet der dog ses bort fra forskelle mellem indkomstårets kursgevinst og kurstab som følge af mindre tidsmæssige afvigelser mellem forfaldsterminer og mellem indfrielser og de dertil hørende udtrækninger, → 5)\thenstandslån, der er ydet i henhold til lov nr. 481 af 5. november 1980, kollegielån, der er ydet i henhold til lov nr. 235 af 8. juni 1979, samt lån, der er ydet i henhold til § 4 b i lov om midlertidig offentlig støtte til almennyttigt boligbyggeri, jf. lovbekendtgørelse nr. 191 af4. maj 1977, som ændret ved lov nr. 261 af 8. juni 1978,: 5)\thenstandslån, der er ydet i henhold til lov nr. 481 af 5. november 1980, kollegielån, der er ydet i henhold til lov nr. 235 af 8. juni 1979, samt lån, der er ydet i henhold til § 4 b i lov om midlertidig offentlig støtte til almennyttigt boligbyggeri, jf. lovbekendtgørelse nr. 191 af4. maj 1977, som ændret ved lov nr. 261 af 8. juni 1978,...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:22:58.031670",
+    "prompt_hash": "11a0b7cc09c787709701c4358b35c2db",
+    "version": "1.0"
+  }
+}

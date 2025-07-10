@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "e2e65e4e-dc1e-4da2-b2e4-4e02a277354b",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR",
+      "§ 8.\t(83) For de i § 1, nr. 2, nævnte personer indtræder skattepligten fra begyndelsen af det ophold her i landet, der begrunder skattepligten.",
+      "Stk. 3. For personer, der ansøger om opholdstilladelse efter udlændingelovens § 7, indtræder skattepligten efter § 1, stk. 1, nr. 2, på tidspunktet for meddelelse af opholdstilladelse efter udlændingeloven."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      204,
+      205
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T15:32:11.635407"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 8.\t(83) For de i § 1, nr. 2, nævnte personer indtræder skattepligten fra begyndelsen af det ophold her i landet, der begrunder skattepligten. → Stk. 3. For personer, der ansøger om opholdstilladelse efter udlændingelovens § 7, indtræder skattepligten efter § 1, stk. 1, nr",
+  "quality_score": 0.1,
+  "text_for_embedding": "AFSNIT II. SKATTEPLIGTENS OMFANG, DENS INDTRÆDEN OG OPHØR → § 8.\t(83) For de i § 1, nr. 2, nævnte personer indtræder skattepligten fra begyndelsen af det ophold her i landet, der begrunder skattepligten. → Stk. 3. For personer, der ansøger om opholdstilladelse efter udlændingelovens § 7, indtræder skattepligten efter § 1, stk. 1, nr. 2, på tidspunktet for meddelelse af opholdstilladelse efter udlændingeloven.: Stk. 3. For personer, der ansøger om opholdstilladelse efter udlændingelovens § 7, indtræder skattepligten efter § 1, stk. 1, nr. 2, på tidspunktet for meddelelse af opholdstilladelse efter udlændingeloven....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:32:11.635492",
+    "prompt_hash": "9bf4f3561ec3009dea33cf1bc86f1cf1",
+    "version": "1.0"
+  }
+}

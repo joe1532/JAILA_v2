@@ -1,0 +1,53 @@
+{
+  "law": "Kursgevinstloven",
+  "section": "§ 29",
+  "subsection": "stk. 3",
+  "main_rule": "Ved opgørelse af, om anbringelserne overholder betingelsen i stk. 2, medregnes aktiver som nævnt i kursgevinstlovens §§ 29-33 med værdien af det underliggende aktiv.",
+  "conditions": [
+    "overholdelse af betingelsen i stk. 2"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 30",
+    "§ 31",
+    "§ 32",
+    "§ 33"
+  ],
+  "cross_references": [
+    "Kursgevinstloven §§ 29-33"
+  ],
+  "legal_concepts": [
+    "anbringelser",
+    "aktiver",
+    "værdi af underliggende aktiv"
+  ],
+  "metadata": {
+    "law_id": "kursgevinstloven",
+    "year": 2025,
+    "title": "Opgørelse af anbringelser",
+    "chunk_id": "d4e5f6a7-b890-1234-c567-89d01234ef56",
+    "structure_id": "28.2",
+    "summary": "Reglen beskriver, hvordan aktiver medregnes ved opgørelse af anbringelser i forhold til betingelserne i stk. 2."
+  },
+  "embedding_text": "Stk. 3. Ved opgørelse af, om anbringelserne overholder betingelsen i stk. 2, medregnes aktiver som nævnt i kursgevinstlovens §§ 29-33 med værdien af det underliggende aktiv.",
+  "quality_score": 0.9,
+  "tags": [
+    "kursgevinstlov",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "kursgevinstlov",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:32:13.556731",
+    "prompt_hash": "976607938444dbfebe9ae724fccaef93",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 32",
+  "subsection": "",
+  "main_rule": "(775) Ved beregningen af forældelsesfristen for krav på skat af fortjenester ..",
+  "conditions": [
+    "på skat af fortjenester"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 32"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 32. F. (775) Ved beregningen af forældelsesfristen for krav på skat af fortjenester ...",
+    "chunk_id": "e1c1c24b-2989-44ad-8216-dbe9c073e82f",
+    "structure_id": "169",
+    "summary": "Fallback chunk for § 32. F. (775) Ved beregningen af forældelsesfristen for krav på skat af fortjenester ...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 32. F. (775) Ved beregningen af forældelsesfristen for krav på skat af fortjenester ...\ni udlandet har været ude af stand til at gøre kravet gældende ved dansk domstol.(776)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:43.272241",
+    "prompt_hash": "fa14450df3480f87306749fbefda16c6",
+    "version": "1.0"
+  }
+}

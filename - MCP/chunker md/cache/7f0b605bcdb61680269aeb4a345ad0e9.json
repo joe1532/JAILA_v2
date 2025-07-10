@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3e58d334-639b-42f4-912a-f50625fddaf6",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation.",
+      "Stk. 4. (210) Det indbetalte beløb tilbagebetales i følgende tilfælde:",
+      "3)\tHvis en genoptagelsesanmodning imødekommes af told- og skatteforvaltningen, som følge af at hidtidig praksis er endeligt underkendt ved en dom, en afgørelse fra skatteankefor- valtningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten eller ved en praksisændring, der er offentliggjort af Skatteministeriet."
+    ],
+    "section_info": {
+      "nummer": "3"
+    },
+    "line_range": [
+      629,
+      630
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:11:18.190455"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektr",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 35. Skatteministeren(190) kan på sit sagsområde fastsætte regler om, at henvendelser til og fra told- og skatteforvaltningen, skatte- ankeforvaltningen, skatteankenævnene, vurderingsankenævnene, motorankenævnene, Landsskatteretten, spillemyndigheden og Tilsynet med told- og skatteforvaltningens it-område skal være i elektronisk form (digital kommunikation), og herunder fravige formkrav i lovgivningen, der er til hinder for digital kommunikation. Stk. 2. (191)Skatteministeren kan fastsætte regler om, at visse nærmere angivne sagsområder og grupper af fysiske og juridiske personer helt eller delvis skal være undtaget fra kravet om digital kommunikation. → Stk. 4. (210) Det indbetalte beløb tilbagebetales i følgende tilfælde: → 3)\tHvis en genoptagelsesanmodning imødekommes af told- og skatteforvaltningen, som følge af at hidtidig praksis er endeligt underkendt ved en dom, en afgørelse fra skatteankefor- valtningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten eller ved en praksisændring, der er offentliggjort af Skatteministeriet.: 3)\tHvis en genoptagelsesanmodning imødekommes af told- og skatteforvaltningen, som følge af at hidtidig praksis er endeligt underkendt ved en dom, en afgørelse fra skatteankefor- valtningen, et skatteankenævn, et vurderingsankenævn, et motorankenævn eller Landsskatteretten eller ved en praksisændring, der er offentliggjort af Skatteministeriet....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:11:18.190800",
+    "prompt_hash": "7f0b605bcdb61680269aeb4a345ad0e9",
+    "version": "1.0"
+  }
+}

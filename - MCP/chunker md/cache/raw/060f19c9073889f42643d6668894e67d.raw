@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "32384c28-d647-463f-afa0-76941e9febf8",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov.",
+      "1.\tSkattestyrelsen, Motorstyrelsen og Vurderingsstyrelsen vil tillægge det betydning, hvis spørger har fremsat ønske om, at der udmeldes syn og skøn i sagen, og Skattestyrelsen, Motorstyrelsen eller Vurderingsstyrelsen i øvrigt finder det hensigtsmæssigt at forelægge sagen for Skatterådet og at indhente syn og skøn."
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      1186,
+      1187
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:27:12.588141"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 1.\tSkattestyrelsen, Motorstyrelsen og Vurderingsstyrelsen vil tillæg",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 74.\t(360) Skatteministeren kan fastsætte regler for gennemførelsen af den flytning af opgaver og ansatte fra kommuner, respektive kommunale fællesskaber, der er oprettet efter § 60 i lov om kommunernes styrelse, til staten, der er en følge af denne lov. → 1.\tSkattestyrelsen, Motorstyrelsen og Vurderingsstyrelsen vil tillægge det betydning, hvis spørger har fremsat ønske om, at der udmeldes syn og skøn i sagen, og Skattestyrelsen, Motorstyrelsen eller Vurderingsstyrelsen i øvrigt finder det hensigtsmæssigt at forelægge sagen for Skatterådet og at indhente syn og skøn.: 1.\tSkattestyrelsen, Motorstyrelsen og Vurderingsstyrelsen vil tillægge det betydning, hvis spørger har fremsat ønske om, at der udmeldes syn og skøn i sagen, og Skattestyrelsen, Motorstyrelsen eller Vurderingsstyrelsen i øvrigt finder det hensigtsmæssigt at forelægge sagen for Skatterådet og at indhente syn og skøn....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:27:12.588223",
+    "prompt_hash": "060f19c9073889f42643d6668894e67d",
+    "version": "1.0"
+  }
+}

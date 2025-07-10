@@ -1,0 +1,60 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2",
+  "subsection": "stk. 1, nr. 4",
+  "main_rule": "Udøvelse af erhverv med fast driftssted her i landet medfører skattepligt.",
+  "conditions": [
+    "erhverv med fast driftssted",
+    "erhverv om bord på skib med hjemsted her"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "fast driftssted",
+    "erhvervsvirksomhed",
+    "indkomst",
+    "aktier"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2023,
+    "title": "Udøver et erhverv med fast driftssted her i landet",
+    "chunk_id": "d3f4e8b2-5c3a-4b9b-9f1e-2a6b7c8d9e0f",
+    "structure_id": "1.2.4",
+    "summary": "Skattepligt opstår ved udøvelse af erhverv med fast driftssted i Danmark, herunder indkomst fra sådanne virksomheder og aktier knyttet til driftsstedet."
+  },
+  "embedding_text": "Udøvelse af erhverv om bord på et skib med hjemsted her i landet anses for udøvelse af erhverv med fast driftssted her i landet, såfremt udøvelse af det pågældende erhverv, hvis det var udført i land, ville blive anset for udøvelse af erhverv med fast driftssted her i landet. Skattepligten omfatter udøvelse af erhverv med fast driftssted her i landet eller deltagelse i en erhvervsvirksomhed med fast driftssted her. Skattepligten omfatter endvidere indkomst i form af løbende ydelser hidrørende fra en sådan virksomhed eller fra afståelsen af en sådan virksomhed, når ydelserne ikke er udbytte, afdrag på et tilgodehavende, renter eller royalties. Skattepligten omfatter desuden bortforpagtning af en sådan virksomhed. Skattepligten omfatter endvidere fortjeneste eller tab ved afhændelse, afståelse eller opgivelse af formuegoder, der er knyttet til en sådan virksomhed. For så vidt angår aktier, omfatter skattepligten gevinst, tab og udbytte på aktier, når afkastet vedrører det faste driftssted, herunder gevinst, tab og udbytte af aktier, der indgår i driftsstedets anlægskapital.",
+  "quality_score": 0.95,
+  "practical_examples": [
+    "gevinst, tab og udbytte af aktier, der indgår i driftsstedets anlægskapital"
+  ],
+  "tags": [
+    "fast driftssted",
+    "skattepligt",
+    "bortforpagtning",
+    "tab",
+    "hjemsted"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt",
+      "hjemsted"
+    ],
+    "øvrige": [
+      "fast driftssted",
+      "bortforpagtning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:02:52.769588",
+    "prompt_hash": "f2e2459e4381797aa06d213607247649",
+    "version": "1.0"
+  }
+}

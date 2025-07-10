@@ -1,0 +1,62 @@
+{
+  "law": "",
+  "section": "§ 5",
+  "subsection": "stk. 8",
+  "main_rule": "(161)Genoptagelse eller foretagelse af en vurdering eller en..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 5",
+    "§ 26",
+    "stk. 8",
+    "stk. 3",
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse",
+    "genoptagelse"
+  ],
+  "tags": [
+    "ejendomsskat",
+    "ansættelse",
+    "genoptagelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "ejendomsskat"
+    ],
+    "procedurer": [
+      "ansættelse",
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. (161)Genoptagelse eller foretagelse af en vurdering eller en...",
+    "chunk_id": "76cad8d0-77a4-46be-a413-ba4d0de64725",
+    "structure_id": "3.20.7",
+    "summary": "Fallback chunk for Stk. 8. (161)Genoptagelse eller foretagelse af en vurdering eller en...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. (161)Genoptagelse eller foretagelse af en vurdering eller en...\nStk. 8. (161)Genoptagelse eller foretagelse af en vurdering eller en del af en vurdering efter ejendomsvurderingslovens §§ 5 og 6, jf. stk. 3, tillægges skattemæssig virkning for vurderinger eller dele af vurderinger foretaget efter det tidspunkt, hvor genoptagelsen eller foretagelsen finder sted, medmindre genoptagelsen eller foretagelsen er til ugunst for ejeren og ejeren eller nogen på dennes vegne forsætligt eller groft uagtsomt har bevirket, at vurderingen eller delen af vurderingen er foretaget på et fejlagtigt grundlag, eller at vurderingen eller en del af vurderingen manglede eller ikke er blevet ændret. I så fald tillægges vurderingen eller delen af vurderingen skattemæssig virkning for den pågældende ejer fra tidspunktet for den vurdering eller del af en vurdering, der er blevet genoptaget eller foretaget. I de tilfælde, hvor genoptagelsen eller foretagelsen af en vurdering eller en del af en vurdering, jf. 2. pkt., ikke er varslet af told- og skatteforvaltningen, senest 6 måneder efter at told- og skatteforvaltningen er kommet til kundskab om det forhold, der begrunder fravigelsen af fristerne i stk. 2, jf. stk. 1, kan en heraf afledt ansættelse eller ændring afen ansættelse af ejendomsværdiskat, grundskyld eller dækningsafgift alene ske inden for fri-\nster svarende til fristerne i § 26, stk. 1, 1∙-4. pkt. I de tilfælde, hvor genoptagelsen eller foretagelsen af en vurdering eller en del af en vurdering, jf. 2. pkt., finder sted efter 3 måneder efter varslingen, kan en heraf afledt ansættelse eller ændring af en ansættelse af ejendomsværdiskat, grundskyld eller dækningsafgift alene ske inden for frister svarende til fristerne i § 26, stk. 1, 1.-4. pkt., medmindre fristen for genoptagelsen eller foretagelsen af vurderingen eller del af vurderingen er forlænget som følge af en imødekommelse af en anmodning herom fra ejeren og afgørelsen træffes inden for denne forlængede frist.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:35.758285",
+    "prompt_hash": "b8c4137cfcd5f5d9f414572f03d030ba",
+    "version": "1.0"
+  }
+}

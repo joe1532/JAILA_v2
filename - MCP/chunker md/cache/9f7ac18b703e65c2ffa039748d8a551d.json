@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "913bdb0a-260f-4a04-aed8-323d8a7c5cd9",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "punkt",
+    "header_level": 4,
+    "hierarchy_path": [
+      "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37.",
+      "Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at",
+      "1)\tpengemarkedsinstrumenter (checks, veksler, indskudsbeviser m.v.),"
+    ],
+    "section_info": {
+      "nummer": "1"
+    },
+    "line_range": [
+      198,
+      199
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T14:44:13.706150"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at → 1)\tpenge",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 25.\t(61)Gevinst og tab på fordringer og gæld, der skal medregnes ved opgørelsen af den skattepligtige indkomst, medregnes i det indkomstår, hvori gevinsten eller tabet realiseres (realisationsprincippet), jf. dog stk. 2-10, og § 22, stk. 1, samt §§ 36 og 37. → Stk. 10. Anvendelse af reglerne i stk. 8 er betinget af, at → 1)\tpengemarkedsinstrumenter (checks, veksler, indskudsbeviser m.v.),: 1)\tpengemarkedsinstrumenter (checks, veksler, indskudsbeviser m.v.),...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:44:13.752489",
+    "prompt_hash": "9f7ac18b703e65c2ffa039748d8a551d",
+    "version": "1.0"
+  }
+}

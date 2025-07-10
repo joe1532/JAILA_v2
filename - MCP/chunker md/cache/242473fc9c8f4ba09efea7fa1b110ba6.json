@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 7",
+  "main_rule": "(31)Afspejler de personer, der indstilles efter stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 7",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 7. (31)Afspejler de personer, der indstilles efter stk. 3-5, ik...",
+    "chunk_id": "38a16201-357e-4aed-bff3-7f43f344e99c",
+    "structure_id": "2.11.5",
+    "summary": "Fallback chunk for Stk. 7. (31)Afspejler de personer, der indstilles efter stk. 3-5, ik...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 7. (31)Afspejler de personer, der indstilles efter stk. 3-5, ik...\nStk. 7. (31)Afspejler de personer, der indstilles efter stk. 3-5, ikke i tilstrækkelig grad et repræsentativt udsnit af befolkningen, kan skatteministeren undlade at udnævne de indstillede personer og anmode om, at der foretages en ny indstilling.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.152774",
+    "prompt_hash": "242473fc9c8f4ba09efea7fa1b110ba6",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 19",
+  "subsection": "stk. 2",
+  "main_rule": "Et investeringsselskab er obligationsbaseret, medmindre inve..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 19",
+    "§ 12",
+    "§ 16",
+    "§ 18",
+    "stk. 2",
+    "stk. 3",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Et investeringsselskab er obligationsbaseret, medmindre inve...",
+    "chunk_id": "3c0c152e-47e3-4922-975d-57436e4c353b",
+    "structure_id": "29.1",
+    "summary": "Fallback chunk for Stk. 2. Et investeringsselskab er obligationsbaseret, medmindre inve...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Et investeringsselskab er obligationsbaseret, medmindre inve...\nStk. 2. Et investeringsselskab er obligationsbaseret, medmindre investeringsselskabet opfylder betingelserne i § 19 B, stk. 2.(95) Stk. 3. I tilfælde omfattet af stk. 1 finder §§ 12-14 og 17 ikke anvendelse. Stk. 1 finder ikke anvendelse i de tilfælde, der er nævnt i§ 16, stk. 1, og §§ 18, 21 og 22.(96)\nFradrag\nPersoner",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:16.705232",
+    "prompt_hash": "07f964e71c0dba693e65c02f5dd5c2b0",
+    "version": "1.0"
+  }
+}

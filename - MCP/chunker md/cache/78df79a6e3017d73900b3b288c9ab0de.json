@@ -1,0 +1,50 @@
+{
+  "law": "vægtafgift af motorkøretøjer m",
+  "section": "§ 20",
+  "subsection": "",
+  "main_rule": "(84)(85)Told- og skatteforvaltningen kan under anvendelse af en særlig proced..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 20",
+    "§ 9",
+    "§ 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse"
+  ],
+  "tags": [
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "vægtafgift_af_motorkøretøjer_m",
+    "year": 2025,
+    "title": "§ 20. e. (84)(85)Told- og skatteforvaltningen kan under anvendelse af en særlig proced...",
+    "chunk_id": "6049cddd-5fc3-4987-9ca0-e68b6a79f5a5",
+    "structure_id": "3.7",
+    "summary": "Fallback chunk for § 20. e. (84)(85)Told- og skatteforvaltningen kan under anvendelse af en særlig proced...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 20. e. (84)(85)Told- og skatteforvaltningen kan under anvendelse af en særlig proced...\n1)\tfastsættelse af et køretøjs afgiftspligtige værdi efter registreringsafgiftslovens §§ 9, 9 a eller 10,\n2)\tgenoptagelse og ændring af et køretøjs registrering eller\n3)\tgenoptagelse og ændring af beregning af afgift efter registre\nringsafgiftslovens §§ 1 og 3-10, brændstofforbrugsafgiftslovens §§ 1-3 c eller §§ 1-8 i lov om vægtafgift af motorkøretøjer m.v.\n(86)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:56.639671",
+    "prompt_hash": "78df79a6e3017d73900b3b288c9ab0de",
+    "version": "1.0"
+  }
+}

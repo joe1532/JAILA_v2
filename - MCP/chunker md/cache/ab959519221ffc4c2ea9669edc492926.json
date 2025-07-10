@@ -1,0 +1,78 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 27",
+  "subsection": "stk. 6",
+  "main_rule": "Uanset fristerne i § 26 kan en ansættelse af indkomstskat, ejendomsværdiskat mv. foretages under visse betingelser.",
+  "conditions": [
+    "ændring i det privatretlige eller offentligretlige grundlag",
+    "direkte følge af en ansættelse vedrørende den skattepligtige for et andet indkomstår",
+    "ændring af overdragelsessummen for et aktiv",
+    "udenlandsk skattemyndigheds afgørelse anerkendt af danske skattemyndigheder",
+    "forsætligt eller groft uagtsomt urigtigt grundlag",
+    "Skatterådet ændrer skatteankenævnsafgørelse",
+    "hidtidig praksis underkendt",
+    "særlige omstændigheder tillader ændring",
+    "afsluttet sag uden løsning i dobbeltbeskatningsoverenskomst"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 26",
+    "§ 2, stk. 3"
+  ],
+  "cross_references": [
+    "Kildeskatteloven § 4",
+    "Ligningsloven § 12 B",
+    "Ejendomsavancebeskatningsloven § 4, stk. 6",
+    "Afskrivningsloven § 45, stk. 3"
+  ],
+  "legal_concepts": [
+    "ansættelse",
+    "indkomstskat",
+    "ejendomsværdiskat",
+    "sambeskatning",
+    "dobbeltbeskatningsoverenskomst"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Ansættelse af indkomstskat uden for fristerne",
+    "chunk_id": "b3f5e8d2-9c4f-4f6b-8a6e-3f7e9d2c9f5a",
+    "structure_id": "3.14",
+    "summary": "§ 27 i Skatteforvaltningsloven tillader ansættelse af indkomstskat uden for de normale frister under visse betingelser, herunder ændringer i grundlaget, udenlandske afgørelser og særlige omstændigheder."
+  },
+  "embedding_text": "§ 27. Uanset fristerne i § 26 kan en ansættelse af indkomstskat, ejendomsværdiskat mv. foretages, hvis der er indtrådt en ændring i det privatretlige eller offentligretlige grundlag, eller hvis ansættelsen er en direkte følge af en ansættelse vedrørende den skattepligtige for et andet indkomstår. Tilsvarende gælder for sambeskattede selskaber og afgørelser fra udenlandske skattemyndigheder, der anerkendes af danske myndigheder. Forsætligt eller groft uagtsomt urigtigt grundlag kan også medføre ændring. Skatterådet kan ændre skatteankenævnsafgørelser, og hidtidig praksis kan underkendes. Særlige omstændigheder kan tillade ændring, og sager i dobbeltbeskatningsoverenskomster kan afsluttes uden løsning.",
+  "quality_score": 0.95,
+  "tags": [
+    "overdragelsessum",
+    "indkomstår",
+    "indkomstskat",
+    "skattepligt",
+    "ansættelse",
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "procedurer": [
+      "ansættelse",
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "overdragelsessum",
+      "indkomstår",
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:56:05.003426",
+    "prompt_hash": "ab959519221ffc4c2ea9669edc492926",
+    "version": "1.0"
+  }
+}

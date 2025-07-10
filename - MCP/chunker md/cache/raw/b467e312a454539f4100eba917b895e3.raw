@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "f08b0bac-2e1a-432c-91a3-2312370de6e9",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "§ 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7."
+    ],
+    "section_info": {
+      "paragraf": "12"
+    },
+    "line_range": [
+      823,
+      824
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:09:19.627485"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7.\n**CHUNK TYPE:** paragraf\n**HEADER NIVEAU:** 2\n\n**KRAV TIL JSON OUTPUT:**\n1. **metadata** skal indeholde:\n   - chunk_id: Unik UUID\n   - chun",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "506",
+      "char_offset": 6,
+      "context": "§ 12. (506)Udgifter til løbende"
+    },
+    {
+      "note_number": "507",
+      "char_offset": 39,
+      "context": " til løbende ydelser(507), som den skatteplig"
+    }
+  ],
+  "text_for_embedding": "§ 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7.: § 12. (506)Udgifter til løbende ydelser(507), som den skattepligtige ensidigt har forpligtet sig til at udrede, kan fradrages ved opgørelsen af den skattepligtige indkomst efter reglerne i stk. 2-7....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:09:19.627710",
+    "prompt_hash": "b467e312a454539f4100eba917b895e3",
+    "version": "1.0"
+  }
+}

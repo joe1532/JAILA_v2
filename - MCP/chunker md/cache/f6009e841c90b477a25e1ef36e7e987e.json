@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "Følgende skattemæssige statusskift medfører ikke, at deltage..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "beskatning"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 3. Følgende skattemæssige statusskift medfører ikke, at deltage...",
+    "chunk_id": "d093eff8-6014-4437-b52c-1ccffd68a5af",
+    "structure_id": "47.1",
+    "summary": "Fallback chunk for Stk. 3. Følgende skattemæssige statusskift medfører ikke, at deltage...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. Følgende skattemæssige statusskift medfører ikke, at deltage...\nStk. 3. Følgende skattemæssige statusskift medfører ikke, at deltagernes andele af selskabet m.v. anses for afstået og anskaffet igen:\n1)\tHvis et obligationsbaseret investeringsinstitut med minimums\nbeskatning skifter skattemæssig status til et investeringssel-\nskab eller et aktiebaseret investeringsinstitut med minimumsbeskatning.\n2)\tHvis et aktiebaseret investeringsselskab skifter skattemæssig status til et obligationsbaseret investeringsselskab.(169)\n3)\tHvis et obligationsbaseret investeringsselskab skifter skattemæssig status til et aktiebaseret investeringsselskab.(170)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:17.138631",
+    "prompt_hash": "f6009e841c90b477a25e1ef36e7e987e",
+    "version": "1.0"
+  }
+}

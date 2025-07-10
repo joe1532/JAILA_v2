@@ -1,0 +1,47 @@
+{
+  "law": "",
+  "section": "§ 1",
+  "subsection": "stk. 13",
+  "main_rule": "Ophører den ansattes skattepligt her til landet, finder §§ 1..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 1",
+    "§ 16",
+    "§ 4",
+    "stk. 13"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt"
+  ],
+  "tags": [
+    "skattepligt"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 13. Ophører den ansattes skattepligt her til landet, finder §§ 1...",
+    "chunk_id": "109f08eb-f8e9-4e45-ac41-42e439ba4a42",
+    "structure_id": "39.10",
+    "summary": "Fallback chunk for Stk. 13. Ophører den ansattes skattepligt her til landet, finder §§ 1...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 13. Ophører den ansattes skattepligt her til landet, finder §§ 1...\nStk. 13. Ophører den ansattes skattepligt her til landet, finder §§ 16 og 28, jf. statsskattelovens § 4, anvendelse.(210)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:39.285580",
+    "prompt_hash": "c3191229d188d8dd07dd266bb474dffe",
+    "version": "1.0"
+  }
+}

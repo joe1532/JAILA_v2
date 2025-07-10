@@ -1,0 +1,49 @@
+{
+  "law": "statens regnskabsvæsen m",
+  "section": "§ 56",
+  "subsection": "stk. 2",
+  "main_rule": "(224) For følgende indeholdelsespligtige kan skatteministeren bestemme en fremry..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 56",
+    "§ 2",
+    "§ 60",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "statens_regnskabsvæsen_m",
+    "year": 2025,
+    "title": "§ 56. (224) For følgende indeholdelsespligtige kan skatteministeren bestemme en fremry...",
+    "chunk_id": "cad6a476-b9dd-415d-b3e6-511b46874441",
+    "structure_id": "6.33",
+    "summary": "Fallback chunk for § 56. (224) For følgende indeholdelsespligtige kan skatteministeren bestemme en fremry...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 56. (224) For følgende indeholdelsespligtige kan skatteministeren bestemme en fremry...\n1)\tMinisterier og institutioner, hvis driftsbudget er optaget på statens bevillingslove.\n2)\tInstitutioner, foreninger og fonde, hvor vedkommende minister i henhold til § 2, stk. 2, i lov om statens regnskabsvæsen m.v. har bestemt, at lovens regler om regnskabsvæsen skal finde anvendelse.\n3)\tIkke statslige institutioner, hvor staten yder tilskud til dækning af institutionens driftsudgifter på halvdelen eller mere.\n4)\tKommunale fællesskaber, jf. § 60 i lov om kommunernes styrelse, hvori der alene deltager kommuner, og hvis regnskab optages i en kommunes regnskab.\n5)\tSelvejende institutioner med driftsoverenskomst med en region eller en kommune.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:09.986103",
+    "prompt_hash": "b416196757814f2fd603b81d7558aadc",
+    "version": "1.0"
+  }
+}

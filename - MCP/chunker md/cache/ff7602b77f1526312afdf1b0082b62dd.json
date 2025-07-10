@@ -1,0 +1,53 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 2",
+  "main_rule": "1 gælder kun for personer, der på tidspunktet for skattepligtens ophør har en beholdning af aktier med en samlet kursværdi på 100.000 kr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 7",
+    "§ 1",
+    "§ 2",
+    "§ 34",
+    "§ 39",
+    "stk. 2",
+    "stk. 1",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Reglerne i stk. 1 gælder kun for personer, der på tidspunkte...",
+    "chunk_id": "333d2355-b6d5-4979-877d-dcd7f361da0a",
+    "structure_id": "60.1",
+    "summary": "Fallback chunk for Stk. 2. Reglerne i stk. 1 gælder kun for personer, der på tidspunkte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Reglerne i stk. 1 gælder kun for personer, der på tidspunkte...\nStk. 2. Reglerne i stk. 1 gælder kun for personer, der på tidspunktet for skattepligtens ophør har en beholdning af aktier med en samlet kursværdi på 100.000 kr. eller mere, medmindre der i beholdningen er andele i et medarbejderinvesteringsselskab, hvor der ved indbetalingen er givet bortseelsesret, jf. ligningslovens § 7 N, aktier, der er erhvervet efter ligningslovens § 7 P, aktier, der er erhvervet ved udnyttelse af en købe- eller tegningsret til aktier omfattet af ligningslovens § 7 P, eller aktier med en negativ anskaffelsessum.(251) Stk. 3. Reglerne i stk. 1 gælder kun for personer, der har været skattepligtige efter kildeskattelovens § 1 eller § 2 af aktiegevinster i en eller flere perioder på i alt mindst 7 år inden for de seneste 10 år før skattepligtsophøret.(252) Reglerne i stk. 1 gælder dog også, hvis aktierne er erhvervet fra den skattepligtiges ægtefælle og denne opfylder betingelserne i 1. pkt. Endvidere gælder reglerne for personer, der ved erhvervelse af aktier efter §§ 34, 35 og 35 A er indtrådt i overdragerens skattemæssige stilling, og for aktier, der er erhvervet ved en skattefri virksomhedsomdannelse, hvor den personligt ejede virksomhed er erhvervet ved succession, for andele i et medarbejderinvesteringsselskab, hvor der ved indbetalingen er givet bortseelsesret, jf. ligningslovens § 7 N, samt for aktier, der er erhvervet efter ligningslovens § 7 P, aktier, der er erhvervet ved udnyttelse af en købe- eller tegningsret til aktier omfattet af ligningslovens § 7 P, og personens øvrige aktier i det selskab, hvori der er erhvervet aktier efter ligningslovens § 7 P.(253) Betingelserne i 1. pkt. gælder ikke for personer, der efter § 39 B har fået nedsat handelsværdien for aktier, der på tilflytningstidspunktet fortsat indgik på den beholdningsoversigt, der er nævnt i § 39 A, stk. 1.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.366343",
+    "prompt_hash": "ff7602b77f1526312afdf1b0082b62dd",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "law": "",
+  "section": "§ 7",
+  "subsection": "stk. 5",
+  "main_rule": "Ved opgørelsen af gevinst og tab på medarbejderaktier fra en..",
+  "conditions": [
+    "personen i båndlæggelsesperioden har tegnet nye aktier til overkurs i forhold til aktiernes handelsværdi, bortfalder retten til at anvende reglen i 1"
+  ],
+  "exceptions": [
+    "overstige forskellen mellem afståelsessummen og aktiernes handelsværdi ved båndlæggelsens ophør"
+  ],
+  "related_sections": [
+    "§ 7",
+    "§ 6",
+    "§ 44",
+    "§ 2",
+    "§ 3",
+    "stk. 5",
+    "stk. 6",
+    "stk. 1",
+    "nr. 865",
+    "nr. 1030"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "fradrag",
+    "tab",
+    "markedsværdi",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "tab"
+    ],
+    "værdiansættelse": [
+      "markedsværdi"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1993,
+    "title": "Stk. 5. Ved opgørelsen af gevinst og tab på medarbejderaktier fra en...",
+    "chunk_id": "f5ee782d-1944-40f6-9d76-5bf044ecce5b",
+    "structure_id": "70.4",
+    "summary": "Fallback chunk for Stk. 5. Ved opgørelsen af gevinst og tab på medarbejderaktier fra en...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Ved opgørelsen af gevinst og tab på medarbejderaktier fra en...\nStk. 5. Ved opgørelsen af gevinst og tab på medarbejderaktier fra en ordning, som var godkendt i henhold til ligningslovens § 7 A, og som i henhold hertil var båndlagt den 19. maj 1993, kan personer, der ved en eventuel afståelse den 18. maj 1993 ikke skulle have opgjort gevinst efter § 6 i lovbekendtgørelse nr. 865 af 22. oktober 1992, som ændret ved lov nr. 1030 af 19. december 1992, eller som alene skulle have gjort det i kraft af § 6, stk. 6, i lovbekendtgørelse nr. 865 af 22. oktober 1992, dvs. personer, der ikke var omfattet af hovedaktionærbegrebet, anvende aktiernes handelsværdi ved båndlæggelsens ophør i stedet for anskaffelsessummen, jf. dog tillige stk. 1 og § 44. Dette gælder dog ikke, hvis en eventuel afståelse af aktierne den 18. maj 1993 ville have været omfattet af § 2 a, § 2 c eller § 3 i lovbekendtgørelse nr. 865 af 22. oktober 1992, som ændret ved lov nr. 1030 af 19. december 1992.(310) Et fradragsberettiget eller et modregningsberettiget tab kan dog ikke overstige forskellen mellem afståelsessummen og aktiernes handelsværdi ved båndlæggelsens ophør.(306) Såfremt personen i båndlæggelsesperioden har tegnet nye aktier til overkurs i forhold til aktiernes handelsværdi, bortfalder retten til at anvende reglen i 1. pkt. Personen kan i stedet anvende aktiernes handelsværdi umiddelbart før tegning til overkurs, jf. dog tillige stk. 1 og § 44.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:44.744539",
+    "prompt_hash": "7304aa15a14a2fea35f57f14d0f64f72",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "law": "Selskabsskatteloven",
+  "section": "§ 5 F",
+  "subsection": "stk. 4",
+  "main_rule": "Hvis investeringsinstituttets anbringelser ikke overholder betingelsen i stk. 2, anses instituttet for at have skiftet skattemæssig status til et aktiebaseret investeringsinstitut med minimumsbeskatning.",
+  "conditions": [
+    "betingelsen i stk. 2"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 33",
+    "§ 21"
+  ],
+  "cross_references": [
+    "selskabsskattelovens § 5 F"
+  ],
+  "legal_concepts": [
+    "skattemæssig status",
+    "aktiebaseret investeringsinstitut",
+    "minimumsbeskatning"
+  ],
+  "metadata": {
+    "law_id": "selskabsskatteloven",
+    "year": 2023,
+    "title": "Stk. 4. Hvis investeringsinstituttets anbringelser ikke overholder b...",
+    "chunk_id": "d3f9c5e2-4b8e-4f9b-9c3b-8f3e4a9e6b9f",
+    "structure_id": "34.3",
+    "summary": "Hvis investeringsinstituttet ikke overholder betingelsen i stk. 2, ændres dets skattemæssige status til et aktiebaseret investeringsinstitut med minimumsbeskatning."
+  },
+  "embedding_text": "Stk. 4. Hvis investeringsinstituttets anbringelser ikke overholder betingelsen i stk. 2, anses instituttet for at have skiftet skattemæssig status til et aktiebaseret investeringsinstitut med minimumsbeskatning, jf. § 33 og selskabsskattelovens § 5 F, og reglerne i § 21 finder anvendelse.",
+  "quality_score": 0.9,
+  "tags": [
+    "investeringsinstitut",
+    "minimumsbeskatning",
+    "selskabsskattelov"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "skattetyper": [
+      "selskabsskattelov"
+    ],
+    "øvrige": [
+      "investeringsinstitut",
+      "minimumsbeskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:34:36.770584",
+    "prompt_hash": "e093550f86b4d42b814c35e94c7570a6",
+    "version": "1.0"
+  }
+}

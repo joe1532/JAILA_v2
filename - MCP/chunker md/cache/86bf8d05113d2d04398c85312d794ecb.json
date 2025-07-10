@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 8",
+  "main_rule": "En negativ minimumsindkomst fremføres til fradrag ved opgøre..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 8"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag"
+  ],
+  "tags": [
+    "fradrag"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "fradrag"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 8. En negativ minimumsindkomst fremføres til fradrag ved opgøre...",
+    "chunk_id": "48530a92-60c4-4bb3-afeb-3c1d45007c00",
+    "structure_id": "123.7",
+    "summary": "Fallback chunk for Stk. 8. En negativ minimumsindkomst fremføres til fradrag ved opgøre...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 8. En negativ minimumsindkomst fremføres til fradrag ved opgøre...\nStk. 8. En negativ minimumsindkomst fremføres til fradrag ved opgørelsen af minimumsindkomsten i det følgende kalenderår.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:27.291568",
+    "prompt_hash": "86bf8d05113d2d04398c85312d794ecb",
+    "version": "1.0"
+  }
+}

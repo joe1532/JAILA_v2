@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "fa33b5e2-ee25-4c6d-96d5-006fb1566c8d",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for",
+      "Stk. 2. (356)Den myndighed, hvorfra der overføres ansatte, skal forud for indgåelsen af aftale efter § 70, jf. § 67, gøre den ansatte bekendt med den del af aftaleudkastet, der vedrører den pågældende, og, medmindre den ansattes ønsker fuldt ud imødekommes, gøre den ansatte bekendt med de oplysninger vedrørende sagens faktiske omstændigheder, der er af væsentlig betydning for aftaleudkastet vedrørende den ansatte, og som den ansatte ikke kan antages at være bekendt med, at myndigheden er i besiddelse af. Myndigheden skal i den forbindelse give den ansatte lejlighed til at fremkomme med en udtalelse. Myndigheden kan fastsætte en frist for den ansattes afgivelse af udtalelse efter 2. pkt."
+    ],
+    "section_info": {
+      "stykke": "2"
+    },
+    "line_range": [
+      977,
+      978
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T15:13:28.849096"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for → Stk. 2. (356)Den myndighed, hvorfra der overføres ansatte, skal forud for indgåelsen af aftale efter § 70, jf. § 67, gøre den ansatte bekendt med den del af aftaleudkastet, der vedrører den p",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "356",
+      "char_offset": 8,
+      "context": "Stk. 2. (356)Den myndighed, hvorf"
+    }
+  ],
+  "text_for_embedding": "§ 73.\t(355) Den myndighed, hvorfra der overføres ansatte, skal for så vidt angår overførslen af ansatte orientere repræsentanter for → Stk. 2. (356)Den myndighed, hvorfra der overføres ansatte, skal forud for indgåelsen af aftale efter § 70, jf. § 67, gøre den ansatte bekendt med den del af aftaleudkastet, der vedrører den pågældende, og, medmindre den ansattes ønsker fuldt ud imødekommes, gøre den ansatte bekendt med de oplysninger vedrørende sagens faktiske omstændigheder, der er af væsentlig betydning for aftaleudkastet vedrørende den ansatte, og som den ansatte ikke kan antages at være bekendt med, at myndigheden er i besiddelse af. Myndigheden skal i den forbindelse give den ansatte lejlighed til at fremkomme med en udtalelse. Myndigheden kan fastsætte en frist for den ansattes afgivelse af udtalelse efter 2. pkt.: Stk. 2. (356)Den myndighed, hvorfra der overføres ansatte, skal forud for indgåelsen af aftale efter § 70, jf. § 67, gøre den ansatte bekendt med den del af aftaleudkastet, der vedrører den pågældende, og, medmindre den ansattes ønsker fuldt ud imødekommes, gøre den ansatte bekendt med de oplysninger vedrørende sagens faktiske omstændigheder, der er af væsentlig betydning for aftaleudkastet vedrørende den ansatte, og som den ansatte ikke kan antages at være bekendt med, at myndigheden er i besid...",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:13:28.849657",
+    "prompt_hash": "0d813f91131afd144d71445c14acdb62",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3f22eb8b-259f-4a1e-8d50-2816d78c7f60",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 34.\t(174) Har et vurderingsankenævn, skatteankeforvaltningen, Landsskatteretten eller en domstol påkendt en vurdering, kan told- og skatteforvaltningen genoptage nyere vurderinger af den pågældende ejendom, i det omfang vurderingsankenævnets, skatteanke- forvaltningens, Landsskatterettens eller domstolens afgørelse giver anledning til ændring heraf, jf. stk. 2-5.(175)",
+      "Stk. 5. Fristerne i §§ 26, 27, 31, 32 og 34 a finder anvendelse på stk. 1 og 2."
+    ],
+    "section_info": {
+      "stykke": "5"
+    },
+    "line_range": [
+      578,
+      579
+    ],
+    "source_file": "Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md",
+    "processed_at": "2025-07-10T14:03:06.610010"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers.md\n**HIERARKI:** § 34.\t(174) Har et vurderingsankenævn, skatteankeforvaltningen, Landsskatteretten eller en domstol påkendt en vurdering, kan told- og skatteforvaltningen genoptage nyere vurderinger af den pågældende ejendom, i det omfang vurderingsankenævnets, skatteanke- forvaltningens, Landsskatterettens eller domstolens afgørelse giver a",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 34.\t(174) Har et vurderingsankenævn, skatteankeforvaltningen, Landsskatteretten eller en domstol påkendt en vurdering, kan told- og skatteforvaltningen genoptage nyere vurderinger af den pågældende ejendom, i det omfang vurderingsankenævnets, skatteanke- forvaltningens, Landsskatterettens eller domstolens afgørelse giver anledning til ændring heraf, jf. stk. 2-5.(175) → Stk. 5. Fristerne i §§ 26, 27, 31, 32 og 34 a finder anvendelse på stk. 1 og 2.: Stk. 5. Fristerne i §§ 26, 27, 31, 32 og 34 a finder anvendelse på stk. 1 og 2....",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:03:06.615144",
+    "prompt_hash": "a8315a6cce1758bf5add02d2735e2276",
+    "version": "1.0"
+  }
+}

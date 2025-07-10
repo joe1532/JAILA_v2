@@ -1,0 +1,51 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "1 skal fremsættes af den skattepligtige inden 6 måneder efter, at den(139) skattepligtige er kommet til kundskab om den ansættelse, der begrunder anmodningen",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "ansættelse"
+  ],
+  "tags": [
+    "ansættelse",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "ansættelse"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Anmodning om tilladelse efter stk. 1 skal fremsættes af den ...",
+    "chunk_id": "dafe89ab-192b-4d04-9d01-7710a5ebd9d9",
+    "structure_id": "3.17.1",
+    "summary": "Fallback chunk for Stk. 2. Anmodning om tilladelse efter stk. 1 skal fremsættes af den ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Anmodning om tilladelse efter stk. 1 skal fremsættes af den ...\nStk. 2. Anmodning om tilladelse efter stk. 1 skal fremsættes af den skattepligtige inden 6 måneder efter, at den(139) skattepligtige er kommet til kundskab om den ansættelse, der begrunder anmodningen. Told- og skatteforvaltningen kan efter anmodning fra den skattepligtige dispensere fra fristen, hvis særlige omstændigheder taler derfor.\nKapitel 11\nFrister m.v. vedrørende fastsættelse af afgiftstilsvar og godtgørelse af afgift\nOrdinær fastsættelse af afgiftstilsvar og godtgørelse af afgift",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:57.060701",
+    "prompt_hash": "552a1d62ffe64af1086a37c9c895f7c9",
+    "version": "1.0"
+  }
+}

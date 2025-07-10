@@ -1,0 +1,59 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 209",
+  "subsection": "stk. 2",
+  "main_rule": "De nye oplysninger skal forelægges myndigheden inden for en af følgende frister.",
+  "conditions": [
+    "Fristerne efter § 26, stk. 2",
+    "§ 27",
+    "§ 31, stk. 2",
+    "§ 32",
+    "§ 32 a, stk. 1",
+    "§ 33 for fremsættelse af en anmodning om genoptagelse",
+    "Fristen efter § 48, stk. 3 for indbringelse af sagen for en domstol i 1. instans"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 26",
+    "§ 27",
+    "§ 31",
+    "§ 32",
+    "§ 32 a",
+    "§ 33",
+    "§ 48"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "genoptagelse",
+    "domstol"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Forelæggelse af nye oplysninger",
+    "chunk_id": "d3b07384-d9a0-4c3b-8f3b-1f5c9e5f9a1b",
+    "structure_id": "4.7.1",
+    "summary": "Regler for forelæggelse af nye oplysninger til myndigheden inden for specifikke frister."
+  },
+  "embedding_text": "Stk. 2. (220) De nye oplysninger skal forelægges myndigheden inden for en af følgende frister: Fristerne efter § 26, stk. 2, § 27, § 31, stk. 2, § 32, § 32 a, stk. 1, eller § 33 for fremsættelse af en anmodning om genoptagelse. Fristen efter § 48, stk. 3, for indbringelse af sagen for en domstol i 1. instans, eller inden dennes behandling af sagen er afsluttet.",
+  "quality_score": 0.95,
+  "tags": [
+    "genoptagelse",
+    "skattelov"
+  ],
+  "tag_confidence": 0.6500000000000001,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "procedurer": [
+      "genoptagelse"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:06:47.378758",
+    "prompt_hash": "a08ce33451b69bb09ae91b9b8cdc672f",
+    "version": "1.0"
+  }
+}

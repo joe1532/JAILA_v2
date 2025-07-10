@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "23b09534-02f4-4044-89d6-2589ecca1b1a",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§\t33 A. I tilfælde, hvor aktier skifter skattemæssig status, jf. stk. 2, skal aktierne anses for afstået og anskaffet igen til handelsværdien på tidspunktet for skift af skattemæssig status.(172)",
+      "Stk. 3. Stk. 1 og 2 finder tilsvarende anvendelse, hvor aktier som led i en skattefri transaktion ombyttes med aktier i samme eller et andet selskab, når aktierne har en anden skattemæssig status end de ombyttede aktier. Skift af skattemæssig status efter stk. 1 og 2 medfører beskatning efter de almindelige regler i §§ 9, 17, 18 og 19 A, § 20, stk. 1, eller § 20 A, uanset at statusskiftet indtræder i forbindelse med en skattefri fusion, spaltning, tilførsel af aktiver eller ombytning af aktier med eller uden tilladelse.(174)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      455,
+      456
+    ],
+    "source_file": "Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md",
+    "processed_at": "2025-07-10T14:06:37.256820"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers.md\n**HIERARKI:** §\t33 A. I tilfælde, hvor aktier skifter skattemæssig status, jf. stk. 2, skal aktierne anses for afstået og anskaffet igen til handelsværdien på tidspunktet for skift af skattemæssig status.(172) → Stk. 3. Stk. 1 og 2 finder tilsvarende anvendelse, hvor aktier som led i en skattefri transaktion ombyttes med aktier i samme",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "174",
+      "char_offset": 525,
+      "context": "ler uden tilladelse.(174)"
+    }
+  ],
+  "text_for_embedding": "§\t33 A. I tilfælde, hvor aktier skifter skattemæssig status, jf. stk. 2, skal aktierne anses for afstået og anskaffet igen til handelsværdien på tidspunktet for skift af skattemæssig status.(172) → Stk. 3. Stk. 1 og 2 finder tilsvarende anvendelse, hvor aktier som led i en skattefri transaktion ombyttes med aktier i samme eller et andet selskab, når aktierne har en anden skattemæssig status end de ombyttede aktier. Skift af skattemæssig status efter stk. 1 og 2 medfører beskatning efter de almindelige regler i §§ 9, 17, 18 og 19 A, § 20, stk. 1, eller § 20 A, uanset at statusskiftet indtræder i forbindelse med en skattefri fusion, spaltning, tilførsel af aktiver eller ombytning af aktier med eller uden tilladelse.(174): Stk. 3. Stk. 1 og 2 finder tilsvarende anvendelse, hvor aktier som led i en skattefri transaktion ombyttes med aktier i samme eller et andet selskab, når aktierne har en anden skattemæssig status end de ombyttede aktier. Skift af skattemæssig status efter stk. 1 og 2 medfører beskatning efter de almindelige regler i §§ 9, 17, 18 og 19 A, § 20, stk. 1, eller § 20 A, uanset at statusskiftet indtræder i forbindelse med en skattefri fusion, spaltning, tilførsel af aktiver eller ombytning af aktier m...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:06:37.257029",
+    "prompt_hash": "69da10fc8fe1f267ef31a21137b31670",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Fradragsberettigede omkostninger, deri årets løb er anvendt ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "kapitalindkomst",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "indtægtstyper": [
+      "kapitalindkomst"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Fradragsberettigede omkostninger, deri årets løb er anvendt ...",
+    "chunk_id": "f3af6d0a-e60f-415b-9373-38b6524ac043",
+    "structure_id": "4.1",
+    "summary": "Fallback chunk for Stk. 2. Fradragsberettigede omkostninger, deri årets løb er anvendt ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Fradragsberettigede omkostninger, deri årets løb er anvendt ...\nStk. 2. Fradragsberettigede omkostninger, deri årets løb er anvendt til at erhverve, sikre og vedligeholde kapitalindkomst, fradrages ved opgørelsen af denne.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:19.917999",
+    "prompt_hash": "90aea00d5c3c9f2e7ce83c7fada243c7",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "Skatteministeren kan fastsætte nærmere regler om indgivelse ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Skatteministeren kan fastsætte nærmere regler om indgivelse ...",
+    "chunk_id": "79e992d8-c1f2-4038-8f61-dc933932700b",
+    "structure_id": "11.5",
+    "summary": "Fallback chunk for Stk. 6. Skatteministeren kan fastsætte nærmere regler om indgivelse ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Skatteministeren kan fastsætte nærmere regler om indgivelse ...\nStk. 6. Skatteministeren kan fastsætte nærmere regler om indgivelse af og indholdet i begæringer efter stk. 2.(58)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:54.849387",
+    "prompt_hash": "c77ea050fe8a60f0f69954bb53ff2ef6",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "3814fcad-bd0b-4390-b3f2-872e8ca9ecec",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "paragraf",
+    "header_level": 2,
+    "hierarchy_path": [
+      "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST",
+      "§ 24\tB. (96) Hvis en af ægtefællerne eller begge i vedkommende indkomstår har kapitalindtægter eller indkomst i form af udbytte, som berettiger til nedsættelse af dansk skat, enten i henhold til bestemmelsen i ligningslovens § 33 eller i henhold til bestemmelserne i en med fremmed stat, Grønland eller Færøerne indgået overenskomst til undgåelse af dobbeltbeskatning, eller kapitaludgifter, der anses for at vedrøre de nævnte kapitalindtægter eller indkomst i form af udbytte, foretages den i ligningslovens § 33 F, omhandlede opgørelse på grundlag af ægtefællernes samlede indtægter eller udgifter."
+    ],
+    "section_info": {
+      "paragraf": "24"
+    },
+    "line_range": [
+      264,
+      265
+    ],
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md",
+    "processed_at": "2025-07-10T16:00:40.989591"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kildeskatteloven (2025-04-11 nr. 460)_empty_headers.md\n**HIERARKI:** AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 24\tB. (96) Hvis en af ægtefællerne eller begge i vedkommende indkomstår har kapitalindtægter eller indkomst i form af udbytte, som berettiger til nedsættelse af dansk skat, enten i henhold til bestemmelsen i ligningslovens § 33 eller i henhold til bestemmelserne i en med fremmed stat, Grøn",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "96",
+      "char_offset": 8,
+      "context": "§ 24\tB. (96) Hvis en af ægtefæll"
+    }
+  ],
+  "text_for_embedding": "AFSNIT III. DEN SKATTEPLIGTIGE INDKOMST → § 24\tB. (96) Hvis en af ægtefællerne eller begge i vedkommende indkomstår har kapitalindtægter eller indkomst i form af udbytte, som berettiger til nedsættelse af dansk skat, enten i henhold til bestemmelsen i ligningslovens § 33 eller i henhold til bestemmelserne i en med fremmed stat, Grønland eller Færøerne indgået overenskomst til undgåelse af dobbeltbeskatning, eller kapitaludgifter, der anses for at vedrøre de nævnte kapitalindtægter eller indkomst i form af udbytte, foretages den i ligningslovens § 33 F, omhandlede opgørelse på grundlag af ægtefællernes samlede indtægter eller udgifter.: § 24\tB. (96) Hvis en af ægtefællerne eller begge i vedkommende indkomstår har kapitalindtægter eller indkomst i form af udbytte, som berettiger til nedsættelse af dansk skat, enten i henhold til bestemmelsen i ligningslovens § 33 eller i henhold til bestemmelserne i en med fremmed stat, Grønland eller Færøerne indgået overenskomst til undgåelse af dobbeltbeskatning, eller kapitaludgifter, der anses for at vedrøre de nævnte kapitalindtægter eller indkomst i form af udbytte, foretages den i lignin...",
+  "_cache_metadata": {
+    "created": "2025-07-10T16:00:40.990060",
+    "prompt_hash": "e7c00d1b481ff1606502558bd7d79609",
+    "version": "1.0"
+  }
+}

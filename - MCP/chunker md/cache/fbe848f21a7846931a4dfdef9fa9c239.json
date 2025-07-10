@@ -1,0 +1,45 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 2",
+  "main_rule": "Reglerne for told- og skatteforvaltningens sagsbehandling fi..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 2",
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Reglerne for told- og skatteforvaltningens sagsbehandling fi...",
+    "chunk_id": "61e06462-8c33-4c2a-92a7-ec881554d3db",
+    "structure_id": "2.4.1",
+    "summary": "Fallback chunk for Stk. 2. Reglerne for told- og skatteforvaltningens sagsbehandling fi...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Reglerne for told- og skatteforvaltningens sagsbehandling fi...\nStk. 2. Reglerne for told- og skatteforvaltningens sagsbehandling finder tilsvarende anvendelse for Skatterådets sagsbehandling, medmindre andet er bestemt ved lov eller efter stk. 4.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:28.792476",
+    "prompt_hash": "fbe848f21a7846931a4dfdef9fa9c239",
+    "version": "1.0"
+  }
+}

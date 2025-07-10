@@ -1,0 +1,49 @@
+{
+  "law": "Motorloven",
+  "section": "§ 3",
+  "subsection": "stk. 3",
+  "main_rule": "Motorankenævnets afgørelse skal indeholde oplysninger om forskellige opfattelser under afstemningen både vedrørende resultatet og vedrørende begrundelsen.",
+  "conditions": [
+    "oplysninger om forskellige opfattelser",
+    "angivelse af stemmetal"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "afgørelse",
+    "afstemning",
+    "begrundelse"
+  ],
+  "metadata": {
+    "law_id": "motorloven",
+    "year": 2023,
+    "title": "Motorankenævnets afgørelse",
+    "chunk_id": "d4f5e6a7-b8c9-4d2e-9f3b-8e7f9a0c1b2d",
+    "structure_id": "4.13.2",
+    "summary": "Motorankenævnets afgørelse skal indeholde oplysninger om forskellige opfattelser og angive stemmetallet for hver opfattelse samt navnene på de personer, der har truffet afgørelsen."
+  },
+  "embedding_text": "Stk. 3. (245) Motorankenævnets afgørelse skal indeholde oplysninger om forskellige opfattelser under afstemningen både vedrørende resultatet og vedrørende begrundelsen. Afgørelsen skal angive stemmetallet for hver opfattelse. Afgørelsen skal angive navn på de personer, der har truffet afgørelsen.",
+  "quality_score": 0.9,
+  "tags": [
+    "motorankenævn",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.9333333333333333,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "motorankenævn",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T15:08:59.832806",
+    "prompt_hash": "4de2cfc71b115ae19c5028fe02084195",
+    "version": "1.0"
+  }
+}

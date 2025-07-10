@@ -1,0 +1,54 @@
+{
+  "law": "",
+  "section": "§ 6",
+  "subsection": "stk. 6",
+  "main_rule": "5 kan skattepligtige omfattet af § 6 anvende realisationsprincippet ved opgørelse af gevinst og tab på aktier omfattet af § 9, der ikke er optaget til handel på et reguleret marked eller på en multilateral handelsfacilitet.(122) Det er en betingelse, at den skattepligtige anvender realisationsprincippet på alle sådanne aktier",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "§ 9",
+    "§ 20",
+    "§ 20A",
+    "stk. 6",
+    "stk. 5",
+    "stk. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "tab",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "fradrag_afskrivninger": [
+      "tab"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Uanset stk. 5 kan skattepligtige omfattet af § 6 anvende rea...",
+    "chunk_id": "8834287f-d842-4554-a3f8-3675471efe41",
+    "structure_id": "35.5",
+    "summary": "Fallback chunk for Stk. 6. Uanset stk. 5 kan skattepligtige omfattet af § 6 anvende rea...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Uanset stk. 5 kan skattepligtige omfattet af § 6 anvende rea...\nStk. 6. Uanset stk. 5 kan skattepligtige omfattet af § 6 anvende realisationsprincippet ved opgørelse af gevinst og tab på aktier omfattet af § 9, der ikke er optaget til handel på et reguleret marked eller på en multilateral handelsfacilitet.(122) Det er en betingelse, at den skattepligtige anvender realisationsprincippet på alle sådanne aktier. 1. pkt. finder ikke anvendelse, hvis den skattepligtige har anvendt lagerprincippet på sådanne aktier, eller hvis den skattepligtige er et livsforsikringsselskab. 1. pkt. finder ikke anvendelse på investeringsbeviser omfattet af § 20, stk. 1, eller § 20A. 1. pkt. finder ikke anvendelse på tegningsretter til aktier, konvertible obligationer og tegningsretter til konvertible obligationer, hvis aktierne, der kan tegnes eller konverteres til, vil være optaget til handel på et reguleret marked eller en multilateral handelsfacilitet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:43.380245",
+    "prompt_hash": "9450517150e1cbcc8f6c95d76aa49974",
+    "version": "1.0"
+  }
+}

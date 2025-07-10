@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 3",
+  "main_rule": "(468)For indkomstårene 2010 og 2011 udgør procenten 46",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2010,
+    "title": "Stk. 3. (468)For indkomstårene 2010 og 2011 udgør procenten 46. For ...",
+    "chunk_id": "bc60af2f-7a4c-4a68-b6d9-a6f2f23ad9ae",
+    "structure_id": "84.2",
+    "summary": "Fallback chunk for Stk. 3. (468)For indkomstårene 2010 og 2011 udgør procenten 46. For ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 3. (468)For indkomstårene 2010 og 2011 udgør procenten 46. For ...\nStk. 3. (468)For indkomstårene 2010 og 2011 udgør procenten 46. For indkomståret 2012 udgør procenten 47. For indkomståret 2013 udgør procenten 48. For indkomståret 2014 udgør procenten 50. For indkomståret 2015 udgør procenten 52. For indkomståret 2016 udgør procenten 54. For indkomståret 2017 udgør procenten 56. For indkomståret 2018 udgør procenten 58. For indkomståret 2019 og frem udgør procenten 60.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:40.564356",
+    "prompt_hash": "fa255d63127a7f57b069f4d826ee22ff",
+    "version": "1.0"
+  }
+}

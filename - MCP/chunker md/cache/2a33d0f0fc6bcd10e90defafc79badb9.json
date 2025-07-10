@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteministeren fastsætter en forretningsorden for Skatterå..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Skatteministeren fastsætter en forretningsorden for Skatterå...",
+    "chunk_id": "17e93cbf-e5ff-4158-99ab-93646d5acb5d",
+    "structure_id": "2.4.3",
+    "summary": "Fallback chunk for Stk. 4. Skatteministeren fastsætter en forretningsorden for Skatterå...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Skatteministeren fastsætter en forretningsorden for Skatterå...\nStk. 4. Skatteministeren fastsætter en forretningsorden for Skatterå- det.(9)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:55.784188",
+    "prompt_hash": "2a33d0f0fc6bcd10e90defafc79badb9",
+    "version": "1.0"
+  }
+}

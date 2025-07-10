@@ -1,0 +1,59 @@
+{
+  "law": "",
+  "section": "§ 9",
+  "subsection": "stk. 4",
+  "main_rule": "Udgifter til logi, kost og småfornødenheder kan dækkes skatt..",
+  "conditions": [
+    "modtageren af ydelsen\npå grund af afstanden mellem bopæl og uddannelsesstedet eller kursusstedet ikke har mulighed for at overnatte på sin sædvanlige bopæl",
+    "opholdet på uddannelses- eller kursusstedet varer mindst 24 timer, kan satserne i § 9 A, stk",
+    "kosten indtages på uddannelses- eller kursusstedet"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 9",
+    "stk. 4",
+    "stk. 1",
+    "stk. 2",
+    "stk. 3",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "bopæl"
+  ],
+  "tags": [
+    "bopæl",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ],
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 4. Udgifter til logi, kost og småfornødenheder kan dækkes skatt...",
+    "chunk_id": "e40838c2-e4df-409e-9eb5-65aeae2f24d0",
+    "structure_id": "162.3",
+    "summary": "Fallback chunk for Stk. 4. Udgifter til logi, kost og småfornødenheder kan dækkes skatt...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 4. Udgifter til logi, kost og småfornødenheder kan dækkes skatt...\nStk. 4. Udgifter til logi, kost og småfornødenheder kan dækkes skattefrit af arbejdsgiveren mv., jf. stk. 1, når modtageren af ydelsen\npå grund af afstanden mellem bopæl og uddannelsesstedet eller kursusstedet ikke har mulighed for at overnatte på sin sædvanlige bopæl. Når opholdet på uddannelses- eller kursusstedet varer mindst 24 timer, kan satserne i § 9 A, stk. 2, nr. 1 og 4, jf. § 9 A, stk. 3, for sædvanlige udgifter til logi, kost og småfornødenheder på uddannelses- eller kursusstedet anvendes i stedet for de faktiske udgifter. Satsen i 2. pkt. til kost og småfornødenheder kan kun benyttes i de første 12 måneder af opholdet på uddannelses- eller kursusstedet. Uanset 1. pkt. kan arbejdsgiveren mv., jf. stk. 1, skattefrit dække de faktiske udgifter til kost, når kosten indtages på uddannelses- eller kursusstedet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:28.324026",
+    "prompt_hash": "260f67391e6d216d4adb91e47d1704d4",
+    "version": "1.0"
+  }
+}

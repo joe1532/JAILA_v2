@@ -1,0 +1,46 @@
+{
+  "law": "",
+  "section": "§ 4",
+  "subsection": "stk. 2",
+  "main_rule": "(127) Den definition af koncernforbundne selskaber, der følg..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 4",
+    "stk. 2",
+    "nr. 1"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 1992,
+    "title": "Stk. 2. (127) Den definition af koncernforbundne selskaber, der følg...",
+    "chunk_id": "af3b93f1-d3e6-4921-8a61-16396644aa36",
+    "structure_id": "47.1",
+    "summary": "Fallback chunk for Stk. 2. (127) Den definition af koncernforbundne selskaber, der følg...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. (127) Den definition af koncernforbundne selskaber, der følg...\nStk. 2. (127) Den definition af koncernforbundne selskaber, der følger af § 4, stk. 2, nr. 1 og 3, har virkning for fordringer, som erhverves den 19. februar 1992 eller senere.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:30.091805",
+    "prompt_hash": "bebed79d37ae4961f4be0f5e712df5fc",
+    "version": "1.0"
+  }
+}

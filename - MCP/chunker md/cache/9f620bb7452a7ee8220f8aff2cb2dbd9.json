@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "4b94a05a-2d9a-46ae-81cc-df6f353a6dc0",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 10.\t(498) Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af den anden ægtefælle, kan fradrages i bidragsyderens skattepligtige indkomst. Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af børn, der ikke opholder sig hos bidragyderen,(499) kan fradrages i bidragyderens skattepligtige indkomst efter reglerne i stk. 2.(500) Bidragene til underhold af den anden ægtefælle medregnes til denne ægtefælles skattepligtige indkomst. Bidragene til underhold af et barn medregnes til barnets skattepligtige indkomst for den del af bidragene, der overstiger det af socialministeren fastsatte normalbidrag. Særlige bidrag til barnets dåb og bidrag i anledning af, at barnet når konfirmationsalderen, medregnes dog ikke til barnets skattepligtige indkomst, i det omfang bidragene ikke overstiger for dåb 1 gang det månedlige normalbidrags grundbeløb og for bidrag i anledning af, at barnet når konfirmationsalderen, 3 gange det månedlige normalbidrags grundbeløb.",
+      "Stk. 3. Bestemmelserne i stk. 1 finder tillige anvendelse på underholdsbidrag fra den ene ægtefælle til den anden ægtefælle og til børn, der ikke opholder sig hos bidragyderen, når ægtefællerne på grund af faktisk adskillelse er ansat selvstændigt til statsskat,(501) og bidraget er fastsat eller godkendt af det offentlige.(502)"
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      815,
+      816
+    ],
+    "source_file": "Ligningsloven (2025-04-11 nr. 42)_empty_headers.md",
+    "processed_at": "2025-07-10T14:07:14.614324"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Ligningsloven (2025-04-11 nr. 42)_empty_headers.md\n**HIERARKI:** § 10.\t(498) Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af den anden ægtefælle, kan fradrages i bidragsyderens skattepligtige indkomst. Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af børn, der ikke opholder sig hos bid",
+  "quality_score": 0.1,
+  "note_references": [
+    {
+      "note_number": "501",
+      "char_offset": 262,
+      "context": "ndigt til statsskat,(501) og bidraget er fast"
+    },
+    {
+      "note_number": "502",
+      "char_offset": 324,
+      "context": "t af det offentlige.(502)"
+    }
+  ],
+  "text_for_embedding": "§ 10.\t(498) Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af den anden ægtefælle, kan fradrages i bidragsyderens skattepligtige indkomst. Bidrag, som i anledning af skilsmisse eller separation udredes af den ene af ægtefællerne til underhold af børn, der ikke opholder sig hos bidragyderen,(499) kan fradrages i bidragyderens skattepligtige indkomst efter reglerne i stk. 2.(500) Bidragene til underhold af den anden ægtefælle medregnes til denne ægtefælles skattepligtige indkomst. Bidragene til underhold af et barn medregnes til barnets skattepligtige indkomst for den del af bidragene, der overstiger det af socialministeren fastsatte normalbidrag. Særlige bidrag til barnets dåb og bidrag i anledning af, at barnet når konfirmationsalderen, medregnes dog ikke til barnets skattepligtige indkomst, i det omfang bidragene ikke overstiger for dåb 1 gang det månedlige normalbidrags grundbeløb og for bidrag i anledning af, at barnet når konfirmationsalderen, 3 gange det månedlige normalbidrags grundbeløb. → Stk. 3. Bestemmelserne i stk. 1 finder tillige anvendelse på underholdsbidrag fra den ene ægtefælle til den anden ægtefælle og til børn, der ikke opholder sig hos bidragyderen, når ægtefællerne på grund af faktisk adskillelse er ansat selvstændigt til statsskat,(501) og bidraget er fastsat eller godkendt af det offentlige.(502): Stk. 3. Bestemmelserne i stk. 1 finder tillige anvendelse på underholdsbidrag fra den ene ægtefælle til den anden ægtefælle og til børn, der ikke opholder sig hos bidragyderen, når ægtefællerne på grund af faktisk adskillelse er ansat selvstændigt til statsskat,(501) og bidraget er fastsat eller godkendt af det offentlige.(502)...",
+  "_cache_metadata": {
+    "created": "2025-07-10T14:07:14.614389",
+    "prompt_hash": "9f620bb7452a7ee8220f8aff2cb2dbd9",
+    "version": "1.0"
+  }
+}

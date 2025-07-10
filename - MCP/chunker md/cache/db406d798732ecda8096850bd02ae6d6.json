@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "§ 49",
+  "subsection": "",
+  "main_rule": "Spørgsmål, som er afgjort af skatteankeforvaltningen, et skatteankenævn, et vurd..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 49"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "klage"
+  ],
+  "tags": [
+    "klage"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "procedurer": [
+      "klage"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "§ 49. Spørgsmål, som er afgjort af skatteankeforvaltningen, et skatteankenævn, et vurd...",
+    "chunk_id": "eb8f0c5e-0e3d-4216-a626-cb27ed3148d4",
+    "structure_id": "4.26",
+    "summary": "Fallback chunk for § 49. Spørgsmål, som er afgjort af skatteankeforvaltningen, et skatteankenævn, et vurd...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 49. Spørgsmål, som er afgjort af skatteankeforvaltningen, et skatteankenævn, et vurd...\nKapitel 18\nHenstand i forbindelse med klage",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:52:36.709030",
+    "prompt_hash": "db406d798732ecda8096850bd02ae6d6",
+    "version": "1.0"
+  }
+}

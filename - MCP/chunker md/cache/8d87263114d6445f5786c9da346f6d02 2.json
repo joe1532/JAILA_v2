@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Stk. 6. Til brug ved afgørelser efter stk. 2 og stk. 3 kan told- og ...",
+    "chunk_id": "3712fecf-bf30-43be-a90d-cfc11e30c0fe",
+    "structure_id": "7.52.10",
+    "summary": "Fallback chunk for Stk. 6. Til brug ved afgørelser efter stk. 2 og stk. 3 kan told- og ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Til brug ved afgørelser efter stk. 2 og stk. 3 kan told- og ...\nStk. 6. Til brug ved afgørelser efter stk. 2 og stk. 3 kan told- og skatteforvaltningen afkræve den skattepligtige en redegørelse efter tilsvarende regler som anført i § 52, stk. 5.",
+  "quality_score": 0.5,
+  "_cache_metadata": {
+    "created": "2025-07-08T10:38:43.403293",
+    "prompt_hash": "8d87263114d6445f5786c9da346f6d02",
+    "version": "1.0"
+  }
+}

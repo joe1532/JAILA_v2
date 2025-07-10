@@ -1,0 +1,54 @@
+{
+  "law": "arbejderboliger på landet",
+  "section": "§ 6",
+  "subsection": "stk. 1",
+  "main_rule": "(87) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige persone..",
+  "conditions": [
+    "beløbet er betalt, og\n2)\tbeløb som nævnt i § 9 i bekendtgørelse nr",
+    "beløbet er betalt"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 6",
+    "§ 19",
+    "§ 46",
+    "§ 9",
+    "stk. 1",
+    "nr. 662"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst"
+  ],
+  "tags": [
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "arbejderboliger_på_landet",
+    "year": 1997,
+    "title": "§ 6. A. (87) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige persone...",
+    "chunk_id": "c653f4a5-6673-4176-a37c-51f77b109445",
+    "structure_id": "22",
+    "summary": "Fallback chunk for § 6. A. (87) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige persone...",
+    "status": "fallback"
+  },
+  "embedding_text": "§ 6. A. (87) Ved opgørelsen af den skattepligtige indkomst kan skattepligtige persone...\n1)\tbeløb som nævnt i § 19 a, stk. 1, litra b og c, § 46, stk. 1, litra c, og § 46 a, stk. 1, litra b, i lov om arbejderboliger på landet, forudsat at beløbet er betalt, og\n2)\tbeløb som nævnt i § 9 i bekendtgørelse nr. 662 af 14. august 1997 om statshusmandsbrug m.m. og jordrente, forudsat at beløbet er betalt.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:23.221423",
+    "prompt_hash": "0b51370cd83d92659ae76f17d1b05df4",
+    "version": "1.0"
+  }
+}

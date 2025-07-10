@@ -1,0 +1,48 @@
+{
+  "law": "Skatteforvaltningsloven",
+  "section": "§ 14",
+  "subsection": "stk. 4",
+  "main_rule": "Skatteankeforvaltningen stiller sekretariatsbistand til rådighed for skatteankenævnene, vurderingsankenævnene, motorankenævnene og Landsskatteretten.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 4"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "sekretariatsbistand",
+    "skatteankenævn",
+    "vurderingsankenævn",
+    "motorankenævn",
+    "Landsskatteretten"
+  ],
+  "metadata": {
+    "law_id": "skatteforvaltningsloven",
+    "year": 2023,
+    "title": "Sekretariatsbistand til ankenævn",
+    "chunk_id": "d3b07384-d9a7-4f3b-9f3b-7e3b9f3b7e3b",
+    "structure_id": "2.5.3",
+    "summary": "Skatteankeforvaltningen yder sekretariatsbistand til forskellige ankenævn og Landsskatteretten."
+  },
+  "embedding_text": "Stk. 4. Skatteankeforvaltningen stiller sekretariatsbistand til rådighed for skatteankenævnene, vurderingsankenævnene, motorankenævnene og Landsskatteretten.",
+  "quality_score": 0.95,
+  "tags": [
+    "skatteankenævn",
+    "landsskatteretten",
+    "sekretariatsbistand"
+  ],
+  "tag_confidence": 1.0,
+  "extraction_method": "llm",
+  "categorized_tags": {
+    "øvrige": [
+      "skatteankenævn",
+      "landsskatteretten",
+      "sekretariatsbistand"
+    ]
+  },
+  "_cache_metadata": {
+    "created": "2025-07-10T14:42:34.891832",
+    "prompt_hash": "7f3beec5ca0f3f6f3801a448a54340aa",
+    "version": "1.0"
+  }
+}

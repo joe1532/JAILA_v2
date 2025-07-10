@@ -1,0 +1,57 @@
+{
+  "law": "",
+  "section": "§ 3",
+  "subsection": "stk. 5",
+  "main_rule": "2 eller 4 af underskud mellem ægtefæller ses der ved opgørelsen af ægtefællernes skattepligtige indkomst og personlige indkomst i denne forbindelse bort fra personlig indkomst, der beskattes i udlandet og ikke her i landet",
+  "conditions": [],
+  "exceptions": [
+    "anvendelse, hvor skatten er nedsat i henhold til bestemmelsen i ligningslovens § 33 A eller efter sømandsbeskatningslovens §§ 5-8"
+  ],
+  "related_sections": [
+    "§ 3",
+    "§ 33",
+    "§ 5",
+    "stk. 5",
+    "stk. 2"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "fradrag",
+    "indkomst"
+  ],
+  "tags": [
+    "indkomstskat",
+    "fradrag",
+    "underskud"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "skattetyper": [
+      "indkomstskat"
+    ],
+    "fradrag_afskrivninger": [
+      "fradrag",
+      "underskud"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 5. Ved overførsel efter stk. 2 eller 4 af underskud mellem ægte...",
+    "chunk_id": "255a4138-7f94-4f70-a0d9-1086b648dba0",
+    "structure_id": "19.3",
+    "summary": "Fallback chunk for Stk. 5. Ved overførsel efter stk. 2 eller 4 af underskud mellem ægte...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 5. Ved overførsel efter stk. 2 eller 4 af underskud mellem ægte...\nStk. 5. Ved overførsel efter stk. 2 eller 4 af underskud mellem ægtefæller ses der ved opgørelsen af ægtefællernes skattepligtige indkomst og personlige indkomst i denne forbindelse bort fra personlig indkomst, der beskattes i udlandet og ikke her i landet. Den del af underskuddet, der svarer til udgifter, som den skattepligtige får fradrag for i udlandet, kan ikke overføres til ægtefællen.(88) Den personlige indkomst reduceres med fradragsberettigede udgifter, der vedrører denne indkomst, uanset om disse udgifter er omfattet af § 3, stk. 2.(89) Bestemmelsen finder dog ikke anvendelse, hvor skatten er nedsat i henhold til bestemmelsen i ligningslovens § 33 A eller efter sømandsbeskatningslovens §§ 5-8.(90)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:55:21.249465",
+    "prompt_hash": "c05bee17bf157813d13f4ea8e40fcf27",
+    "version": "1.0"
+  }
+}

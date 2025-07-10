@@ -1,0 +1,44 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "stk. 6",
+  "main_rule": "5 omfatter kun den del af en ejendom, der er omfattet af stk",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "stk. 6",
+    "stk. 5",
+    "nr. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 6. Skattefritagelsen efter stk. 5 omfatter kun den del af en ej...",
+    "chunk_id": "ee067eb0-e86e-4e3e-85a7-873951224ad8",
+    "structure_id": "17.4",
+    "summary": "Fallback chunk for Stk. 6. Skattefritagelsen efter stk. 5 omfatter kun den del af en ej...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 6. Skattefritagelsen efter stk. 5 omfatter kun den del af en ej...\nStk. 6. Skattefritagelsen efter stk. 5 omfatter kun den del af en ejendom, der er omfattet af stk. 5, nr. 3.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:53:56.052264",
+    "prompt_hash": "b12cca120c656be2d3e18158dde89520",
+    "version": "1.0"
+  }
+}

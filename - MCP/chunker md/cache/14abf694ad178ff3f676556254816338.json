@@ -1,0 +1,42 @@
+{
+  "law": "",
+  "section": "",
+  "subsection": "",
+  "main_rule": "460).docx\nconverted_at: 2025-07-08T10:52:41.511568\nformat: legal_document\ntitle: Kildeskatteloven\n---\n\nLovbekendtgørelse 2025-04-11 nr",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "nr. 460"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Ukendt sektion",
+    "chunk_id": "5c529f0f-93a6-4fd7-ad40-24f52563d116",
+    "structure_id": "",
+    "summary": "Fallback chunk for Ukendt sektion",
+    "status": "fallback"
+  },
+  "embedding_text": "---\nsource_file: Kildeskatteloven (2025-04-11 nr. 460).docx\nconverted_at: 2025-07-08T10:52:41.511568\nformat: legal_document\ntitle: Kildeskatteloven\n---\n\nLovbekendtgørelse 2025-04-11 nr. 460\n(*)",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:06.634412",
+    "prompt_hash": "14abf694ad178ff3f676556254816338",
+    "version": "1.0"
+  }
+}

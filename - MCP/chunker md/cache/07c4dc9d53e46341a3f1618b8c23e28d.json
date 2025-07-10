@@ -1,0 +1,48 @@
+{
+  "law": "",
+  "section": "§ 61",
+  "subsection": "stk. 2",
+  "main_rule": "Told- og skatteforvaltningen kan meddele en person henstand ..",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [
+    "§ 61",
+    "stk. 2",
+    "stk. 3"
+  ],
+  "cross_references": [],
+  "legal_concepts": [],
+  "tags": [
+    "forskudsregistrering",
+    "skattelov",
+    "beskatning"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "forskudsregistrering",
+      "skattelov",
+      "beskatning"
+    ]
+  },
+  "metadata": {
+    "law_id": "",
+    "year": 2025,
+    "title": "Stk. 2. Told- og skatteforvaltningen kan meddele en person henstand ...",
+    "chunk_id": "7bb35182-a297-4138-8f0d-debc69f1ff44",
+    "structure_id": "10.13.1",
+    "summary": "Fallback chunk for Stk. 2. Told- og skatteforvaltningen kan meddele en person henstand ...",
+    "status": "fallback"
+  },
+  "embedding_text": "Stk. 2. Told- og skatteforvaltningen kan meddele en person henstand ...\nStk. 2. Told- og skatteforvaltningen kan meddele en person henstand med restskat m.v., der opkræves ved indregning efter § 61, stk. 3, hvis indregningen medfører, at der hos personen ikke ville kunne gennemføres inddrivelse ved en afdragsordning, der er baseret på personens aktuelle nettoindkomst, i tilfælde af forfalden gæld til det offentlige.(372) Henstand gives med den del af restskatten m.v., hvormed den forskudsskat, der opkræves, efter at told- og skatteforvaltningen har modtaget anmodningen om henstand, er blevet forhøjet.",
+  "quality_score": 0.6,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "_cache_metadata": {
+    "created": "2025-07-10T14:54:12.502811",
+    "prompt_hash": "07c4dc9d53e46341a3f1618b8c23e28d",
+    "version": "1.0"
+  }
+}

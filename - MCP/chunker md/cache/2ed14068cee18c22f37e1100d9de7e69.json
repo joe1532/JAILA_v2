@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "status": "fallback",
+    "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: din_api_***_her. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "law_id": "unknown",
+    "year": 2025,
+    "title": "Fallback Chunk",
+    "chunk_id": "52b4991e-301c-4604-8254-82ec33463116",
+    "structure_id": "0",
+    "summary": "Automatisk genereret fallback chunk pga. AI fejl",
+    "chunk_type": "stykke",
+    "header_level": 3,
+    "hierarchy_path": [
+      "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne",
+      "Stk. 3. Det beløb, som handelsværdien efter stk. 1 og2 skal nedsættes med, fradrages forholdsmæssigt på de pågældende fordringer og kontrakter på grundlag af deres handelsværdi."
+    ],
+    "section_info": {
+      "stykke": "3"
+    },
+    "line_range": [
+      378,
+      379
+    ],
+    "source_file": "Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md",
+    "processed_at": "2025-07-10T15:15:28.345821"
+  },
+  "embedding_text": "\nAnalyser følgende lovtekst chunk og generer JSON output til juridisk søgesystem:\n\n**DOKUMENT:** Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers.md\n**HIERARKI:** § 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 3. Det beløb, som handelsværdien efter stk. 1 og2 skal nedsættes med, fradrages forholdsmæssigt på de pågældende fordr",
+  "quality_score": 0.1,
+  "text_for_embedding": "§ 38.\t(114) Personer kan få henstand med betaling af den beregnede skat, jf. § 37, stk. 5 og 6, når betalingen skyldes ophør af skattepligt efter kildeskattelovens § 1, eller at personen efter bestemmelserne → Stk. 3. Det beløb, som handelsværdien efter stk. 1 og2 skal nedsættes med, fradrages forholdsmæssigt på de pågældende fordringer og kontrakter på grundlag af deres handelsværdi.: Stk. 3. Det beløb, som handelsværdien efter stk. 1 og2 skal nedsættes med, fradrages forholdsmæssigt på de pågældende fordringer og kontrakter på grundlag af deres handelsværdi....",
+  "_cache_metadata": {
+    "created": "2025-07-10T15:15:28.345924",
+    "prompt_hash": "2ed14068cee18c22f37e1100d9de7e69",
+    "version": "1.0"
+  }
+}
