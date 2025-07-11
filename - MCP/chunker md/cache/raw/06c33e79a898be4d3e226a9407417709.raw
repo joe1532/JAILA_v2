@@ -4,13 +4,10 @@
   "subsection": "stk. 1",
   "main_rule": "Erhverver indkomst i form af vederlag, der ikke er omfattet af andre bestemmelser.",
   "conditions": [
-    "indkomst erhvervet som vederlag"
+    "indkomst i form af vederlag"
   ],
   "exceptions": [],
-  "related_sections": [
-    "§ 2, stk. 1, nr. 1)",
-    "§ 2, stk. 1, nr. 2)"
-  ],
+  "related_sections": [],
   "cross_references": [],
   "legal_concepts": [
     "indkomst",
@@ -25,12 +22,12 @@
     "year": 2025,
     "title": "§ 2, stk. 1, nr. 7) - Indkomst i form af vederlag",
     "structure_id": "1.2.7",
-    "summary": "Bestemmelsen omhandler indkomst erhvervet som vederlag, der ikke er omfattet af andre specifikke skattebestemmelser."
+    "summary": "Bestemmelsen omhandler indkomst i form af vederlag, der ikke er omfattet af andre specifikke skattebestemmelser."
   },
-  "embedding_text": "§ 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet af andre bestemmelser. Dette inkluderer indkomst erhvervet som vederlag, der ikke falder ind under andre skattebestemmelser.",
+  "embedding_text": "§ 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet af andre bestemmelser. Dette omfatter indkomsttyper, der ikke falder ind under andre specifikke skatteparagraffer.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:48:22.696021",
+    "created": "2025-07-11T16:49:59.525565",
     "prompt_hash": "06c33e79a898be4d3e226a9407417709",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

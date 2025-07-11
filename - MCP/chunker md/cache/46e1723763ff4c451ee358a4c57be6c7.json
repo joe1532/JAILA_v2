@@ -25,20 +25,19 @@
   ],
   "rule_type": "hovedregel",
   "practical_examples": [
-    "En person modtager pension fra Danmark, som er skattepligtig.",
-    "Udbetaling af sociale ydelser til en person med bopæl i udlandet."
+    "En person modtager pension fra Danmark, som er skattepligtig."
   ],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
     "title": "§ 2, stk. 1, nr. 11) - Skattepligt for indkomst fra pensionsudbetalinger",
     "structure_id": "1.2.11",
-    "summary": "Personer, der erhverver indkomst fra Danmark i form af pensionsudbetalinger eller sociale ydelser, er skattepligtige, med undtagelse af visse udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5."
+    "summary": "Indkomst fra pensionsopsparing eller pension og sociale ydelser er skattepligtig, med undtagelse af visse udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5."
   },
-  "embedding_text": "§ 2, stk. 1, nr. 11) omhandler skattepligt for indkomst fra pensionsudbetalinger og sociale ydelser, med undtagelse af udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5. Dette gælder for personer omfattet af § 1.",
+  "embedding_text": "§ 2, stk. 1, nr. 11) Erhverver indkomst her fra landet i form af udbetaling af pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1. 1. pkt. gælder ikke for udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:48:50.131548",
+    "created": "2025-07-11T16:50:24.112587",
     "prompt_hash": "46e1723763ff4c451ee358a4c57be6c7",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

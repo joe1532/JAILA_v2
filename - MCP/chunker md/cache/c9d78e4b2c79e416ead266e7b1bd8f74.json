@@ -4,8 +4,8 @@
   "subsection": "stk. 1",
   "main_rule": "Erhverver indkomst her fra landet i form af skoleydelse.",
   "conditions": [
-    "indkomst fra skoleydelse",
-    "indkomst erhvervet i Danmark"
+    "indkomst fra Danmark",
+    "skoleydelse"
   ],
   "exceptions": [],
   "related_sections": [],
@@ -28,7 +28,7 @@
   "embedding_text": "§ 2, stk. 1, nr. 21) Erhverver indkomst her fra landet i form af skoleydelse...",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:49:56.097389",
+    "created": "2025-07-11T16:51:13.713380",
     "prompt_hash": "c9d78e4b2c79e416ead266e7b1bd8f74",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

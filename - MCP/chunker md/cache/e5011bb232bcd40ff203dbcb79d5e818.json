@@ -1,10 +1,10 @@
 {
   "law": "Kildeskatteloven",
   "section": "§ 2, stk. 1, nr. 1)",
-  "subsection": "",
+  "subsection": "stk. 1",
   "main_rule": "Erhverver indkomst i form af vederlag for personligt arbejde her i landet.",
   "conditions": [
-    "arbejde udført i Danmark",
+    "arbejde udført her i landet",
     "indkomst erhvervet i forbindelse med ophør af ansættelsesforhold"
   ],
   "exceptions": [
@@ -29,12 +29,12 @@
     "year": 2025,
     "title": "§ 2, stk. 1, nr. 1) - Skattepligt for indkomst ved personligt arbejde",
     "structure_id": "1.2.1",
-    "summary": "Skattepligt for indkomst erhvervet ved personligt arbejde udført i Danmark, herunder fratrædelsesgodtgørelser og løn i opsigelsesperiode."
+    "summary": "Skattepligt for indkomst erhvervet ved personligt arbejde udført i Danmark, herunder fratrædelsesgodtgørelser og lignende ydelser."
   },
-  "embedding_text": "§ 2, stk. 1, nr. 1) Erhverver indkomst i form af vederlag for personligt arbejde her i landet. Skattepligten omfatter fratrædelsesgodtgørelser og lignende ydelser ved ophør af ansættelsesforhold med arbejde udført i Danmark.",
+  "embedding_text": "§ 2, stk. 1, nr. 1) Erhverver indkomst i form af vederlag for personligt arbejde her i landet. Skattepligten omfatter fratrædelsesgodtgørelser og lignende ydelser ved ophør af ansættelsesforhold med arbejde udført her i landet. Ved arbejde udført både i og uden for Danmark, omfatter skattepligten kun den del henført til arbejde i Danmark. Skattepligten omfatter også vederlag omfattet af midlertidig ordning i § 7, stk. 1.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:47:36.842429",
+    "created": "2025-07-11T16:49:18.185487",
     "prompt_hash": "e5011bb232bcd40ff203dbcb79d5e818",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

@@ -10,7 +10,7 @@
     "diplomatisk personale"
   ],
   "related_sections": [
-    "§ 1, stk. 1, nr. 2",
+    "§ 1, stk. 2",
     "§ 2"
   ],
   "cross_references": [
@@ -29,12 +29,12 @@
     "year": 2025,
     "title": "§ 1, stk. 1, nr. 1 - Skattepligt for personer med bopæl",
     "structure_id": "1",
-    "summary": "Personer med bopæl i Danmark er fuldt skattepligtige, med undtagelse af diplomatisk personale."
+    "summary": "Personer med bopæl i Danmark er underlagt fuld skattepligt med visse undtagelser."
   },
-  "embedding_text": "Personer med bopæl i Danmark er fuldt skattepligtige. Undtagelser gælder for diplomatisk personale. Se også § 1, stk. 1, nr. 2 og Selskabsskatteloven § 2.",
+  "embedding_text": "AFSNIT I. SKATTEPLIGTEN: Personer med bopæl i Danmark er fuldt skattepligtige, jf. § 1, stk. 1, nr. 1. Undtagelser gælder for diplomatisk personale.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:46:54.102164",
+    "created": "2025-07-11T16:48:42.123927",
     "prompt_hash": "9dc375f3562bf71356a7080c73dc9072",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

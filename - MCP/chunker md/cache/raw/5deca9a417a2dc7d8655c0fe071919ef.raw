@@ -8,7 +8,7 @@
   ],
   "exceptions": [],
   "related_sections": [
-    "§ 2, stk. 1"
+    "§ 2"
   ],
   "cross_references": [
     "§ 6b"
@@ -26,12 +26,12 @@
     "year": 2025,
     "title": "§ 2, stk. 1, nr. 8) - Erhvervelse af royalty",
     "structure_id": "1.2.8",
-    "summary": "Reglen omhandler erhvervelse af royalty fra kilder i Danmark."
+    "summary": "Reglen omhandler erhvervelse af royalty fra danske kilder."
   },
-  "embedding_text": "§ 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § 6b. Dette omfatter personer, der modtager royalty fra danske kilder.",
+  "embedding_text": "§ 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § 6b. Dette omfatter personer, der modtager betalinger for brug af immaterielle rettigheder fra danske kilder.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:48:29.387869",
+    "created": "2025-07-11T16:50:04.423888",
     "prompt_hash": "5deca9a417a2dc7d8655c0fe071919ef",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

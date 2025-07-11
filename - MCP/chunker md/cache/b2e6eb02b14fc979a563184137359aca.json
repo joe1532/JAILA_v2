@@ -23,12 +23,12 @@
     "year": 2025,
     "title": "§ 2, stk. 1, nr. 20) - Indkomst i form af elevstøtte",
     "structure_id": "1.2.20",
-    "summary": "Bestemmelsen omhandler skattepligt for personer, der erhverver indkomst i form af elevstøtte fra Danmark."
+    "summary": "Reglen omhandler skattepligt for personer, der modtager indkomst i form af elevstøtte fra Danmark."
   },
   "embedding_text": "§ 2, stk. 1, nr. 20) Erhverver indkomst her fra landet i form af elevstøtte...",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:49:49.280488",
+    "created": "2025-07-11T16:51:09.119021",
     "prompt_hash": "b2e6eb02b14fc979a563184137359aca",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

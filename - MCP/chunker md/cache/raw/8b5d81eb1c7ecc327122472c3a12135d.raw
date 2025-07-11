@@ -4,31 +4,34 @@
   "subsection": "stk. 1",
   "main_rule": "Erhverver indkomst her fra landet i form af tilskud.",
   "conditions": [
-    "indkomst erhvervet i Danmark",
-    "tilskud"
+    "indkomst fra tilskud",
+    "ophold i landet"
   ],
   "exceptions": [],
-  "related_sections": [],
+  "related_sections": [
+    "§ 2, stk. 1"
+  ],
   "cross_references": [],
   "legal_concepts": [
     "indkomst",
-    "tilskud"
+    "tilskud",
+    "skattepligt"
   ],
   "rule_type": "hovedregel",
   "practical_examples": [
-    "En person modtager tilskud fra en dansk institution."
+    "En person modtager tilskud fra en dansk institution mens de opholder sig i Danmark."
   ],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 22) - Indkomst i form af tilskud",
+    "title": "§ 2, stk. 1, nr. 22) - Indkomst fra tilskud",
     "structure_id": "1.2.22",
-    "summary": "Personer der erhverver indkomst i form af tilskud fra Danmark er omfattet af skattepligt."
+    "summary": "Personer, der modtager indkomst i form af tilskud fra Danmark, er skattepligtige."
   },
-  "embedding_text": "§ 2, stk. 1, nr. 22) Erhverver indkomst her fra landet i form af tilskud...",
+  "embedding_text": "§ 2, stk. 1, nr. 22) Erhverver indkomst her fra landet i form af tilskud. Dette omfatter personer, der modtager økonomisk støtte fra danske kilder, mens de opholder sig i Danmark.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:50:05.986422",
+    "created": "2025-07-11T16:51:21.368634",
     "prompt_hash": "8b5d81eb1c7ecc327122472c3a12135d",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

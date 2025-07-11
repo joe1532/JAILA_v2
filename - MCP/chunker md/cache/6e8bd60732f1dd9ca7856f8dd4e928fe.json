@@ -5,7 +5,7 @@
   "main_rule": "Erhverver indkomst her fra landet i form af vederlag til dom...",
   "conditions": [
     "ophold i Danmark",
-    "indkomst fra dansk kilde"
+    "arbejde udført i Danmark"
   ],
   "exceptions": [
     "diplomater",
@@ -16,8 +16,8 @@
     "§ 8"
   ],
   "cross_references": [
-    "TfS 1994 225 TS",
-    "SKM 2009 30 H"
+    "TfS 1988 319 LSR",
+    "SKM 2022.35 Ø"
   ],
   "legal_concepts": [
     "begrænset skattepligt",
@@ -26,19 +26,20 @@
   ],
   "rule_type": "hovedregel",
   "practical_examples": [
-    "En person modtager vederlag for arbejde udført i Danmark og bliver skattepligtig heraf."
+    "En person, der arbejder i Danmark i mere end 183 dage, bliver fuldt skattepligtig.",
+    "En udenlandsk kunstner, der optræder i Danmark, kan være begrænset skattepligtig."
   ],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 27) - Begrænset skattepligt for indkomst fra Danmark",
+    "title": "§ 2, stk. 1, nr. 27) - Begrænset skattepligt for indkomst erhvervet i Danmark",
     "structure_id": "1.2.27",
-    "summary": "Reglen omhandler begrænset skattepligt for personer, der erhverver indkomst fra Danmark, herunder vederlag til dom."
+    "summary": "Reglerne for begrænset skattepligt for personer, der erhverver indkomst i Danmark, herunder betingelser og undtagelser."
   },
-  "embedding_text": "§ 2, stk. 1, nr. 27) Erhverver indkomst her fra landet i form af vederlag til dom... Reglen omhandler begrænset skattepligt for personer, der erhverver indkomst fra Danmark, herunder vederlag til dom. Se også TfS 1994 225 TS og SKM 2009 30 H.",
+  "embedding_text": "§ 2, stk. 1, nr. 27) Erhverver indkomst her fra landet i form af vederlag til dom... Skattepligten indtræder ved ophold i Danmark og arbejde udført her. Undtagelser gælder for diplomater og tjenestemænd under forsvarsministeriet. Se også TfS 1988 319 LSR og SKM 2022.35 Ø.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:50:51.514357",
+    "created": "2025-07-11T16:51:54.690169",
     "prompt_hash": "6e8bd60732f1dd9ca7856f8dd4e928fe",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

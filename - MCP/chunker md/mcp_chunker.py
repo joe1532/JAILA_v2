@@ -773,22 +773,39 @@ def parse_notes(paragraphs):
             notes[m.group(1)] = m.group(2).strip()
     return notes
 
-def remove_note_references(text: str, chunk_id: str) -> Tuple[str, List[Dict]]:
+def remove_note_references(text: str, chunk_id: str, all_notes: Dict = None) -> Tuple[str, List[Dict]]:
     """
     Fjerner notehenvisninger i parentes fra teksten og returnerer:
     - En ren tekst til embeddings (uden parentes-noter)
     - Liste over note-referencer med deres position og genereret note_id
     
-    EKSAKT som i chunkerlbkg.py
+    VIGTIGT: Kun fjerner note-henvisninger der faktisk har tilsvarende noter
     """
     note_refs = []
     clean_text_parts = []  # Til embeddings (uden noter)
     last_index = 0
 
+    # Hvis ingen noter er angivet, returner teksten uændret
+    if not all_notes:
+        return text, []
+
     # Søg efter notemønstret (X) hvor X er et tal
     for match in re.finditer(r'\((\d+)\)', text):
         start, end = match.span()
         note_number = match.group(1)
+        
+        # VIGTIGT: Kun fjern note-henvisning hvis der faktisk er en tilsvarende note
+        if note_number not in all_notes:
+            continue
+        
+        # Skip hvis det ligner starten af en note-sektion (linje starter med note nummer)
+        context_before = text[max(0, start-50):start]
+        line_start = context_before.rfind('\n') + 1
+        if line_start < len(context_before):
+            line_content = context_before[line_start:] + f"({note_number})"
+            if re.match(r'^\s*\(\d+\)', line_content.strip()):
+                continue
+
         note_id = f"note_{chunk_id}_{note_number}"
 
         # Tilføj tekst før henvisningen
@@ -915,7 +932,7 @@ def extract_jv_references(text):
     
     return references
 
-def process_chunk_with_notes(chunk):
+def process_chunk_with_notes(chunk, all_notes: Dict = None):
     """
     Behandler en chunk og dens noter for domsreferencer.
     Returnerer altid en liste af chunks, hvor den første er hovedchunken
@@ -969,7 +986,7 @@ def process_chunk_with_notes(chunk):
             original_text = chunk_copy["text"]
             
             # Fjern notehenvisninger fra teksten
-            clean_text, note_refs = remove_note_references(original_text, chunk_copy["chunk_id"])
+            clean_text, note_refs = remove_note_references(original_text, chunk_copy["chunk_id"], all_notes)
             
             # Brug ren tekst uden noter som primær tekst
             chunk_copy["text"] = clean_text
@@ -1340,7 +1357,7 @@ class RobustFallbackHandler:
             except ImportError:
                 self.logger.info("config.py not found, falling back to environment variable.")
 
-            if not api_key:
+        if not api_key:
                 api_key = os.getenv("OPENAI_API_KEY")
 
             if not api_key:
@@ -1437,7 +1454,7 @@ class RobustFallbackHandler:
             except openai.APIConnectionError as e:
                 self.logger.warning(f"OpenAI Connection Error. Check your network. Retrying... Error: {e}")
                 # Fall through to the generic exception handler for retry logic
-
+                
             except Exception as e:
                 self.error_counts[type(e).__name__] += 1
                 self.last_errors.append({
@@ -2005,7 +2022,9 @@ class MCPChunkerRobust:
                             "tags": ["note", "reference"],
                             "tag_confidence": 0.9,
                             "extraction_method": "automatic",
-                            "categorized_tags": {"procedurer": ["note", "reference"]}
+                            "categorized_tags": {"procedurer": ["note", "reference"]},
+                            # VIGTIGT: Tilføj reference til hvilke chunks der henviser til denne note
+                            "referenced_by_chunks": []  # Denne vil blive opdateret senere
                         }
                         
                         # Tag domsreferencer og JV-referencer i noten
@@ -2032,6 +2051,9 @@ class MCPChunkerRobust:
                         self.logger.error(f"Error processing note {note_number}: {e}")
                         self.metrics.failed_chunks += 1
             # --- SLUT PÅ NYT ---
+            
+            # VIGTIGT: Link note-chunks tilbage til chunks der henviser til dem
+            self._link_note_references_to_chunks(chunks)
             
             # Save results
             result = self._save_processing_result(filepath.name, chunks)
@@ -2336,13 +2358,13 @@ class MCPChunkerRobust:
         
         elif getattr(self.config, 'no_ai_mode', False):
             # Generate MCP-optimized fallback response without AI call
-            result = self._generate_mcp_fallback_chunk(section, section_index, filename, expected_law)
+            result = self._generate_mcp_fallback_chunk(section, section_index, filename, expected_law, all_notes)
             if result:
                 self.cache.save_analysis_to_cache(prompt, result, filename)
         
         else:
-            # Call AI
-            self.metrics.api_calls += 1
+        # Call AI
+        self.metrics.api_calls += 1
             ai_result = self.fallback.safe_openai_call(prompt)
             if ai_result:
                 result = ai_result
@@ -2357,8 +2379,8 @@ class MCPChunkerRobust:
                 self.cache.save_raw_response(prompt, json.dumps(result, indent=2, ensure_ascii=False), filename)
             else:
                 # AI call failed, generate fallback
-                result = self._generate_mcp_fallback_chunk(section, section_index, filename, expected_law)
-                if result:
+                result = self._generate_mcp_fallback_chunk(section, section_index, filename, expected_law, all_notes)
+        if result:
                     self.cache.save_analysis_to_cache(prompt, result, filename)
         
         # If we still don't have a result, return empty list
@@ -2394,18 +2416,26 @@ class MCPChunkerRobust:
         legal_tags = extract_legal_tags(content, self.fallback)
         result = enhance_chunk_with_legal_tags(result, legal_tags)
 
-        # Validate quality
-        quality_report = self.validator.validate_chunk_quality(result)
-        result["quality_report"] = quality_report
+        # VIGTIGT: Udtræk note-henvisninger med char_offset fra original section content
+        chunk_id = result.get("chunk_id", str(uuid.uuid4()))
+        clean_content, note_refs = remove_note_references(content, chunk_id, all_notes)
         
+        # Tilføj note-referencer med char_offset hvis der er nogen
+        if note_refs:
+            result["note_references"] = note_refs
+            
+            # Validate quality
+            quality_report = self.validator.validate_chunk_quality(result)
+            result["quality_report"] = quality_report
+            
         # --- NYT: Process chunk for notes ---
         # Alle noter bliver nu behandlet som separate chunks, så vi behøver ikke filtrere her
         # Dette sikrer at alle 39 noter bliver inkluderet i stedet for kun 3
-        final_chunks = process_chunk_with_notes(result)
+        final_chunks = process_chunk_with_notes(result, all_notes)
         return final_chunks
         # --- SLUT PÅ NYT ---
 
-    def _generate_mcp_fallback_chunk(self, section: Dict, section_index: int, filename: str = "", expected_law: str = "") -> Dict:
+    def _generate_mcp_fallback_chunk(self, section: Dict, section_index: int, filename: str = "", expected_law: str = "", all_notes: Dict = None) -> Dict:
         """Generate a MCP-optimized fallback chunk without AI analysis, with file context validation"""
         header = section.get("header", "")
         content = section.get("content", "")
@@ -2459,6 +2489,12 @@ class MCPChunkerRobust:
         elif "ansøgning" in content.lower() or "klage" in content.lower():
             rule_type = "procedure"
         
+        # VIGTIGT: Udtræk note-henvisninger med char_offset fra original content
+        chunk_id = str(uuid.uuid4())
+        note_refs = []
+        if content:
+            _, note_refs = remove_note_references(content, chunk_id, all_notes)
+
         # Build MCP-optimized fallback chunk
         chunk_id = str(uuid.uuid4())
         fallback_chunk = {
@@ -2499,6 +2535,10 @@ class MCPChunkerRobust:
             "dom_references": [],
             "jv_references": []
         }
+        
+        # Tilføj note-referencer med char_offset hvis der er nogen
+        if note_refs:
+            fallback_chunk["note_references"] = note_refs
         
         # --- NYT: Sikr at metadata er et separat objekt i fallback ---
         fallback_chunk["metadata"] = {
@@ -2607,6 +2647,48 @@ Returner kun valid JSON der matcher MCP-optimeret schema. FOKUSER SÆRLIGT PÅ a
 
 
 
+    def _link_note_references_to_chunks(self, chunks: List[Dict]) -> None:
+        """
+        Linker note-chunks tilbage til chunks der henviser til dem via note_references.
+        Opdaterer referenced_by_chunks feltet i note-chunks.
+        """
+        # Opret mapping fra note_number til note-chunk
+        note_chunks = {}
+        main_chunks = []
+        
+        for chunk in chunks:
+            if chunk.get("type") == "notes":
+                note_number = chunk.get("note_number")
+                if note_number:
+                    note_chunks[note_number] = chunk
+            else:
+                main_chunks.append(chunk)
+        
+        # Gennemgå alle hovedchunks og find note-henvisninger
+        for main_chunk in main_chunks:
+            chunk_id = main_chunk.get("chunk_id")
+            note_refs = main_chunk.get("note_references", [])
+            
+            for note_ref in note_refs:
+                note_number = note_ref.get("note_number")
+                if note_number and note_number in note_chunks:
+                    # Tilføj hovedchunk ID til note-chunkens referenced_by_chunks
+                    note_chunk = note_chunks[note_number]
+                    if "referenced_by_chunks" not in note_chunk:
+                        note_chunk["referenced_by_chunks"] = []
+                    
+                    reference_info = {
+                        "chunk_id": chunk_id,
+                        "char_offset": note_ref.get("char_offset"),
+                        "context": note_ref.get("context"),
+                        "section": main_chunk.get("section", ""),
+                        "title": main_chunk.get("title", "")
+                    }
+                    
+                    note_chunk["referenced_by_chunks"].append(reference_info)
+        
+        self.logger.debug(f"Linked {len(note_chunks)} note-chunks to main chunks")
+
     def _save_processing_result(self, filename: str, chunks: List[Dict]) -> Dict:
         """Save processing results in JSONL format (one JSON per line)"""
         base = Path(filename).stem
@@ -2662,10 +2744,10 @@ Returner kun valid JSON der matcher MCP-optimeret schema. FOKUSER SÆRLIGT PÅ a
                 "processing_config": {
                     "model": self.config.model_name,
                     "chunk_size_range": [self.config.chunk_size_min, self.config.chunk_size_max]
-                },
-                "quality_summary": self._generate_quality_summary(chunks)
-            }
-            
+            },
+            "quality_summary": self._generate_quality_summary(chunks)
+        }
+        
             with open(metadata_file, "w", encoding="utf-8") as f:
                 json.dump(metadata, f, indent=2, ensure_ascii=False)
             

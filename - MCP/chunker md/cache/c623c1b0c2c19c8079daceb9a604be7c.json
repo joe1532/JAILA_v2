@@ -12,12 +12,12 @@
   ],
   "cross_references": [],
   "legal_concepts": [
-    "hjemmehørende",
-    "skattepligt"
+    "skattepligt",
+    "hjemmehørende"
   ],
   "rule_type": "hovedregel",
   "practical_examples": [
-    "En person med bopæl i Tyskland anses ikke for fuldt skattepligtig i Danmark."
+    "En person med bopæl i Tyskland, der arbejder i Danmark, men anses for hjemmehørende i Tyskland, er ikke fuldt skattepligtig i Danmark."
   ],
   "metadata": {
     "law_id": "kildeskatteloven",
@@ -26,10 +26,10 @@
     "structure_id": "1.1.5",
     "summary": "Personer, der anses for hjemmehørende i en fremmed stat, er ikke fuldt skattepligtige i Danmark."
   },
-  "embedding_text": "§ 1, stk. 2. En person, der anses for hjemmehørende i en fremmed stat, er ikke fuldt skattepligtig i Danmark. Dette gælder for personer med bopæl uden for Danmark.",
+  "embedding_text": "§ 1, stk. 2. En person, der anses for hjemmehørende i en fremmed stat, er ikke fuldt skattepligtig i Danmark. Dette gælder uanset bopæl i Danmark.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:47:26.985866",
+    "created": "2025-07-11T16:49:10.590212",
     "prompt_hash": "c623c1b0c2c19c8079daceb9a604be7c",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

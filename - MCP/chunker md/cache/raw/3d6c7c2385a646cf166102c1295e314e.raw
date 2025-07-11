@@ -22,12 +22,12 @@
     "year": 2025,
     "title": "§ 2, stk. 1, nr. 17) - Indkomst fra skolepraktikydelse",
     "structure_id": "1.2.17",
-    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af skolepraktikydelse fra Danmark."
+    "summary": "Personer, der modtager indkomst i form af skolepraktikydelse fra Danmark, er omfattet af skattepligt."
   },
   "embedding_text": "§ 2, stk. 1, nr. 17) Erhverver indkomst her fra landet i form af skolepraktikydelse. Dette omfatter personer, der modtager skolepraktikydelse fra en dansk institution.",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T15:49:28.641878",
+    "created": "2025-07-11T16:50:54.270247",
     "prompt_hash": "3d6c7c2385a646cf166102c1295e314e",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"
