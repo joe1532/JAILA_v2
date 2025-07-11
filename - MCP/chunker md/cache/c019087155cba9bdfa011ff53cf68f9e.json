@@ -1,41 +1,53 @@
 {
+  "chunk_id": "67e6eeb9-e611-4f9b-9abc-51d1d741c1dc",
   "law": "Kildeskatteloven",
   "section": "§ 1, stk. 1, nr. 4",
-  "subsection": "",
-  "main_rule": "Personer, som af den danske stat, regioner, kommuner eller andre offentlige myndigheder er udsendt til tjeneste uden for Danmark, er skattepligtige.",
-  "conditions": [
-    "udsendelse af danske myndigheder",
-    "tjeneste uden for Danmark"
-  ],
-  "exceptions": [
-    "ingen undtagelser specificeret"
-  ],
+  "subsection": "stk. 1",
+  "main_rule": "4 personer, som af den danske stat, regioner, kommuner eller a..",
+  "conditions": [],
+  "exceptions": [],
   "related_sections": [
-    "§ 1, stk. 1, nr. 1",
-    "§ 1, stk. 1, nr. 2"
+    "§ 1",
+    "stk. 1",
+    "nr. 4"
   ],
-  "cross_references": [
-    "Kildeskatteloven § 1"
-  ],
-  "legal_concepts": [
-    "skattepligt",
-    "offentlig tjeneste"
-  ],
+  "cross_references": [],
+  "legal_concepts": [],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En dansk diplomat udsendt til en ambassade i udlandet er skattepligtig i Danmark."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 1, stk. 1, nr. 4 personer, som af den danske stat, regioner, kommuner eller a...",
+  "structure_id": "1.1.4",
+  "summary": "Fallback chunk for § 1, stk. 1, nr. 4 personer, som af den danske stat, regioner, kommuner eller a... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 1, stk. 1, nr. 4 personer, som af den danske stat, regioner, kommuner eller a...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 1, stk. 1, nr. 4 - Skattepligt for udsendte personer",
+    "title": "§ 1, stk. 1, nr. 4 personer, som af den danske stat, regioner, kommuner eller a...",
+    "chunk_id": "67e6eeb9-e611-4f9b-9abc-51d1d741c1dc",
     "structure_id": "1.1.4",
-    "summary": "Personer udsendt af danske myndigheder til tjeneste uden for Danmark er skattepligtige."
+    "summary": "Fallback chunk for § 1, stk. 1, nr. 4 personer, som af den danske stat, regioner, kommuner eller a... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 1, stk. 1, nr. 4 personer, som af den danske stat, regioner, kommuner eller andre offentlige myndigheder er udsendt til tjeneste uden for Danmark, er skattepligtige. Dette omfatter diplomater og andre offentligt ansatte i udlandet.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:49:05.085825",
+    "created": "2025-07-11T18:35:15.833584",
     "prompt_hash": "c019087155cba9bdfa011ff53cf68f9e",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

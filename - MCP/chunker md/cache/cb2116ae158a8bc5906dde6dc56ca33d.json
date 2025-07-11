@@ -1,36 +1,67 @@
 {
+  "chunk_id": "3c256b4a-814c-4d72-9086-b93f7c8e9bee",
   "law": "Kildeskatteloven",
   "section": "§ 1, stk. 1, nr. 2",
-  "subsection": "",
-  "main_rule": "Personer, der uden at have bopæl her i landet opholder sig her i et tidsrum af mindst 6 måneder, heri medregnet kortvarige ophold i udlandet på grund af ferie eller lignende, er skattepligtige.",
-  "conditions": [
-    "ophold i Danmark i mindst 6 måneder",
-    "kortvarige ophold i udlandet medregnes"
-  ],
+  "subsection": "stk. 1",
+  "main_rule": "2 (3) personer, der uden at have bopæl her i landet opholder\nsig her i et tidsrum af mindst 6 måneder, heri medregnet kortvarige ophold i udlandet på grund af ferie eller lignende,",
+  "conditions": [],
   "exceptions": [],
   "related_sections": [
-    "§ 1, stk. 1, nr. 1"
+    "§ 1",
+    "stk. 1",
+    "nr. 2"
   ],
   "cross_references": [],
   "legal_concepts": [
-    "skattepligt",
-    "ophold"
+    "bopæl"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person uden bopæl i Danmark, der arbejder her i 7 måneder, er skattepligtig."
+  "tags": [
+    "bopæl",
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 1, stk. 1, nr. 2 (3) personer, der uden at have bopæl her i landet opholder",
+  "structure_id": "1.1.2",
+  "summary": "Fallback chunk for § 1, stk. 1, nr. 2 (3) personer, der uden at have bopæl her i landet opholder fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 1, stk. 1, nr. 2 (3) personer, der uden at have bopæl her i landet opholder\nsig her i et tidsrum af mindst 6 måneder, heri medregnet kortvarige ophold i udlandet på grund af ferie eller lignende,",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "note_references": [
+    {
+      "note_number": "3",
+      "note_id": "note_76fed047-d540-4d2b-ab5c-e198610ef1f3_3",
+      "char_offset": 23,
+      "context": "### § 1, stk. 1, nr. 2 (3) personer, der uden at have bo"
+    }
   ],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 1, stk. 1, nr. 2 - Skattepligt for personer uden bopæl",
+    "title": "§ 1, stk. 1, nr. 2 (3) personer, der uden at have bopæl her i landet opholder",
+    "chunk_id": "3c256b4a-814c-4d72-9086-b93f7c8e9bee",
     "structure_id": "1.1.2",
-    "summary": "Personer uden bopæl i Danmark, der opholder sig her i mindst 6 måneder, er skattepligtige."
+    "summary": "Fallback chunk for § 1, stk. 1, nr. 2 (3) personer, der uden at have bopæl her i landet opholder fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 1, stk. 1, nr. 2: Personer uden bopæl, der opholder sig i Danmark i mindst 6 måneder, er skattepligtige. Kortvarige udlandsophold medregnes.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:48:53.586211",
+    "created": "2025-07-11T18:35:15.831357",
     "prompt_hash": "cb2116ae158a8bc5906dde6dc56ca33d",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

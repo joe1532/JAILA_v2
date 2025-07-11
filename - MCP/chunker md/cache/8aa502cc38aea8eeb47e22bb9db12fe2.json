@@ -1,36 +1,53 @@
 {
+  "chunk_id": "8ed0fbe2-6a49-454d-8bbf-6465cb640961",
   "law": "Kildeskatteloven",
   "section": "§ 1, stk. 1, nr. 3",
-  "subsection": "",
-  "main_rule": "Danske statsborgere, der uden at være omfattet af bestemmelsen i § 1, stk. 1, nr. 1, er skattepligtige.",
-  "conditions": [
-    "dansk statsborger",
-    "ikke omfattet af § 1, stk. 1, nr. 1"
-  ],
+  "subsection": "stk. 1",
+  "main_rule": "3 danske statsborgere, der uden at være omfattet af bestemmels..",
+  "conditions": [],
   "exceptions": [],
   "related_sections": [
-    "§ 1, stk. 1, nr. 1"
+    "§ 1",
+    "stk. 1",
+    "nr. 3"
   ],
   "cross_references": [],
-  "legal_concepts": [
-    "skattepligt",
-    "dansk statsborger"
-  ],
+  "legal_concepts": [],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En dansk statsborger, der bor i udlandet, men ikke er omfattet af § 1, stk. 1, nr. 1, er stadig skattepligtig."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 1, stk. 1, nr. 3 danske statsborgere, der uden at være omfattet af bestemmels...",
+  "structure_id": "1.1.3",
+  "summary": "Fallback chunk for § 1, stk. 1, nr. 3 danske statsborgere, der uden at være omfattet af bestemmels... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 1, stk. 1, nr. 3 danske statsborgere, der uden at være omfattet af bestemmels...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 1, stk. 1, nr. 3 - Skattepligt for danske statsborgere",
+    "title": "§ 1, stk. 1, nr. 3 danske statsborgere, der uden at være omfattet af bestemmels...",
+    "chunk_id": "8ed0fbe2-6a49-454d-8bbf-6465cb640961",
     "structure_id": "1.1.3",
-    "summary": "Danske statsborgere, der ikke er omfattet af § 1, stk. 1, nr. 1, er skattepligtige."
+    "summary": "Fallback chunk for § 1, stk. 1, nr. 3 danske statsborgere, der uden at være omfattet af bestemmels... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "Danske statsborgere, der uden at være omfattet af bestemmelsen i § 1, stk. 1, nr. 1, er skattepligtige. Dette gælder uanset bopæl.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:48:59.195171",
+    "created": "2025-07-11T18:35:15.832799",
     "prompt_hash": "8aa502cc38aea8eeb47e22bb9db12fe2",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

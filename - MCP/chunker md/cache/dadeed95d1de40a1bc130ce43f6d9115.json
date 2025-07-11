@@ -1,35 +1,63 @@
 {
+  "chunk_id": "2ffd315c-d51a-491d-b45c-f6dedfa9ca8c",
   "law": "Kildeskatteloven",
   "section": "§ 1, stk. 1, nr. 1",
-  "subsection": "",
-  "main_rule": "Personer, der har bopæl her i landet, er skattepligtige.",
-  "conditions": [
-    "bopæl i Danmark"
-  ],
+  "subsection": "stk. 1",
+  "main_rule": "",
+  "conditions": [],
   "exceptions": [],
   "related_sections": [
-    "§ 1, stk. 1, nr. 2"
+    "§ 1",
+    "stk. 1",
+    "nr. 1"
   ],
   "cross_references": [],
   "legal_concepts": [
-    "skattepligt",
     "bopæl"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person, der flytter til Danmark og etablerer bopæl, bliver skattepligtig."
+  "tags": [
+    "bopæl"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "bopæl"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 1, stk. 1, nr. 1 (2) personer, der har bopæl her i landet,",
+  "structure_id": "1.1.1",
+  "summary": "Fallback chunk for § 1, stk. 1, nr. 1 (2) personer, der har bopæl her i landet, fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 1, stk. 1, nr. 1 (2) personer, der har bopæl her i landet,",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "note_references": [
+    {
+      "note_number": "2",
+      "note_id": "note_e356457a-a52b-42ff-9d21-aaa0da62ae82_2",
+      "char_offset": 23,
+      "context": "### § 1, stk. 1, nr. 1 (2) personer, der har bopæl her i"
+    }
   ],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 1, stk. 1, nr. 1 - Skattepligt for personer med bopæl",
+    "title": "§ 1, stk. 1, nr. 1 (2) personer, der har bopæl her i landet,",
+    "chunk_id": "2ffd315c-d51a-491d-b45c-f6dedfa9ca8c",
     "structure_id": "1.1.1",
-    "summary": "Personer med bopæl i Danmark er skattepligtige ifølge § 1, stk. 1, nr. 1."
+    "summary": "Fallback chunk for § 1, stk. 1, nr. 1 (2) personer, der har bopæl her i landet, fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 1, stk. 1, nr. 1: Personer, der har bopæl her i landet, er skattepligtige. Dette er en hovedregel i Kildeskatteloven, der fastsætter skattepligt baseret på bopæl.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:48:47.585307",
+    "created": "2025-07-11T18:35:15.830388",
     "prompt_hash": "dadeed95d1de40a1bc130ce43f6d9115",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

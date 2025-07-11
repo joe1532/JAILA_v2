@@ -1,33 +1,55 @@
 {
+  "chunk_id": "ed594903-96f3-4a65-a6cd-a2d88d6a072f",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 13)",
-  "subsection": "",
-  "main_rule": "Erhverver indkomst her fra landet i form af stipendier.",
-  "conditions": [
-    "indkomst fra stipendier"
-  ],
+  "section": "§ 2, stk. 1, nr. 13",
+  "subsection": "stk. 1",
+  "main_rule": "13) Erhverver indkomst her fra landet i form af stipendier, der ..",
+  "conditions": [],
   "exceptions": [],
-  "related_sections": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 1",
+    "nr. 13"
+  ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "stipendier"
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En udenlandsk forsker modtager et stipendium fra en dansk institution."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 13) Erhverver indkomst her fra landet i form af stipendier, der ...",
+  "structure_id": "1.2.13",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 13) Erhverver indkomst her fra landet i form af stipendier, der ... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 13) Erhverver indkomst her fra landet i form af stipendier, der ...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 13) - Indkomst fra stipendier",
+    "title": "§ 2, stk. 1, nr. 13) Erhverver indkomst her fra landet i form af stipendier, der ...",
+    "chunk_id": "ed594903-96f3-4a65-a6cd-a2d88d6a072f",
     "structure_id": "1.2.13",
-    "summary": "Personer, der erhverver indkomst i form af stipendier fra Danmark, er omfattet af skattepligt."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 13) Erhverver indkomst her fra landet i form af stipendier, der ... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 13) Erhverver indkomst her fra landet i form af stipendier...",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:50:33.423405",
+    "created": "2025-07-11T18:35:15.878683",
     "prompt_hash": "324421226ab5224a97f5657e905ce412",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

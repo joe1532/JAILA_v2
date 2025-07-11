@@ -1,37 +1,55 @@
 {
+  "chunk_id": "dc592f5b-5705-40fd-9f3b-98a893a3c558",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 22)",
+  "section": "§ 2, stk. 1, nr. 22",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst her fra landet i form af tilskud.",
-  "conditions": [
-    "indkomst fra tilskud",
-    "ophold i landet"
-  ],
+  "main_rule": "22) Erhverver indkomst her fra landet i form af tilskud, som ph...",
+  "conditions": [],
   "exceptions": [],
   "related_sections": [
-    "§ 2, stk. 1"
+    "§ 2",
+    "stk. 1",
+    "nr. 22"
   ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "tilskud",
-    "skattepligt"
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager tilskud fra en dansk institution mens de opholder sig i Danmark."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 22) Erhverver indkomst her fra landet i form af tilskud, som ph....",
+  "structure_id": "1.2.22",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 22) Erhverver indkomst her fra landet i form af tilskud, som ph.... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 22) Erhverver indkomst her fra landet i form af tilskud, som ph....",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 22) - Indkomst fra tilskud",
+    "title": "§ 2, stk. 1, nr. 22) Erhverver indkomst her fra landet i form af tilskud, som ph....",
+    "chunk_id": "dc592f5b-5705-40fd-9f3b-98a893a3c558",
     "structure_id": "1.2.22",
-    "summary": "Personer, der modtager indkomst i form af tilskud fra Danmark, er skattepligtige."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 22) Erhverver indkomst her fra landet i form af tilskud, som ph.... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 22) Erhverver indkomst her fra landet i form af tilskud. Dette omfatter personer, der modtager økonomisk støtte fra danske kilder, mens de opholder sig i Danmark.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:51:21.368634",
+    "created": "2025-07-11T18:35:15.886492",
     "prompt_hash": "8b5d81eb1c7ecc327122472c3a12135d",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

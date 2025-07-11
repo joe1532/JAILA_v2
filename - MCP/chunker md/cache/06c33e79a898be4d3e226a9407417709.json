@@ -1,33 +1,55 @@
 {
+  "chunk_id": "8a199545-cac1-45e6-bee6-ca1e0d7bdf73",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 7)",
+  "section": "§ 2, stk. 1, nr. 7",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst i form af vederlag, der ikke er omfattet af andre bestemmelser.",
-  "conditions": [
-    "indkomst i form af vederlag"
-  ],
+  "main_rule": "7) Erhverver indkomst i form af vederlag, der ikke er omfattet ..",
+  "conditions": [],
   "exceptions": [],
-  "related_sections": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 1",
+    "nr. 7"
+  ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "vederlag"
+    "indkomst"
   ],
-  "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager betaling for freelance arbejde, der ikke er dækket af andre skattebestemmelser."
+  "rule_type": "undtagelse",
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet ...",
+  "structure_id": "1.2.7",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet ... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet ...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 7) - Indkomst i form af vederlag",
+    "title": "§ 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet ...",
+    "chunk_id": "8a199545-cac1-45e6-bee6-ca1e0d7bdf73",
     "structure_id": "1.2.7",
-    "summary": "Bestemmelsen omhandler indkomst i form af vederlag, der ikke er omfattet af andre specifikke skattebestemmelser."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet ... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet af andre bestemmelser. Dette omfatter indkomsttyper, der ikke falder ind under andre specifikke skatteparagraffer.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:49:59.525565",
+    "created": "2025-07-11T18:35:15.868194",
     "prompt_hash": "06c33e79a898be4d3e226a9407417709",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

@@ -1,33 +1,55 @@
 {
+  "chunk_id": "eb8bcb38-6d5d-4f86-977a-31f594c719c5",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 23)",
+  "section": "§ 2, stk. 1, nr. 23",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst her fra landet i form af godtgørelse.",
-  "conditions": [
-    "indkomst erhvervet i Danmark"
-  ],
+  "main_rule": "23) Erhverver indkomst her fra landet i form af godtgørelse i he..",
+  "conditions": [],
   "exceptions": [],
-  "related_sections": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 1",
+    "nr. 23"
+  ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "godtgørelse"
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager godtgørelse for arbejde udført i Danmark."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 23) Erhverver indkomst her fra landet i form af godtgørelse i he...",
+  "structure_id": "1.2.23",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 23) Erhverver indkomst her fra landet i form af godtgørelse i he... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 23) Erhverver indkomst her fra landet i form af godtgørelse i he...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 23) - Indkomst i form af godtgørelse",
+    "title": "§ 2, stk. 1, nr. 23) Erhverver indkomst her fra landet i form af godtgørelse i he...",
+    "chunk_id": "eb8bcb38-6d5d-4f86-977a-31f594c719c5",
     "structure_id": "1.2.23",
-    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af godtgørelse fra Danmark."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 23) Erhverver indkomst her fra landet i form af godtgørelse i he... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 23) Erhverver indkomst her fra landet i form af godtgørelse...",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:51:25.385279",
+    "created": "2025-07-11T18:35:15.887115",
     "prompt_hash": "685216f317d9c2b344356e3b3b887bbc",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

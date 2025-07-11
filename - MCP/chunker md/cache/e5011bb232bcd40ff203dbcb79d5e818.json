@@ -1,40 +1,70 @@
 {
+  "chunk_id": "18d998b3-4360-42b9-850f-8aa49ca8a657",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 1)",
+  "section": "§ 2, stk. 1, nr. 1",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst i form af vederlag for personligt arbejde her i landet.",
+  "main_rule": "1) Erhverver indkomst i form af vederlag for personligt arbejde..",
   "conditions": [
-    "arbejde udført her i landet",
-    "indkomst erhvervet i forbindelse med ophør af ansættelsesforhold"
+    "sådan indkomst erhverves i forbindelse med ophør af et ansættelsesforhold, der har omfattet arbejde udført her i landet, og lønindkomsten har været undergivet dansk beskat- ning"
   ],
-  "exceptions": [
-    "kun del af indkomst henføres til arbejde udført i Danmark, hvis arbejdet er udført både i og uden for Danmark"
-  ],
+  "exceptions": [],
   "related_sections": [
-    "§ 7, stk. 1"
+    "§ 2",
+    "§ 7",
+    "stk. 1",
+    "nr. 1"
   ],
   "cross_references": [],
   "legal_concepts": [
-    "skattepligt",
-    "personligt arbejde",
-    "fratrædelsesgodtgørelse"
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "løn i opsigelsesperiode",
-    "fratrædelsesgodtgørelse ved ophør af ansættelse"
+  "tags": [
+    "skattelov",
+    "beskatning",
+    "skatteret"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov",
+      "beskatning",
+      "skatteret"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 1) Erhverver indkomst i form af vederlag for personligt arbejde...",
+  "structure_id": "1.2.1",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 1) Erhverver indkomst i form af vederlag for personligt arbejde... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 1) Erhverver indkomst i form af vederlag for personligt arbejde...\nher i landet. Skattepligten omfatter endvidere fratrædelsesgodtgørelser, løn i en opsigelsesperiode og lignende ydelser, når sådan indkomst erhverves i forbindelse med ophør af et ansættelsesforhold, der har omfattet arbejde udført her i landet, og lønindkomsten har været undergivet dansk beskat- ning.(12) Vedrører en indkomst som nævnt i 6. pkt. arbejde udført såvel i som uden for Danmark, omfatter skattepligten kun den del, der forholdsmæssigt kan henføres til arbejde udført i Danmark. Skattepligten omfatter endvidere vederlag omfattet af den midlertidige ordning som nævnt i § 7, stk. 1, 3.-6. pkt.",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "note_references": [
+    {
+      "note_number": "12",
+      "note_id": "note_1b15e04e-4d69-4535-a493-a064a6e4bd9d_12",
+      "char_offset": 391,
+      "context": "undergivet dansk beskat- ning.(12) Vedrører en indkomst som nævn"
+    }
   ],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 1) - Skattepligt for indkomst ved personligt arbejde",
+    "title": "§ 2, stk. 1, nr. 1) Erhverver indkomst i form af vederlag for personligt arbejde...",
+    "chunk_id": "18d998b3-4360-42b9-850f-8aa49ca8a657",
     "structure_id": "1.2.1",
-    "summary": "Skattepligt for indkomst erhvervet ved personligt arbejde udført i Danmark, herunder fratrædelsesgodtgørelser og lignende ydelser."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 1) Erhverver indkomst i form af vederlag for personligt arbejde... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 1) Erhverver indkomst i form af vederlag for personligt arbejde her i landet. Skattepligten omfatter fratrædelsesgodtgørelser og lignende ydelser ved ophør af ansættelsesforhold med arbejde udført her i landet. Ved arbejde udført både i og uden for Danmark, omfatter skattepligten kun den del henført til arbejde i Danmark. Skattepligten omfatter også vederlag omfattet af midlertidig ordning i § 7, stk. 1.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:49:18.185487",
+    "created": "2025-07-11T18:35:15.836269",
     "prompt_hash": "e5011bb232bcd40ff203dbcb79d5e818",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

@@ -1,35 +1,55 @@
 {
+  "chunk_id": "729bc467-f0cc-49a4-a235-409378302fb8",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 10)",
+  "section": "§ 2, stk. 1, nr. 10",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst her fra landet i form af pensioner i henhold til dansk lovgivning.",
-  "conditions": [
-    "indkomst fra pensioner",
-    "pensioner i henhold til dansk lovgivning"
-  ],
+  "main_rule": "10) Erhverver indkomst her fra landet i form af pensioner i henh..",
+  "conditions": [],
   "exceptions": [],
-  "related_sections": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 1",
+    "nr. 10"
+  ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "pensioner",
-    "dansk lovgivning"
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager pension fra Danmark mens bosiddende i udlandet."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 10) Erhverver indkomst her fra landet i form af pensioner i henh...",
+  "structure_id": "1.2.10",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 10) Erhverver indkomst her fra landet i form af pensioner i henh... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 10) Erhverver indkomst her fra landet i form af pensioner i henh...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 10) - Indkomst fra pensioner",
+    "title": "§ 2, stk. 1, nr. 10) Erhverver indkomst her fra landet i form af pensioner i henh...",
+    "chunk_id": "729bc467-f0cc-49a4-a235-409378302fb8",
     "structure_id": "1.2.10",
-    "summary": "Reglen omhandler skattepligt for personer, der modtager pensioner fra Danmark."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 10) Erhverver indkomst her fra landet i form af pensioner i henh... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 10) Erhverver indkomst her fra landet i form af pensioner i henhold til dansk lovgivning. Dette omfatter personer, der modtager pensioner fra Danmark.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:50:17.941999",
+    "created": "2025-07-11T18:35:15.874257",
     "prompt_hash": "ad8fb70ef7e7e2850c929ce693f679e1",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

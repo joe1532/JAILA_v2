@@ -1,37 +1,56 @@
 {
+  "chunk_id": "5828b42f-61f1-40a3-a3d1-1e3a0ea26e79",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 14)",
+  "section": "§ 2, stk. 1, nr. 14",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst her fra landet i form af skattepligtig vederlag.",
-  "conditions": [
-    "indkomst erhvervet i Danmark",
-    "skattepligtig vederlag"
-  ],
+  "main_rule": "14) Erhverver indkomst her fra landet i form af skattepligtig vo..",
+  "conditions": [],
   "exceptions": [],
   "related_sections": [
-    "§ 2, stk. 1, nr. 1)",
-    "§ 2, stk. 1, nr. 2)"
+    "§ 2",
+    "stk. 1",
+    "nr. 14"
   ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "skattepligt"
+    "skattepligtig",
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager løn fra en dansk arbejdsgiver."
+  "tags": [
+    "skattepligt"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 14) Erhverver indkomst her fra landet i form af skattepligtig vo...",
+  "structure_id": "1.2.14",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 14) Erhverver indkomst her fra landet i form af skattepligtig vo... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 14) Erhverver indkomst her fra landet i form af skattepligtig vo...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 14) - Skattepligt for indkomst erhvervet i Danmark",
+    "title": "§ 2, stk. 1, nr. 14) Erhverver indkomst her fra landet i form af skattepligtig vo...",
+    "chunk_id": "5828b42f-61f1-40a3-a3d1-1e3a0ea26e79",
     "structure_id": "1.2.14",
-    "summary": "Personer, der erhverver indkomst i Danmark i form af skattepligtigt vederlag, er omfattet af skattepligt."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 14) Erhverver indkomst her fra landet i form af skattepligtig vo... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 14) Erhverver indkomst her fra landet i form af skattepligtig vederlag. Dette omfatter personer, der modtager løn fra en dansk arbejdsgiver.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:50:38.988188",
+    "created": "2025-07-11T18:35:15.879355",
     "prompt_hash": "bdf5a7be9b2c58cfbd1abe77b60e4556",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

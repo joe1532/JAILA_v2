@@ -1,34 +1,55 @@
 {
+  "chunk_id": "a7a1411e-0558-4d6e-9a4b-fde2ac00e303",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 16)",
+  "section": "§ 2, stk. 1, nr. 16",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst her fra landet i form af skoleydelse.",
-  "conditions": [
-    "indkomst erhvervet fra landet",
-    "skoleydelse"
-  ],
+  "main_rule": "16) Erhverver indkomst her fra landet i form af skoleydelse, der..",
+  "conditions": [],
   "exceptions": [],
-  "related_sections": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 1",
+    "nr. 16"
+  ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "skoleydelse"
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager skoleydelse fra en dansk institution."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 16) Erhverver indkomst her fra landet i form af skoleydelse, der...",
+  "structure_id": "1.2.16",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 16) Erhverver indkomst her fra landet i form af skoleydelse, der... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 16) Erhverver indkomst her fra landet i form af skoleydelse, der...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 16) - Indkomst i form af skoleydelse",
+    "title": "§ 2, stk. 1, nr. 16) Erhverver indkomst her fra landet i form af skoleydelse, der...",
+    "chunk_id": "a7a1411e-0558-4d6e-9a4b-fde2ac00e303",
     "structure_id": "1.2.16",
-    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af skoleydelse fra Danmark."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 16) Erhverver indkomst her fra landet i form af skoleydelse, der... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 16) Erhverver indkomst her fra landet i form af skoleydelse...",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:50:49.200679",
+    "created": "2025-07-11T18:35:15.880706",
     "prompt_hash": "b41e312a5cfdc3ca2c9e8c1a8339005f",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

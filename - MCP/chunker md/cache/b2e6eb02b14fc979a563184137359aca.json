@@ -1,34 +1,55 @@
 {
+  "chunk_id": "01b84671-e638-4b5c-af9e-5d825c0fbff3",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 20)",
+  "section": "§ 2, stk. 1, nr. 20",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst her fra landet i form af elevstøtte.",
-  "conditions": [
-    "indkomst fra landet",
-    "elevstøtte"
-  ],
+  "main_rule": "20) Erhverver indkomst her fra landet i form af elevstøtte, der ..",
+  "conditions": [],
   "exceptions": [],
-  "related_sections": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 1",
+    "nr. 20"
+  ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "elevstøtte"
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En studerende modtager elevstøtte fra Danmark mens de studerer i udlandet."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 20) Erhverver indkomst her fra landet i form af elevstøtte, der ...",
+  "structure_id": "1.2.20",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 20) Erhverver indkomst her fra landet i form af elevstøtte, der ... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 20) Erhverver indkomst her fra landet i form af elevstøtte, der ...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 20) - Indkomst i form af elevstøtte",
+    "title": "§ 2, stk. 1, nr. 20) Erhverver indkomst her fra landet i form af elevstøtte, der ...",
+    "chunk_id": "01b84671-e638-4b5c-af9e-5d825c0fbff3",
     "structure_id": "1.2.20",
-    "summary": "Reglen omhandler skattepligt for personer, der modtager indkomst i form af elevstøtte fra Danmark."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 20) Erhverver indkomst her fra landet i form af elevstøtte, der ... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 20) Erhverver indkomst her fra landet i form af elevstøtte...",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:51:09.119021",
+    "created": "2025-07-11T18:35:15.885390",
     "prompt_hash": "b2e6eb02b14fc979a563184137359aca",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

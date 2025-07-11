@@ -1,35 +1,60 @@
 {
+  "chunk_id": "63c76378-0c68-4797-bbbb-2a8f37102e5e",
   "law": "Kildeskatteloven",
   "section": "§ 1, stk. 2",
-  "subsection": "",
-  "main_rule": "En person, der anses for hjemmehørende i en fremmed stat, er ikke fuldt skattepligtig i Danmark.",
-  "conditions": [
-    "hjemmehørende i en fremmed stat"
-  ],
+  "subsection": "stk. 2",
+  "main_rule": "(6) En person, der anses for hjemmehørende i en fremmed stat..",
+  "conditions": [],
   "exceptions": [],
   "related_sections": [
-    "§ 1, stk. 1"
+    "§ 1",
+    "stk. 2"
   ],
   "cross_references": [],
-  "legal_concepts": [
-    "skattepligt",
-    "hjemmehørende"
-  ],
+  "legal_concepts": [],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person med bopæl i Tyskland, der arbejder i Danmark, men anses for hjemmehørende i Tyskland, er ikke fuldt skattepligtig i Danmark."
+  "tags": [
+    "skattelov"
+  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 1, stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat...",
+  "structure_id": "1.1.5",
+  "summary": "Fallback chunk for § 1, stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 1, stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
+  "note_references": [
+    {
+      "note_number": "6",
+      "note_id": "note_0e63958b-62a0-4f97-a508-93b0f0e44843_6",
+      "char_offset": 17,
+      "context": "### § 1, stk. 2. (6) En person, der anses for hjem"
+    }
   ],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 1, stk. 2 - Skattepligt for personer hjemmehørende i udlandet",
+    "title": "§ 1, stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat...",
+    "chunk_id": "63c76378-0c68-4797-bbbb-2a8f37102e5e",
     "structure_id": "1.1.5",
-    "summary": "Personer, der anses for hjemmehørende i en fremmed stat, er ikke fuldt skattepligtige i Danmark."
+    "summary": "Fallback chunk for § 1, stk. 2. (6) En person, der anses for hjemmehørende i en fremmed stat... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 1, stk. 2. En person, der anses for hjemmehørende i en fremmed stat, er ikke fuldt skattepligtig i Danmark. Dette gælder uanset bopæl i Danmark.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:49:10.590212",
+    "created": "2025-07-11T18:35:15.834255",
     "prompt_hash": "c623c1b0c2c19c8079daceb9a604be7c",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

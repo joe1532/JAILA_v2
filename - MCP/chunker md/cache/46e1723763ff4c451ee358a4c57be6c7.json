@@ -1,43 +1,63 @@
 {
+  "chunk_id": "5430ea42-585b-455a-873b-9d6c79c852aa",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 11)",
-  "subsection": "",
-  "main_rule": "Erhverver indkomst her fra landet i form af udbetaling af pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1.",
-  "conditions": [
-    "indkomst fra landet",
-    "udbetaling af pensionsopsparing",
-    "udbetaling af pension",
-    "udbetaling af sociale ydelser"
-  ],
-  "exceptions": [
-    "udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5"
-  ],
+  "section": "§ 2, stk. 1, nr. 11",
+  "subsection": "stk. 1",
+  "main_rule": "11) (27) Erhverver indkomst her fra landet i form af udbetaling\naf pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1",
+  "conditions": [],
+  "exceptions": [],
   "related_sections": [
-    "§ 1"
+    "§ 2",
+    "§ 1",
+    "§ 53",
+    "stk. 1",
+    "stk. 5",
+    "nr. 11"
   ],
-  "cross_references": [
-    "pensionsbeskatningslovens § 53 A, stk. 5"
-  ],
+  "cross_references": [],
   "legal_concepts": [
+    "skattepligtig",
+    "indkomst"
+  ],
+  "rule_type": "undtagelse",
+  "tags": [
     "skattepligt",
-    "pensionsopsparing",
-    "sociale ydelser"
+    "skattelov"
   ],
-  "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager pension fra Danmark, som er skattepligtig."
-  ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "bopæl_territorialitet": [
+      "skattepligt"
+    ],
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 11) (27) Erhverver indkomst her fra landet i form af udbetaling",
+  "structure_id": "1.2.11",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 11) (27) Erhverver indkomst her fra landet i form af udbetaling fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 11) (27) Erhverver indkomst her fra landet i form af udbetaling\naf pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1. 1. pkt. gælder ikke for udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5.(28)",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 11) - Skattepligt for indkomst fra pensionsudbetalinger",
+    "title": "§ 2, stk. 1, nr. 11) (27) Erhverver indkomst her fra landet i form af udbetaling",
+    "chunk_id": "5430ea42-585b-455a-873b-9d6c79c852aa",
     "structure_id": "1.2.11",
-    "summary": "Indkomst fra pensionsopsparing eller pension og sociale ydelser er skattepligtig, med undtagelse af visse udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 11) (27) Erhverver indkomst her fra landet i form af udbetaling fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 11) Erhverver indkomst her fra landet i form af udbetaling af pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1. 1. pkt. gælder ikke for udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:50:24.112587",
+    "created": "2025-07-11T18:35:15.875945",
     "prompt_hash": "46e1723763ff4c451ee358a4c57be6c7",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

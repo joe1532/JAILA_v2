@@ -1,34 +1,55 @@
 {
+  "chunk_id": "b44dcc58-c8f6-452e-8cbe-e00bcda94efe",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 21)",
+  "section": "§ 2, stk. 1, nr. 21",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver indkomst her fra landet i form af skoleydelse.",
-  "conditions": [
-    "indkomst fra Danmark",
-    "skoleydelse"
-  ],
+  "main_rule": "21) Erhverver indkomst her fra landet i form af skoleydelse i he..",
+  "conditions": [],
   "exceptions": [],
-  "related_sections": [],
+  "related_sections": [
+    "§ 2",
+    "stk. 1",
+    "nr. 21"
+  ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst",
-    "skoleydelse"
+    "indkomst"
   ],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager skoleydelse fra en dansk institution."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 21) Erhverver indkomst her fra landet i form af skoleydelse i he...",
+  "structure_id": "1.2.21",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 21) Erhverver indkomst her fra landet i form af skoleydelse i he... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 21) Erhverver indkomst her fra landet i form af skoleydelse i he...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 21) - Indkomst i form af skoleydelse",
+    "title": "§ 2, stk. 1, nr. 21) Erhverver indkomst her fra landet i form af skoleydelse i he...",
+    "chunk_id": "b44dcc58-c8f6-452e-8cbe-e00bcda94efe",
     "structure_id": "1.2.21",
-    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af skoleydelse fra Danmark."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 21) Erhverver indkomst her fra landet i form af skoleydelse i he... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 21) Erhverver indkomst her fra landet i form af skoleydelse...",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:51:13.713380",
+    "created": "2025-07-11T18:35:15.885950",
     "prompt_hash": "c9d78e4b2c79e416ead266e7b1bd8f74",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

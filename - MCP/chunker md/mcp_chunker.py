@@ -780,6 +780,7 @@ def remove_note_references(text: str, chunk_id: str, all_notes: Dict = None) -> 
     - Liste over note-referencer med deres position og genereret note_id
     
     VIGTIGT: Kun fjerner note-henvisninger der faktisk har tilsvarende noter
+    og som IKKE er selve note-teksten
     """
     note_refs = []
     clean_text_parts = []  # Til embeddings (uden noter)
@@ -798,13 +799,38 @@ def remove_note_references(text: str, chunk_id: str, all_notes: Dict = None) -> 
         if note_number not in all_notes:
             continue
         
-        # Skip hvis det ligner starten af en note-sektion (linje starter med note nummer)
+        # VIGTIGT: Skip hvis det er starten af selve note-teksten
+        # Dette matcher "(2)     Omfanget af den fulde skattepligt..." - selve note-teksten
         context_before = text[max(0, start-50):start]
-        line_start = context_before.rfind('\n') + 1
-        if line_start < len(context_before):
-            line_content = context_before[line_start:] + f"({note_number})"
-            if re.match(r'^\s*\(\d+\)', line_content.strip()):
-                continue
+        context_after = text[end:min(len(text), end+50)]
+        
+        # Find start af linjen
+        line_start = context_before.rfind('\n')
+        if line_start == -1:
+            line_start = 0
+        else:
+            line_start += 1
+        
+        # Få hele linjen fra start til efter (X)
+        line_before = context_before[line_start:]
+        full_line = line_before + f"({note_number})" + context_after.split('\n')[0]
+        
+        # Skip hvis linjen starter med (X) efterfulgt af whitespace - det er selve noten
+        # Eksempel: "(2)     Omfanget af den fulde skattepligt..."
+        if re.match(r'^\s*\(\d+\)\s+', full_line.strip()):
+            continue
+            
+        # VIGTIGT: Accepter kun note-henvisninger der er indlejret i tekst
+        # Dette skal matche "### 1. (2) personer, der har bopæl" men IKKE "(2) Omfanget af..."
+        # Note-henvisninger er typisk en del af en sætning eller efter tekst
+        
+        # Tjek om der er tekst før (X) på samme linje
+        if line_before.strip():
+            # Der er tekst før (X) - dette er sandsynligvis en henvisning
+            pass
+        else:
+            # Linjen starter med (X) - dette er sandsynligvis selve noten
+            continue
 
         note_id = f"note_{chunk_id}_{note_number}"
 
@@ -1348,8 +1374,8 @@ class RobustFallbackHandler:
         
         # Setup OpenAI GPT-4o
         self.client = None
+        api_key = None  # Initialize api_key variable
         if not getattr(config, 'no_ai_mode', False):
-            api_key = None
             try:
                 from config import OPENAI_API_KEY
                 if OPENAI_API_KEY and "INDSÆT_DIN_OPENAI_API_NØGLE_HER" not in OPENAI_API_KEY:
@@ -1357,12 +1383,12 @@ class RobustFallbackHandler:
             except ImportError:
                 self.logger.info("config.py not found, falling back to environment variable.")
 
-        if not api_key:
+            if not api_key:
                 api_key = os.getenv("OPENAI_API_KEY")
 
             if not api_key:
                 raise ValueError("OPENAI_API_KEY not found in config.py or as an environment variable. Please create '- MCP/chunker md/config.py' and add your key.")
-            
+        
             # Import OpenAI client
             try:
                 import openai
@@ -2363,8 +2389,8 @@ class MCPChunkerRobust:
                 self.cache.save_analysis_to_cache(prompt, result, filename)
         
         else:
-        # Call AI
-        self.metrics.api_calls += 1
+            # Call AI
+            self.metrics.api_calls += 1
             ai_result = self.fallback.safe_openai_call(prompt)
             if ai_result:
                 result = ai_result
@@ -2380,8 +2406,8 @@ class MCPChunkerRobust:
             else:
                 # AI call failed, generate fallback
                 result = self._generate_mcp_fallback_chunk(section, section_index, filename, expected_law, all_notes)
-        if result:
-                    self.cache.save_analysis_to_cache(prompt, result, filename)
+            if result:
+                self.cache.save_analysis_to_cache(prompt, result, filename)
         
         # If we still don't have a result, return empty list
         if not result:

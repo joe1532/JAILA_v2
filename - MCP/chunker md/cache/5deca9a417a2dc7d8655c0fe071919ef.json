@@ -1,37 +1,53 @@
 {
+  "chunk_id": "c17c4bed-ae30-4aab-a06a-01a7f6e11404",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 8)",
+  "section": "§ 2, stk. 1, nr. 8",
   "subsection": "stk. 1",
-  "main_rule": "Erhverver royalty hidrørende fra kilder her i landet.",
-  "conditions": [
-    "royalty fra kilder i Danmark"
-  ],
+  "main_rule": "8) Erhverver royalty hidrørende fra kilder her i landet, jf",
+  "conditions": [],
   "exceptions": [],
   "related_sections": [
-    "§ 2"
+    "§ 2",
+    "stk. 1",
+    "nr. 8"
   ],
-  "cross_references": [
-    "§ 6b"
-  ],
-  "legal_concepts": [
-    "royalty",
-    "kilder i landet"
-  ],
+  "cross_references": [],
+  "legal_concepts": [],
   "rule_type": "hovedregel",
-  "practical_examples": [
-    "En person modtager royalty fra en dansk virksomhed."
+  "tags": [
+    "skattelov"
   ],
+  "tag_confidence": 0.7,
+  "extraction_method": "rule_based",
+  "categorized_tags": {
+    "øvrige": [
+      "skattelov"
+    ]
+  },
+  "law_id": "kildeskatteloven",
+  "year": 2025,
+  "title": "§ 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § ...",
+  "structure_id": "1.2.8",
+  "summary": "Fallback chunk for § 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § ... fra Kildeskatteloven",
+  "status": "fallback",
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § ...",
+  "quality_score": 0.7,
+  "practical_examples": [],
+  "dom_references": [],
+  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 8) - Erhvervelse af royalty",
+    "title": "§ 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § ...",
+    "chunk_id": "c17c4bed-ae30-4aab-a06a-01a7f6e11404",
     "structure_id": "1.2.8",
-    "summary": "Reglen omhandler erhvervelse af royalty fra danske kilder."
+    "summary": "Fallback chunk for § 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § ... fra Kildeskatteloven",
+    "status": "fallback",
+    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
   },
-  "embedding_text": "§ 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § 6b. Dette omfatter personer, der modtager betalinger for brug af immaterielle rettigheder fra danske kilder.",
-  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T16:50:04.423888",
+    "created": "2025-07-11T18:35:15.870779",
     "prompt_hash": "5deca9a417a2dc7d8655c0fe071919ef",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"
