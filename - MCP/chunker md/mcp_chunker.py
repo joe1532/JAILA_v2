@@ -779,59 +779,18 @@ def remove_note_references(text: str, chunk_id: str, all_notes: Dict = None) -> 
     - En ren tekst til embeddings (uden parentes-noter)
     - Liste over note-referencer med deres position og genereret note_id
     
-    VIGTIGT: Kun fjerner note-henvisninger der faktisk har tilsvarende noter
-    og som IKKE er selve note-teksten
+    Dette giver optimal kvalitet for embeddings, mens den oprindelige tekst med 
+    parentes-noter bevares separat.
+    EKSAKT som i chunkerlbkg.py
     """
     note_refs = []
     clean_text_parts = []  # Til embeddings (uden noter)
     last_index = 0
 
-    # Hvis ingen noter er angivet, returner teksten uændret
-    if not all_notes:
-        return text, []
-
     # Søg efter notemønstret (X) hvor X er et tal
     for match in re.finditer(r'\((\d+)\)', text):
         start, end = match.span()
         note_number = match.group(1)
-        
-        # VIGTIGT: Kun fjern note-henvisning hvis der faktisk er en tilsvarende note
-        if note_number not in all_notes:
-            continue
-        
-        # VIGTIGT: Skip hvis det er starten af selve note-teksten
-        # Dette matcher "(2)     Omfanget af den fulde skattepligt..." - selve note-teksten
-        context_before = text[max(0, start-50):start]
-        context_after = text[end:min(len(text), end+50)]
-        
-        # Find start af linjen
-        line_start = context_before.rfind('\n')
-        if line_start == -1:
-            line_start = 0
-        else:
-            line_start += 1
-        
-        # Få hele linjen fra start til efter (X)
-        line_before = context_before[line_start:]
-        full_line = line_before + f"({note_number})" + context_after.split('\n')[0]
-        
-        # Skip hvis linjen starter med (X) efterfulgt af whitespace - det er selve noten
-        # Eksempel: "(2)     Omfanget af den fulde skattepligt..."
-        if re.match(r'^\s*\(\d+\)\s+', full_line.strip()):
-            continue
-            
-        # VIGTIGT: Accepter kun note-henvisninger der er indlejret i tekst
-        # Dette skal matche "### 1. (2) personer, der har bopæl" men IKKE "(2) Omfanget af..."
-        # Note-henvisninger er typisk en del af en sætning eller efter tekst
-        
-        # Tjek om der er tekst før (X) på samme linje
-        if line_before.strip():
-            # Der er tekst før (X) - dette er sandsynligvis en henvisning
-            pass
-        else:
-            # Linjen starter med (X) - dette er sandsynligvis selve noten
-            continue
-
         note_id = f"note_{chunk_id}_{note_number}"
 
         # Tilføj tekst før henvisningen
@@ -860,6 +819,110 @@ def remove_note_references(text: str, chunk_id: str, all_notes: Dict = None) -> 
     clean_text = ''.join(clean_text_parts)  # Til embeddings
 
     return clean_text, note_refs
+
+def create_embedding_text(chunk: dict) -> str:
+    """
+    Skaber en optimeret tekst til embeddings, der:
+    1. Fjerner notehenvisninger
+    2. Beriger med kontekst (paragraf, titel, dato)
+    3. Renser for formatstøj
+    
+    Args:
+        chunk: Dictionary med chunk-data
+        
+    Returns:
+        Optimeret tekst til embeddings
+    EKSAKT som i chunkerlbkg.py
+    """
+    # Hent den rene tekst uden notehenvisninger
+    text = chunk.get("text", "")
+    clean_text = re.sub(r'\(\d+\)', '', text)  # Fjern (1), (2), osv.
+    
+    # Fjern overflødige mellemrum og uens tegnsætning
+    clean_text = re.sub(r'\s+', ' ', clean_text)  # Erstat flere mellemrum med ét
+    clean_text = clean_text.strip()  # Fjern whitespace i start og slut
+    
+    # Byg kontekst præfiks
+    context_parts = []
+    
+    # Tilføj lovens titel hvis tilgængelig
+    if "title" in chunk and chunk["title"]:
+        context_parts.append(chunk["title"])
+    
+    # Tilføj paragraf, stykke og nummer hvis tilgængelige
+    para_parts = []
+    if "paragraph" in chunk and chunk["paragraph"]:
+        para_parts.append(chunk["paragraph"])
+    
+    # Håndter stk værdi, så den altid vises korrekt
+    if "stk" in chunk and chunk["stk"]:
+        stk_value = chunk["stk"]
+        if isinstance(stk_value, list) and stk_value:
+            # Brug første element fra listen
+            para_parts.append(f"stk. {stk_value[0]}")
+        else:
+            # Brug værdien direkte
+            para_parts.append(f"stk. {stk_value}")
+    
+    # Håndter nr værdi, så den altid vises korrekt
+    if "nr" in chunk and chunk["nr"]:
+        nr_value = chunk["nr"]
+        if isinstance(nr_value, list) and nr_value:
+            # Brug første element fra listen
+            para_parts.append(f"nr. {nr_value[0]}")
+        else:
+            # Brug værdien direkte
+            para_parts.append(f"nr. {nr_value}")
+    
+    if para_parts:
+        context_parts.append(", ".join(para_parts))
+    
+    # Tilføj dato hvis tilgængelig
+    if "date" in chunk and chunk["date"]:
+        context_parts.append(f"({chunk['date']})")
+    
+    # Byg den endelige embedding tekst
+    context = ""
+    if context_parts:
+        context = ", ".join(context_parts) + ": "
+    
+    return context + clean_text
+
+def clean_text_for_display(text: str) -> str:
+    """
+    Fjerner notehenvisninger i parentes-format fra teksten, så den er klar til visning.
+    EKSAKT som i chunkerlbkg.py
+    """
+    # Fjern alle (X) parentes-noter fra teksten
+    return re.sub(r'\(\d+\)', '', text)
+
+def clean_text_from_metadata_prefixes(text):
+    """
+    Fjerner metadata-præfikser fra teksten, så kun den rene lovtekst bevares.
+    Metadata-præfikser er typisk i formatet 'PARAGRAF: § 1 | STYKKE: stk. 1 | NUMMER: nr. 1 | ...'.
+    EKSAKT som i chunkerlbkg.py
+    """
+    if not text:
+        return ""
+    
+    # Find evt. indeks af den første paragraph (§), som markerer starten på den egentlige lovtekst
+    paragraph_match = re.search(r'\n\n\s*\u00a7\s*\d+', text)
+    
+    if paragraph_match:
+        # Returner alt fra og med paragraftegnet
+        return text[paragraph_match.start():].strip()
+    
+    # Alternativ metode: fjern alle linjer med metadata-præfikser
+    lines = text.split('\n')
+    cleaned_lines = []
+    metadata_pattern = re.compile(r'^(PARAGRAF:|STYKKE:|NUMMER:|AFSNIT:|LOVTITEL:|STATUS:|REFERENCE:)', re.IGNORECASE)
+    
+    # Gem kun linjer, der ikke matcher metadata-mønstret
+    for line in lines:
+        if not metadata_pattern.search(line):
+            cleaned_lines.append(line)
+    
+    return '\n'.join(cleaned_lines).strip()
 
 def tag_domsreferencer(text):
     """Tilføjer <dom> tags omkring domreferencer i teksten - EKSAKT som i chunkerlbkg.py"""
@@ -1012,10 +1075,13 @@ def process_chunk_with_notes(chunk, all_notes: Dict = None):
             original_text = chunk_copy["text"]
             
             # Fjern notehenvisninger fra teksten
-            clean_text, note_refs = remove_note_references(original_text, chunk_copy["chunk_id"], all_notes)
+            clean_text, note_refs = remove_note_references(original_text, chunk_copy["chunk_id"])
             
             # Brug ren tekst uden noter som primær tekst
             chunk_copy["text"] = clean_text
+            
+            # Generer optimeret tekst til embeddings med kontekst
+            chunk_copy["text_for_embedding"] = create_embedding_text(chunk_copy)
             
             # Gem note-referencer hvis der er nogen
             if note_refs:
@@ -1056,7 +1122,7 @@ def process_chunk_with_notes(chunk, all_notes: Dict = None):
                         "note_number": note_number,  # Gem notenummeret eksplicit
                         "text": tagged_note_text,  # Ren tekst bruges også til embeddings
                         "related_paragraph_chunk_id": chunk_copy["chunk_id"],
-                        "related_paragraph_text": chunk_copy.get("text", chunk_copy.get("embedding_text", ""))[:100] + "...",  # Preview af paragrafteksten
+                        "related_paragraph_text": chunk_copy["text"][:100] + "...",  # Preview af paragrafteksten
                         "related_paragraph_ref": paragraph_ref,  # Paragraf-reference som noten hører til
                         "dom_references": dom_references,
                         "jv_references": jv_references
@@ -1109,6 +1175,10 @@ def process_chunk_with_notes(chunk, all_notes: Dict = None):
                         ref["note_chunk_id"] = note_chunk["chunk_id"]
                         break
     
+    # Rens teksten for metadata-præfikser
+    if "text" in chunk_copy:
+        chunk_copy["text"] = clean_text_from_metadata_prefixes(chunk_copy["text"])
+    
     # Tilføj hovedchunken først til resultatet
     result_chunks.append(chunk_copy)
     
@@ -1117,6 +1187,256 @@ def process_chunk_with_notes(chunk, all_notes: Dict = None):
         result_chunks.extend(note_chunks)
     
     return result_chunks
+
+def extract_chunks(paragraphs, notes, law_title, law_number, law_date, section):
+    """
+    Udtrækker chunks fra paragraffer som i chunkerlbkg.py
+    EKSAKT som i chunkerlbkg.py
+    """
+    chunks = []
+    current_paragraph = None
+    current_stk = None
+    current_chunk = None
+    
+    note_ref_re = re.compile(r'\((\d+)\)')
+    section_re = re.compile(r'^AFSNIT [IVXLCDM]+\. .+')
+    ophævet_re = re.compile(r'^\(Ophævet\)$', re.IGNORECASE)
+    paragraph_re = re.compile(r'^§\s*(\d+)\s*([A-ZÆØÅa-zæøå]+)?\.?')
+    stk_re = re.compile(r'^Stk\. ?(\d+)')
+    nr_re = re.compile(r'(\d+)[)\.]\s')
+    
+    MAX_NUMRE_PR_CHUNK = 1
+
+    for idx, p in enumerate(paragraphs):
+        txt = p.strip()
+        if not txt:
+            continue
+        
+        if section_re.match(txt):
+            section = txt
+            continue
+        
+        para_match = paragraph_re.match(txt)
+        if para_match:
+            if current_chunk:
+                if not current_chunk["stk"]:
+                    current_chunk["stk"] = ["1"]
+                chunks.append(current_chunk)
+            
+            paragrafnummer = para_match.group(1)
+            paragrafbogstav = para_match.group(2) if para_match.group(2) else ""
+            if paragrafbogstav:
+                current_paragraph = f"§ {paragrafnummer} {paragrafbogstav}"
+            else:
+                current_paragraph = f"§ {paragrafnummer}"
+            current_stk = "1"  
+            
+            current_chunk = {
+                "chunk_id": str(uuid.uuid4()),
+                "section": section,
+                "paragraph": current_paragraph,
+                "stk": [current_stk],
+                "nr": [],
+                "status": "gældende",
+                "law_number": law_number,
+                "title": law_title,
+                "date": law_date,
+                "text": txt,
+                "notes": {},
+            }
+            
+            if ophævet_re.search(txt):
+                current_chunk["status"] = "ophævet"
+            
+            refs = note_ref_re.findall(txt)
+            for ref in refs:
+                if ref in notes:
+                    current_chunk["notes"][ref] = notes[ref]
+            continue
+        
+        if not current_chunk:
+            continue
+        
+        stk_match = stk_re.search(txt)
+        if stk_match and current_paragraph:
+            stk_num = stk_match.group(1)
+            
+            if stk_num != current_stk:
+                current_stk = stk_num
+                
+                chunks.append(current_chunk)
+                
+                current_chunk = {
+                    "chunk_id": str(uuid.uuid4()),
+                    "section": section,
+                    "paragraph": current_paragraph,
+                    "stk": [stk_num],
+                    "nr": [],
+                    "status": "gældende",
+                    "law_number": law_number,
+                    "title": law_title,
+                    "date": law_date,
+                    "text": txt,
+                    "notes": {},
+                }
+                
+                refs = note_ref_re.findall(txt)
+                for ref in refs:
+                    if ref in notes:
+                        current_chunk["notes"][ref] = notes[ref]
+                continue
+        
+        nr_match = None
+        
+        # Tjek for numre i begyndelsen af linjen
+        if txt.strip() and txt.strip()[0].isdigit():
+            nr_match = nr_re.match(txt)
+            
+        # Tjek for numre senere i teksten, men kun efter et komma efterfulgt af nummer
+        if not nr_match and current_paragraph and ", " in txt:
+            parts = txt.split(", ")
+            for i, part in enumerate(parts):
+                if i > 0 and part and part[0].isdigit() and nr_re.match(part):
+                    nr_match = nr_re.match(part)
+                    # Opdater txt til kun at indeholde den del, der starter med nummeret
+                    txt = ", ".join(parts[i:])
+                    break
+                    
+        if nr_match and current_paragraph:
+            nr_num = nr_match.group(1)
+            
+            # Hvis vi har for mange numre i den aktuelle chunk, opdel i en ny
+            if len(current_chunk["nr"]) >= MAX_NUMRE_PR_CHUNK and nr_num not in current_chunk["nr"]:
+                # Gem den nuværende chunk
+                chunks.append(current_chunk)
+                
+                # Opret en ny chunk for de næste numre, men med samme stk.
+                current_chunk = {
+                    "chunk_id": str(uuid.uuid4()),
+                    "section": section,
+                    "paragraph": current_paragraph,
+                    "stk": [current_stk],
+                    "nr": [nr_num],  # Start med det nye nummer
+                    "status": "gældende",
+                    "law_number": law_number,
+                    "title": law_title,
+                    "date": law_date,
+                    "text": txt,
+                    "notes": {},
+                }
+                
+                refs = note_ref_re.findall(txt)
+                for ref in refs:
+                    if ref in notes:
+                        current_chunk["notes"][ref] = notes[ref]
+                continue
+            
+            # Ellers tilføj nummeret til den eksisterende chunk
+            if nr_num not in current_chunk["nr"]:
+                current_chunk["nr"].append(nr_num)
+            
+            refs = note_ref_re.findall(txt)
+            for ref in refs:
+                if ref in notes:
+                    current_chunk["notes"][ref] = notes[ref]
+                    
+            if txt not in current_chunk["text"]:
+                current_chunk["text"] += " " + txt
+            continue
+        
+        if current_chunk:
+            current_chunk["text"] += " " + txt
+            
+            refs = note_ref_re.findall(txt)
+            for ref in refs:
+                if ref in notes:
+                    current_chunk["notes"][ref] = notes[ref]
+                
+    if current_chunk:
+        if not current_chunk["stk"]:
+            current_chunk["stk"] = ["1"]
+        chunks.append(current_chunk)
+    
+    for chunk in chunks:
+        if chunk["nr"]:
+            chunk["nr"] = sorted(chunk["nr"], key=int)
+            
+    for chunk in chunks:
+        heading = chunk["paragraph"]
+        if chunk["stk"]:
+            heading += f", stk. {','.join(chunk['stk'])}"
+        if chunk["nr"]:
+            heading += f", nr. {','.join(chunk['nr'])}"
+        chunk["heading"] = heading
+    
+    return chunks
+
+def build_standard_metadata(text=None):
+    """Genererer standardmetadata uden brug af LLM - EKSAKT som i chunkerlbkg.py"""
+    return {
+        "rule_type": "hovedregel",
+        "keywords": ["automatisk", "genereret", "uden", "llm"],
+        "summary": "",
+        "entities": []
+    }
+
+def build_embedding_text(chunk):
+    """Bygger tekst til embedding baseret på chunk indhold - EKSAKT som i chunkerlbkg.py"""
+    # Håndter tilfælde hvor chunk er en streng
+    if isinstance(chunk, str):
+        return chunk
+        
+    # Håndter tilfælde hvor stk er en streng i stedet for liste
+    if "stk" in chunk:
+        if isinstance(chunk["stk"], list):
+            try:
+                sorted_stk = sorted(chunk["stk"], key=int) if chunk["stk"] else []
+            except (ValueError, TypeError):
+                # Hvis vi ikke kan sortere numerisk, brug alfabetisk sortering som fallback
+                sorted_stk = sorted(chunk["stk"]) if chunk["stk"] else []
+        elif isinstance(chunk["stk"], str):
+            sorted_stk = [chunk["stk"]]
+        else:
+            sorted_stk = []
+    else:
+        sorted_stk = []
+    
+    # Håndter tilfælde hvor nr er en streng i stedet for liste
+    if "nr" in chunk:
+        if isinstance(chunk["nr"], list):
+            try:
+                sorted_nr = sorted(chunk["nr"], key=int) if chunk["nr"] else []
+            except (ValueError, TypeError):
+                sorted_nr = sorted(chunk["nr"]) if chunk["nr"] else []
+        elif isinstance(chunk["nr"], str):
+            sorted_nr = [chunk["nr"]]
+        else:
+            sorted_nr = []
+    else:
+        sorted_nr = []
+    
+    # Begynd at opbygge markørlinjen
+    markers = f"PARAGRAF: {chunk.get('paragraph', 'ukendt')}"
+    
+    if sorted_stk:
+        markers += f" | STYKKE: stk. {','.join(map(str, sorted_stk))}"
+    
+    if sorted_nr:
+        markers += f" | NUMMER: nr. {','.join(map(str, sorted_nr))}"
+    
+    markers += f" | AFSNIT: {chunk.get('section', '')}"
+    markers += f" | LOVTITEL: {chunk.get('title', 'ukendt')}"
+    markers += f" | STATUS: {chunk.get('status', 'ukendt')}"
+    markers += f" | REFERENCE: {chunk.get('law_number', 'ukendt')}"
+    
+    # Sikre at vi har en tekst
+    text = chunk.get('text', '')
+    if isinstance(text, str):
+        base = f"{markers}\n\n{text.strip()}"
+    else:
+        base = f"{markers}\n\n(Tekst mangler)"
+    
+    return base
 
 # ============= ORIGINAL MCP CHUNKER CLASSES =============
 

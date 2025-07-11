@@ -1,55 +1,38 @@
 {
-  "chunk_id": "283474a6-039e-422d-8a8c-5167b1116c50",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 2",
+  "section": "§ 2, stk. 1, nr. 2)",
   "subsection": "stk. 1",
-  "main_rule": "2) Erhverver indkomst i form af vederlag for medlemskab af elle..",
-  "conditions": [],
+  "main_rule": "Erhverver indkomst i form af vederlag for medlemskab af bestyrelser eller lignende organer.",
+  "conditions": [
+    "medlemskab af bestyrelser",
+    "vederlag modtaget"
+  ],
   "exceptions": [],
   "related_sections": [
-    "§ 2",
-    "stk. 1",
-    "nr. 2"
+    "§ 2, stk. 1, nr. 1)",
+    "§ 2, stk. 1, nr. 3)"
   ],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst"
+    "indkomst",
+    "vederlag",
+    "medlemskab"
   ],
   "rule_type": "hovedregel",
-  "tags": [
-    "skattelov"
+  "practical_examples": [
+    "Bestyrelsesmedlem modtager honorar for deltagelse i møder."
   ],
-  "tag_confidence": 0.7,
-  "extraction_method": "rule_based",
-  "categorized_tags": {
-    "øvrige": [
-      "skattelov"
-    ]
-  },
-  "law_id": "kildeskatteloven",
-  "year": 2025,
-  "title": "§ 2, stk. 1, nr. 2) Erhverver indkomst i form af vederlag for medlemskab af elle...",
-  "structure_id": "1.2.2",
-  "summary": "Fallback chunk for § 2, stk. 1, nr. 2) Erhverver indkomst i form af vederlag for medlemskab af elle... fra Kildeskatteloven",
-  "status": "fallback",
-  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
-  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 2) Erhverver indkomst i form af vederlag for medlemskab af elle...",
-  "quality_score": 0.7,
-  "practical_examples": [],
-  "dom_references": [],
-  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 2) Erhverver indkomst i form af vederlag for medlemskab af elle...",
-    "chunk_id": "283474a6-039e-422d-8a8c-5167b1116c50",
+    "title": "§ 2, stk. 1, nr. 2) - Indkomst ved medlemskab",
     "structure_id": "1.2.2",
-    "summary": "Fallback chunk for § 2, stk. 1, nr. 2) Erhverver indkomst i form af vederlag for medlemskab af elle... fra Kildeskatteloven",
-    "status": "fallback",
-    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
+    "summary": "Reglen omhandler indkomst erhvervet som vederlag for medlemskab af bestyrelser eller lignende organer."
   },
+  "embedding_text": "§ 2, stk. 1, nr. 2) Erhverver indkomst i form af vederlag for medlemskab af bestyrelser eller lignende organer. Dette omfatter indkomsttyper som honorarer for deltagelse i bestyrelsesmøder.",
+  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T18:35:15.838211",
+    "created": "2025-07-11T21:34:27.803173",
     "prompt_hash": "31370766b1afc9b648f1f63c942deb12",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

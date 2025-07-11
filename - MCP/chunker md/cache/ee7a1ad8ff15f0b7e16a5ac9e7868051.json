@@ -1,60 +1,42 @@
 {
-  "chunk_id": "91b16d39-b99a-44d6-9f58-28a5cb8efde8",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 9",
-  "subsection": "stk. 1",
-  "main_rule": "9) Erhverver indkomst i form af udbetalinger som nævnt i pensio..",
-  "conditions": [],
+  "section": "§ 2, stk. 1, nr. 9)",
+  "subsection": "",
+  "main_rule": "Erhverver indkomst i form af udbetalinger som nævnt i pensionsbeskatningslovens § 46, stk. 1.",
+  "conditions": [
+    "udbetalinger omfattet af pensionsbeskatningslovens § 46, stk. 1"
+  ],
   "exceptions": [],
   "related_sections": [
-    "§ 2",
-    "§ 46",
-    "§ 49",
-    "stk. 1",
-    "stk. 3",
-    "nr. 9"
+    "pensionsbeskatningslovens § 49 A",
+    "pensionsbeskatningslovens § 49 B"
   ],
-  "cross_references": [],
+  "cross_references": [
+    "pensionsbeskatningslovens § 46",
+    "pensionsbeskatningslovens § 49 A",
+    "pensionsbeskatningslovens § 49 B"
+  ],
   "legal_concepts": [
-    "indkomst"
+    "indkomst",
+    "udbetalinger",
+    "pensionsbeskatning"
   ],
   "rule_type": "hovedregel",
-  "tags": [
-    "skattelov",
-    "beskatning"
+  "practical_examples": [
+    "Kontante udbetalinger af efterlønsbidrag",
+    "Kontante tilbagebetalinger af fleksydelsesbidrag"
   ],
-  "tag_confidence": 0.7,
-  "extraction_method": "rule_based",
-  "categorized_tags": {
-    "øvrige": [
-      "skattelov",
-      "beskatning"
-    ]
-  },
-  "law_id": "kildeskatteloven",
-  "year": 2025,
-  "title": "§ 2, stk. 1, nr. 9) Erhverver indkomst i form af udbetalinger som nævnt i pensio...",
-  "structure_id": "1.2.9",
-  "summary": "Fallback chunk for § 2, stk. 1, nr. 9) Erhverver indkomst i form af udbetalinger som nævnt i pensio... fra Kildeskatteloven",
-  "status": "fallback",
-  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
-  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 9) Erhverver indkomst i form af udbetalinger som nævnt i pensio...\ntepligtige udbetalinger omfattet af pensionsbeskatningslovens § 46, stk. 1, indkomst i form af kontante udbetalinger af efterlønsbidrag som nævnt i pensionsbeskatningslovens § 49 A, stk. 3 og 5, samt indkomst i form af kontante tilbagebetalinger af fleksydelsesbidrag som nævnt i pensionsbeskatningslovens § 49 B, stk. 3 og 5.",
-  "quality_score": 0.7,
-  "practical_examples": [],
-  "dom_references": [],
-  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 9) Erhverver indkomst i form af udbetalinger som nævnt i pensio...",
-    "chunk_id": "91b16d39-b99a-44d6-9f58-28a5cb8efde8",
+    "title": "§ 2, stk. 1, nr. 9) - Indkomst fra pensionsudbetalinger",
     "structure_id": "1.2.9",
-    "summary": "Fallback chunk for § 2, stk. 1, nr. 9) Erhverver indkomst i form af udbetalinger som nævnt i pensio... fra Kildeskatteloven",
-    "status": "fallback",
-    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
+    "summary": "Reglen omhandler skattepligt for indkomst fra specifikke pensionsudbetalinger."
   },
+  "embedding_text": "§ 2, stk. 1, nr. 9) omhandler skattepligt for indkomst fra pensionsudbetalinger som nævnt i pensionsbeskatningslovens § 46, stk. 1, samt kontante udbetalinger af efterlønsbidrag og fleksydelsesbidrag.",
+  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T18:35:15.872594",
+    "created": "2025-07-11T21:35:25.853621",
     "prompt_hash": "ee7a1ad8ff15f0b7e16a5ac9e7868051",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

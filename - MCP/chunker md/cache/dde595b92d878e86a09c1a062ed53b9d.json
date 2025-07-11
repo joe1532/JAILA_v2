@@ -1,53 +1,35 @@
 {
-  "chunk_id": "9ae33cb6-705b-49b0-b93d-49cf6a67135b",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 25",
+  "section": "§ 2, stk. 1, nr. 25)",
   "subsection": "stk. 1",
-  "main_rule": "25) Erhverver stipendium til dækning af leveomkostninger efter l..",
-  "conditions": [],
+  "main_rule": "Personer, der erhverver stipendium til dækning af leveomkostninger, er omfattet af skattepligt.",
+  "conditions": [
+    "erhvervelse af stipendium",
+    "dækning af leveomkostninger"
+  ],
   "exceptions": [],
-  "related_sections": [
-    "§ 2",
-    "stk. 1",
-    "nr. 25"
-  ],
+  "related_sections": [],
   "cross_references": [],
-  "legal_concepts": [],
-  "rule_type": "hovedregel",
-  "tags": [
-    "skattelov"
+  "legal_concepts": [
+    "stipendium",
+    "leveomkostninger",
+    "skattepligt"
   ],
-  "tag_confidence": 0.7,
-  "extraction_method": "rule_based",
-  "categorized_tags": {
-    "øvrige": [
-      "skattelov"
-    ]
-  },
-  "law_id": "kildeskatteloven",
-  "year": 2025,
-  "title": "§ 2, stk. 1, nr. 25) Erhverver stipendium til dækning af leveomkostninger efter l...",
-  "structure_id": "1.2.25",
-  "summary": "Fallback chunk for § 2, stk. 1, nr. 25) Erhverver stipendium til dækning af leveomkostninger efter l... fra Kildeskatteloven",
-  "status": "fallback",
-  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
-  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 25) Erhverver stipendium til dækning af leveomkostninger efter l...",
-  "quality_score": 0.7,
-  "practical_examples": [],
-  "dom_references": [],
-  "jv_references": [],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En studerende modtager et stipendium til leveomkostninger og bliver skattepligtig."
+  ],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 25) Erhverver stipendium til dækning af leveomkostninger efter l...",
-    "chunk_id": "9ae33cb6-705b-49b0-b93d-49cf6a67135b",
+    "title": "§ 2, stk. 1, nr. 25) - Skattepligt ved erhvervelse af stipendium",
     "structure_id": "1.2.25",
-    "summary": "Fallback chunk for § 2, stk. 1, nr. 25) Erhverver stipendium til dækning af leveomkostninger efter l... fra Kildeskatteloven",
-    "status": "fallback",
-    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
+    "summary": "Personer, der modtager stipendium til leveomkostninger, er skattepligtige."
   },
+  "embedding_text": "§ 2, stk. 1, nr. 25) omhandler skattepligt for personer, der erhverver stipendium til dækning af leveomkostninger. Dette er en hovedregel uden undtagelser.",
+  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T18:35:15.888750",
+    "created": "2025-07-11T21:36:55.551364",
     "prompt_hash": "dde595b92d878e86a09c1a062ed53b9d",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

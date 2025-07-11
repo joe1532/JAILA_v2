@@ -1,55 +1,34 @@
 {
-  "chunk_id": "3d4c83ac-3306-4c61-8ff7-d6acff1cc13d",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 18",
+  "section": "§ 2, stk. 1, nr. 18)",
   "subsection": "stk. 1",
-  "main_rule": "18) Erhverver indkomst her fra landet i form af godtgørelse, der..",
-  "conditions": [],
-  "exceptions": [],
-  "related_sections": [
-    "§ 2",
-    "stk. 1",
-    "nr. 18"
+  "main_rule": "Erhverver indkomst her fra landet i form af godtgørelse.",
+  "conditions": [
+    "indkomst erhvervet fra Danmark",
+    "godtgørelse"
   ],
+  "exceptions": [],
+  "related_sections": [],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst"
+    "indkomst",
+    "godtgørelse"
   ],
   "rule_type": "hovedregel",
-  "tags": [
-    "skattelov"
+  "practical_examples": [
+    "En person modtager godtgørelse fra en dansk arbejdsgiver."
   ],
-  "tag_confidence": 0.7,
-  "extraction_method": "rule_based",
-  "categorized_tags": {
-    "øvrige": [
-      "skattelov"
-    ]
-  },
-  "law_id": "kildeskatteloven",
-  "year": 2025,
-  "title": "§ 2, stk. 1, nr. 18) Erhverver indkomst her fra landet i form af godtgørelse, der...",
-  "structure_id": "1.2.18",
-  "summary": "Fallback chunk for § 2, stk. 1, nr. 18) Erhverver indkomst her fra landet i form af godtgørelse, der... fra Kildeskatteloven",
-  "status": "fallback",
-  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
-  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 18) Erhverver indkomst her fra landet i form af godtgørelse, der...",
-  "quality_score": 0.7,
-  "practical_examples": [],
-  "dom_references": [],
-  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 18) Erhverver indkomst her fra landet i form af godtgørelse, der...",
-    "chunk_id": "3d4c83ac-3306-4c61-8ff7-d6acff1cc13d",
+    "title": "§ 2, stk. 1, nr. 18) - Indkomst i form af godtgørelse",
     "structure_id": "1.2.18",
-    "summary": "Fallback chunk for § 2, stk. 1, nr. 18) Erhverver indkomst her fra landet i form af godtgørelse, der... fra Kildeskatteloven",
-    "status": "fallback",
-    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
+    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af godtgørelse fra Danmark."
   },
+  "embedding_text": "§ 2, stk. 1, nr. 18) Erhverver indkomst her fra landet i form af godtgørelse...",
+  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T18:35:15.884183",
+    "created": "2025-07-11T21:36:14.640990",
     "prompt_hash": "dd1a86539b6def829962a3d0e9754384",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

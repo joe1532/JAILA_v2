@@ -1,55 +1,33 @@
 {
-  "chunk_id": "c0972ec9-8766-4cc3-b5b1-4c8f50e182fe",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 17",
+  "section": "§ 2, stk. 1, nr. 17)",
   "subsection": "stk. 1",
-  "main_rule": "17) Erhverver indkomst her fra landet i form af skolepraktikydel..",
-  "conditions": [],
-  "exceptions": [],
-  "related_sections": [
-    "§ 2",
-    "stk. 1",
-    "nr. 17"
+  "main_rule": "Erhverver indkomst her fra landet i form af skolepraktikydelse.",
+  "conditions": [
+    "indkomst fra skolepraktikydelse"
   ],
+  "exceptions": [],
+  "related_sections": [],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst"
+    "indkomst",
+    "skolepraktikydelse"
   ],
   "rule_type": "hovedregel",
-  "tags": [
-    "skattelov"
+  "practical_examples": [
+    "En person modtager skolepraktikydelse fra en dansk institution."
   ],
-  "tag_confidence": 0.7,
-  "extraction_method": "rule_based",
-  "categorized_tags": {
-    "øvrige": [
-      "skattelov"
-    ]
-  },
-  "law_id": "kildeskatteloven",
-  "year": 2025,
-  "title": "§ 2, stk. 1, nr. 17) Erhverver indkomst her fra landet i form af skolepraktikydel...",
-  "structure_id": "1.2.17",
-  "summary": "Fallback chunk for § 2, stk. 1, nr. 17) Erhverver indkomst her fra landet i form af skolepraktikydel... fra Kildeskatteloven",
-  "status": "fallback",
-  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
-  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 17) Erhverver indkomst her fra landet i form af skolepraktikydel...",
-  "quality_score": 0.7,
-  "practical_examples": [],
-  "dom_references": [],
-  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 17) Erhverver indkomst her fra landet i form af skolepraktikydel...",
-    "chunk_id": "c0972ec9-8766-4cc3-b5b1-4c8f50e182fe",
+    "title": "§ 2, stk. 1, nr. 17) - Indkomst fra skolepraktikydelse",
     "structure_id": "1.2.17",
-    "summary": "Fallback chunk for § 2, stk. 1, nr. 17) Erhverver indkomst her fra landet i form af skolepraktikydel... fra Kildeskatteloven",
-    "status": "fallback",
-    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
+    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af skolepraktikydelse fra Danmark."
   },
+  "embedding_text": "§ 2, stk. 1, nr. 17) Erhverver indkomst her fra landet i form af skolepraktikydelse. Dette omfatter personer, der modtager skolepraktikydelse fra en dansk institution.",
+  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T18:35:15.883405",
+    "created": "2025-07-11T21:36:10.031506",
     "prompt_hash": "3d6c7c2385a646cf166102c1295e314e",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

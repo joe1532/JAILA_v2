@@ -1,73 +1,35 @@
 {
-  "chunk_id": "08427e55-c9f5-436a-a97a-41402350d3ee",
   "law": "Kildeskatteloven",
-  "section": "§ 2, stk. 1, nr. 4",
+  "section": "§ 2, stk. 1, nr. 4)",
   "subsection": "stk. 1",
-  "main_rule": "4) (17) Udøver et erhverv med fast driftssted her i landet",
+  "main_rule": "Udøver et erhverv med fast driftssted her i landet.",
   "conditions": [
-    "ydelserne ikke er udbytte, afdrag på et tilgodehavende, renter eller royalties",
-    "afkastet vedrører det faste driftssted, herunder gevinst, tab og udbytte af aktier, der indgår i driftsstedets anlægskapital",
-    "udøvelse af det pågældende erhverv, hvis det var udført i land, ville blive anset for udøvelse af erhverv med fast driftssted her i landet"
+    "erhverv med fast driftssted",
+    "udøvelse om bord på skib med hjemsted her i landet"
   ],
   "exceptions": [],
-  "related_sections": [
-    "§ 2",
-    "stk. 1",
-    "nr. 4"
-  ],
+  "related_sections": [],
   "cross_references": [],
   "legal_concepts": [
-    "indkomst"
+    "skattepligt",
+    "fast driftssted",
+    "erhvervsvirksomhed"
   ],
-  "rule_type": "undtagelse",
-  "tags": [
-    "tab",
-    "hjemsted",
-    "renter",
-    "erhvervsindkomst"
-  ],
-  "tag_confidence": 0.7,
-  "extraction_method": "rule_based",
-  "categorized_tags": {
-    "indtægtstyper": [
-      "erhvervsindkomst"
-    ],
-    "fradrag_afskrivninger": [
-      "tab"
-    ],
-    "bopæl_territorialitet": [
-      "hjemsted"
-    ],
-    "sanktioner": [
-      "renter"
-    ]
-  },
-  "law_id": "kildeskatteloven",
-  "year": 2025,
-  "title": "§ 2, stk. 1, nr. 4) (17) Udøver et erhverv med fast driftssted her i landet. Ud",
-  "structure_id": "1.2.4",
-  "summary": "Fallback chunk for § 2, stk. 1, nr. 4) (17) Udøver et erhverv med fast driftssted her i landet. Ud fra Kildeskatteloven",
-  "status": "fallback",
-  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
-  "embedding_text": "[juridisk-paragraf] Kildeskatteloven: § 2, stk. 1, nr. 4) (17) Udøver et erhverv med fast driftssted her i landet. Ud\nøvelse af erhverv om bord på et skib med hjemsted her i landet anses for udøvelse af erhverv med fast driftssted her i landet, såfremt udøvelse af det pågældende erhverv, hvis det var udført i land, ville blive anset for udøvelse af erhverv med fast driftssted her i landet. Skattepligten omfatter udøvelse af erhverv med fast driftssted her i landet eller deltagelse i en erhvervsvirksomhed med fast driftssted her. Skattepligten omfatter endvidere indkomst i form af løbende ydelser hidrørende fra en sådan virksomhed eller fra afståelsen af en sådan virksomhed, når ydelserne ikke er udbytte, afdrag på et tilgodehavende, renter eller royalties. Skattepligten omfatter desuden bortforpagtning af en sådan virksomhed. Skattepligten omfatter endvidere fortjeneste eller tab ved afhændelse, afståelse eller opgivelse af formuegoder, der er knyttet til en sådan virksomhed.(18) For så vidt angår aktier, omfatter skattepligten gevinst, tab og udbytte på aktier, når afkastet vedrører det faste driftssted, herunder gevinst, tab og udbytte af aktier, der indgår i driftsstedets anlægskapital.",
-  "quality_score": 0.7,
+  "rule_type": "hovedregel",
   "practical_examples": [
-    "gevinst, tab og udbytte af aktier, der indgår i driftsstedets anlægskapital"
+    "Udøvelse af erhverv om bord på et skib med hjemsted her i landet."
   ],
-  "dom_references": [],
-  "jv_references": [],
   "metadata": {
     "law_id": "kildeskatteloven",
     "year": 2025,
-    "title": "§ 2, stk. 1, nr. 4) (17) Udøver et erhverv med fast driftssted her i landet. Ud",
-    "chunk_id": "08427e55-c9f5-436a-a97a-41402350d3ee",
+    "title": "§ 2, stk. 1, nr. 4) - Skattepligt for erhverv med fast driftssted",
     "structure_id": "1.2.4",
-    "summary": "Fallback chunk for § 2, stk. 1, nr. 4) (17) Udøver et erhverv med fast driftssted her i landet. Ud fra Kildeskatteloven",
-    "status": "fallback",
-    "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md"
+    "summary": "Skattepligt for personer, der udøver erhverv med fast driftssted i Danmark, herunder om bord på skibe med hjemsted i landet."
   },
+  "embedding_text": "§ 2, stk. 1, nr. 4) Udøver et erhverv med fast driftssted her i landet. Udøvelse af erhverv om bord på et skib med hjemsted her i landet anses for udøvelse af erhverv med fast driftssted her i landet, såfremt udøvelse af det pågældende erhverv, hvis det var udført i land, ville blive anset for udøvelse af erhverv med fast driftssted her i landet. Skattepligten omfatter udøvelse af erhverv med fast driftssted her i landet eller deltagelse i en erhvervsvirksomhed med fast driftssted her.",
+  "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T18:35:15.850397",
+    "created": "2025-07-11T21:34:40.933666",
     "prompt_hash": "6ac7c888119d2df9b900e57a37784f13",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"
