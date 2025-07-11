@@ -1,0 +1,45 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 11",
+  "subsection": "",
+  "main_rule": "Erhverver indkomst her fra landet i form af udbetaling af pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1.",
+  "conditions": [
+    "indkomst fra landet",
+    "udbetaling af pensionsopsparing",
+    "udbetaling af pension",
+    "udbetaling af sociale ydelser"
+  ],
+  "exceptions": [
+    "udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5"
+  ],
+  "related_sections": [
+    "§ 1"
+  ],
+  "cross_references": [
+    "pensionsbeskatningslovens § 53 A, stk. 5"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "pensionsopsparing",
+    "sociale ydelser"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager pension fra Danmark, som er skattepligtig."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 11 - Skattepligt for indkomst fra pensionsudbetaling",
+    "structure_id": "1.2.11",
+    "summary": "Personer, der modtager indkomst fra Danmark i form af pensionsudbetalinger eller sociale ydelser, er skattepligtige, med undtagelse af visse udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 11 - Erhverver indkomst her fra landet i form af udbetaling af pensionsopsparing eller pension og andre sociale ydelser udbetalt i henhold til lovgivningen, som ville være skattepligtig for en person omfattet af § 1. 1. pkt. gælder ikke for udbetalinger efter pensionsbeskatningslovens § 53 A, stk. 5.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:10:25.986307",
+    "prompt_hash": "eb83505db7730a27aac796f68041c1ce",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

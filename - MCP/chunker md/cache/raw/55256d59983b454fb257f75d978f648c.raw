@@ -1,0 +1,44 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 5)",
+  "subsection": "",
+  "main_rule": "Ejer fast ejendom her i landet eller har indtægter af samme eller af her i landet oprettet familiefideikommis.",
+  "conditions": [
+    "ejer fast ejendom",
+    "indtægter af familiefideikommis"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "ejendomsavancebeskatningsloven",
+    "afskrivningslovens § 21"
+  ],
+  "cross_references": [
+    "lov nr. 139 af 1. maj 1954 § 2, stk. 1",
+    "lov nr. 563 af 4. oktober 1919 § 4",
+    "lov nr. 139 af 1. maj 1954 § 6"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "fast ejendom",
+    "familiefideikommis"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "fortjeneste ved afståelse af fast ejendom"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 5) - Skattepligt ved ejerskab af fast ejendom",
+    "structure_id": "1.2.5",
+    "summary": "Personer med ejerskab af fast ejendom eller indtægter fra familiefideikommis i Danmark er skattepligtige."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 5) Ejer fast ejendom her i landet eller har indtægter af samme eller af her i landet oprettet familiefideikommis, jf. lov nr. 139 af 1. maj 1954 § 2, stk. 1. Skattepligten omfatter fortjeneste ved afståelse af fast ejendom omfattet af ejendomsavancebeskatningsloven eller afskrivningslovens § 21.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:09:35.022715",
+    "prompt_hash": "55256d59983b454fb257f75d978f648c",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

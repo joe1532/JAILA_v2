@@ -1,0 +1,47 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 27",
+  "subsection": "",
+  "main_rule": "Erhverver indkomst her fra landet i form af vederlag til dom...",
+  "conditions": [
+    "opholdskrav 183 dage",
+    "fuld skattepligt"
+  ],
+  "exceptions": [
+    "diplomatisk personale",
+    "EU-tjenestemænd"
+  ],
+  "related_sections": [
+    "§ 1",
+    "§ 8"
+  ],
+  "cross_references": [
+    "Statsskatteloven",
+    "Dobbeltbeskatningsoverenskomst"
+  ],
+  "legal_concepts": [
+    "begrænset skattepligt",
+    "bopæl",
+    "arbejdsudleje"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "ophold hos kæreste over 3 måneder",
+    "arbejde på dansk kontinentalsokkel"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 27 - Begrænset skattepligt for indkomst erhvervet i Danmark",
+    "structure_id": "1.2.27",
+    "summary": "Reglerne for begrænset skattepligt ved indkomst erhvervet i Danmark, herunder betingelser og undtagelser."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 27 Erhverver indkomst her fra landet i form af vederlag til dom... (1) I afsnit I er reglerne om betingelserne for personers skattepligt til staten samlet. Princippet efter kildeskatteordningen er, at skattepligten består netop i den periode, hvori skattepligtsbetingelserne er opfyldt, jf. § 6. Se hertil cirk 1988 135 kap. 1. Skattepligtsreglerne er behandlet i Thøger Nielsen: Indkomstbeskatning II, s. 112-173...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:12:17.636322",
+    "prompt_hash": "d4fab4302d147c07b89f6112674be64a",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 16",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst her fra landet i form af skoleydelse.",
+  "conditions": [
+    "indkomst fra Danmark",
+    "skoleydelse"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "skoleydelse"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager skoleydelse fra en dansk institution."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 16 - Indkomst i form af skoleydelse",
+    "structure_id": "1.2.16",
+    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af skoleydelse fra Danmark."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 16 Erhverver indkomst her fra landet i form af skoleydelse...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:11:03.709224",
+    "prompt_hash": "d53670ce74a4d7b2394f8fd8277df4d0",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

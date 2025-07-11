@@ -1,0 +1,35 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 13",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst her fra landet i form af stipendier.",
+  "conditions": [
+    "indkomst fra stipendier"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "stipendier"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En udenlandsk forsker modtager et stipendium fra en dansk institution."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 13 - Indkomst fra stipendier",
+    "structure_id": "1.2.13",
+    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af stipendier fra Danmark."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 13 omhandler skattepligt for indkomst erhvervet i form af stipendier fra Danmark. Dette er en hovedregel under Kildeskatteloven.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:10:46.640403",
+    "prompt_hash": "7db1dbc768d72a32c65c8cb3ca383a4e",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

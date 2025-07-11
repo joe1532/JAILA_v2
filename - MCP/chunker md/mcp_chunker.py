@@ -2464,8 +2464,24 @@ class MCPChunkerRobust:
             
             # VIGTIGT: Håndter juridiske underafsnit korrekt (flere formater)
             # Format 1: "1.", "2.", "3.", "4." (for § 1) -> disse er § 1, stk. 1, nr. 1, nr. 2, osv.
-            # Format 2: "1)", "2)", "3)", osv. (for § 2) -> disse er § 2, stk. 1, nr. 1), nr. 2), osv.
-            # Alle underafsnit er på samme niveau - ingen er stk. 2, 3, etc.
+            # Format 2: "1)", "2)", "3)", osv. (for § 2) -> disse er § 2, stk. 1, nr. 1, nr. 2, osv. (UDEN ))
+            # Format 3: "Stk. 2." -> dette er et RIGTIGT stykke 2, ikke et underafsnit
+            
+            # Tjek først for "Stk. X" som er rigtige stykker
+            stk_match = re.match(r'^###\s*(Stk\.\s*\d+\.?)\s*(.*)', line)
+            if stk_match and current_main_paragraph:
+                stk_num = stk_match.group(1)
+                stk_text = stk_match.group(2).strip()
+                section_ref = f"§ {current_main_paragraph}, {stk_num.lower().rstrip('.')}"
+                
+                if stk_text:
+                    header_text = stk_text[:60] + "..." if len(stk_text) > 60 else stk_text
+                    processed_lines.append(f"### {section_ref} {header_text}")
+                else:
+                    processed_lines.append(f"### {section_ref}")
+                continue
+            
+            # Derefter tjek for nummererede underafsnit
             underafsnit_match = re.match(r'^###\s*(\d+[\.\)])\s*(.*)', line)
             if not underafsnit_match:
                 underafsnit_match = re.match(r'^(\d+[\.\)])\s*(.*)', line)
@@ -2480,8 +2496,9 @@ class MCPChunkerRobust:
                     clean_num = under_num.rstrip('.')
                     section_ref = f"§ {current_main_paragraph}, stk. 1, nr. {clean_num}"
                 else:
-                    # Format "1)", "2)", etc. for § 2 -> § 2, stk. 1, nr. 1)
-                    section_ref = f"§ {current_main_paragraph}, stk. 1, nr. {under_num}"
+                    # Format "1)", "2)", etc. for § 2 -> § 2, stk. 1, nr. 1 (FJERN ))
+                    clean_num = under_num.rstrip(')')
+                    section_ref = f"§ {current_main_paragraph}, stk. 1, nr. {clean_num}"
                 
                 # Disse er underafsnit af hovedparagraffen, ikke selvstændige paragraffer
                 if under_text:
@@ -2915,10 +2932,12 @@ VIGTIGT: Forstå den korrekte juridiske struktur:
 - § 1, § 2, etc. er HOVEDPARAGRAFFER
 - § 1 har underafsnit: "1.", "2.", "3.", "4." som ALLE er § 1, stk. 1, nr. 1, nr. 2, osv. (alle del af stk. 1)
 - § 1 har også "Stk. 2" som er § 1, stk. 2 (et rigtigt stykke 2)
-- § 2 har underafsnit: "1)", "2)", "3)", osv. som ALLE er § 2, stk. 1, nr. 1), nr. 2), osv. (alle del af stk. 1)
+- § 2 har underafsnit: "1)", "2)", "3)", osv. som ALLE er § 2, stk. 1, nr. 1, nr. 2, osv. (UDEN ) i slutningen)
 - Der er INGEN stk. 2, 3, 4, etc. for de nummererede underafsnit - kun stk. 1
 - Eksempel: "§ 1, stk. 1, nr. 1" IKKE "§ 1, nr. 1, stk. 2" (forkert rækkefølge)
-- Eksempel: "§ 2, stk. 1, nr. 4)" IKKE "§ 2, nr. 4, stk. 5" (forkert)
+- Eksempel: "§ 2, stk. 1, nr. 4" IKKE "§ 2, stk. 1, nr. 4)" (fjern ) fra slutningen)
+
+KRITISK: Hvis section allerede indeholder "stk. X", skal subsection feltet være TOM ("") for at undgå gentagelse!
 
 Chunk følgende juridiske markdown sektion til MCP-optimeret format med følgende krav:
 
@@ -2930,8 +2949,8 @@ Chunk følgende juridiske markdown sektion til MCP-optimeret format med følgend
 
 2. MCP-OPTIMEREDE FELTER (NYT - MEGET VIGTIGT):
    - law: SKAL være "{expected_law}" (fra fil-kontekst)
-   - section: § nummer KORREKT (f.eks. "§ 1, stk. 1, nr. 1" eller "§ 2, nr. 4)" IKKE "§ 1" eller "§ 4")
-   - subsection: Stk. nummer hvis relevant (f.eks. "stk. 1", "stk. 2")
+   - section: § nummer KORREKT (f.eks. "§ 1, stk. 1, nr. 1" eller "§ 2, stk. 1, nr. 4" IKKE "§ 1" eller "§ 4")
+   - subsection: TOM ("") hvis section indeholder "stk.", ellers stk. nummer (f.eks. "stk. 2" kun hvis section er "§ 1")
    - main_rule: Hovedregel uden undtagelser (den primære regel)
    - conditions: Liste af betingelser/krav (f.eks. ["opholdskrav 183 dage", "fuld skattepligt"])
    - exceptions: Liste af undtagelser (f.eks. ["EU-borgere", "diplomatisk personale"])
@@ -3056,13 +3075,49 @@ Returner kun valid JSON der matcher MCP-optimeret schema. FOKUSER SÆRLIGT PÅ a
                 else:
                     flat_chunk[key] = value
             
-            # Sikre at der altid er et unikt chunk_id på rod-niveau
+            # VIGTIGT: Sikre at der altid er et unikt chunk_id på rod-niveau
             if 'chunk_id' not in flat_chunk:
-                if 'metadata' in chunk and 'chunk_id' in chunk['metadata']:
+                if 'metadata' in chunk and isinstance(chunk['metadata'], dict) and 'chunk_id' in chunk['metadata']:
                     flat_chunk['chunk_id'] = chunk['metadata']['chunk_id']
                 else:
                     flat_chunk['chunk_id'] = str(uuid.uuid4())
 
+            # FIX 1: Sikr at chunk_id altid er på topniveau og synligt
+            if 'chunk_id' in flat_chunk:
+                # Chunk_id skal være tilgængeligt på topniveau
+                pass  # Already handled above
+            
+            # FIX 3: Ret subsection logik - skal ikke altid være "stk. 1"
+            section = flat_chunk.get('section', '')
+            if section:
+                # Hvis section allerede indeholder stk., så skal subsection være tom for at undgå gentagelse
+                stk_match = re.search(r'stk\.\s*(\d+)', section)
+                if stk_match:
+                    flat_chunk['subsection'] = ""  # Tom fordi stk. allerede er i section
+                else:
+                    # Hvis det er en hovedparagraf uden stk., behold subsection hvis den eksisterer
+                    if re.match(r'^§\s*\d+$', section.strip()):
+                        # Kun hovedparagraf nummer - behold subsection
+                        pass
+                    elif 'subsection' not in flat_chunk:
+                        flat_chunk['subsection'] = ""
+            
+            # FIX 4: Fjern ) fra § 2 numre i section feltet og related_sections
+            if 'section' in flat_chunk and flat_chunk['section']:
+                section = flat_chunk['section']
+                # Fjern ) fra slutningen af numre i § 2
+                if re.search(r'§\s*2.*nr\.\s*\d+\)', section):
+                    flat_chunk['section'] = re.sub(r'(nr\.\s*\d+)\)', r'\1', section)
+            
+            # Fix related_sections også
+            if 'related_sections' in flat_chunk and isinstance(flat_chunk['related_sections'], list):
+                cleaned_related = []
+                for rel_section in flat_chunk['related_sections']:
+                    if isinstance(rel_section, str) and re.search(r'§\s*2.*nr\.\s*\d+\)', rel_section):
+                        cleaned_related.append(re.sub(r'(nr\.\s*\d+)\)', r'\1', rel_section))
+                    else:
+                        cleaned_related.append(rel_section)
+                flat_chunk['related_sections'] = cleaned_related
 
             flattened_chunks.append(flat_chunk)
         # --- SLUT PÅ NYT ---

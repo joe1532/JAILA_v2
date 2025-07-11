@@ -1,0 +1,40 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 6",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver udbytter omfattet af ligningslovens § 16 A, stk. 1.",
+  "conditions": [
+    "udbytte modtaget",
+    "omfattet af ligningslovens § 16 A, stk. 1"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1, nr. 5"
+  ],
+  "cross_references": [
+    "Ligningsloven § 16 A, stk. 1"
+  ],
+  "legal_concepts": [
+    "udbytte",
+    "skattepligt"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager udbytte fra en dansk virksomhed, som er omfattet af ligningslovens § 16 A, stk. 1."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 6 - Erhvervelse af udbytter",
+    "structure_id": "1.2.6",
+    "summary": "Reglen omhandler skattepligt ved erhvervelse af udbytter, der er omfattet af ligningslovens § 16 A, stk. 1."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 6 Erhverver udbytter omfattet af ligningslovens § 16 A, stk. 1. Dette omfatter skattepligt ved modtagelse af udbytte, som specificeret i ligningslovens § 16 A, stk. 1.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:09:42.310113",
+    "prompt_hash": "3cb164408c3a6cd15c6c420bac92157a",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

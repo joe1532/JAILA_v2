@@ -1,0 +1,37 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 19",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst her fra landet i form af skattepligtig vederlag.",
+  "conditions": [
+    "indkomst erhvervet fra Danmark"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1, nr. 1-18"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomst"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager løn fra en dansk arbejdsgiver."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 19 - Skattepligt for indkomst erhvervet i Danmark",
+    "structure_id": "1.2.19",
+    "summary": "Personer, der erhverver indkomst fra Danmark, er skattepligtige af denne indkomst."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 19: Erhverver indkomst her fra landet i form af skattepligtig vederlag. Skattepligt for indkomst erhvervet i Danmark.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:11:19.887926",
+    "prompt_hash": "d885246d44d29fca7fc3db16151d84a2",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

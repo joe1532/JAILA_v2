@@ -1,0 +1,40 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 23",
+  "subsection": "stk. 1",
+  "main_rule": "Personer, der erhverver indkomst her fra landet i form af godtgørelse, er skattepligtige.",
+  "conditions": [
+    "indkomst erhvervet fra Danmark",
+    "godtgørelse modtaget"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1, nr. 1)",
+    "§ 2, stk. 1, nr. 2)"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomst",
+    "godtgørelse"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager godtgørelse for arbejde udført i Danmark og er derfor skattepligtig."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 23 - Skattepligt for indkomst i form af godtgørelse",
+    "structure_id": "1.2.23",
+    "summary": "Personer, der modtager godtgørelse fra Danmark, er skattepligtige."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 23 - Personer, der erhverver indkomst her fra landet i form af godtgørelse, er skattepligtige. Dette gælder for alle, der modtager godtgørelse for arbejde udført i Danmark.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:11:50.984766",
+    "prompt_hash": "a444a1799a67a2e5ccf6ae669d3adaa7",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

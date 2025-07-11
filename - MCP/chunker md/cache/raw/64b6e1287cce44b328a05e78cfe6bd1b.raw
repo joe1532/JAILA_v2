@@ -1,0 +1,40 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 2)",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst i form af vederlag for medlemskab af bestyrelser eller lignende organer.",
+  "conditions": [
+    "medlemskab af bestyrelser",
+    "indkomst i form af vederlag"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1, nr. 1)",
+    "§ 2, stk. 1, nr. 3)"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "vederlag",
+    "medlemskab"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "Bestyrelsesmedlem i en dansk virksomhed modtager vederlag."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 2) - Indkomst ved medlemskab af bestyrelser",
+    "structure_id": "1.2.2",
+    "summary": "Reglen omhandler skattepligt for indkomst erhvervet som vederlag for medlemskab af bestyrelser eller lignende organer."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 2) Erhverver indkomst i form af vederlag for medlemskab af bestyrelser eller lignende organer. Dette omfatter skattepligt for personer, der modtager vederlag for sådanne medlemskaber.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:09:09.772887",
+    "prompt_hash": "64b6e1287cce44b328a05e78cfe6bd1b",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

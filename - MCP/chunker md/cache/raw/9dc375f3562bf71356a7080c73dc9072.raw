@@ -31,10 +31,10 @@
     "structure_id": "1",
     "summary": "Personer med bopæl i Danmark er fuldt skattepligtige, med undtagelse af diplomatisk personale."
   },
-  "embedding_text": "AFSNIT I. SKATTEPLIGTEN: § 1, stk. 1, nr. 1 - Personer med bopæl i Danmark er fuldt skattepligtige. Undtagelser inkluderer diplomatisk personale.",
+  "embedding_text": "§ 1, stk. 1, nr. 1: Personer med bopæl i Danmark er fuldt skattepligtige. Undtagelser gælder for diplomatisk personale. Relateret til § 1, stk. 1, nr. 2 og § 2, stk. 1, nr. 1).",
   "quality_score": 0.9,
   "_cache_metadata": {
-    "created": "2025-07-11T21:33:36.412496",
+    "created": "2025-07-11T22:08:19.143940",
     "prompt_hash": "9dc375f3562bf71356a7080c73dc9072",
     "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
     "version": "1.0"

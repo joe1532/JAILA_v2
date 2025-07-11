@@ -1,0 +1,36 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 15",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst her fra landet i form af skattepligtig el...",
+  "conditions": [
+    "indkomst fra Danmark",
+    "skattepligtig el"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "skattepligt"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager betaling for el leveret til Danmark."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 15 - Indkomst fra Danmark",
+    "structure_id": "1.2.15",
+    "summary": "Reglen omhandler skattepligt for indkomst erhvervet fra Danmark i form af skattepligtig el."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 15 Erhverver indkomst her fra landet i form af skattepligtig el...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:10:57.689543",
+    "prompt_hash": "2a97c61ddfa1e685c2cb408ddf223059",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

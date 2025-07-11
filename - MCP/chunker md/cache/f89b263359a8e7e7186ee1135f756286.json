@@ -1,0 +1,35 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 7)",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst i form af vederlag, der ikke er omfattet af andre bestemmelser.",
+  "conditions": [
+    "indkomst i form af vederlag"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "vederlag"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager betaling for freelance arbejde, der ikke er dækket af andre skattebestemmelser."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 7) - Erhverver indkomst i form af vederlag",
+    "structure_id": "1.2.7",
+    "summary": "Reglen omhandler indkomst i form af vederlag, der ikke er omfattet af andre bestemmelser i Kildeskatteloven."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 7) Erhverver indkomst i form af vederlag, der ikke er omfattet af andre bestemmelser. Dette omfatter indkomsttyper, der falder uden for de almindelige skattepligtsregler.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:09:48.918541",
+    "prompt_hash": "f89b263359a8e7e7186ee1135f756286",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

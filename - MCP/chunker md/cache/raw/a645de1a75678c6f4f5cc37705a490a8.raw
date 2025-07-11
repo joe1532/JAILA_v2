@@ -1,0 +1,36 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 22",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst her fra landet i form af tilskud.",
+  "conditions": [
+    "indkomst fra tilskud",
+    "erhvervelse i Danmark"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "tilskud"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager tilskud fra en dansk institution."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 22 - Indkomst fra tilskud",
+    "structure_id": "1.2.22",
+    "summary": "Reglen omhandler skattepligt for personer, der erhverver indkomst i form af tilskud fra Danmark."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 22 Erhverver indkomst her fra landet i form af tilskud...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:11:43.470892",
+    "prompt_hash": "a645de1a75678c6f4f5cc37705a490a8",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

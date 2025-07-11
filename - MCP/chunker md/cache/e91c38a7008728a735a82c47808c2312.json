@@ -1,0 +1,38 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 10",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst her fra landet i form af pensioner.",
+  "conditions": [
+    "indkomst fra Danmark",
+    "pensioner"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1, nr. 1-9"
+  ],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "pension"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager pension fra en dansk arbejdsgiver."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 10 - Indkomst i form af pensioner",
+    "structure_id": "1.2.10",
+    "summary": "Personer, der erhverver indkomst fra Danmark i form af pensioner, er omfattet af skattepligt."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 10 - Erhverver indkomst her fra landet i form af pensioner. Indkomst fra Danmark, pensioner. Skattepligt for personer med dansk pensionsindkomst.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:10:11.979047",
+    "prompt_hash": "e91c38a7008728a735a82c47808c2312",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}
