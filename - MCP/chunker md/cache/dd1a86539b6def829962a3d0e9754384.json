@@ -1,0 +1,35 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 18)",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver indkomst her fra landet i form af godtgørelse.",
+  "conditions": [
+    "indkomst erhvervet i Danmark"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "godtgørelse"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager godtgørelse for arbejde udført i Danmark."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 18) - Indkomst i form af godtgørelse",
+    "structure_id": "1.2.18",
+    "summary": "Regel om skattepligt for indkomst erhvervet i Danmark i form af godtgørelse."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 18) Erhverver indkomst her fra landet i form af godtgørelse...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T15:49:34.848722",
+    "prompt_hash": "dd1a86539b6def829962a3d0e9754384",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

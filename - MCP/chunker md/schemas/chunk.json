@@ -7,7 +7,7 @@
   "properties": {
     "metadata": {
       "type": "object",
-      "required": ["law_id", "year", "title", "chunk_id"],
+      "required": ["law_id", "year", "title"],
       "properties": {
         "law_id": {
           "type": "string",

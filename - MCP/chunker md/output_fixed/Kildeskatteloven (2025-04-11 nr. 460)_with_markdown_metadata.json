@@ -1,0 +1,20 @@
+{
+  "source_file": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+  "processed_at": "2025-07-10T21:10:12.607858",
+  "total_chunks": 9,
+  "processing_config": {
+    "model": "gpt-4o",
+    "chunk_size_range": [
+      100,
+      2000
+    ]
+  },
+  "quality_summary": {
+    "average_quality": 0.9386925925925927,
+    "min_quality": 0.86,
+    "max_quality": 0.9665666666666667,
+    "total_chunks": 9,
+    "high_quality_chunks": 9,
+    "low_quality_chunks": 0
+  }
+}

@@ -2,6 +2,9 @@
 # MCP Chunker - One-Click Run Script
 # Shell script til at køre MCP chunker med ét klik
 
+# Gå til mappen hvor dette script ligger
+cd "$(dirname "$0")"
+
 echo "🚀 Starter MCP Chunker..."
 echo "📍 Working directory: $(pwd)"
 echo "📂 Input directory: input chunker"

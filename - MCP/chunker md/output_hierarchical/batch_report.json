@@ -1,0 +1,70 @@
+{
+  "batch_summary": {
+    "total_files": 8,
+    "successful_files": 8,
+    "failed_files": 0,
+    "total_chunks_generated": 2493,
+    "success_rate": 100.0,
+    "processing_mode": "parallel",
+    "resume_enabled": true
+  },
+  "progress": {
+    "documents": {
+      "processed": 8,
+      "total": 8,
+      "percentage": 100.0
+    },
+    "chunks": {
+      "processed": 0,
+      "total": 0,
+      "failed": 0,
+      "percentage": 0.0
+    },
+    "current_document": "",
+    "estimated_time_remaining": 0.0
+  },
+  "results": [
+    {
+      "success": true,
+      "output_file": "output_hierarchical/Statsskatteloven (1922-04-10 nr. 149)_empty_headers_chunks.json",
+      "chunks": 67
+    },
+    {
+      "success": true,
+      "output_file": "output_hierarchical/Ejendomsavancebeskatningsloven (2025-04-11 nr. 132)_empty_headers_chunks.json",
+      "chunks": 131
+    },
+    {
+      "success": true,
+      "output_file": "output_hierarchical/Personskatteloven (2025-01-01 nr. 1284)_empty_headers_chunks.json",
+      "chunks": 122
+    },
+    {
+      "success": true,
+      "output_file": "output_hierarchical/Aktieavancebeskatningsloven (2025-04-11 nr. 172)_empty_headers_chunks.json",
+      "chunks": 300
+    },
+    {
+      "success": true,
+      "output_file": "output_hierarchical/Kursgevinstloven (2025-04-11 nr. 1390)_empty_headers_chunks.json",
+      "chunks": 203
+    },
+    {
+      "success": true,
+      "output_file": "output_hierarchical/Skatteforvaltningsloven (2025-04-11 nr. 1053)_empty_headers_chunks.json",
+      "chunks": 506
+    },
+    {
+      "success": true,
+      "output_file": "output_hierarchical/Ligningsloven (2025-04-11 nr. 42)_empty_headers_chunks.json",
+      "chunks": 653
+    },
+    {
+      "success": true,
+      "output_file": "output_hierarchical/Kildeskatteloven (2025-04-11 nr. 460)_empty_headers_chunks.json",
+      "chunks": 511
+    }
+  ],
+  "failed_files": [],
+  "completed_at": "2025-07-10T17:39:15.242325"
+}

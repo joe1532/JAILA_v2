@@ -1,0 +1,90 @@
+{
+  "summary": {
+    "total_documents": 1,
+    "total_chunks": 9,
+    "successful_chunks": 9,
+    "failed_chunks": 0,
+    "cached_chunks": 0,
+    "processing_time": 68.41723871231079,
+    "api_calls": 9,
+    "api_errors": 0,
+    "success_rate": 100.0,
+    "cache_hit_rate": 0.0,
+    "error_rate": 0.0,
+    "chunks_per_second": 0.13154579415056936,
+    "start_time": "2025-07-10T21:14:04.998358"
+  },
+  "cache_stats": {
+    "cache_hits": 0,
+    "cache_misses": 9,
+    "hit_rate": 0.0,
+    "total_requests": 9
+  },
+  "error_stats": {
+    "error_counts": {
+      "AuthenticationError": 54
+    },
+    "last_errors": [
+      {
+        "timestamp": "2025-07-10T21:15:01.535156",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 3
+      },
+      {
+        "timestamp": "2025-07-10T21:15:01.755319",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 1
+      },
+      {
+        "timestamp": "2025-07-10T21:15:03.006229",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 2
+      },
+      {
+        "timestamp": "2025-07-10T21:15:05.345185",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 3
+      },
+      {
+        "timestamp": "2025-07-10T21:15:05.887936",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 1
+      },
+      {
+        "timestamp": "2025-07-10T21:15:07.191247",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 2
+      },
+      {
+        "timestamp": "2025-07-10T21:15:09.507812",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 3
+      },
+      {
+        "timestamp": "2025-07-10T21:15:09.879582",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 1
+      },
+      {
+        "timestamp": "2025-07-10T21:15:11.099246",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 2
+      },
+      {
+        "timestamp": "2025-07-10T21:15:13.320049",
+        "error": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-***************************************************************************************************************************K9vN. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+        "attempt": 3
+      }
+    ],
+    "total_errors": 54
+  },
+  "processing_results": [
+    {
+      "success": true,
+      "output_file": "output_llm/Kildeskatteloven (2025-04-11 nr. 460)_with_markdown_chunks.jsonl",
+      "metadata_file": "output_llm/Kildeskatteloven (2025-04-11 nr. 460)_with_markdown_metadata.json",
+      "chunks": 9
+    }
+  ],
+  "completed_at": "2025-07-10T21:15:13.438000"
+}

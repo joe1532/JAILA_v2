@@ -1,0 +1,1 @@
+OPENAI_API_KEY = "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" 

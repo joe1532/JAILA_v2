@@ -4,7 +4,7 @@
 Robust MCP-Specifik LBKG Chunker med Fallback, Validation og Intelligent Cache
 Håndterer alle OpenAI fejl gracefully og validerer output kvalitet
 Implementerer nøjagtig note-håndtering fra chunkerlbkg.py
-Optimeret til OpenAI GPT-4.1-nano-2025-04-14
+Optimeret til OpenAI GPT-4o
 """
 
 import os
@@ -30,10 +30,42 @@ from concurrent.futures import ThreadPoolExecutor
 
 # ============= MCP-OPTIMERET JURIDISK PARSING =============
 
-def extract_legal_structure(text: str) -> Dict:
+def extract_law_name_from_filename(filename: str) -> str:
+    """
+    Udtrækker lovnavn fra filnavn for at sikre korrekt identifikation
+    """
+    # Fjern filendelse og versionsinformation
+    base_name = Path(filename).stem
+    
+    # Fjern versionsinformation som datoer og numre
+    clean_name = re.sub(r'\s*\(\d{4}-\d{2}-\d{2}.*?\)', '', base_name)
+    clean_name = re.sub(r'_with_markdown.*', '', clean_name)
+    clean_name = re.sub(r'_chunks.*', '', clean_name)
+    
+    # Normalisér lovnavn
+    law_name_mapping = {
+        'kildeskatteloven': 'Kildeskatteloven',
+        'ligningsloven': 'Ligningsloven', 
+        'personskatteloven': 'Personskatteloven',
+        'selskabsskatteloven': 'Selskabsskatteloven',
+        'ejendomsavancebeskatningsloven': 'Ejendomsavancebeskatningsloven',
+        'pensionsbeskatningsloven': 'Pensionsbeskatningsloven',
+        'kursgevinstloven': 'Kursgevinstloven'
+    }
+    
+    clean_name_lower = clean_name.lower()
+    for key, value in law_name_mapping.items():
+        if key in clean_name_lower:
+            return value
+    
+    # Fallback til at bruge filnavnet direkte
+    return clean_name.title()
+
+def extract_legal_structure(text: str, expected_law: str = "") -> Dict:
     """
     Udtrækker struktureret juridisk information fra tekst
     Returnerer MCP-optimerede felter
+    VIGTIGT: Forstår korrekt juridisk struktur hvor § 2, nr. 4 IKKE er § 4
     """
     structure = {
         "law": "",
@@ -47,25 +79,45 @@ def extract_legal_structure(text: str) -> Dict:
         "legal_concepts": []
     }
     
-    # Udtræk lovnavn
-    law_patterns = [
-        r'([\w\s]+loven?)(?:\s+\(LBK\s+nr\.?\s+\d+)',
-        r'([\w\s]+bekendtgørelsen?)(?:\s+\(BEK\s+nr\.?\s+\d+)',
-        r'([\w\s]+cirkulæret?)(?:\s+\(CIR\s+nr\.?\s+\d+)',
-        r'Lov\s+om\s+([\w\s]+)',
-        r'Bekendtgørelse\s+om\s+([\w\s]+)'
-    ]
+    # Udtræk lovnavn - prioriter expected_law over udtrukket lovnavn
+    if expected_law:
+        structure["law"] = expected_law
+    else:
+        # Udtræk lovnavn fra tekst som fallback
+        law_patterns = [
+            r'([\w\s]+loven?)(?:\s+\(LBK\s+nr\.?\s+\d+)',
+            r'([\w\s]+bekendtgørelsen?)(?:\s+\(BEK\s+nr\.?\s+\d+)',
+            r'([\w\s]+cirkulæret?)(?:\s+\(CIR\s+nr\.?\s+\d+)',
+            r'Lov\s+om\s+([\w\s]+)',
+            r'Bekendtgørelse\s+om\s+([\w\s]+)'
+        ]
+        
+        for pattern in law_patterns:
+            match = re.search(pattern, text, re.IGNORECASE)
+            if match:
+                structure["law"] = match.group(1).strip()
+                break
     
-    for pattern in law_patterns:
-        match = re.search(pattern, text, re.IGNORECASE)
-        if match:
-            structure["law"] = match.group(1).strip()
-            break
-    
-    # Udtræk sektion (§ nummer)
-    section_match = re.search(r'§\s*(\d+[A-Za-z]?)', text)
-    if section_match:
-        structure["section"] = f"§ {section_match.group(1)}"
+    # VIGTIGT: Udtræk sektion korrekt - håndter kompleks juridisk struktur
+    # Først søg efter § X, stk. Y, nr. Z struktur (§ 1, stk. 1, nr. 1)
+    section_with_stk_nr_match = re.search(r'§\s*(\d+[A-Za-z]?),\s*stk\.\s*(\d+),\s*nr\.\s*(\d+[\.\)]?)', text)
+    if section_with_stk_nr_match:
+        main_para = section_with_stk_nr_match.group(1)
+        stk_num = section_with_stk_nr_match.group(2)
+        nr_num = section_with_stk_nr_match.group(3).rstrip('.)')
+        structure["section"] = f"§ {main_para}, stk. {stk_num}, nr. {nr_num}"
+    else:
+        # Så søg efter § X, stk. Y struktur (rigtigt stykke)
+        section_with_stk_match = re.search(r'§\s*(\d+[A-Za-z]?),\s*stk\.\s*(\d+)', text)
+        if section_with_stk_match:
+            main_para = section_with_stk_match.group(1)
+            stk_num = section_with_stk_match.group(2)
+            structure["section"] = f"§ {main_para}, stk. {stk_num}"
+        else:
+            # Endelig søg efter almindelig § X struktur
+            section_match = re.search(r'§\s*(\d+[A-Za-z]?)', text)
+            if section_match:
+                structure["section"] = f"§ {section_match.group(1)}"
     
     # Udtræk subsektion (stk. nummer)
     subsection_match = re.search(r'[Ss]tk\.\s*(\d+)', text)
@@ -961,7 +1013,7 @@ def process_chunk_with_notes(chunk):
                         "note_number": note_number,  # Gem notenummeret eksplicit
                         "text": tagged_note_text,  # Ren tekst bruges også til embeddings
                         "related_paragraph_chunk_id": chunk_copy["chunk_id"],
-                        "related_paragraph_text": chunk_copy["text"][:100] + "...",  # Preview af paragrafteksten
+                        "related_paragraph_text": chunk_copy.get("text", chunk_copy.get("embedding_text", ""))[:100] + "...",  # Preview af paragrafteksten
                         "related_paragraph_ref": paragraph_ref,  # Paragraf-reference som noten hører til
                         "dom_references": dom_references,
                         "jv_references": jv_references
@@ -1029,16 +1081,16 @@ def process_chunk_with_notes(chunk):
 @dataclass
 class ChunkerConfig:
     """Konfiguration for MCP Chunker"""
-    input_dir: str = "input chunker"  # Ændret til det vedhæftede bibliotek
+    input_dir: str = "input chunker"  # Altid brug denne mappe
     output_dir: str = "output"
     cache_dir: str = "cache"
     raw_cache_dir: str = "cache/raw"
     schema_dir: str = "schemas"
-    model_name: str = "gpt-4.1-nano-2025-04-14"  # OpenAI GPT-4.1-nano-2025-04-14
+    model_name: str = "gpt-4o-2024-08-06"  # OpenAI GPT-4o (August 2024)
     max_retries: int = 3
     retry_delay: float = 1.0
-    rate_limit_requests_per_minute: int = 60  # Optimeret til GPT-4.1-nano limits
-    rate_limit_tokens_per_minute: int = 100000  # Optimeret til GPT-4.1-nano limits
+    rate_limit_requests_per_minute: int = 30  # Optimeret til GPT-4o limits
+    rate_limit_tokens_per_minute: int = 50000  # Optimeret til GPT-4o limits
     chunk_size_min: int = 100
     chunk_size_max: int = 2000
     log_level: str = "INFO"
@@ -1052,6 +1104,10 @@ class ChunkerConfig:
         try:
             with open(config_path, 'r', encoding='utf-8') as f:
                 data = yaml.safe_load(f)
+            
+            # Tving input_dir til altid at være 'input chunker'
+            data['input_dir'] = 'input chunker'
+            
             return cls(**data)
         except FileNotFoundError:
             logging.warning(f"Config file {config_path} not found, using defaults")
@@ -1146,11 +1202,13 @@ class IntelligentCacheManager:
         self.cache_hits = 0
         self.cache_misses = 0
         
-    def get_cache_key(self, prompt: str) -> str:
-        return hashlib.md5(prompt.encode("utf-8")).hexdigest()
+    def get_cache_key(self, prompt: str, filename: str = "") -> str:
+        """Generate cache key including filename to prevent cross-contamination"""
+        combined_key = f"{filename}:{prompt}"
+        return hashlib.md5(combined_key.encode("utf-8")).hexdigest()
     
-    def get_cached_analysis(self, prompt: str) -> Optional[Dict]:
-        key = self.get_cache_key(prompt)
+    def get_cached_analysis(self, prompt: str, filename: str = "") -> Optional[Dict]:
+        key = self.get_cache_key(prompt, filename)
         cache_file = self.cache_dir / f"{key}.json"
         if cache_file.exists():
             try:
@@ -1170,15 +1228,16 @@ class IntelligentCacheManager:
         self.cache_misses += 1
         return None
     
-    def save_analysis_to_cache(self, prompt: str, analysis: Dict) -> None:
+    def save_analysis_to_cache(self, prompt: str, analysis: Dict, filename: str = "") -> None:
         try:
-            key = self.get_cache_key(prompt)
+            key = self.get_cache_key(prompt, filename)
             cache_file = self.cache_dir / f"{key}.json"
             
-            # Add cache metadata
+            # Add cache metadata including filename
             analysis["_cache_metadata"] = {
                 "created": datetime.now().isoformat(),
                 "prompt_hash": key,
+                "filename": filename,
                 "version": "1.0"
             }
             
@@ -1189,17 +1248,17 @@ class IntelligentCacheManager:
         except Exception as e:
             self.logger.error(f"Error saving to cache: {e}")
 
-    def save_raw_response(self, prompt: str, raw: str) -> None:
+    def save_raw_response(self, prompt: str, raw: str, filename: str = "") -> None:
         try:
-            key = self.get_cache_key(prompt)
+            key = self.get_cache_key(prompt, filename)
             raw_file = self.raw_cache_dir / f"{key}.raw"
             with open(raw_file, "w", encoding="utf-8") as f:
                 f.write(raw)
         except Exception as e:
             self.logger.error(f"Error saving raw response: {e}")
 
-    def try_recover_from_raw(self, prompt: str) -> Optional[str]:
-        key = self.get_cache_key(prompt)
+    def try_recover_from_raw(self, prompt: str, filename: str = "") -> Optional[str]:
+        key = self.get_cache_key(prompt, filename)
         raw_file = self.raw_cache_dir / f"{key}.raw"
         if raw_file.exists():
             try:
@@ -1270,15 +1329,26 @@ class RobustFallbackHandler:
             config.rate_limit_tokens_per_minute
         )
         
-        # Setup OpenAI GPT-4.1-nano-2025-04-14
+        # Setup OpenAI GPT-4o
         self.client = None
         if not getattr(config, 'no_ai_mode', False):
-            api_key = os.getenv("OPENAI_API_KEY")
+            api_key = None
+            try:
+                from config import OPENAI_API_KEY
+                if OPENAI_API_KEY and "INDSÆT_DIN_OPENAI_API_NØGLE_HER" not in OPENAI_API_KEY:
+                    api_key = OPENAI_API_KEY
+            except ImportError:
+                self.logger.info("config.py not found, falling back to environment variable.")
+
             if not api_key:
-                raise ValueError("OPENAI_API_KEY environment variable not set")
+                api_key = os.getenv("OPENAI_API_KEY")
+
+            if not api_key:
+                raise ValueError("OPENAI_API_KEY not found in config.py or as an environment variable. Please create '- MCP/chunker md/config.py' and add your key.")
             
             # Import OpenAI client
             try:
+                import openai
                 from openai import OpenAI
                 self.client = OpenAI(api_key=api_key)
             except ImportError:
@@ -1306,7 +1376,7 @@ class RobustFallbackHandler:
         return schemas
 
     def safe_openai_call(self, prompt: str, schema_name: str = "chunk") -> Optional[Dict]:
-        """Make safe OpenAI GPT-4.1-nano-2025-04-14 API call with retries and rate limiting"""
+        """Make safe OpenAI GPT-4o API call with retries and rate limiting"""
         # If no AI mode is enabled, return None to trigger fallback
         if self.client is None:
             return None
@@ -1321,7 +1391,7 @@ class RobustFallbackHandler:
                         time.sleep(wait_time)
                 
                 # Make API call
-                self.logger.debug(f"Making OpenAI GPT-4.1-nano-2025-04-14 API call (attempt {attempt + 1})")
+                self.logger.debug(f"Making OpenAI GPT-4o API call (attempt {attempt + 1})")
                 
                 response = self.client.chat.completions.create(
                     model=self.config.model_name,
@@ -1352,6 +1422,22 @@ class RobustFallbackHandler:
                 
                 return parsed
                 
+            except openai.AuthenticationError as e:
+                self.logger.error(f"FATAL: OpenAI Authentication Error. Check your API key in config.py or environment variables. The script will stop trying. Error: {e}")
+                self.error_counts[type(e).__name__] += 1
+                # Stop retrying, this is a fatal configuration error.
+                return self._handle_general_error(prompt, f"AuthenticationError: {e}")
+
+            except openai.BadRequestError as e:
+                self.logger.error(f"FATAL: OpenAI Bad Request Error. This often means the model '{self.config.model_name}' is not available for your key, or the request is malformed. The script will stop trying for this chunk. Error: {e}")
+                self.error_counts[type(e).__name__] += 1
+                # Stop retrying, the request is invalid.
+                return self._handle_general_error(prompt, f"BadRequestError: {e}")
+
+            except openai.APIConnectionError as e:
+                self.logger.warning(f"OpenAI Connection Error. Check your network. Retrying... Error: {e}")
+                # Fall through to the generic exception handler for retry logic
+
             except Exception as e:
                 self.error_counts[type(e).__name__] += 1
                 self.last_errors.append({
@@ -1761,6 +1847,45 @@ class ChunkQualityValidator:
         
         return recommendations
 
+    def validate_chunk_against_file(self, chunk: Dict, expected_law: str, filename: str) -> Dict:
+        """Validate chunk consistency against expected file context"""
+        validation_issues = []
+        
+        # Check law field consistency
+        chunk_law = chunk.get("law", "")
+        if chunk_law != expected_law:
+            validation_issues.append(f"Law mismatch: chunk has '{chunk_law}', expected '{expected_law}'")
+            # Auto-correct if possible
+            chunk["law"] = expected_law
+            if "metadata" in chunk:
+                chunk["metadata"]["law_id"] = expected_law.lower().replace(" ", "_")
+        
+        # Check for cross-contamination indicators
+        embedding_text = chunk.get("embedding_text", "")
+        other_laws = ["Ligningsloven", "Kildeskatteloven", "Personskatteloven", "Selskabsskatteloven"]
+        for other_law in other_laws:
+            if other_law != expected_law and other_law.lower() in embedding_text.lower():
+                # This might be a legitimate cross-reference, so just warn
+                validation_issues.append(f"Potential cross-reference to {other_law} detected")
+        
+        # Check metadata consistency
+        if "metadata" in chunk:
+            metadata = chunk["metadata"]
+            if "source_file" not in metadata:
+                metadata["source_file"] = filename
+            
+            # Validate law_id consistency
+            expected_law_id = expected_law.lower().replace(" ", "_")
+            if metadata.get("law_id") != expected_law_id:
+                validation_issues.append(f"Law ID mismatch: has '{metadata.get('law_id')}', expected '{expected_law_id}'")
+                metadata["law_id"] = expected_law_id
+        
+        return {
+            "validated_chunk": chunk,
+            "validation_issues": validation_issues,
+            "is_valid": len(validation_issues) == 0
+        }
+
 class MCPChunkerRobust:
     """Robust dokumentchunker til lovdata"""
     
@@ -1791,14 +1916,42 @@ class MCPChunkerRobust:
         return logger
     
     def process_document(self, filepath: Path) -> Dict:
-        """Process a single markdown document"""
+        """Process a single markdown document with file context validation"""
         start_time = time.time()
         self.logger.info(f"Processing document: {filepath}")
         
         try:
+            # Extract expected law name from filename
+            expected_law = extract_law_name_from_filename(filepath.name)
+            self.logger.info(f"Expected law from filename: {expected_law}")
+            
             # Read markdown file
             with open(filepath, 'r', encoding='utf-8') as f:
-                markdown_content = f.read()
+                full_content = f.read()
+
+            # --- NYT: Håndter YAML frontmatter og fjern redundant header ---
+            frontmatter = {}
+            markdown_content = full_content
+            if full_content.strip().startswith('---'):
+                parts = full_content.split('---', 2)
+                if len(parts) >= 3:
+                    try:
+                        frontmatter = yaml.safe_load(parts[1]) or {}
+                        markdown_content = parts[2]
+                        self.logger.debug(f"Extracted frontmatter: {frontmatter}")
+                    except yaml.YAMLError as e:
+                        self.logger.warning(f"Could not parse YAML frontmatter: {e}")
+
+            # Fjern linjer som "Lovbekendtgørelse..." og "(*)" for at undgå duplikering
+            markdown_content = re.sub(r'^\s*Lovbekendtgørelse\s+.*?\n', '', markdown_content, flags=re.MULTILINE)
+            markdown_content = re.sub(r'^\s*\(\*\)\s*\n', '', markdown_content, flags=re.MULTILINE)
+            markdown_content = markdown_content.strip()
+            # --- SLUT PÅ NYT ---
+
+            # --- NYT: Parse alle noter fra dokumentet én gang ---
+            all_notes = parse_notes(markdown_content.split('\n'))
+            self.logger.info(f"Found {len(all_notes)} notes in the document.")
+            # --- SLUT PÅ NYT ---
             
             # Preprocess legal content to add markdown headers
             preprocessed_content = self._preprocess_legal_content(markdown_content)
@@ -1816,15 +1969,69 @@ class MCPChunkerRobust:
                 self.metrics.total_chunks += 1
                 
                 try:
-                    chunk = self._process_section_to_chunk(section, i)
-                    if chunk:
-                        chunks.append(chunk)
-                        self.metrics.successful_chunks += 1
+                    # Pass filename, expected law, and all_notes to chunk processing
+                    processed_chunks = self._process_section_to_chunk(section, i, filepath.name, expected_law, all_notes)
+                    if processed_chunks:
+                        # Extend chunks list with main chunk and note chunks
+                        chunks.extend(processed_chunks)
+                        self.metrics.successful_chunks += len(processed_chunks)
                     else:
                         self.metrics.failed_chunks += 1
                 except Exception as e:
                     self.logger.error(f"Error processing section {i}: {e}")
                     self.metrics.failed_chunks += 1
+            
+            # --- NYT: Process alle noter som separate chunks efter hovedindhold ---
+            if all_notes:
+                self.logger.info(f"Processing {len(all_notes)} notes as separate chunks...")
+                for note_number, note_text in all_notes.items():
+                    try:
+                        # Opret en note-chunk
+                        note_chunk_id = str(uuid.uuid4())
+                        note_chunk = {
+                            "chunk_id": note_chunk_id,
+                            "type": "notes",
+                            "note_number": note_number,
+                            "text": note_text,
+                            "law": expected_law,
+                            "law_id": expected_law.lower().replace(" ", "_") if expected_law else "unknown",
+                            "year": datetime.now().year,
+                            "title": f"Note {note_number}",
+                            "structure_id": f"note_{note_number}",
+                            "summary": f"Note {note_number} til {expected_law}",
+                            "source_file": filepath.name,
+                            "embedding_text": f"Note {note_number}: {note_text}",
+                            "quality_score": 0.8,
+                            "tags": ["note", "reference"],
+                            "tag_confidence": 0.9,
+                            "extraction_method": "automatic",
+                            "categorized_tags": {"procedurer": ["note", "reference"]}
+                        }
+                        
+                        # Tag domsreferencer og JV-referencer i noten
+                        tagged_note_text = tag_domsreferencer(note_text)
+                        tagged_note_text = tag_jv_referencer(tagged_note_text)
+                        
+                        # Udtræk domsreferencer fra note
+                        note_dom_refs = extract_dom_references(tagged_note_text)
+                        note_chunk["dom_references"] = [ref["text"] for ref in note_dom_refs] if note_dom_refs else []
+                        
+                        # Udtræk JV-referencer fra note
+                        note_jv_refs = extract_jv_references(tagged_note_text)
+                        note_chunk["jv_references"] = note_jv_refs if note_jv_refs else []
+                        
+                        # Opdater embedding_text med tagged version
+                        note_chunk["embedding_text"] = f"Note {note_number}: {tagged_note_text}"
+                        note_chunk["text"] = tagged_note_text
+                        
+                        chunks.append(note_chunk)
+                        self.metrics.successful_chunks += 1
+                        self.logger.debug(f"Created note chunk for note {note_number}")
+                        
+                    except Exception as e:
+                        self.logger.error(f"Error processing note {note_number}: {e}")
+                        self.metrics.failed_chunks += 1
+            # --- SLUT PÅ NYT ---
             
             # Save results
             result = self._save_processing_result(filepath.name, chunks)
@@ -1832,7 +2039,7 @@ class MCPChunkerRobust:
             processing_time = time.time() - start_time
             self.metrics.processing_time += processing_time
             
-            self.logger.info(f"Document processed: {len(chunks)} chunks in {processing_time:.1f}s")
+            self.logger.info(f"Document processed: {len(chunks)} chunks in {processing_time:.1f}s for {expected_law}")
             
             return result
             
@@ -1845,9 +2052,11 @@ class MCPChunkerRobust:
         """
         Preprocess legal content to add markdown headers for better chunking.
         Converts legal structure (AFSNIT, §, stk.) to markdown headers.
+        VIGTIGT: Håndterer korrekt juridisk struktur hvor § 2 har mange underafsnit (nr. 1-27)
         """
         lines = content.split('\n')
         processed_lines = []
+        current_main_paragraph = None  # Track hvilken hovedparagraf vi er i
         
         for line in lines:
             # Skip YAML front matter
@@ -1864,13 +2073,19 @@ class MCPChunkerRobust:
                     processed_lines.append(f"# {afsnit_text}. {afsnit_desc}")
                 else:
                     processed_lines.append(f"# {afsnit_text}")
+                current_main_paragraph = None  # Reset
                 continue
             
-            # Convert § paragraphs to ## header (level 2)
-            paragraph_match = re.match(r'^§\s*(\d+[A-Za-z]?)\s*\.?\s*(.*)', line)
+            # Convert § paragraphs to ## header (level 2) - HOVEDPARAGRAFFER
+            paragraph_match = re.match(r'^##\s*§\s*(\d+[A-Za-z]?)\s*\.?\s*(.*)', line)
+            if not paragraph_match:
+                paragraph_match = re.match(r'^§\s*(\d+[A-Za-z]?)\s*\.?\s*(.*)', line)
+            
             if paragraph_match:
                 para_num = paragraph_match.group(1)
                 para_text = paragraph_match.group(2).strip()
+                current_main_paragraph = para_num  # Track hovedparagraf
+                
                 if para_text:
                     # Extract first part of paragraph text for header
                     header_text = para_text[:80] + "..." if len(para_text) > 80 else para_text
@@ -1879,19 +2094,53 @@ class MCPChunkerRobust:
                     processed_lines.append(f"## § {para_num}")
                 continue
             
-            # Convert Stk. to ### header (level 3)
-            stk_match = re.match(r'^Stk\.\s*(\d+)\s*\.?\s*(.*)', line, re.IGNORECASE)
-            if stk_match:
+            # VIGTIGT: Håndter juridiske underafsnit korrekt (flere formater)
+            # Format 1: "1.", "2.", "3.", "4." (for § 1) -> disse er § 1, stk. 1, nr. 1, nr. 2, osv.
+            # Format 2: "1)", "2)", "3)", osv. (for § 2) -> disse er § 2, stk. 1, nr. 1), nr. 2), osv.
+            # Alle underafsnit er på samme niveau - ingen er stk. 2, 3, etc.
+            underafsnit_match = re.match(r'^###\s*(\d+[\.\)])\s*(.*)', line)
+            if not underafsnit_match:
+                underafsnit_match = re.match(r'^(\d+[\.\)])\s*(.*)', line)
+            
+            if underafsnit_match and current_main_paragraph:
+                under_num = underafsnit_match.group(1)
+                under_text = underafsnit_match.group(2).strip()
+                
+                # ALLE underafsnit er del af stk. 1 - der er ingen stk. 2, 3, etc.
+                if under_num.endswith('.'):
+                    # Format "1.", "2.", etc. for § 1 -> § 1, stk. 1, nr. 1
+                    clean_num = under_num.rstrip('.')
+                    section_ref = f"§ {current_main_paragraph}, stk. 1, nr. {clean_num}"
+                else:
+                    # Format "1)", "2)", etc. for § 2 -> § 2, stk. 1, nr. 1)
+                    section_ref = f"§ {current_main_paragraph}, stk. 1, nr. {under_num}"
+                
+                # Disse er underafsnit af hovedparagraffen, ikke selvstændige paragraffer
+                if under_text:
+                    header_text = under_text[:60] + "..." if len(under_text) > 60 else under_text
+                    processed_lines.append(f"### {section_ref} {header_text}")
+                else:
+                    processed_lines.append(f"### {section_ref}")
+                continue
+            
+            # Convert Stk. to ### header (level 3) - håndter som rigtigt stykke (ikke nr.)
+            stk_match = re.match(r'^###\s*Stk\.\s*(\d+)\s*\.?\s*(.*)', line, re.IGNORECASE)
+            if not stk_match:
+                stk_match = re.match(r'^Stk\.\s*(\d+)\s*\.?\s*(.*)', line, re.IGNORECASE)
+            
+            if stk_match and current_main_paragraph:
                 stk_num = stk_match.group(1)
                 stk_text = stk_match.group(2).strip()
+                
+                # Stk. er et rigtigt stykke af hovedparagraffen (ikke nr.)
+                section_ref = f"§ {current_main_paragraph}, stk. {stk_num}"
+                
                 if stk_text:
                     # Extract first part for header
                     header_text = stk_text[:60] + "..." if len(stk_text) > 60 else stk_text
-                    processed_lines.append(f"### Stk. {stk_num}. {header_text}")
+                    processed_lines.append(f"### {section_ref}. {header_text}")
                 else:
-                    processed_lines.append(f"### Stk. {stk_num}")
-                # Also add the original line as content
-                processed_lines.append(line)
+                    processed_lines.append(f"### {section_ref}")
                 continue
             
             # Convert lovtitle to # header if it appears standalone
@@ -2006,109 +2255,178 @@ class MCPChunkerRobust:
     def _is_relevant_section(self, section: Dict) -> bool:
         """Check if section is relevant for chunking"""
         content = section.get("content", "")
+        header = section.get("header", "")
         
         # Skip empty sections
         if not content.strip():
             return False
         
-        # Skip very short sections (less than 50 chars)
-        if len(content.strip()) < 50:
+        # VIGTIGT: Skip tomme hovedparagraffer (§ 1, § 2) hvis de kun indeholder header
+        # og der findes underafsnit (§ 1, nr. 1, § 1, nr. 2, etc.)
+        if re.match(r'^§\s*\d+[A-Za-z]?\s*-', header):
+            # Dette er en hovedparagraf header (f.eks. "§ 1 - Skattepligtens omfang")
+            # Tjek om content kun indeholder headeren og ikke substantiel tekst
+            content_without_header = content.replace(header, "").strip()
+            content_lines = [line.strip() for line in content_without_header.split('\n') if line.strip()]
+            
+            # Hvis der kun er få linjer og de starter med "## §" (dvs. kun header markup), skip
+            if len(content_lines) <= 2:
+                has_substantial_content = False
+                for line in content_lines:
+                    if not line.startswith('#') and len(line) > 20:
+                        has_substantial_content = True
+                        break
+                
+                if not has_substantial_content:
+                    return False
+        
+        # Accept juridiske nummererede punkter selvom de er korte
+        if re.match(r'^\d+\.\s*\(\d+\)', header) or re.match(r'^\d+\)', header) or re.match(r'^\d+\.', header):
+            return True
+        
+        # Accept paragraffer med underafsnit (§ 1, nr. 1, § 2, nr. 4, etc.)
+        if re.match(r'^§\s*\d+[A-Za-z]?,\s*nr\.\s*\d+', header):
+            return True
+        
+        # Accept paragraffer med stk. (§ 2, stk. 2)
+        if re.match(r'^§\s*\d+[A-Za-z]?,?\s*stk\.\s*\d+', header):
+            return True
+        
+        # Accept afsnit selvom de er korte
+        if re.match(r'^AFSNIT\s+[IVXLCDM]+', header, re.IGNORECASE):
+            return True
+        
+        # Accept stk. selvom de er korte
+        if re.match(r'^Stk\.\s*\d+', header, re.IGNORECASE):
+            return True
+        
+        # Skip very short sections (less than 30 chars) - reduceret fra 50
+        if len(content.strip()) < 30:
             return False
         
         # Skip sections that are just headers
-        if section.get("header") and len(content.strip()) < len(section["header"]) + 10:
+        if header and len(content.strip()) < len(header) + 10:
             return False
         
         return True
     
-    def _process_section_to_chunk(self, section: Dict, section_index: int) -> Optional[Dict]:
-        """Process a single markdown section to MCP-optimized chunk"""
-        prompt = self._build_markdown_chunk_prompt(section, section_index)
+    def _generate_llm_prompt(self, section: Dict) -> str:
+        """Generate a detailed prompt for LLM to enhance chunk processing"""
+        prompt = f"Analyser følgende sektion for krydsreferencer, praktiske eksempler, og regeltyper: {section['content']}"
+        prompt += "\n\nIdentificer og udvid krydsreferencer ved at finde relaterede love og bestemmelser."
+        prompt += "\n\nGenerer praktiske eksempler, der illustrerer anvendelsen af de identificerede regler."
+        prompt += "\n\nKategoriser reglerne og tilføj 'rule_type' baseret på de fundne kategorier."
+        prompt += "\n\nInkluder 'chunk-type' i embedding_text for bedre kontekstualisering."
+        return prompt
+    
+    def _process_section_to_chunk(self, section: Dict, section_index: int, filename: str = "", expected_law: str = "", all_notes: Dict = None) -> List[Dict]:
+        """Process a single markdown section to MCP-optimized chunk with file context. Returns a list of chunks (main + notes)."""
+        prompt = self._build_markdown_chunk_prompt(section, section_index, filename, expected_law)
         
-        # Try cache first
-        cached = self.cache.get_cached_analysis(prompt)
+        # Try cache first with filename
+        cached = self.cache.get_cached_analysis(prompt, filename)
+        result = None
         if cached:
             self.metrics.cached_chunks += 1
-            # Enhance cached chunk with MCP structure if not already present
-            if "law" not in cached:
-                content = section.get("content", "")
-                legal_structure = extract_legal_structure(content)
-                cached = enhance_chunk_with_mcp_structure(cached, legal_structure)
-            
-            # Tilføj juridiske tags hvis ikke allerede til stede
-            if "tags" not in cached:
-                legal_tags = extract_legal_tags(content, self.fallback)
-                cached = enhance_chunk_with_legal_tags(cached, legal_tags)
-            
-            return cached
+            result = cached
+            # Validate and fix cached chunk law field if needed
+            if result.get("law") != expected_law and expected_law:
+                result["law"] = expected_law
+                result["metadata"]["law_id"] = expected_law.lower().replace(" ", "_")
         
-        # Check if no-AI mode is enabled
-        if getattr(self.config, 'no_ai_mode', False):
+        elif getattr(self.config, 'no_ai_mode', False):
             # Generate MCP-optimized fallback response without AI call
-            result = self._generate_mcp_fallback_chunk(section, section_index)
+            result = self._generate_mcp_fallback_chunk(section, section_index, filename, expected_law)
             if result:
-                # Save to cache for consistency
-                self.cache.save_analysis_to_cache(prompt, result)
-                # Validate quality
-                quality_report = self.validator.validate_chunk_quality(result)
-                result["quality_report"] = quality_report
-                return result
-            else:
-                self.metrics.api_errors += 1
-                return None
+                self.cache.save_analysis_to_cache(prompt, result, filename)
         
-        # Call AI
-        self.metrics.api_calls += 1
-        result = self.fallback.safe_openai_call(prompt)
-        
-        if result:
-            # Enhance AI result with additional MCP structure extraction
-            content = section.get("content", "")
-            legal_structure = extract_legal_structure(content)
-            
-            # Merge AI result with extracted structure (AI takes precedence)
-            for key, value in legal_structure.items():
-                if key not in result or not result[key]:
-                    result[key] = value
-            
-            # Extract practical examples
-            practical_examples = extract_practical_examples(content)
-            if practical_examples:
-                result["practical_examples"] = practical_examples
-            
-            # Udtræk juridiske tags
-            legal_tags = extract_legal_tags(content, self.fallback)
-            result = enhance_chunk_with_legal_tags(result, legal_tags)
-            
-            # Save to cache
-            self.cache.save_analysis_to_cache(prompt, result)
-            self.cache.save_raw_response(prompt, json.dumps(result, indent=2, ensure_ascii=False))
-            
-            # Validate quality
-            quality_report = self.validator.validate_chunk_quality(result)
-            result["quality_report"] = quality_report
-            
-            return result
         else:
+            # Call AI
+            self.metrics.api_calls += 1
+            ai_result = self.fallback.safe_openai_call(prompt)
+            if ai_result:
+                result = ai_result
+                # Validate and enforce expected law
+                if expected_law:
+                    result["law"] = expected_law
+                    if "metadata" in result:
+                        result["metadata"]["law_id"] = expected_law.lower().replace(" ", "_")
+                
+                # Save to cache with filename
+                self.cache.save_analysis_to_cache(prompt, result, filename)
+                self.cache.save_raw_response(prompt, json.dumps(result, indent=2, ensure_ascii=False), filename)
+            else:
+                # AI call failed, generate fallback
+                result = self._generate_mcp_fallback_chunk(section, section_index, filename, expected_law)
+                if result:
+                    self.cache.save_analysis_to_cache(prompt, result, filename)
+        
+        # If we still don't have a result, return empty list
+        if not result:
             self.metrics.api_errors += 1
-            return None
+            return []
+        
+        # --- NYT: Overskriv altid chunk_id for at garantere unikhed ---
+        new_chunk_id = str(uuid.uuid4())
+        result['chunk_id'] = new_chunk_id
+        if 'metadata' in result and isinstance(result['metadata'], dict):
+            result['metadata']['chunk_id'] = new_chunk_id
+        else:
+            # Hvis metadata-objektet mangler, opret det
+            result['metadata'] = {'chunk_id': new_chunk_id}
+        # --- SLUT PÅ NYT ---
+        
+        # Enhance with additional MCP structure extraction
+        content = section.get("content", "")
+        legal_structure = extract_legal_structure(content, expected_law)
+        
+        # Merge AI result with extracted structure (AI takes precedence, but validate law)
+        for key, value in legal_structure.items():
+            if key not in result or not result[key]:
+                result[key] = value
 
-    def _generate_mcp_fallback_chunk(self, section: Dict, section_index: int) -> Dict:
-        """Generate a MCP-optimized fallback chunk without AI analysis"""
+        # Extract practical examples
+        practical_examples = extract_practical_examples(content)
+        if practical_examples:
+            result["practical_examples"] = practical_examples
+        
+        # Udtræk juridiske tags
+        legal_tags = extract_legal_tags(content, self.fallback)
+        result = enhance_chunk_with_legal_tags(result, legal_tags)
+
+        # Validate quality
+        quality_report = self.validator.validate_chunk_quality(result)
+        result["quality_report"] = quality_report
+        
+        # --- NYT: Process chunk for notes ---
+        # Alle noter bliver nu behandlet som separate chunks, så vi behøver ikke filtrere her
+        # Dette sikrer at alle 39 noter bliver inkluderet i stedet for kun 3
+        final_chunks = process_chunk_with_notes(result)
+        return final_chunks
+        # --- SLUT PÅ NYT ---
+
+    def _generate_mcp_fallback_chunk(self, section: Dict, section_index: int, filename: str = "", expected_law: str = "") -> Dict:
+        """Generate a MCP-optimized fallback chunk without AI analysis, with file context validation"""
         header = section.get("header", "")
         content = section.get("content", "")
         structure_id = section.get("structure_id", "")
         level = section.get("level", 0)
         
-        # Extract MCP structure using parsing functions
-        legal_structure = extract_legal_structure(content)
+        # Extract MCP structure using parsing functions with expected law
+        legal_structure = extract_legal_structure(content, expected_law)
         practical_examples = extract_practical_examples(content)
         
         # Udtræk juridiske tags (fallback mode)
         legal_tags = extract_legal_tags(content)
         
-        # Extract basic law info from content
-        law_id = legal_structure.get("law", "unknown").lower().replace(" ", "_")
+        # Use expected law from filename if available, otherwise extract from content
+        if expected_law:
+            law_name = expected_law
+            law_id = expected_law.lower().replace(" ", "_")
+        else:
+            law_name = legal_structure.get("law", "unknown")
+            law_id = law_name.lower().replace(" ", "_")
+        
         year = datetime.now().year
         title = header if header else "Ukendt sektion"
         
@@ -2121,14 +2439,32 @@ class MCPChunkerRobust:
         clean_content = re.sub(r'^#{1,6}\s+', '', content)  # Remove header markers
         clean_content = clean_content.strip()
         
+        # Add chunk-type context to embedding text
+        chunk_type = "juridisk-paragraf" if "§" in content else "juridisk-tekst"
+        embedding_prefix = f"[{chunk_type}] {law_name}: "
+        
         # Limit content size
-        if len(clean_content) > self.config.chunk_size_max:
-            clean_content = clean_content[:self.config.chunk_size_max] + "..."
+        max_content_length = self.config.chunk_size_max - len(embedding_prefix)
+        if len(clean_content) > max_content_length:
+            clean_content = clean_content[:max_content_length] + "..."
+        
+        embedding_text = embedding_prefix + clean_content
+        
+        # Determine rule type
+        rule_type = "hovedregel"
+        if "undtaget" in content.lower() or "ikke" in content.lower():
+            rule_type = "undtagelse"
+        elif "definition" in content.lower() or "forstås" in content.lower():
+            rule_type = "definition"
+        elif "ansøgning" in content.lower() or "klage" in content.lower():
+            rule_type = "procedure"
         
         # Build MCP-optimized fallback chunk
+        chunk_id = str(uuid.uuid4())
         fallback_chunk = {
-            # MCP-optimerede felter
-            "law": legal_structure.get("law", ""),
+            # MCP-optimerede felter med fil-kontekst validering
+            "chunk_id": chunk_id,
+            "law": law_name,
             "section": legal_structure.get("section", ""),
             "subsection": legal_structure.get("subsection", ""),
             "main_rule": legal_structure.get("main_rule", ""),
@@ -2137,6 +2473,7 @@ class MCPChunkerRobust:
             "related_sections": legal_structure.get("related_sections", []),
             "cross_references": legal_structure.get("cross_references", []),
             "legal_concepts": legal_structure.get("legal_concepts", []),
+            "rule_type": rule_type,
             
             # Juridiske tags
             "tags": legal_tags.get("tags", []),
@@ -2144,20 +2481,18 @@ class MCPChunkerRobust:
             "extraction_method": legal_tags.get("extraction_method", "rule_based"),
             "categorized_tags": legal_tags.get("categorized_tags", {}),
             
-            # Traditionelle metadata
-            "metadata": {
-                "law_id": law_id,
-                "year": year,
-                "title": title,
-                "chunk_id": str(uuid.uuid4()),
-                "structure_id": structure_id,
-                "summary": f"Fallback chunk for {title}",
-                "status": "fallback"
-            },
-            
-            # Embedding og kvalitet
-            "embedding_text": clean_content,
-            "quality_score": 0.6,  # Medium-høj kvalitet for MCP fallback
+            # Fladere metadata for Weaviate
+            "law_id": law_id,
+            "year": year,
+            "title": title,
+            "structure_id": structure_id,
+            "summary": f"Fallback chunk for {title} fra {law_name}",
+            "status": "fallback",
+            "source_file": filename,
+
+            # Embedding og kvalitet med chunk-type kontekst
+            "embedding_text": embedding_text,
+            "quality_score": 0.7,  # Højere kvalitet for valideret fallback
             
             # Ekstra features
             "practical_examples": practical_examples,
@@ -2165,16 +2500,40 @@ class MCPChunkerRobust:
             "jv_references": []
         }
         
+        # --- NYT: Sikr at metadata er et separat objekt i fallback ---
+        fallback_chunk["metadata"] = {
+            "law_id": law_id,
+            "year": year,
+            "title": title,
+            "chunk_id": chunk_id,
+            "structure_id": structure_id,
+            "summary": f"Fallback chunk for {title} fra {law_name}",
+            "status": "fallback",
+            "source_file": filename
+        }
+        # --- SLUT PÅ NYT ---
+        
         return fallback_chunk
 
-    def _build_markdown_chunk_prompt(self, section: Dict, section_index: int) -> str:
-        """Build comprehensive MCP-optimized prompt for markdown chunking"""
+    def _build_markdown_chunk_prompt(self, section: Dict, section_index: int, filename: str = "", expected_law: str = "") -> str:
+        """Build comprehensive MCP-optimized prompt for markdown chunking with file context"""
         header = section.get("header", "")
         content = section.get("content", "")
         structure_id = section.get("structure_id", "")
         level = section.get("level", 0)
         
         return f"""
+Analyser følgende juridiske sektion fra {expected_law if expected_law else "lovteksten"} og returner struktureret JSON.
+
+VIGTIGT: Forstå den korrekte juridiske struktur:
+- § 1, § 2, etc. er HOVEDPARAGRAFFER
+- § 1 har underafsnit: "1.", "2.", "3.", "4." som ALLE er § 1, stk. 1, nr. 1, nr. 2, osv. (alle del af stk. 1)
+- § 1 har også "Stk. 2" som er § 1, stk. 2 (et rigtigt stykke 2)
+- § 2 har underafsnit: "1)", "2)", "3)", osv. som ALLE er § 2, stk. 1, nr. 1), nr. 2), osv. (alle del af stk. 1)
+- Der er INGEN stk. 2, 3, 4, etc. for de nummererede underafsnit - kun stk. 1
+- Eksempel: "§ 1, stk. 1, nr. 1" IKKE "§ 1, nr. 1, stk. 2" (forkert rækkefølge)
+- Eksempel: "§ 2, stk. 1, nr. 4)" IKKE "§ 2, nr. 4, stk. 5" (forkert)
+
 Chunk følgende juridiske markdown sektion til MCP-optimeret format med følgende krav:
 
 1. VIGTIG: BEVAR ALLE juridiske henvisninger præcist:
@@ -2184,21 +2543,22 @@ Chunk følgende juridiske markdown sektion til MCP-optimeret format med følgend
    - Kombinerede henvisninger (f.eks. "jf. § 6b")
 
 2. MCP-OPTIMEREDE FELTER (NYT - MEGET VIGTIGT):
-   - law: Lovens navn (f.eks. "Ligningsloven", "Kildeskatteloven")
-   - section: § nummer (f.eks. "§ 33A", "§ 2")
-   - subsection: Stk. nummer (f.eks. "stk. 1", "stk. 2")
+   - law: SKAL være "{expected_law}" (fra fil-kontekst)
+   - section: § nummer KORREKT (f.eks. "§ 1, stk. 1, nr. 1" eller "§ 2, nr. 4)" IKKE "§ 1" eller "§ 4")
+   - subsection: Stk. nummer hvis relevant (f.eks. "stk. 1", "stk. 2")
    - main_rule: Hovedregel uden undtagelser (den primære regel)
    - conditions: Liste af betingelser/krav (f.eks. ["opholdskrav 183 dage", "fuld skattepligt"])
    - exceptions: Liste af undtagelser (f.eks. ["EU-borgere", "diplomatisk personale"])
    - related_sections: Relaterede paragraffer (f.eks. ["§ 33B", "§ 33C"])
    - cross_references: Referencer til andre love (f.eks. ["Kildeskatteloven § 1"])
    - legal_concepts: Juridiske nøgleord (f.eks. ["skattepligt", "bopæl", "udlandslempelse"])
+   - rule_type: Type af regel (f.eks. "hovedregel", "undtagelse", "definition", "procedure")
+   - practical_examples: Konkrete eksempler på regelanvendelse
 
-3. Traditionelle metadata felter:
-   - law_id: ID for loven (udled fra indholdet)
+3. Traditionelle metadata felter (skal INDKAPSLES i et "metadata" objekt):
+   - law_id: ID for loven (udled fra {expected_law})
    - year: År for loven (udled fra indholdet)  
-   - title: Titel på sektionen
-   - chunk_id: Generer unik UUID
+   - title: Titel på sektionen (brug korrekt juridisk struktur)
    - structure_id: "{structure_id}"
    - summary: Kort sammendrag af sektionens juridiske indhold
 
@@ -2206,39 +2566,43 @@ Chunk følgende juridiske markdown sektion til MCP-optimeret format med følgend
    - Bevare alle juridiske strukturer (§, stk., nr., litra)
    - Være søgbar for juridiske begreber
    - Indeholde komplette henvisninger
+   - Inkludere chunk-type for bedre kontekstualisering
    - Størrelse mellem {self.config.chunk_size_min} og {self.config.chunk_size_max} tegn
 
-5. EKSEMPEL OUTPUT FORMAT:
+5. EKSEMPEL OUTPUT FORMAT (VIGTIGT: Følg denne struktur NØJAGTIGT - undlad chunk_id):
 {{
-    "law": "Ligningsloven",
-    "section": "§ 33A",
-    "subsection": "stk. 1",
+    "law": "{expected_law}",
+    "section": "§ 1, stk. 1, nr. 1",
+    "subsection": "",
     "main_rule": "Hovedregel tekst uden undtagelser...",
     "conditions": ["betingelse 1", "betingelse 2"],
     "exceptions": ["undtagelse 1", "undtagelse 2"],
-    "related_sections": ["§ 33B", "§ 33C"],
-    "cross_references": ["Kildeskatteloven § 1"],
-    "legal_concepts": ["skattepligt", "bopæl"],
+    "related_sections": ["§ 1", "§ 3"],
+    "cross_references": ["Selskabsskatteloven § 2"],
+    "legal_concepts": ["skattepligt", "fast driftssted"],
+    "rule_type": "hovedregel",
+    "practical_examples": ["eksempel 1", "eksempel 2"],
+    
     "metadata": {{
-        "law_id": "ligningsloven",
+        "law_id": "{expected_law.lower().replace(' ', '_') if expected_law else 'unknown'}",
         "year": 2025,
-        "title": "Titel på sektionen",
-        "chunk_id": "{str(uuid.uuid4())}",
+        "title": "§ 1, stk. 1, nr. 1 - Skattepligt for personer med bopæl",
         "structure_id": "{structure_id}",
         "summary": "Kort sammendrag..."
     }},
-    "embedding_text": "Ren tekst til embeddings...",
+
+    "embedding_text": "Ren tekst til embeddings med chunk-type kontekst...",
     "quality_score": 0.9
 }}
 
-Markdown sektion {section_index + 1}:
+Markdown sektion {section_index + 1} fra {filename}:
 Header: {header}
 Level: {level}
 Structure ID: {structure_id}
 Content:
 {content}
 
-Returner kun valid JSON der matcher MCP-optimeret schema. FOKUSER SÆRLIGT PÅ at identificere og udtrække law, section, subsection, main_rule, conditions, exceptions, related_sections, cross_references og legal_concepts.
+Returner kun valid JSON der matcher MCP-optimeret schema. FOKUSER SÆRLIGT PÅ at identificere den KORREKTE juridiske struktur - underafsnit af § 2 er IKKE selvstændige paragraffer. Sørg for at `metadata` objektet er korrekt formateret og inkluderet som et separat, indlejret JSON objekt. GENERER IKKE et `chunk_id`.
 """
 
 
@@ -2248,10 +2612,45 @@ Returner kun valid JSON der matcher MCP-optimeret schema. FOKUSER SÆRLIGT PÅ a
         base = Path(filename).stem
         output_file = Path(self.config.output_dir) / f"{base}_chunks.jsonl"
         
+        # --- NYT: Flad struktur for bedre Weaviate integration ---
+        flattened_chunks = []
+        for chunk in chunks:
+            flat_chunk = {}
+            
+            # Kopier alle rod-niveau felter
+            for key, value in chunk.items():
+                if isinstance(value, dict) and key != 'metadata': # Undgå at flade metadata-objektet ud
+                    # Flad andre ordbøger som 'quality_report'
+                    for sub_key, sub_value in value.items():
+                        # Undgå at overskrive eksisterende rod-nøgle
+                        if sub_key not in flat_chunk:
+                            flat_chunk[f"{key}_{sub_key}"] = sub_value
+                else:
+                    flat_chunk[key] = value
+            
+            # Sikre at der altid er et unikt chunk_id på rod-niveau
+            if 'chunk_id' not in flat_chunk:
+                if 'metadata' in chunk and 'chunk_id' in chunk['metadata']:
+                    flat_chunk['chunk_id'] = chunk['metadata']['chunk_id']
+                else:
+                    flat_chunk['chunk_id'] = str(uuid.uuid4())
+
+
+            flattened_chunks.append(flat_chunk)
+        # --- SLUT PÅ NYT ---
+
         try:
             # Save chunks in JSONL format - one JSON object per line
             with open(output_file, "w", encoding="utf-8") as f:
-                for chunk in chunks:
+                for chunk in flattened_chunks: # Brug de flade chunks
+                    # Sikr at metadata er et objekt
+                    if 'metadata' in chunk and not isinstance(chunk['metadata'], dict):
+                        # Hvis det er en streng, prøv at parse den
+                        try:
+                            chunk['metadata'] = json.loads(chunk['metadata'])
+                        except (json.JSONDecodeError, TypeError):
+                            chunk['metadata'] = {"error": "invalid metadata format"}
+                    
                     f.write(json.dumps(chunk, ensure_ascii=False) + '\n')
             
             # Also save metadata separately
@@ -2379,8 +2778,6 @@ def main():
     config = ChunkerConfig.from_file(args.config)
     
     # Override with command line arguments
-    if args.input:
-        config.input_dir = args.input
     if args.output:
         config.output_dir = args.output
     if args.verbose:

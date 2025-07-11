@@ -1,0 +1,33 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 6)",
+  "subsection": "",
+  "main_rule": "Erhverver udbytter omfattet af ligningslovens § 16 A, stk. 1.",
+  "conditions": [],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [
+    "Ligningslovens § 16 A, stk. 1"
+  ],
+  "legal_concepts": [
+    "udbytte",
+    "erhvervelse"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 6) - Erhvervelse af udbytter",
+    "structure_id": "1.2.6",
+    "summary": "Regel om erhvervelse af udbytter omfattet af ligningslovens § 16 A, stk. 1."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 6) Erhverver udbytter omfattet af ligningslovens § 16 A, stk. 1...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T15:48:15.030330",
+    "prompt_hash": "c292e539b869b94afcbedf6772768fc7",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

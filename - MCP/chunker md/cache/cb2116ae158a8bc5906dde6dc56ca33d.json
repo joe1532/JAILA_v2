@@ -1,0 +1,36 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 1, stk. 1, nr. 2",
+  "subsection": "",
+  "main_rule": "Personer uden bopæl i landet, der opholder sig her i mindst 6 måneder, er skattepligtige.",
+  "conditions": [
+    "ophold i landet i mindst 6 måneder",
+    "kortvarige ophold i udlandet medregnes"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "ophold"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person uden bopæl, der arbejder i Danmark i 7 måneder, er skattepligtig."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 1, stk. 1, nr. 2 - Skattepligt for personer uden bopæl",
+    "structure_id": "1.1.2",
+    "summary": "Personer uden bopæl i Danmark, der opholder sig her i mindst 6 måneder, er skattepligtige."
+  },
+  "embedding_text": "§ 1, stk. 1, nr. 2: Personer uden bopæl i landet, der opholder sig her i mindst 6 måneder, er skattepligtige. Kortvarige ophold i udlandet medregnes.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T15:47:06.296536",
+    "prompt_hash": "cb2116ae158a8bc5906dde6dc56ca33d",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

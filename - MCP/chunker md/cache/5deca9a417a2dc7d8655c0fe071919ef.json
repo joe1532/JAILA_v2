@@ -1,0 +1,39 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 8)",
+  "subsection": "stk. 1",
+  "main_rule": "Erhverver royalty hidrørende fra kilder her i landet.",
+  "conditions": [
+    "royalty fra kilder i Danmark"
+  ],
+  "exceptions": [],
+  "related_sections": [
+    "§ 2, stk. 1"
+  ],
+  "cross_references": [
+    "§ 6b"
+  ],
+  "legal_concepts": [
+    "royalty",
+    "kilder i landet"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person modtager royalty fra en dansk virksomhed."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 8) - Erhvervelse af royalty",
+    "structure_id": "1.2.8",
+    "summary": "Reglen omhandler erhvervelse af royalty fra kilder i Danmark."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 8) Erhverver royalty hidrørende fra kilder her i landet, jf. § 6b. Dette omfatter personer, der modtager royalty fra danske kilder.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T15:48:29.387869",
+    "prompt_hash": "5deca9a417a2dc7d8655c0fe071919ef",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}
