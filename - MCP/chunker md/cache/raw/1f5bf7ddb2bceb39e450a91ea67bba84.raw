@@ -1,0 +1,36 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 20",
+  "subsection": "",
+  "main_rule": "Erhverver indkomst her fra landet i form af elevstøtte.",
+  "conditions": [
+    "indkomst fra landet",
+    "elevstøtte"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "indkomst",
+    "elevstøtte"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En studerende modtager elevstøtte fra Danmark mens de studerer i udlandet."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 20 - Indkomst i form af elevstøtte",
+    "structure_id": "1.2.20",
+    "summary": "Personer, der erhverver indkomst fra Danmark i form af elevstøtte, er omfattet af denne bestemmelse."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 20 Erhverver indkomst her fra landet i form af elevstøtte...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:23:04.552518",
+    "prompt_hash": "1f5bf7ddb2bceb39e450a91ea67bba84",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

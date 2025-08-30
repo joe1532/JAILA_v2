@@ -1,0 +1,39 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 3",
+  "subsection": "",
+  "main_rule": "Erhverver indkomst i form af vederlag for personligt arbejde i forbindelse med at være stillet til rådighed for at udføre arbejde for en virksomhed her i landet, når arbejdet udgør en integreret del af virksomheden.",
+  "conditions": [
+    "arbejde udgør en integreret del af virksomheden"
+  ],
+  "exceptions": [
+    "virksomhed i Danmarks eksklusive økonomiske zone vedrørende kabler og rørledninger"
+  ],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "personligt arbejde",
+    "vederlag"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "arbejde på kunstige øer",
+    "arbejde på installationer i økonomisk zone"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 3 - Skattepligt for vederlag for personligt arbejde",
+    "structure_id": "1.2.3",
+    "summary": "Reglen omhandler skattepligt for indkomst ved personligt arbejde udført som en integreret del af en virksomhed i Danmark, herunder specifikke forhold for arbejde i den eksklusive økonomiske zone."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 3 omhandler skattepligt for indkomst i form af vederlag for personligt arbejde udført som en integreret del af en virksomhed i Danmark. Dette inkluderer arbejde på kunstige øer og installationer i Danmarks eksklusive økonomiske zone, med undtagelser for kabler og rørledninger.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:21:16.662148",
+    "prompt_hash": "1e3c54df7fe701b6029e1834fde6d3e9",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

@@ -249,3 +249,72 @@ def make_paragraf_parent(chunks: List[Dict[str, Any]], p: str,
     }
 
 
+def make_section_parent(section_label: str,
+                        chunks: List[Dict[str, Any]],
+                        paragrafs_in_section: List[str],
+                        paragraf_intro: Dict[str, Dict[str, Any]],
+                        law_id: str) -> Optional[Dict[str, Any]]:
+    if not paragrafs_in_section:
+        return None
+    bullets = []
+    children_ids = []
+    for p in paragrafs_in_section:
+        pi = paragraf_intro.get(p)
+        if not pi:
+            # fallback: find first chunk for paragraf p in this section
+            pi = next((c for c in chunks if c.get("paragraf") == p and c.get("section_label") == section_label and c.get("level") in ("stk", "nr")), None)
+        if not pi:
+            continue
+        ess = summarize_bullet_no_ellipses(pi.get("text_plain", ""))
+        bullets.append(f"§ {p} — {ess}")
+        pp = next((c for c in chunks if c.get("paragraf") == p and c.get("level") == 'paragraf_parent'), None)
+        children_ids.append(pp.get("chunk_id") if pp else pi.get("chunk_id"))
+
+    if not bullets:
+        return None
+
+    intro = intro_no_ellipses(section_label)
+    text_plain = intro + "\n" + "\n".join(f"• {b}" for b in bullets)
+
+    # anchor_map aggregation (best-effort)
+    anchor_map: Dict[str, str] = {}
+    for p in paragrafs_in_section:
+        pp = next((c for c in chunks if c.get("paragraf") == p and c.get("level") == 'paragraf_parent'), None)
+        if pp and pp.get("anchor_map"):
+            for nid, cid in pp.get("anchor_map").items():
+                anchor_map.setdefault(nid, cid)
+
+    text_plain = clean_ellipses_from_text(text_plain)
+    text_plain_clean = text_plain.strip()
+    note_anchors = []
+    dom_refs = extract_dom_references(text_plain_clean)
+    jv_refs = extract_jv_references(text_plain_clean)
+
+    atom_base_id = make_atom_base_id(law_id=law_id, section=section_label, kind="parent")
+    atom_id = make_atom_id(law_id=law_id, section=section_label, kind="parent")
+
+    return {
+        "chunk_id": f"{section_label} (parent)",
+        "law_id": law_id,
+        "atom_id": atom_id,
+        "atom_base_id": atom_base_id,
+        "kind": "parent",
+        "embeddable": False,
+        "level": "section_parent",
+        "section_label": section_label,
+        "paragraf": None, "par": None, "stk": None, "nr": None, "litra": None, "pkt": None,
+        "text_plain": text_plain_clean,
+        "note_anchors": note_anchors,
+        "dom_refs": dom_refs,
+        "jv_refs": jv_refs,
+        "note_refs": [],
+        "note_uuids": [],
+        "children": children_ids,
+        "anchor_map": anchor_map,
+        "created_from": {"child_ids": children_ids},
+        "part_index": 1,
+        "part_total": 1,
+        "split_reason": None,
+    }
+
+

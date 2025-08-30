@@ -8,9 +8,10 @@ from typing import List, Dict, Any
 from .text_utils import safe_print
 from .parser import parse_document, auto_derive_law_id
 from .relations import build_cross_references, apply_note_context, update_note_atom_ids_with_context, clean_orphaned_note_references
-from .parents import make_stk_parent, make_paragraf_parent
+from .parents import make_stk_parent, make_paragraf_parent, make_section_parent
 from .io import write_jsonl, write_json
-from .qa import cleanup_before_qa, validate_atom_id_uniqueness, validate_chunk_consistency
+from .splitting import should_split_chunk, split_chunk_by_tokens
+from .qa import cleanup_before_qa, validate_atom_id_uniqueness, validate_chunk_consistency, clean_note_chunk_fields
 
 
 def generate_parents(chunks: List[Dict[str, Any]], law_id: str) -> None:
@@ -49,6 +50,13 @@ def generate_parents(chunks: List[Dict[str, Any]], law_id: str) -> None:
                 paragraf_parents.append(parent)
     chunks.extend(paragraf_parents)
 
+    section_parents = []
+    for sec_label, paragrafs in sec_to_p.items():
+        parent = make_section_parent(sec_label, chunks, paragrafs, p_intro, law_id)
+        if parent:
+            section_parents.append(parent)
+    chunks.extend(section_parents)
+
 
 def main():
     ap = argparse.ArgumentParser(description='Markdown → juridiske chunks + parent‑noder (modulær CLI)')
@@ -83,8 +91,31 @@ def main():
 
     generate_parents(chunks, law_id)
 
-    # CSV-output og yderligere QA-rens er udeladt i første modulversion
+    # Split-logik (samme regime som bu3)
+    if args.max_tokens:
+        safe_print(f"Token-begrænsning aktiveret: {args.max_tokens} tokens per chunk")
+        original_count = len(chunks)
+        split_chunks: List[Dict[str, Any]] = []
+        # Find sidste paragraf i dokumentet (brug sidste chunk med paragraf)
+        last_par = None
+        for c in reversed(chunks):
+            if c.get('paragraf'):
+                last_par = c.get('paragraf')
+                break
+        for chunk in chunks:
+            text = chunk.get("text_plain", "")
+            # Skip split for sidste paragraf hvis ikke eksplicit tilladt
+            if (not args.split_last_par) and last_par and chunk.get('paragraf') == last_par:
+                split_chunks.append(chunk)
+            elif should_split_chunk(text, args.max_tokens):
+                parts = split_chunk_by_tokens(chunk, args.max_tokens)
+                split_chunks.extend(parts)
+            else:
+                split_chunks.append(chunk)
+        chunks = split_chunks
+        safe_print(f"Split-resultat: {original_count} -> {len(chunks)} chunks")
 
+    clean_note_chunk_fields(chunks)
     chunks = cleanup_before_qa(chunks)
     jsonl_path = f"{out_prefix}_chunks.jsonl"
     json_path = f"{out_prefix}_chunks.json"

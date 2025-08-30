@@ -16,6 +16,770 @@ import uuid
 from datetime import datetime
 from typing import Tuple, List, Dict
 
+# ============= MCP-OPTIMERET JURIDISK PARSING =============
+
+def extract_law_name_from_filename(filename: str) -> str:
+    """
+    Udtrækker lovnavn fra filnavn for at sikre korrekt identifikation
+    """
+    # Fjern filendelse og versionsinformation
+    base_name = Path(filename).stem
+    
+    # Fjern versionsinformation som datoer og numre
+    clean_name = re.sub(r'\s*\(\d{4}-\d{2}-\d{2}.*?\)', '', base_name)
+    clean_name = re.sub(r'_with_markdown.*', '', clean_name)
+    clean_name = re.sub(r'_chunks.*', '', clean_name)
+    
+    # Normalisér lovnavn
+    law_name_mapping = {
+        'kildeskatteloven': 'Kildeskatteloven',
+        'ligningsloven': 'Ligningsloven', 
+        'personskatteloven': 'Personskatteloven',
+        'selskabsskatteloven': 'Selskabsskatteloven',
+        'ejendomsavancebeskatningsloven': 'Ejendomsavancebeskatningsloven',
+        'pensionsbeskatningsloven': 'Pensionsbeskatningsloven',
+        'kursgevinstloven': 'Kursgevinstloven'
+    }
+    
+    clean_name_lower = clean_name.lower()
+    for key, value in law_name_mapping.items():
+        if key in clean_name_lower:
+            return value
+    
+    # Fallback til at bruge filnavnet direkte
+    return clean_name.title()
+
+def extract_legal_structure(text: str, expected_law: str = "") -> Dict:
+    """
+    Udtrækker struktureret juridisk information fra tekst
+    Returnerer MCP-optimerede felter
+    VIGTIGT: Forstår korrekt juridisk struktur hvor § 2, nr. 4 IKKE er § 4
+    """
+    structure = {
+        "law": "",
+        "section": "",
+        "subsection": "",
+        "main_rule": "",
+        "conditions": [],
+        "exceptions": [],
+        "related_sections": [],
+        "cross_references": [],
+        "legal_concepts": []
+    }
+    
+    # Udtræk lovnavn - prioriter expected_law over udtrukket lovnavn
+    if expected_law:
+        structure["law"] = expected_law
+    else:
+        # Udtræk lovnavn fra tekst som fallback
+        law_patterns = [
+            r'([\w\s]+loven?)(?:\s+\(LBK\s+nr\.?\s+\d+)',
+            r'([\w\s]+bekendtgørelsen?)(?:\s+\(BEK\s+nr\.?\s+\d+)',
+            r'([\w\s]+cirkulæret?)(?:\s+\(CIR\s+nr\.?\s+\d+)',
+            r'Lov\s+om\s+([\w\s]+)',
+            r'Bekendtgørelse\s+om\s+([\w\s]+)'
+        ]
+        
+        for pattern in law_patterns:
+            match = re.search(pattern, text, re.IGNORECASE)
+            if match:
+                structure["law"] = match.group(1).strip()
+                break
+    
+    # VIGTIGT: Udtræk sektion korrekt - håndter kompleks juridisk struktur
+    # Først søg efter § X, stk. Y, nr. Z struktur (§ 1, stk. 1, nr. 1)
+    section_with_stk_nr_match = re.search(r'§\s*(\d+[A-Za-z]?),\s*stk\.\s*(\d+),\s*nr\.\s*(\d+[\.\)]?)', text)
+    if section_with_stk_nr_match:
+        main_para = section_with_stk_nr_match.group(1)
+        stk_num = section_with_stk_nr_match.group(2)
+        nr_num = section_with_stk_nr_match.group(3).rstrip('.)')
+        structure["section"] = f"§ {main_para}, stk. {stk_num}, nr. {nr_num}"
+    else:
+        # Så søg efter § X, stk. Y struktur (rigtigt stykke)
+        section_with_stk_match = re.search(r'§\s*(\d+[A-Za-z]?),\s*stk\.\s*(\d+)', text)
+        if section_with_stk_match:
+            main_para = section_with_stk_match.group(1)
+            stk_num = section_with_stk_match.group(2)
+            structure["section"] = f"§ {main_para}, stk. {stk_num}"
+        else:
+            # Endelig søg efter almindelig § X struktur
+            section_match = re.search(r'§\s*(\d+[A-Za-z]?)', text)
+            if section_match:
+                structure["section"] = f"§ {section_match.group(1)}"
+    
+    # Udtræk subsektion (stk. nummer)
+    subsection_match = re.search(r'[Ss]tk\.\s*(\d+)', text)
+    if subsection_match:
+        structure["subsection"] = f"stk. {subsection_match.group(1)}"
+    
+    # Udtræk hovedregel (første sætning eller paragraf)
+    sentences = re.split(r'[.!?]\s+', text)
+    if sentences:
+        # Find første substantielle sætning
+        for sentence in sentences:
+            if len(sentence.strip()) > 50 and not sentence.strip().startswith('§'):
+                structure["main_rule"] = sentence.strip()
+                break
+    
+    # Udtræk betingelser
+    condition_patterns = [
+        r'[Nn]år\s+([^.]+)',
+        r'[Ss]åfremt\s+([^.]+)',
+        r'[Ff]orudsat\s+at\s+([^.]+)',
+        r'[Bb]etingelse\s+(?:for\s+)?([^.]+)',
+        r'[Kk]rav\s+(?:om\s+)?([^.]+)'
+    ]
+    
+    for pattern in condition_patterns:
+        matches = re.findall(pattern, text, re.IGNORECASE)
+        for match in matches:
+            clean_condition = match.strip().rstrip(',')
+            if clean_condition and len(clean_condition) > 10:
+                structure["conditions"].append(clean_condition)
+    
+    # Udtræk undtagelser
+    exception_patterns = [
+        r'[Uu]ndtaget\s+(?:er\s+)?([^.]+)',
+        r'[Dd]ette\s+gælder\s+ikke\s+([^.]+)',
+        r'[Mm]ed\s+undtagelse\s+af\s+([^.]+)',
+        r'[Dd]og\s+ikke\s+([^.]+)',
+        r'[Bb]ortset\s+fra\s+([^.]+)'
+    ]
+    
+    for pattern in exception_patterns:
+        matches = re.findall(pattern, text, re.IGNORECASE)
+        for match in matches:
+            clean_exception = match.strip().rstrip(',')
+            if clean_exception and len(clean_exception) > 10:
+                structure["exceptions"].append(clean_exception)
+    
+    # Udtræk relaterede sektioner
+    related_patterns = [
+        r'§\s*(\d+[A-Za-z]?)',
+        r'[Ss]tk\.\s*(\d+)',
+        r'[Nn]r\.\s*(\d+)',
+        r'[Jj]f\.\s+§\s*(\d+[A-Za-z]?)'
+    ]
+    
+    for pattern in related_patterns:
+        matches = re.findall(pattern, text)
+        for match in matches:
+            if pattern.startswith(r'§'):
+                related_section = f"§ {match}"
+            elif pattern.startswith(r'[Ss]tk'):
+                related_section = f"stk. {match}"
+            elif pattern.startswith(r'[Nn]r'):
+                related_section = f"nr. {match}"
+            else:
+                related_section = f"§ {match}"
+            
+            if related_section not in structure["related_sections"]:
+                structure["related_sections"].append(related_section)
+    
+    # Udtræk lovparagraf-referencer (bruger ny funktion)
+    law_references = extract_law_references(text)
+    structure["cross_references"] = law_references
+    
+    # Udtræk krydsreferencer til andre love
+    cross_ref_patterns = [
+        r'([A-ZÆØÅ][\w\s]+loven?)\s+§\s*(\d+[A-Za-z]?)',
+        r'([A-ZÆØÅ][\w\s]+bekendtgørelsen?)\s+§\s*(\d+[A-Za-z]?)',
+        r'(LL|KGL|EBL|KURSGL|ABL|PSL|SSL)\s+§\s*(\d+[A-Za-z]?)'
+    ]
+    
+    for pattern in cross_ref_patterns:
+        matches = re.findall(pattern, text, re.IGNORECASE)
+        for match in matches:
+            if len(match) == 2:
+                cross_ref = f"{match[0]} § {match[1]}"
+                if cross_ref not in structure["cross_references"]:
+                    structure["cross_references"].append(cross_ref)
+    
+    # Udtræk juridiske koncepter
+    legal_concepts_patterns = [
+        r'\b(skattepligt(?:ig)?)\b',
+        r'\b(fradrag(?:sret)?)\b',
+        r'\b(beskatning)\b',
+        r'\b(indkomst(?:år)?)\b',
+        r'\b(bopæl)\b',
+        r'\b(opholdskrav)\b',
+        r'\b(dobbeltbeskatning)\b',
+        r'\b(udlandslempelse)\b',
+        r'\b(creditlempelse)\b',
+        r'\b(eksemptionslempelse)\b',
+        r'\b(kildeskat)\b',
+        r'\b(forskudsregistrering)\b',
+        r'\b(selvangivelse)\b',
+        r'\b(ansættelse)\b',
+        r'\b(klage(?:ret)?)\b',
+        r'\b(genoptagelse)\b'
+    ]
+    
+    for pattern in legal_concepts_patterns:
+        matches = re.findall(pattern, text, re.IGNORECASE)
+        for match in matches:
+            concept = match.lower()
+            if concept not in structure["legal_concepts"]:
+                structure["legal_concepts"].append(concept)
+    
+    return structure
+
+def extract_law_references(text: str) -> List[str]:
+    """
+    Udtrækker lovparagraf-referencer fra teksten
+    Finder referencer som "LL § 16", "KSL § 1, stk. 2", "Ligningsloven § 33A"
+    """
+    law_refs = []
+    
+    # Lovforkortelser (LL, KSL, PSL, etc.)
+    abbreviation_patterns = [
+        r'\b(LL|KSL|PSL|SSL|EBL|KURSGL|ABL|AMBL|DØDSL|BOAFGL|FONDSBESKATL|FUSIONSL|INVESTERINGSFONDSBESKATL|KAPITALGEVINSTL|KURSGEVINSTL|LIGNINGSL|PENSIONSAFKASTBESKATL|PENSIONSBESKATL|SELSKABSSKATTEL|SKATTEKONTROLL|SKATTEFORVALTNINGSL|TONNAGESKATTEL|VIRKSOMHEDSSKATTEL)\s*§\s*(\d+[A-Za-z]?)(?:,\s*stk\.\s*(\d+))?(?:,\s*nr\.\s*(\d+))?(?:,\s*litra\s*([a-z]))?',
+        r'\b(LL|KSL|PSL|SSL|EBL|KURSGL|ABL)\s*§\s*(\d+[A-Za-z]?)(?:\s*stk\.\s*(\d+))?(?:\s*nr\.\s*(\d+))?(?:\s*litra\s*([a-z]))?'
+    ]
+    
+    for pattern in abbreviation_patterns:
+        matches = re.findall(pattern, text, re.IGNORECASE)
+        for match in matches:
+            if isinstance(match, tuple):
+                law_abbr = match[0]
+                section = match[1]
+                stk = match[2] if len(match) > 2 and match[2] else None
+                nr = match[3] if len(match) > 3 and match[3] else None
+                litra = match[4] if len(match) > 4 and match[4] else None
+                
+                # Byg reference string
+                ref = f"{law_abbr} § {section}"
+                if stk:
+                    ref += f", stk. {stk}"
+                if nr:
+                    ref += f", nr. {nr}"
+                if litra:
+                    ref += f", litra {litra}"
+                
+                law_refs.append(ref)
+    
+    # Fulde lovnavne (Ligningsloven § 33A, Kildeskatteloven § 1, etc.)
+    full_name_patterns = [
+        r'\b([A-ZÆØÅ][\w\s]+loven?)\s*§\s*(\d+[A-Za-z]?)(?:,\s*stk\.\s*(\d+))?(?:,\s*nr\.\s*(\d+))?(?:,\s*litra\s*([a-z]))?',
+        r'\b([A-ZÆØÅ][\w\s]+bekendtgørelsen?)\s*§\s*(\d+[A-Za-z]?)(?:,\s*stk\.\s*(\d+))?(?:,\s*nr\.\s*(\d+))?(?:,\s*litra\s*([a-z]))?',
+        r'\b([A-ZÆØÅ][\w\s]+cirkulæret?)\s*§\s*(\d+[A-Za-z]?)(?:,\s*stk\.\s*(\d+))?(?:,\s*nr\.\s*(\d+))?(?:,\s*litra\s*([a-z]))?'
+    ]
+    
+    for pattern in full_name_patterns:
+        matches = re.findall(pattern, text, re.IGNORECASE)
+        for match in matches:
+            if isinstance(match, tuple):
+                law_name = match[0].strip()
+                section = match[1]
+                stk = match[2] if len(match) > 2 and match[2] else None
+                nr = match[3] if len(match) > 3 and match[3] else None
+                litra = match[4] if len(match) > 4 and match[4] else None
+                
+                # Byg reference string
+                ref = f"{law_name} § {section}"
+                if stk:
+                    ref += f", stk. {stk}"
+                if nr:
+                    ref += f", nr. {nr}"
+                if litra:
+                    ref += f", litra {litra}"
+                
+                law_refs.append(ref)
+    
+    # Fjern dubletter og returner
+    return list(set(law_refs))
+
+def extract_practical_examples(text: str) -> List[str]:
+    """
+    Udtrækker praktiske eksempler fra teksten
+    """
+    examples = []
+    
+    # Søg efter eksempel-indikatorer
+    example_patterns = [
+        r'[Ff]\.?eks\.?\s+([^.]+)',
+        r'[Ee]ksempel:?\s+([^.]+)',
+        r'[Ss]åledes\s+([^.]+)',
+        r'[Ff]or\s+eksempel\s+([^.]+)',
+        r'[Hh]erunder\s+([^.]+)'
+    ]
+    
+    for pattern in example_patterns:
+        matches = re.findall(pattern, text, re.IGNORECASE)
+        for match in matches:
+            clean_example = match.strip().rstrip(',')
+            if clean_example and len(clean_example) > 15:
+                examples.append(clean_example)
+    
+    return examples
+
+def extract_legal_tags(text: str, fallback_handler=None) -> Dict[str, any]:
+    """
+    Udtrækker juridiske tags fra teksten ved hjælp af LLM
+    Returnerer både tags og confidence score
+    Tilpasser antal tags baseret på tekstlængde
+    """
+    # Fallback til regelbaseret hvis ingen LLM handler
+    if not fallback_handler:
+        return _extract_legal_tags_fallback(text)
+    
+    # Beregn ønsket antal tags baseret på tekstlængde
+    text_length = len(text)
+    if text_length < 200:
+        target_tags = "1-2"
+        min_tags = 1
+        max_tags = 2
+    elif text_length < 500:
+        target_tags = "2-3"
+        min_tags = 2
+        max_tags = 3
+    elif text_length < 1000:
+        target_tags = "3-4"
+        min_tags = 3
+        max_tags = 4
+    elif text_length < 1500:
+        target_tags = "4-5"
+        min_tags = 4
+        max_tags = 5
+    else:
+        target_tags = "5-7"
+        min_tags = 5
+        max_tags = 7
+    
+    # Forbedret prompt med adaptivt antal tags
+    prompt = f"""
+Identificér relevante juridiske nøgleord og begreber i følgende tekstuddrag fra dansk skatteret. 
+
+Returnér {target_tags} entydige tags, der repræsenterer tekstens centrale emner og retlige problemstillinger. Brug kun fagligt præcise udtryk som anvendt i lovgivning, domspraksis og juridisk vejledning.
+
+VIGTIGT: Returner præcis {target_tags} tags - ikke flere, ikke færre. Prioriter de mest specifikke og relevante juridiske begreber.
+
+JURIDISKE KATEGORIER og eksempler:
+• Skattetyper: indkomstskat, selskabsskat, moms, afgifter, ejendomsskat
+• Skattesubjekter: fysiske personer, selskaber, fonde, foreninger, dødsboer
+• Indtægtstyper: personlig indkomst, kapitalindkomst, aktieindkomst, erhvervsindkomst
+• Fradrag og afskrivninger: fradrag, afskrivninger, underskud, tab, henlæggelser
+• Bopæl og territorialitet: bopæl, hjemsted, skattepligt, opholdskrav, territorialprincip
+• Internationale forhold: dobbeltbeskatning, udlandslempelse, CFC-regler, transfer pricing
+• Procedurer: ansættelse, klage, genoptagelse, forældelse, kontrol
+• Sanktioner: bøder, tillægsskat, renter, strafferetslige sanktioner
+• Værdiansættelse: markedsværdi, handelsværdi, skønsmæssig ansættelse
+• Tidsmæssige forhold: indkomstår, forfaldstid, betalingsfrister
+
+Tekst ({text_length} tegn):
+{text[:800]}
+
+Fokuser på:
+1. Specifikke juridiske begreber (ikke generelle ord)
+2. Skattemæssige koncepter og principper
+3. Procedurelle aspekter hvis relevante
+4. Internationale elementer hvis nævnt
+
+Svar i følgende format:
+["tag1", "tag2", "tag3"]
+
+Eksempel på gode tags: ["fradragsret", "bopælskriterium", "dobbeltbeskatningsaftale", "værdiansættelse", "genoptagelsesret"]
+Eksempel på dårlige tags: ["regler", "bestemmelser", "lovgivning", "skat"]
+
+Returner præcis {target_tags} tags i JSON format.
+"""
+    
+    try:
+        # Kald LLM gennem fallback handler
+        response = fallback_handler.safe_openai_call(prompt, schema_name="tags")
+        
+        if response and isinstance(response, dict):
+            # Forvent at LLM returnerer en liste i response
+            if "tags" in response:
+                tags = response["tags"]
+            elif isinstance(response, dict) and "result" in response:
+                tags = response["result"]
+            else:
+                # Prøv at parse direkte som liste
+                tags = response if isinstance(response, list) else []
+            
+            # Validér og rens tags
+            cleaned_tags = _validate_and_clean_tags(tags, text)
+            
+            # Sikr at vi har det rigtige antal tags
+            if len(cleaned_tags) < min_tags:
+                # Tilføj fra fallback hvis for få
+                fallback_result = _extract_legal_tags_fallback(text)
+                fallback_tags = fallback_result.get("tags", [])
+                for tag in fallback_tags:
+                    if tag not in cleaned_tags and len(cleaned_tags) < max_tags:
+                        cleaned_tags.append(tag)
+            elif len(cleaned_tags) > max_tags:
+                # Begræns til max antal
+                cleaned_tags = cleaned_tags[:max_tags]
+            
+            # Beregn confidence baseret på tag-kvalitet
+            confidence = _calculate_tag_confidence(cleaned_tags, text)
+            
+            return {
+                "tags": cleaned_tags,
+                "tag_confidence": confidence,
+                "extraction_method": "llm",
+                "target_tag_count": f"{min_tags}-{max_tags}",
+                "text_length": text_length,
+                "categorized_tags": _categorize_tags(cleaned_tags)
+            }
+        else:
+            # Fallback til regelbaseret
+            return _extract_legal_tags_fallback(text)
+            
+    except Exception as e:
+        # Fallback til regelbaseret ved fejl
+        return _extract_legal_tags_fallback(text)
+
+def _extract_legal_tags_fallback(text: str) -> Dict[str, any]:
+    """
+    Regelbaseret fallback til juridisk tag-udtrækning
+    Tilpasser antal tags baseret på tekstlængde
+    """
+    # Beregn ønsket antal tags baseret på tekstlængde
+    text_length = len(text)
+    if text_length < 200:
+        min_tags = 1
+        max_tags = 2
+    elif text_length < 500:
+        min_tags = 2
+        max_tags = 3
+    elif text_length < 1000:
+        min_tags = 3
+        max_tags = 4
+    elif text_length < 1500:
+        min_tags = 4
+        max_tags = 5
+    else:
+        min_tags = 5
+        max_tags = 7
+    
+    # Foruddefinerede juridiske begreber og deres tags
+    legal_concepts = {
+        # Skattetyper
+        r'\b(indkomstskat|personlig indkomst|indkomstbeskatning)\b': 'indkomstskat',
+        r'\b(selskabsskat|selskabsbeskatning|selskabsindkomst)\b': 'selskabsskat',
+        r'\b(moms|merværdiafgift|omsætningsafgift)\b': 'moms',
+        r'\b(ejendomsskat|grundskyld|dækningsafgift)\b': 'ejendomsskat',
+        
+        # Fradrag og afskrivninger
+        r'\b(fradrag|fradragsret|fradragsberettiget)\b': 'fradrag',
+        r'\b(afskrivning|afskrivningsret|afskrivningsberettiget)\b': 'afskrivninger',
+        r'\b(underskud|underskudsfremførsel|underskudsmodregning)\b': 'underskud',
+        r'\b(tab|tabsfradrag|tabsmodregning)\b': 'tab',
+        
+        # Bopæl og territorialitet
+        r'\b(bopæl|bopælskriterium|bopælsmæssig)\b': 'bopæl',
+        r'\b(hjemsted|hjemstedskriterium)\b': 'hjemsted',
+        r'\b(skattepligt|skattepligtig|fuld skattepligt|begrænset skattepligt)\b': 'skattepligt',
+        r'\b(opholdskrav|opholdstest|183-dages regel)\b': 'opholdskrav',
+        
+        # Internationale forhold
+        r'\b(dobbeltbeskatning|dobbeltbeskatningsaftale|DBO)\b': 'dobbeltbeskatning',
+        r'\b(udlandslempelse|creditlempelse|eksemptionslempelse)\b': 'udlandslempelse',
+        r'\b(CFC|controlled foreign company|CFC-regler)\b': 'CFC-regler',
+        r'\b(transfer pricing|armslængdeprincip|sammenlignelige transaktioner)\b': 'transfer pricing',
+        
+        # Procedurer
+        r'\b(ansættelse|skatteansættelse|ændring af ansættelse)\b': 'ansættelse',
+        r'\b(klage|klageadgang|klageret|klageinstans)\b': 'klage',
+        r'\b(genoptagelse|genoptagelsesret|genoptagelsesanmodning)\b': 'genoptagelse',
+        r'\b(forældelse|forældelsesfrist|forældelsesregler)\b': 'forældelse',
+        
+        # Sanktioner
+        r'\b(bøde|bødeforlæg|bødestraf)\b': 'bøder',
+        r'\b(tillægsskat|tillægsskatprocent)\b': 'tillægsskat',
+        r'\b(renter|rentegodtgørelse|rentetilskrivning)\b': 'renter',
+        
+        # Værdiansættelse
+        r'\b(markedsværdi|handelsværdi|markedspris)\b': 'markedsværdi',
+        r'\b(skønsmæssig ansættelse|skøn|værdiansættelse)\b': 'værdiansættelse',
+        
+        # Specifikke juridiske begreber
+        r'\b(kildeskat|kildeskatpligt|kildeskattefri)\b': 'kildeskat',
+        r'\b(forskudsregistrering|forskudsskat|forskudsopgørelse)\b': 'forskudsregistrering',
+        r'\b(selvangivelse|selvangivelsespligt|indberetning)\b': 'selvangivelse',
+        r'\b(aktieindkomst|aktiebeskatning|aktieafkast)\b': 'aktieindkomst',
+        r'\b(kapitalindkomst|kapitalafkast|kapitalgevinst)\b': 'kapitalindkomst',
+        r'\b(erhvervsindkomst|erhvervsmæssig indkomst|erhvervsvirksomhed)\b': 'erhvervsindkomst'
+    }
+    
+    found_tags = []
+    
+    # Søg efter juridiske begreber
+    for pattern, tag in legal_concepts.items():
+        if re.search(pattern, text, re.IGNORECASE):
+            if tag not in found_tags:
+                found_tags.append(tag)
+    
+    # Tilføj specifikke lovområder baseret på lovhenvisninger
+    law_refs = extract_law_references(text)
+    for ref in law_refs:
+        if "LL" in ref or "Ligningsloven" in ref:
+            if "ligningsloven" not in found_tags:
+                found_tags.append("ligningsloven")
+        elif "KSL" in ref or "Kildeskatteloven" in ref:
+            if "kildeskatteloven" not in found_tags:
+                found_tags.append("kildeskatteloven")
+        elif "PSL" in ref or "Personskatteloven" in ref:
+            if "personskatteloven" not in found_tags:
+                found_tags.append("personskatteloven")
+    
+    # Tilpas til ønsket antal tags
+    if len(found_tags) > max_tags:
+        # Prioriter de mest specifikke tags
+        found_tags = found_tags[:max_tags]
+    elif len(found_tags) < min_tags:
+        # Tilføj generelle tags hvis for få specifikke
+        general_tags = ["skattelov", "beskatning", "skatteret"]
+        for tag in general_tags:
+            if tag not in found_tags and len(found_tags) < min_tags:
+                found_tags.append(tag)
+    
+    return {
+        "tags": found_tags,
+        "tag_confidence": 0.7,  # Lavere confidence for regelbaseret
+        "extraction_method": "rule_based",
+        "target_tag_count": f"{min_tags}-{max_tags}",
+        "text_length": text_length,
+        "categorized_tags": _categorize_tags(found_tags)
+    }
+
+def _validate_and_clean_tags(tags: List[str], text: str) -> List[str]:
+    """
+    Validér og rens juridiske tags
+    """
+    if not isinstance(tags, list):
+        return []
+    
+    cleaned_tags = []
+    
+    # Uønskede generelle tags
+    blacklist = [
+        "regler", "bestemmelser", "lovgivning", "skat", "lov", "paragraf",
+        "tekst", "indhold", "information", "data", "system", "anvendelse"
+    ]
+    
+    for tag in tags:
+        if isinstance(tag, str):
+            # Rens tag
+            clean_tag = tag.strip().lower()
+            
+            # Skip tomme eller for korte tags
+            if len(clean_tag) < 3:
+                continue
+            
+            # Skip blacklisted tags
+            if clean_tag in blacklist:
+                continue
+            
+            # Skip tags der ikke er relevante for teksten
+            if clean_tag not in text.lower():
+                # Tillad alligevel hvis det er et anerkendt juridisk begreb
+                juridiske_begreber = [
+                    "fradrag", "bopæl", "skattepligt", "dobbeltbeskatning",
+                    "udlandslempelse", "ansættelse", "klage", "genoptagelse"
+                ]
+                if clean_tag not in juridiske_begreber:
+                    continue
+            
+            # Tilføj til cleaned tags
+            if clean_tag not in cleaned_tags:
+                cleaned_tags.append(clean_tag)
+    
+    return cleaned_tags[:7]  # Max 7 tags
+
+def _calculate_tag_confidence(tags: List[str], text: str) -> float:
+    """
+    Beregn confidence score for tags baseret på relevans
+    """
+    if not tags:
+        return 0.0
+    
+    # Basis confidence
+    confidence = 0.8
+    
+    # Bonus for antal tags i optimal range
+    if 3 <= len(tags) <= 7:
+        confidence += 0.1
+    
+    # Bonus for tags der findes i teksten
+    text_lower = text.lower()
+    relevant_tags = sum(1 for tag in tags if tag in text_lower)
+    relevance_ratio = relevant_tags / len(tags)
+    confidence += relevance_ratio * 0.1
+    
+    # Straf for for mange eller for få tags
+    if len(tags) > 7:
+        confidence -= 0.1
+    elif len(tags) < 3:
+        confidence -= 0.2
+    
+    return min(1.0, max(0.0, confidence))
+
+def _categorize_tags(tags: List[str]) -> Dict[str, List[str]]:
+    """
+    Kategorisér tags i juridiske domæner
+    """
+    categories = {
+        "skattetyper": [],
+        "skattesubjekter": [],
+        "indtægtstyper": [],
+        "fradrag_afskrivninger": [],
+        "bopæl_territorialitet": [],
+        "internationale": [],
+        "procedurer": [],
+        "sanktioner": [],
+        "værdiansættelse": [],
+        "lovområder": [],
+        "øvrige": []
+    }
+    
+    # Kategoriserings-mapping
+    category_mapping = {
+        "skattetyper": [
+            "indkomstskat", "selskabsskat", "moms", "ejendomsskat", "afgifter"
+        ],
+        "skattesubjekter": [
+            "fysiske personer", "selskaber", "fonde", "foreninger", "dødsboer"
+        ],
+        "indtægtstyper": [
+            "personlig indkomst", "kapitalindkomst", "aktieindkomst", "erhvervsindkomst"
+        ],
+        "fradrag_afskrivninger": [
+            "fradrag", "afskrivninger", "underskud", "tab", "henlæggelser"
+        ],
+        "bopæl_territorialitet": [
+            "bopæl", "hjemsted", "skattepligt", "opholdskrav", "territorialprincip"
+        ],
+        "internationale": [
+            "dobbeltbeskatning", "udlandslempelse", "CFC-regler", "transfer pricing"
+        ],
+        "procedurer": [
+            "ansættelse", "klage", "genoptagelse", "forældelse", "kontrol"
+        ],
+        "sanktioner": [
+            "bøder", "tillægsskat", "renter", "strafferetslige sanktioner"
+        ],
+        "værdiansættelse": [
+            "markedsværdi", "handelsværdi", "skønsmæssig ansættelse", "værdiansættelse"
+        ],
+        "lovområder": [
+            "ligningsloven", "kildeskatteloven", "personskatteloven", "selskabsskatteloven"
+        ]
+    }
+    
+    # Kategorisér hver tag
+    for tag in tags:
+        categorized = False
+        for category, keywords in category_mapping.items():
+            if any(keyword in tag.lower() for keyword in keywords):
+                categories[category].append(tag)
+                categorized = True
+                break
+        
+        if not categorized:
+            categories["øvrige"].append(tag)
+    
+    # Fjern tomme kategorier
+    return {k: v for k, v in categories.items() if v}
+
+def enhance_chunk_with_mcp_structure(chunk: Dict, legal_structure: Dict) -> Dict:
+    """
+    Forbedrer chunk med MCP-optimerede felter
+    """
+    enhanced_chunk = chunk.copy()
+    
+    # Tilføj MCP-optimerede felter
+    enhanced_chunk.update({
+        "law": legal_structure.get("law", ""),
+        "section": legal_structure.get("section", ""),
+        "subsection": legal_structure.get("subsection", ""),
+        "main_rule": legal_structure.get("main_rule", ""),
+        "conditions": legal_structure.get("conditions", []),
+        "exceptions": legal_structure.get("exceptions", []),
+        "related_sections": legal_structure.get("related_sections", []),
+        "cross_references": legal_structure.get("cross_references", []),
+        "legal_concepts": legal_structure.get("legal_concepts", [])
+    })
+    
+    # Bevar eksisterende juridiske features
+    if "dom_references" not in enhanced_chunk:
+        enhanced_chunk["dom_references"] = []
+    if "jv_references" not in enhanced_chunk:
+        enhanced_chunk["jv_references"] = []
+    
+    return enhanced_chunk
+
+def enhance_chunk_with_legal_tags(chunk: Dict, legal_tags: Dict) -> Dict:
+    """
+    Forbedrer chunk med juridiske tags
+    """
+    enhanced_chunk = chunk.copy()
+    
+    # Tilføj tag-felter
+    enhanced_chunk.update({
+        "tags": legal_tags.get("tags", []),
+        "tag_confidence": legal_tags.get("tag_confidence", 0.0),
+        "extraction_method": legal_tags.get("extraction_method", "unknown"),
+        "categorized_tags": legal_tags.get("categorized_tags", {})
+    })
+    
+    return enhanced_chunk
+
+def _calculate_mcp_quality_score(chunk: Dict) -> float:
+    """
+    Beregner quality score baseret på MCP-felter og chunk-indhold
+    """
+    if not chunk:
+        return 0.0
+    
+    score = 0.0
+    chunk_length = len(chunk.get("text", ""))
+    
+    # Basis score baseret på tekstlængde
+    if 100 <= chunk_length <= 2000:
+        score += 0.3
+    elif chunk_length > 50:
+        score += 0.2
+    
+    # MCP-felter scoring
+    mcp_fields = {
+        "law": 0.15,
+        "section": 0.15,
+        "legal_concepts": 0.10,
+        "tags": 0.20,
+        "main_rule": 0.05,
+        "conditions": 0.05,
+        "exceptions": 0.05,
+        "related_sections": 0.05,
+        "cross_references": 0.05
+    }
+    
+    for field, weight in mcp_fields.items():
+        if field in chunk:
+            value = chunk[field]
+            if isinstance(value, str) and value.strip():
+                score += weight
+            elif isinstance(value, list) and len(value) > 0:
+                score += weight
+            elif value:  # Other truthy values
+                score += weight
+    
+    # Tag confidence bonus
+    if "tag_confidence" in chunk and chunk["tag_confidence"] > 0.7:
+        score += 0.05
+    
+    # Juridisk indhold bonus
+    text = chunk.get("text", "").lower()
+    juridical_indicators = ["§", "stk.", "nr.", "lov", "skattepligt", "fradrag"]
+    juridical_count = sum(1 for indicator in juridical_indicators if indicator in text)
+    if juridical_count >= 3:
+        score += 0.1
+    
+    return min(1.0, score)
+
 # Import af batch-processing funktionalitet
 try:
     from batch_processing import enrich_chunks_batch_with_llm
@@ -1028,7 +1792,22 @@ def build_metadata(chunk, position=None, source_filename="", domain="skat"):
         "entities": entities,
         "dom_references": dom_references,
         "jv_references": jv_references,
-        "related_paragraph_chunk_id": chunk.get("related_paragraph_chunk_id", None)
+        "related_paragraph_chunk_id": chunk.get("related_paragraph_chunk_id", None),
+        
+        # === MCP-OPTIMEREDE FELTER ===
+        "law": chunk.get("law", ""),
+        "main_rule": chunk.get("main_rule", ""),
+        "conditions": chunk.get("conditions", []),
+        "exceptions": chunk.get("exceptions", []),
+        "related_sections": chunk.get("related_sections", []),
+        "cross_references": chunk.get("cross_references", []),
+        "legal_concepts": chunk.get("legal_concepts", []),
+        "tags": chunk.get("tags", []),
+        "tag_confidence": chunk.get("tag_confidence", 0.0),
+        "extraction_method": chunk.get("extraction_method", "rule_based"),
+        "categorized_tags": chunk.get("categorized_tags", {}),
+        "practical_examples": chunk.get("practical_examples", []),
+        "quality_score": chunk.get("quality_score", 0.0)
     }
     
     # Tilføj relaterede chunks
@@ -1303,7 +2082,7 @@ Svar UDELUKKENDE med JSON, ingen indledende tekst."""
 
 
 def process_chunk(chunk, position=None, source_filename="", domain="skat"):
-    """Bearbejder en enkelt chunk og tilfører standardmetadata uden LLM."""
+    """Bearbejder en enkelt chunk og tilfører standardmetadata samt MCP-optimerede felter."""
     # Tjek om chunken allerede har LLM-genereret metadata (direkte på topniveau nu)
     has_llm_metadata = False
     if "llm_model_used" in chunk:
@@ -1314,6 +2093,30 @@ def process_chunk(chunk, position=None, source_filename="", domain="skat"):
         existing_summary = chunk.get("summary", "")
         existing_entities = chunk.get("entities", [])
         existing_interpretation_flag = chunk.get("interpretation_flag", False)
+    
+    # === MCP-OPTIMERING: Udtræk juridisk struktur ===
+    text = chunk.get("text", "")
+    expected_law = extract_law_name_from_filename(source_filename) if source_filename else ""
+    
+    # Udtræk juridisk struktur med MCP-felter
+    legal_structure = extract_legal_structure(text, expected_law)
+    
+    # Udtræk praktiske eksempler
+    practical_examples = extract_practical_examples(text)
+    
+    # Udtræk juridiske tags (regelbaseret fallback)
+    legal_tags = extract_legal_tags(text)
+    
+    # Tilføj MCP-felter til chunk
+    chunk = enhance_chunk_with_mcp_structure(chunk, legal_structure)
+    chunk = enhance_chunk_with_legal_tags(chunk, legal_tags)
+    
+    # Tilføj praktiske eksempler hvis fundet
+    if practical_examples:
+        chunk["practical_examples"] = practical_examples
+    
+    # Beregn quality score baseret på MCP-felter
+    chunk["quality_score"] = _calculate_mcp_quality_score(chunk)
     
     # Byg metadata-objektet
     metadata = build_metadata(chunk, position=position, source_filename=source_filename, domain=domain)

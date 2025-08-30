@@ -1,0 +1,44 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 1",
+  "subsection": "",
+  "main_rule": "Erhverver indkomst i form af vederlag for personligt arbejde her i landet.",
+  "conditions": [
+    "arbejde udført her i landet",
+    "lønindkomst undergivet dansk beskatning"
+  ],
+  "exceptions": [
+    "kun del af indkomst henføres til arbejde udført i Danmark"
+  ],
+  "related_sections": [
+    "§ 7, stk. 1"
+  ],
+  "cross_references": [
+    "Kildeskatteloven § 7"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "personligt arbejde",
+    "fratrædelsesgodtgørelser"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "løn i opsigelsesperiode",
+    "fratrædelsesgodtgørelser ved ophør af ansættelsesforhold"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 1 - Skattepligt for indkomst ved personligt arbejde",
+    "structure_id": "1.2.1",
+    "summary": "Skattepligt for indkomst erhvervet ved personligt arbejde udført i Danmark, inklusive fratrædelsesgodtgørelser og lignende ydelser."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 1 Erhverver indkomst i form af vederlag for personligt arbejde her i landet. Skattepligten omfatter endvidere fratrædelsesgodtgørelser, løn i en opsigelsesperiode og lignende ydelser, når sådan indkomst erhverves i forbindelse med ophør af et ansættelsesforhold, der har omfattet arbejde udført her i landet, og lønindkomsten har været undergivet dansk beskatning. Vedrører en indkomst som nævnt i 6. pkt. arbejde udført såvel i som uden for Danmark, omfatter skattepligten kun den del, der forholdsmæssigt kan henføres til arbejde udført i Danmark. Skattepligten omfatter endvidere vederlag omfattet af den midlertidige ordning som nævnt i § 7, stk. 1, 3.-6. pkt.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:21:02.873784",
+    "prompt_hash": "a98e2ddfb0f0564eac1293022d12de09",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

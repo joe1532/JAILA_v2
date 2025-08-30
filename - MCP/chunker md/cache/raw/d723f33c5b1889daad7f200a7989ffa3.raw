@@ -1,0 +1,47 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 27",
+  "subsection": "",
+  "main_rule": "Erhverver indkomst her fra landet i form af vederlag til dom...",
+  "conditions": [
+    "ophold i Danmark",
+    "arbejde udført i Danmark"
+  ],
+  "exceptions": [
+    "diplomater",
+    "tjenestemænd under forsvarsministeriet"
+  ],
+  "related_sections": [
+    "§ 1",
+    "§ 8"
+  ],
+  "cross_references": [
+    "TfS 1988 319 LSR",
+    "SKM 2022.35 Ø"
+  ],
+  "legal_concepts": [
+    "begrænset skattepligt",
+    "fuld skattepligt",
+    "bopæl"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "ophold hos kæreste i mere end 3 måneder",
+    "arbejde på dansk kontinentalsokkel"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 27 - Begrænset skattepligt for indkomst fra Danmark",
+    "structure_id": "1.2.27",
+    "summary": "Reglerne for begrænset skattepligt i Danmark for personer, der erhverver indkomst fra arbejde udført i Danmark."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 27 omhandler begrænset skattepligt for indkomst erhvervet fra arbejde udført i Danmark. Dette inkluderer vederlag til dommere og andre, der arbejder i Danmark. Undtagelser gælder for diplomater og tjenestemænd under forsvarsministeriet. Se også TfS 1988 319 LSR og SKM 2022.35 Ø for yderligere kontekst.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:23:57.381942",
+    "prompt_hash": "d723f33c5b1889daad7f200a7989ffa3",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

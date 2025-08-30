@@ -1,0 +1,35 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 24",
+  "subsection": "",
+  "main_rule": "Erhverver indkomst her fra landet i form af skattepligtig de...",
+  "conditions": [
+    "indkomst erhvervet i Danmark"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "skattepligt",
+    "indkomst"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person, der arbejder i Danmark og modtager løn herfra, er skattepligtig af denne indkomst."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 24 - Skattepligt for indkomst erhvervet i Danmark",
+    "structure_id": "1.2.24",
+    "summary": "Personer, der erhverver indkomst i Danmark, er skattepligtige af denne indkomst."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 24 Erhverver indkomst her fra landet i form af skattepligtig de... Skattepligt for indkomst erhvervet i Danmark...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:23:30.707578",
+    "prompt_hash": "6de81330446268d3e5ac313f25e64c00",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 25",
+  "subsection": "",
+  "main_rule": "Erhverver stipendium til dækning af leveomkostninger.",
+  "conditions": [
+    "stipendium modtaget",
+    "dækning af leveomkostninger"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "stipendium",
+    "leveomkostninger"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En studerende modtager stipendium til leveomkostninger under studier i udlandet."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 25 - Stipendium til leveomkostninger",
+    "structure_id": "1.2.25",
+    "summary": "Reglen omhandler skattepligt ved modtagelse af stipendium til leveomkostninger."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 25 Erhverver stipendium til dækning af leveomkostninger...",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:23:37.303085",
+    "prompt_hash": "4534ec6c851c43c2f507bbf57ac72414",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

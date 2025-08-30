@@ -1703,7 +1703,7 @@ class RobustFallbackHandler:
             except ImportError:
                 self.logger.info("config.py not found, falling back to environment variable.")
 
-            if not api_key:
+        if not api_key:
                 api_key = os.getenv("OPENAI_API_KEY")
 
             if not api_key:
@@ -2726,8 +2726,8 @@ class MCPChunkerRobust:
                 self.cache.save_analysis_to_cache(prompt, result, filename)
         
         else:
-            # Call AI
-            self.metrics.api_calls += 1
+        # Call AI
+        self.metrics.api_calls += 1
             ai_result = self.fallback.safe_openai_call(prompt)
             if ai_result:
                 result = ai_result
@@ -2743,7 +2743,7 @@ class MCPChunkerRobust:
             else:
                 # AI call failed, generate fallback
                 result = self._generate_mcp_fallback_chunk(section, section_index, filename, expected_law, all_notes)
-            if result:
+        if result:
                 self.cache.save_analysis_to_cache(prompt, result, filename)
         
         # If we still don't have a result, return empty list
@@ -3083,9 +3083,11 @@ Returner kun valid JSON der matcher MCP-optimeret schema. FOKUSER SÆRLIGT PÅ a
                     flat_chunk['chunk_id'] = str(uuid.uuid4())
 
             # FIX 1: Sikr at chunk_id altid er på topniveau og synligt
-            if 'chunk_id' in flat_chunk:
-                # Chunk_id skal være tilgængeligt på topniveau
-                pass  # Already handled above
+            # Ensure chunk_id is ALWAYS at top level for all chunks (both paragraf and note chunks)
+            if 'metadata' in chunk and isinstance(chunk['metadata'], dict) and 'chunk_id' in chunk['metadata']:
+                flat_chunk['chunk_id'] = chunk['metadata']['chunk_id']
+            elif 'chunk_id' not in flat_chunk:
+                flat_chunk['chunk_id'] = str(uuid.uuid4())
             
             # FIX 3: Ret subsection logik - skal ikke altid være "stk. 1"
             section = flat_chunk.get('section', '')

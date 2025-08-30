@@ -63,3 +63,13 @@ def validate_chunk_consistency(chunks: List[Dict[str, Any]]) -> None:
         raise ValueError(f"Chunk konsistens-fejl: {len(errors)} problemer")
 
 
+def clean_note_chunk_fields(chunks: List[Dict[str, Any]]) -> None:
+    """Fjern overflødige felter fra note-chunks for et renere output (paritet med bu3)."""
+    fields_to_remove = ["note_refs", "note_uuids"]
+    for chunk in chunks:
+        if chunk.get("level") == "note":
+            for field in fields_to_remove:
+                if field in chunk:
+                    del chunk[field]
+
+

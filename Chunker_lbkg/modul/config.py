@@ -7,9 +7,9 @@ SCHEMA_VERSION = "1.0"
 
 # Regex‑konfiguration (1:1 med scriptet)
 RE_SECTION      = re.compile(r'^#\s*(AFSNIT|KAPITEL|DEL|BILAG)\s+(.+)$', re.IGNORECASE)
-RE_PARAGRAF     = re.compile(r'^##\s*§\s*([0-9]+(?:\s*[A-Za-z]+)?)\.\?\s*(.*)$'.replace('\\.\\?', '.?'), re.IGNORECASE)
+RE_PARAGRAF     = re.compile(r'^##\s*§\s*([0-9]+(?:\s*[A-Za-z]+)?)\.?\s*(.*)$', re.IGNORECASE)
 RE_STK          = re.compile(r'^###\s*stk\.\s*([0-9A-Za-z]+)\.?', re.IGNORECASE)
-RE_NR           = re.compile(r'^###\s*(\d+(?:\s*[a-zA-Z]+)?)\[\)\.]'.replace('\\[\\)\\.]', '[\)\.]'), re.IGNORECASE)
+RE_NR           = re.compile(r'^###\s*(\d+(?:\s*[a-zA-Z]+)?)[\)\.]', re.IGNORECASE)
 RE_LITRA        = re.compile(r'^####\s*([a-z])[\)\.]', re.IGNORECASE)
 RE_PUNKT        = re.compile(r'^#####\s*(\d+)[\)\.]', re.IGNORECASE)
 RE_NOTE_BODY    = re.compile(r'^\(\u200B?(\d+)\u200B?\)\s')

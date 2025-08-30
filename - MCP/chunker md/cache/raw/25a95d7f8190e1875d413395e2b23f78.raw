@@ -1,0 +1,42 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 1",
+  "subsection": "",
+  "main_rule": "Personer med bopæl i Danmark er fuldt skattepligtige.",
+  "conditions": [
+    "bopæl i Danmark"
+  ],
+  "exceptions": [
+    "diplomatisk personale"
+  ],
+  "related_sections": [
+    "§ 2",
+    "§ 3"
+  ],
+  "cross_references": [
+    "Selskabsskatteloven § 2"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "bopæl"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En person, der bor i Danmark, er skattepligtig af sin globale indkomst."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 1 - Skattepligt for personer med bopæl",
+    "structure_id": "1",
+    "summary": "Personer med bopæl i Danmark er fuldt skattepligtige, med undtagelse af diplomatisk personale."
+  },
+  "embedding_text": "AFSNIT I. SKATTEPLIGTEN: Personer med bopæl i Danmark er fuldt skattepligtige. Undtagelser gælder for diplomatisk personale. Se også Selskabsskatteloven § 2.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:20:21.764947",
+    "prompt_hash": "25a95d7f8190e1875d413395e2b23f78",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

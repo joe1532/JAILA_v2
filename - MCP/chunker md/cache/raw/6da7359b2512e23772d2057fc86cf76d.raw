@@ -1,0 +1,37 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 2, stk. 1, nr. 4",
+  "subsection": "",
+  "main_rule": "Udøver et erhverv med fast driftssted her i landet.",
+  "conditions": [
+    "erhverv med fast driftssted",
+    "udøvelse om bord på skib med hjemsted her i landet"
+  ],
+  "exceptions": [],
+  "related_sections": [],
+  "cross_references": [],
+  "legal_concepts": [
+    "fast driftssted",
+    "skattepligt",
+    "erhvervsvirksomhed"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "Udøvelse af erhverv om bord på et skib med hjemsted her i landet"
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 2, stk. 1, nr. 4 - Skattepligt for erhverv med fast driftssted",
+    "structure_id": "1.2.4",
+    "summary": "Skattepligt for udøvelse af erhverv med fast driftssted i Danmark, herunder om bord på skibe med dansk hjemsted."
+  },
+  "embedding_text": "§ 2, stk. 1, nr. 4 (17) Udøver et erhverv med fast driftssted her i landet. Udøvelse af erhverv om bord på et skib med hjemsted her i landet anses for udøvelse af erhverv med fast driftssted her i landet, såfremt udøvelse af det pågældende erhverv, hvis det var udført i land, ville blive anset for udøvelse af erhverv med fast driftssted her i landet. Skattepligten omfatter udøvelse af erhverv med fast driftssted her i landet eller deltagelse i en erhvervsvirksomhed med fast driftssted her. Skattepligten omfatter endvidere indkomst i form af løbende ydelser hidrørende fra en sådan virksomhed eller fra afståelsen af en sådan virksomhed, når ydelserne ikke er udbytte, afdrag på et tilgodehavende, renter eller royalties. Skattepligten omfatter desuden bortforpagtning af en sådan virksomhed. Skattepligten omfatter endvidere fortjeneste eller tab ved afhændelse, afståelse eller opgivelse af formuegoder, der er knyttet til en sådan virksomhed.(18) For så vidt angår aktier, omfatter skattepligten gevinst, tab og udbytte på aktier, når afkastet vedrører det faste driftssted, herunder gevinst, tab og udbytte af aktier, der indgår i driftsstedets anlægskapital.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:21:24.535970",
+    "prompt_hash": "6da7359b2512e23772d2057fc86cf76d",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}

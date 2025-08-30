@@ -1,0 +1,44 @@
+{
+  "law": "Kildeskatteloven",
+  "section": "§ 1, stk. 1, nr. 4",
+  "subsection": "",
+  "main_rule": "Personer, som af den danske stat, regioner, kommuner eller andre offentlige myndigheder er udsendt til tjeneste uden for Danmark, er skattepligtige.",
+  "conditions": [
+    "udsendt af danske myndigheder",
+    "tjeneste uden for Danmark"
+  ],
+  "exceptions": [
+    "ingen undtagelser specificeret"
+  ],
+  "related_sections": [
+    "§ 1, stk. 1, nr. 1",
+    "§ 1, stk. 1, nr. 2"
+  ],
+  "cross_references": [
+    "Kildeskatteloven § 1"
+  ],
+  "legal_concepts": [
+    "skattepligt",
+    "udsendelse",
+    "offentlige myndigheder"
+  ],
+  "rule_type": "hovedregel",
+  "practical_examples": [
+    "En dansk diplomat udsendt til en ambassade i udlandet er skattepligtig i Danmark."
+  ],
+  "metadata": {
+    "law_id": "kildeskatteloven",
+    "year": 2025,
+    "title": "§ 1, stk. 1, nr. 4 - Skattepligt for udsendte personer",
+    "structure_id": "1.1.4",
+    "summary": "Personer udsendt af danske myndigheder til tjeneste uden for Danmark er skattepligtige."
+  },
+  "embedding_text": "§ 1, stk. 1, nr. 4 personer, som af den danske stat, regioner, kommuner eller andre offentlige myndigheder er udsendt til tjeneste uden for Danmark, er skattepligtige. Dette omfatter diplomater og andre offentligt ansatte i udlandet.",
+  "quality_score": 0.9,
+  "_cache_metadata": {
+    "created": "2025-07-11T22:20:48.991825",
+    "prompt_hash": "ee7d9e5f5fc60085bea150864e610a9e",
+    "filename": "Kildeskatteloven (2025-04-11 nr. 460)_with_markdown.md",
+    "version": "1.0"
+  }
+}
